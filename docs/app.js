@@ -43,6 +43,10 @@ function esc(s) {
     .replace(/"/g, "&quot;");
 }
 
+function assetUrl(path) {
+  return (window.__ASSET_MAP__ && window.__ASSET_MAP__[path]) || path;
+}
+
 function fmtDelta(d, decimals = 1) {
   const s = d >= 0 ? `+${d.toFixed(decimals)}` : d.toFixed(decimals);
   return `<span class="delta-badge ${d < 0 ? "warn" : ""}">${s}</span>`;
@@ -519,15 +523,15 @@ function renderCaseCards() {
           </div>
           <div class="case-trio">
             <div class="case-thumb">
-              <img src="assets/eval/${k.id}.jpg" alt="評価画像" loading="lazy">
+              <img src="${assetUrl(`assets/eval/${k.id}.jpg`)}" alt="評価画像" loading="lazy">
               <span class="case-thumb-lbl">評価画像 (Query)</span>
             </div>
             <div class="case-thumb">
-              <img src="assets/catalog/${wrong.id}.jpg" alt="Step0誤認" loading="lazy">
+              <img src="${assetUrl(`assets/catalog/${wrong.id}.jpg`)}" alt="Step0誤認" loading="lazy">
               <span class="case-thumb-lbl ng">Step0 誤認: ${esc(wrong.name)}</span>
             </div>
             <div class="case-thumb">
-              <img src="assets/catalog/${k.id}.jpg" alt="Step7正解" loading="lazy">
+              <img src="${assetUrl(`assets/catalog/${k.id}.jpg`)}" alt="Step7正解" loading="lazy">
               <span class="case-thumb-lbl ok">Step7 正解 (1位)</span>
             </div>
           </div>
@@ -551,15 +555,15 @@ function renderCaseCards() {
           </div>
           <div class="case-trio">
             <div class="case-thumb">
-              <img src="assets/eval/${k.id}.jpg" alt="評価画像" loading="lazy">
+              <img src="${assetUrl(`assets/eval/${k.id}.jpg`)}" alt="評価画像" loading="lazy">
               <span class="case-thumb-lbl">評価画像 (Query)</span>
             </div>
             <div class="case-thumb">
-              <img src="assets/catalog/${pred.id}.jpg" alt="Step7 1位予測" loading="lazy">
+              <img src="${assetUrl(`assets/catalog/${pred.id}.jpg`)}" alt="Step7 1位予測" loading="lazy">
               <span class="case-thumb-lbl ng">1位誤認: ${esc(pred.name)}</span>
             </div>
             <div class="case-thumb">
-              <img src="assets/catalog/${k.id}.jpg" alt="正解カタログ" loading="lazy">
+              <img src="${assetUrl(`assets/catalog/${k.id}.jpg`)}" alt="正解カタログ" loading="lazy">
               <span class="case-thumb-lbl ok">正解 (${k.af_rank}位)</span>
             </div>
           </div>
@@ -663,14 +667,14 @@ function renderOpenSet() {
         <td class="num">${u.id}</td>
         <td>
           <div style="display:flex;align-items:center;gap:9px;">
-            <img src="assets/unknown/${u.id}.jpg" alt="${esc(u.name)}" style="width:36px;height:44px;object-fit:cover;border-radius:3px;border:1px solid var(--border);flex-shrink:0;" loading="lazy">
+            <img src="${assetUrl(`assets/unknown/${u.id}.jpg`)}" alt="${esc(u.name)}" style="width:36px;height:44px;object-fit:cover;border-radius:3px;border:1px solid var(--border);flex-shrink:0;" loading="lazy">
             <strong>${esc(u.name)}</strong>
           </div>
         </td>
         <td>${diffBadge}</td>
         <td>
           <div style="display:flex;align-items:center;gap:8px;">
-            <img src="assets/catalog/${u.closest_cat_id}.jpg" alt="${esc(u.closest_cat_name)}" style="width:32px;height:40px;object-fit:cover;border-radius:3px;border:1px solid var(--border);flex-shrink:0;" loading="lazy">
+            <img src="${assetUrl(`assets/catalog/${u.closest_cat_id}.jpg`)}" alt="${esc(u.closest_cat_name)}" style="width:32px;height:40px;object-fit:cover;border-radius:3px;border:1px solid var(--border);flex-shrink:0;" loading="lazy">
             <span>${esc(u.closest_cat_name)} <span class="num" style="color:var(--ink-muted)">(${u.closest_cat_id})</span></span>
           </div>
         </td>
@@ -722,8 +726,8 @@ function renderExplorer() {
         return `
         <article class="kit-card" onclick="openKitModal('${k.id}')">
           <div class="kit-card-imgs">
-            <img src="assets/catalog/${k.id}.jpg" alt="${esc(k.name)} カタログ" loading="lazy">
-            <img src="assets/eval/${k.id}.jpg" alt="${esc(k.name)} 評価画像" loading="lazy">
+            <img src="${assetUrl(`assets/catalog/${k.id}.jpg`)}" alt="${esc(k.name)} カタログ" loading="lazy">
+            <img src="${assetUrl(`assets/eval/${k.id}.jpg`)}" alt="${esc(k.name)} 評価画像" loading="lazy">
           </div>
           <div class="kit-card-body">
             <div class="kit-badges">
@@ -751,8 +755,8 @@ window.openKitModal = function (kid) {
   document.getElementById("modal-sub").textContent =
     `${k.id} · ${k.grade} · ${k.series} · ${TIER_LABELS[k.eval_tier]}${k.is_hard_group ? ` · 近似クラスタ: ${k.group}` : ""}`;
   document.getElementById("modal-title").textContent = k.name;
-  document.getElementById("modal-cat-img").src = `assets/catalog/${k.id}.jpg`;
-  document.getElementById("modal-eval-img").src = `assets/eval/${k.id}.jpg`;
+  document.getElementById("modal-cat-img").src = assetUrl(`assets/catalog/${k.id}.jpg`);
+  document.getElementById("modal-eval-img").src = assetUrl(`assets/eval/${k.id}.jpg`);
   document.getElementById("modal-eval-cap").textContent =
     `評価クエリ（${TIER_LABELS[k.eval_tier]}）${k.eval_caption ? `：${k.eval_caption.slice(0, 48)}` : ""}`;
 
@@ -769,7 +773,7 @@ window.openKitModal = function (kid) {
       (c, i) => `
     <div class="cand-row ${c.id === k.id ? "is-gt" : ""}">
       <div class="num" style="font-weight:700;text-align:center;">#${i + 1}</div>
-      <img src="assets/catalog/${c.id}.jpg" alt="${esc(c.name)}">
+      <img src="${assetUrl(`assets/catalog/${c.id}.jpg`)}" alt="${esc(c.name)}">
       <div>
         <div style="font-weight:700;font-size:0.86rem;">${esc(c.name)} ${c.id === k.id ? '<span class="badge ok">正解</span>' : ""}</div>
         <div class="num" style="font-size:0.74rem;color:var(--ink-muted);">${c.id} · ${c.grade}</div>
@@ -805,9 +809,13 @@ async function init() {
   setupTableSort();
 
   try {
-    const res = await fetch("data/benchmark_data.json");
-    if (!res.ok) throw new Error(`HTTP ${res.status}`);
-    DATA = await res.json();
+    if (window.__PRELOADED_DATA__) {
+      DATA = window.__PRELOADED_DATA__;
+    } else {
+      const res = await fetch("data/benchmark_data.json");
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      DATA = await res.json();
+    }
     renderSummaryKPIs();
     renderBackbones();
     renderAblation();
