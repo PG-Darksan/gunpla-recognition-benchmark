@@ -978,19 +978,51 @@ tbody tr.highlight-row {
   background: var(--bg);
   border: 1px solid var(--border);
   border-radius: var(--radius-sm);
-  padding: 12px 14px;
+  padding: 10px 10px;
 }
 
 .sim-metric .k {
-  font-size: 0.74rem;
+  font-size: 0.72rem;
   color: var(--ink-muted);
 }
 
 .sim-metric .v {
   font-family: var(--font-mono);
-  font-size: 1.3rem;
+  font-size: 1.15rem;
   font-weight: 700;
   margin-top: 2px;
+  white-space: nowrap;
+}
+
+.vlm-table {
+  font-size: 0.77rem;
+}
+
+.vlm-table th,
+.vlm-table td {
+  padding: 8px 6px;
+  vertical-align: middle;
+}
+
+.vlm-table th {
+  font-size: 0.72rem;
+  white-space: nowrap;
+}
+
+.vlm-table td:first-child {
+  min-width: 195px;
+  max-width: 235px;
+  line-height: 1.38;
+}
+
+.vlm-table .heat-cell {
+  min-width: 36px;
+  padding: 2px 5px;
+  font-size: 0.72rem;
+}
+
+.vlm-table .num {
+  white-space: nowrap;
 }
 
 /* --------------------------------------------------------------------------

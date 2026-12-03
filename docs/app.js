@@ -86,26 +86,32 @@ function setupScrollUI() {
 function renderSummaryKPIs() {
   const base = DATA.ablation[0];
   const best = DATA.ablation[DATA.ablation.length - 1];
-  const delta = (best.top1 - base.top1).toFixed(1);
-  const auc = DATA.open_set.combined_conf.auroc;
-  const bd = DATA.open_set.breakdown || {};
+  const vlm = DATA.vlm_benchmark;
+  const proHyb = vlm ? vlm.rows.find((r) => r.key === "gemini_pro_pc_hybrid") : null;
+  const flHyb = vlm ? vlm.rows.find((r) => r.key === "gemini_flash_pc_hybrid") : null;
+  const top1Final = proHyb ? proHyb.top1 : best.top1;
+  const delta = (top1Final - base.top1).toFixed(1);
+  const aucVec = DATA.open_set.combined_conf.auroc;
+  const aucPro = DATA.open_set.gemini_pro_pc ? DATA.open_set.gemini_pro_pc.auroc : aucVec;
 
   document.getElementById("kpi-base-t1").textContent = `${base.top1.toFixed(1)}%`;
   document.getElementById("kpi-base-sub").textContent =
     `Top-3: ${base.top3.toFixed(1)}% / MRR: ${base.mrr.toFixed(3)}（実環境T3: ${base.tiers.T3_wild_bg.top1}%, 高難度T4: ${base.tiers.T4_hard_deg.top1}%）`;
 
   document.getElementById("kpi-best-t1").innerHTML =
-    `${best.top1.toFixed(1)}% <span class="delta-badge">+${delta} pt</span>`;
-  document.getElementById("kpi-best-sub").textContent =
-    `MRR: ${best.mrr.toFixed(3)} ／ 実環境T3: ${best.tiers.T3_wild_bg.top1}% ／ 高難度T4: ${best.tiers.T4_hard_deg.top1}%`;
+    `${top1Final.toFixed(1)}% <span class="delta-badge">+${delta} pt</span>`;
+  document.getElementById("kpi-best-sub").textContent = proHyb
+    ? `ベクトル単独 ${best.top1}% → 僅差45%のみGemini発動で T1/T2 100%・T3 84%・T4 72%`
+    : `MRR: ${best.mrr.toFixed(3)} ／ 実環境T3: ${best.tiers.T3_wild_bg.top1}% ／ 高難度T4: ${best.tiers.T4_hard_deg.top1}%`;
 
   document.getElementById("kpi-best-t3").textContent = `${best.top3.toFixed(1)}%`;
   document.getElementById("kpi-best-t3-sub").textContent =
     `Top-5 到達率: ${best.top5.toFixed(1)}%（候補3件UIで実用レベル到達）`;
 
-  document.getElementById("kpi-auc").textContent = auc.toFixed(3);
-  document.getElementById("kpi-auc-sub").textContent =
-    `独立未知キット AUROC ${bd.easy_unk_auroc ? bd.easy_unk_auroc.toFixed(3) : "--"} ／ 近似別グレード未知 ${bd.hard_unk_auroc ? bd.hard_unk_auroc.toFixed(3) : "--"}`;
+  document.getElementById("kpi-auc").textContent = aucPro.toFixed(3);
+  document.getElementById("kpi-auc-sub").textContent = DATA.open_set.gemini_pro_pc
+    ? `ベクトル単体 ${aucVec.toFixed(3)} → Gemini Pro 2段階で +${(aucPro - aucVec).toFixed(3)}（未知 ${DATA.open_set.gemini_pro_pc.direct_unk_rejected}/20 棄却）`
+    : `独立未知キット AUROC ${DATA.open_set.breakdown?.easy_unk_auroc?.toFixed(3) || "--"}`;
 
   // Hydrate Executive Summary bullets with 100% real measured metrics
   const s2 = DATA.backbones.find((b) => b.key === "siglip2_b384");
@@ -134,12 +140,10 @@ function renderSummaryKPIs() {
     document.getElementById("tk-4").innerHTML =
       `正面1枚では背面アクションポーズに物理的限界があります。正面・背面・斜めの3アングル登録＋3視点パッチ再順位で <strong>Top-1 ${best.top1}%（Top-3 ${best.top3}% / 実環境T3 ${best.tiers.T3_wild_bg.top1}%）</strong> へ到達。なおカタログ平均中心化＋CSLSは近似クラスタを誤減点し <strong>${nf.csls_centering_3v.before}% → ${nf.csls_centering_3v.after}%（${nf.csls_centering_3v.delta}pt）</strong> と逆効果でした。`;
   }
-  const sameMsRatio = best.total_errors > 0
-    ? Math.round((best.same_ms_wrong_grade / best.total_errors) * 100)
-    : 0;
-  const top3Saved = DATA.kits.filter((k) => !k.af_hit1 && k.af_hit3).length;
-  document.getElementById("tk-5").innerHTML =
-    `最終構成の残存エラー ${best.total_errors} 件のうち <strong>${best.same_ms_wrong_grade} 件（${sameMsRatio}%）は「同MSの別グレード誤認」</strong>、かつ <strong>${top3Saved} 件は Top-3 候補内に正解を捕捉済み</strong>。統合信頼度とマージンによる「1位確定 / Top-3・VLM確認 / 未登録」の3段階UIが実用完成度を決めます。`;
+  if (vlm && proHyb && flHyb) {
+    document.getElementById("tk-5").innerHTML =
+      `Gemini に100枚カタログを丸投げすると <strong>Flash 82% / Pro 80%</strong>（約9,800 tok・¥610〜¥3,488/1,000件）に留まる一方、Step 7 の僅差45%のみ Top-5 を照合させると <strong>Top-1 ${proHyb.top1}%（Flash ${flHyb.top1}%・約¥${Math.round(flHyb.cost_1k_jpy_std)}/1,000件）</strong> かつ <strong>未知検知 AUROC ${aucPro.toFixed(3)}（19/20棄却）</strong> を達成します。`;
+  }
 
   // Hydrate DINOv2 discovery box in Section 02
   if (dp) {
@@ -581,7 +585,140 @@ function renderCaseCards() {
 }
 
 // --------------------------------------------------------------------------
-// 6. Section 05: Open-Set ROC SVG & Interactive Threshold Simulator
+// 5b. Section 04: Gemini VLM Benchmark Table & Accuracy-vs-Cost SVG
+// --------------------------------------------------------------------------
+function renderVlmBenchmark() {
+  const vlm = DATA.vlm_benchmark;
+  if (!vlm) return;
+  const rows = vlm.rows;
+  const fd100 = rows.find((r) => r.key === "gemini_flash_direct100");
+  const proHyb = rows.find((r) => r.key === "gemini_pro_pc_hybrid");
+  const flHyb = rows.find((r) => r.key === "gemini_flash_pc_hybrid");
+  const proPc = vlm.pro_pattern_c;
+
+  if (fd100) {
+    document.getElementById("vlm-kpi-fd100").textContent = `${fd100.top1.toFixed(1)}%`;
+    document.getElementById("vlm-kpi-fd100-sub").textContent =
+      `Pro 単独は ${vlm.pro_direct100.top1.toFixed(1)}%（T4=80% だが縮小一覧でグレード誤認 ${vlm.pro_direct100.same_ms_wrong_grade}件）`;
+  }
+  if (proHyb) {
+    document.getElementById("vlm-kpi-prohyb").innerHTML =
+      `${proHyb.top1.toFixed(1)}% <span class="delta-badge">+3.0 pt</span>`;
+    document.getElementById("vlm-kpi-prohyb-sub").textContent =
+      `T1/T2 100%・T3 84%・T4 72%・近似57件 ${proHyb.hard_group_top1}%（約¥${Math.round(proHyb.cost_1k_jpy_std)}/1k件）`;
+  }
+  if (flHyb) {
+    document.getElementById("vlm-kpi-flhyb").textContent = `${flHyb.top1.toFixed(1)}%`;
+    document.getElementById("vlm-kpi-flhyb-sub").textContent =
+      `約¥${Math.round(flHyb.cost_1k_jpy_std)}/1,000件（思考OFF時 約¥${Math.round(flHyb.cost_1k_jpy_opt)}＝1回0.03円）`;
+  }
+  if (proPc) {
+    document.getElementById("vlm-kpi-proauc").textContent = proPc.open_set.auroc.toFixed(3);
+    document.getElementById("vlm-kpi-proauc-sub").textContent =
+      `独立未知 ${proPc.open_set.easy_unk_auroc.toFixed(3)} ／ 近似別グレード未知 ${proPc.open_set.hard_unk_auroc.toFixed(3)}（${proPc.open_set.direct_unk_rejected}/20 棄却）`;
+  }
+
+  document.getElementById("vlm-tbody").innerHTML = rows
+    .map((r) => {
+      const t = r.tiers;
+      const isRec = r.key === "gemini_pro_pc_hybrid" || r.key === "gemini_flash_pc_hybrid";
+      const aucTxt = r.open_set_auroc != null ? `<strong>${r.open_set_auroc.toFixed(3)}</strong>` : `<span style="color:var(--ink-muted)">—</span>`;
+      const tokTxt = r.in_tokens > 0
+        ? `${r.in_tokens.toLocaleString()} / ${r.out_tokens.toLocaleString()}`
+        : `<span style="color:var(--ink-muted)">0 (自前)</span>`;
+      const costTxt = r.cost_1k_jpy_std > 0
+        ? `<strong>¥${Math.round(r.cost_1k_jpy_std).toLocaleString()}</strong><div style="font-size:0.68rem;color:var(--ink-muted)">最適化: ¥${Math.round(r.cost_1k_jpy_opt).toLocaleString()}</div>`
+        : `<strong>¥0</strong><div style="font-size:0.68rem;color:var(--ink-muted)">自前推論のみ</div>`;
+      const pillCls = r.mode.includes("条件") ? "vl" : r.mode.includes("単独") ? "cnn" : r.mode.includes("ベクトル") ? "ssl" : "";
+      const latParts = r.api_latency_note.split("（");
+      const latHtml = latParts.length > 1
+        ? `<strong>${esc(latParts[0])}</strong><div style="font-size:0.68rem;color:var(--ink-muted)">（${esc(latParts.slice(1).join("（"))}</div>`
+        : esc(r.api_latency_note);
+      return `
+      <tr class="${isRec ? "highlight-row" : ""}">
+        <td>
+          <span class="family-pill ${pillCls}" style="margin-bottom:3px;display:inline-block;">${esc(r.mode)}</span><br>
+          <strong>${esc(r.name)}</strong>
+          <div style="font-size:0.69rem;color:var(--ink-muted)">${esc(r.opt_note)}</div>
+        </td>
+        <td class="num"><strong>${r.top1.toFixed(1)}%</strong></td>
+        <td class="num"><span class="heat-cell" style="${heatStyle(t.T1_pose)}">${t.T1_pose.toFixed(0)}%</span></td>
+        <td class="num"><span class="heat-cell" style="${heatStyle(t.T2_closeup)}">${t.T2_closeup.toFixed(0)}%</span></td>
+        <td class="num"><span class="heat-cell" style="${heatStyle(t.T3_wild_bg)}">${t.T3_wild_bg.toFixed(0)}%</span></td>
+        <td class="num"><span class="heat-cell" style="${heatStyle(t.T4_hard_deg)}">${t.T4_hard_deg.toFixed(0)}%</span></td>
+        <td class="num">${r.hard_group_top1.toFixed(1)}%</td>
+        <td class="num">${aucTxt}</td>
+        <td class="num">${latHtml}</td>
+        <td class="num">${tokTxt}</td>
+        <td class="num">${costTxt}</td>
+      </tr>`;
+    })
+    .join("");
+
+  // Accuracy vs Cost/1k JPY Scatter SVG
+  const W = 500, H = 290, padL = 48, padR = 26, padT = 22, padB = 42;
+  const minLog = Math.log10(8);
+  const maxLog = Math.log10(5500);
+  const xOf = (yen) => {
+    const lx = Math.log10(Math.max(10, yen));
+    return padL + ((lx - minLog) / (maxLog - minLog)) * (W - padL - padR);
+  };
+  const yOf = (acc) => H - padB - ((acc - 75) / 20) * (H - padT - padB);
+
+  let grid = "";
+  [75, 80, 85, 90, 95].forEach((v) => {
+    const y = yOf(v);
+    grid += `<line x1="${padL}" y1="${y}" x2="${W - padR}" y2="${y}" stroke="#e2dfd7" stroke-dasharray="3,3"/>`;
+    grid += `<text x="${padL - 8}" y="${y + 4}" text-anchor="end" font-size="10" fill="#5b6673" font-family="IBM Plex Mono">${v}%</text>`;
+  });
+  [
+    [10, "¥0(自前)"],
+    [100, "¥100"],
+    [500, "¥500"],
+    [1000, "¥1,000"],
+    [3500, "¥3,500"],
+  ].forEach(([yen, lbl]) => {
+    const x = xOf(yen);
+    grid += `<line x1="${x}" y1="${padT}" x2="${x}" y2="${H - padB}" stroke="#edeae3"/>`;
+    grid += `<text x="${x}" y="${H - padB + 16}" text-anchor="middle" font-size="9.5" fill="#5b6673" font-family="IBM Plex Mono">${lbl}</text>`;
+  });
+
+  const pts = [
+    { key: "step7_vec", label: "Step 7 (¥0)", xVal: 10, col: "#1d4ed8", dy: 4, dx: 9, anc: "start" },
+    { key: "gemini_flash_pc_hybrid", label: "Flash 条件45% (¥80)", xVal: null, col: "#0f766e", dy: -9, dx: -8, anc: "end" },
+    { key: "gemini_flash_pc_all", label: "Flash 全件 (¥179)", xVal: null, col: "#0f766e", dy: 17, dx: 0, anc: "middle" },
+    { key: "gemini_flash_direct100", label: "Flash 単独100枚 (¥610)", xVal: null, col: "#b45309", dy: 4, dx: -9, anc: "end" },
+    { key: "gemini_pro_pc_hybrid", label: "Pro 条件45% (¥696)", xVal: null, col: "#1d4ed8", dy: -12, dx: 0, anc: "middle" },
+    { key: "gemini_pro_pc_all", label: "Pro 全件 (¥1,547)", xVal: null, col: "#4f46e5", dy: 18, dx: 38, anc: "end" },
+    { key: "gemini_pro_direct100", label: "Pro 単独100枚 (¥3,488)", xVal: null, col: "#c81e1e", dy: 15, dx: -9, anc: "end" },
+  ];
+
+  const dots = pts
+    .map((p) => {
+      const r = rows.find((x) => x.key === p.key);
+      if (!r) return "";
+      const cx = xOf(p.xVal != null ? p.xVal : r.cost_1k_jpy_std);
+      const cy = yOf(r.top1);
+      return `
+      <g>
+        <circle cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="6" fill="${p.col}" stroke="#fff" stroke-width="1.6"/>
+        <text x="${(cx + p.dx).toFixed(1)}" y="${(cy + p.dy).toFixed(1)}" text-anchor="${p.anc}" font-size="9.5" font-weight="700" fill="#14171a">${esc(p.label)} · ${r.top1.toFixed(0)}%</text>
+      </g>`;
+    })
+    .join("");
+
+  document.getElementById("vlm-cost-svg-wrap").innerHTML = `
+    <svg viewBox="0 0 ${W} ${H}" style="width:100%;height:auto;display:block;" role="img" aria-label="Gemini VLMの精度対1000件あたりAPI費用">
+      ${grid}
+      <line x1="${padL}" y1="${yOf(95)}" x2="${W - padR}" y2="${yOf(95)}" stroke="#0f766e" stroke-dasharray="4,4" opacity="0.5"/>
+      <text x="${W - padR - 4}" y="${yOf(95) + 12}" text-anchor="end" font-size="9" fill="#0f766e" font-family="IBM Plex Mono">Top-5 候補上限 = 95.0%</text>
+      ${dots}
+      <text x="${(padL + W - padR) / 2}" y="${H - 6}" text-anchor="middle" font-size="10" fill="#5b6673">1,000クエリあたり標準API費用（円・対数スケール、左上ほど高コスパ）</text>
+    </svg>`;
+}
+
+// --------------------------------------------------------------------------
+// 6. Section 06: Open-Set ROC SVG & Interactive Threshold Simulator
 // --------------------------------------------------------------------------
 function renderOpenSet() {
   const os = DATA.open_set;
@@ -598,16 +735,23 @@ function renderOpenSet() {
     grid += `<text x="${x}" y="${H - padB + 16}" text-anchor="middle" font-size="10" fill="#5b6673" font-family="IBM Plex Mono">${(v * 100).toFixed(0)}%</text>`;
   });
 
-  const curves = [
-    { key: "combined_conf", label: `統合信頼度 (AUC ${os.combined_conf.auroc.toFixed(3)})`, col: "#1d4ed8", w: 2.6 },
-    { key: "margin_t1_t2", label: `Top1-Top2マージン (AUC ${os.margin_t1_t2.auroc.toFixed(3)})`, col: "#b45309", w: 2.0 },
-    { key: "raw_top1", label: `Raw Top-1類似度 (AUC ${os.raw_top1.auroc.toFixed(3)})`, col: "#0f766e", w: 1.8 },
-  ];
+  const curves = [];
+  if (os.gemini_pro_pc) {
+    curves.push({ key: "gemini_pro_pc", label: `Gemini Pro 2段階 (AUC ${os.gemini_pro_pc.auroc.toFixed(3)})`, col: "#1d4ed8", w: 2.8, dash: "" });
+  }
+  if (os.gemini_flash_pc) {
+    curves.push({ key: "gemini_flash_pc", label: `Gemini Flash 2段階 (AUC ${os.gemini_flash_pc.auroc.toFixed(3)})`, col: "#0f766e", w: 2.4, dash: "" });
+  }
+  curves.push(
+    { key: "combined_conf", label: `ベクトル統合信頼度 (AUC ${os.combined_conf.auroc.toFixed(3)})`, col: "#b45309", w: 2.0, dash: "5,3" },
+    { key: "margin_t1_t2", label: `ベクトル マージン (AUC ${os.margin_t1_t2.auroc.toFixed(3)})`, col: "#64748b", w: 1.5, dash: "3,3" },
+    { key: "raw_top1", label: `ベクトル Raw Top-1 (AUC ${os.raw_top1.auroc.toFixed(3)})`, col: "#94a3b8", w: 1.4, dash: "2,3" }
+  );
 
   const paths = curves
     .map((c) => {
       const pts = os[c.key].roc.map((p) => `${xOf(p.fpr).toFixed(1)},${yOf(p.tpr).toFixed(1)}`).join(" ");
-      return `<polyline points="${pts}" fill="none" stroke="${c.col}" stroke-width="${c.w}"/>`;
+      return `<polyline points="${pts}" fill="none" stroke="${c.col}" stroke-width="${c.w}" ${c.dash ? `stroke-dasharray="${c.dash}"` : ""}/>`;
     })
     .join("");
 
@@ -622,24 +766,39 @@ function renderOpenSet() {
       <text x="${(padL + W - padR) / 2}" y="${H - 6}" text-anchor="middle" font-size="10.5" fill="#5b6673">未知キットの誤受容率 (FPR) ／ 縦軸：登録済キットの正受容率 (TPR)</text>
     </svg>`;
 
-  if (os.breakdown) {
+  if (os.breakdown && os.gemini_pro_pc) {
     document.getElementById("openset-breakdown-note").innerHTML =
-      `<strong>難易度別の分離内訳：</strong> カタログに類似機体が存在しない<strong>独立未知キット10件に対しては AUROC ${os.breakdown.easy_unk_auroc.toFixed(3)}</strong> で分離できる一方、既存と同一MSの別グレード（例：未登録 MG サザビー Ver.Ka vs 登録済 RG サザビー）である<strong>高難度未知10件では AUROC ${os.breakdown.hard_unk_auroc.toFixed(3)}</strong> まで接近します。この現実的な重複こそが、右図の3段階UI＋僅差時VLM確認を推奨する根拠です。`;
+      `<strong>ベクトル単体 vs Gemini VLM の決定的な差：</strong> ベクトル単体では独立未知 AUROC <strong>${os.breakdown.easy_unk_auroc.toFixed(3)}</strong>・同MS別グレード未知 AUROC <strong>${os.breakdown.hard_unk_auroc.toFixed(3)}</strong> に留まりますが、<strong>Gemini Pro 2段階</strong>を噛ませると独立未知 <strong>${os.gemini_pro_pc.easy_unk_auroc.toFixed(3)}</strong>・同MS別グレード未知 <strong>${os.gemini_pro_pc.hard_unk_auroc.toFixed(3)}</strong>（Flash でも <strong>${os.gemini_flash_pc.auroc.toFixed(3)}</strong>）へ劇的に分離できます。`;
   }
 
-  // Interactive threshold slider
-  const kScores = os.combined_conf.known_scores;
-  const uScores = os.combined_conf.unk_scores;
-  const allS = [...kScores, ...uScores];
-  const minS = Math.floor(Math.min(...allS) * 100) / 100;
-  const maxS = Math.ceil(Math.max(...allS) * 100) / 100;
-
+  // Interactive 3-mode threshold slider (Gemini Pro / Gemini Flash / Vector-Only)
+  let simMode = os.gemini_pro_pc ? "gemini_pro_pc" : "combined_conf";
   const slider = document.getElementById("thr-slider");
-  slider.min = minS.toFixed(2);
-  slider.max = maxS.toFixed(2);
-  slider.value = os.combined_conf.best_thr.toFixed(2);
+  const thrLabel = document.getElementById("thr-label");
+  const modeNames = {
+    gemini_pro_pc: "Gemini Pro 確信度",
+    gemini_flash_pc: "Gemini Flash 確信度",
+    combined_conf: "ベクトル統合信頼度",
+  };
+
+  function configureSim() {
+    const obj = os[simMode] || os.combined_conf;
+    const kScores = obj.known_scores;
+    const uScores = obj.unk_scores;
+    const allS = [...kScores, ...uScores];
+    const minS = Math.floor(Math.min(...allS) * 100) / 100;
+    const maxS = Math.ceil(Math.max(...allS) * 100) / 100;
+    slider.min = minS.toFixed(2);
+    slider.max = maxS.toFixed(2);
+    slider.value = Math.min(maxS, Math.max(minS, obj.best_thr)).toFixed(2);
+    if (thrLabel) thrLabel.textContent = `判定閾値（${modeNames[simMode]}）:`;
+    updateSim();
+  }
 
   function updateSim() {
+    const obj = os[simMode] || os.combined_conf;
+    const kScores = obj.known_scores;
+    const uScores = obj.unk_scores;
     const thr = parseFloat(slider.value);
     document.getElementById("thr-val").textContent = thr.toFixed(2);
     const tp = kScores.filter((s) => s >= thr).length;
@@ -651,8 +810,17 @@ function renderOpenSet() {
     document.getElementById("sim-fp").textContent = `${fp} / ${uScores.length}`;
     document.getElementById("sim-fn").textContent = `${fn} / ${kScores.length}`;
   }
+
   slider.addEventListener("input", updateSim);
-  updateSim();
+  document.querySelectorAll("[data-sim-mode]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      document.querySelectorAll("[data-sim-mode]").forEach((b) => b.classList.remove("active"));
+      btn.classList.add("active");
+      simMode = btn.dataset.simMode;
+      configureSim();
+    });
+  });
+  configureSim();
 
   // Unknowns table
   const unkSorted = [...DATA.unknowns].sort((a, b) => b.top1_score - a.top1_score);
@@ -819,6 +987,7 @@ async function init() {
     renderSummaryKPIs();
     renderBackbones();
     renderAblation();
+    renderVlmBenchmark();
     renderErrorSection();
     renderOpenSet();
     renderExplorer();
