@@ -239,16 +239,12 @@ def main():
     best_s7_key, best_s7 = max(s7.items(), key=lambda kv: (kv[1]["top1"], kv[1]["top3"]))
 
     emb_verdict_html = (
-        f"<strong>埋め込みモデル（1次検索）の実測結論 — なぜ「背景保持＋輪郭強調」は BBox クロップに及ばないのか？</strong><br>"
-        f"全5モデル中5モデルで <strong>③ 被写体BBoxクロップ</strong> が最高精度（SigLIP 2: <strong>{s2['crop']['top1']:.1f}%</strong>）を維持し、"
-        f"背景を残したまま輪郭を強調した5手法はいずれも全体 Top-1 で生画像（{s2['raw']['top1']:.1f}%）を下回りました"
-        f"（⑦減光BG線なし <strong>{s2['dim_bg_noline']['top1']:.1f}%</strong> ／ ⑧自然光学ハロー <strong>{s2['optical_halo']['top1']:.1f}%</strong> ／ "
-        f"⑤赤枠 <strong>{s2['bbox_overlay']['top1']:.1f}%</strong> ／ ④赤輪郭線 <strong>{s2['contour_line']['top1']:.1f}%</strong> ／ "
-        f"⑥赤輪郭＋減光BG <strong>{s2['contour_dim_bg']['top1']:.1f}%</strong>）。<br>"
-        f"<strong>要因分解で判明した3つのメカニズム：</strong>"
-        f"① <strong>被写体解像度の差</strong>：背景を残すとガンプラ本体が画面面積の2〜4割に留まり、ViT パッチの過半が背景へ浪費される。"
-        f"② <strong>着色輪郭線のドメイン外（OOD）シフト</strong>：白スタジオの無加工カタログとコサイン類似度を取る際、赤い輪郭線や暗い減光背景がグローバルベクトルを直接汚染する（⑦線なし {s2['dim_bg_noline']['top1']:.1f}% → ⑥赤線あり {s2['contour_dim_bg']['top1']:.1f}% で <strong>{s2['contour_dim_bg']['top1']-s2['dim_bg_noline']['top1']:+.1f}pt</strong>）。"
-        f"③ ただし <strong>T3（実環境背景）単体</strong> では、④赤輪郭線・⑤赤枠・⑦減光BG（線なし）がいずれも生画像 <strong>{s2['raw']['tiers']['T3_wild_bg']:.0f}% → {s2['contour_line']['tiers']['T3_wild_bg']:.0f}%</strong> へ改善し、②rembg 切り抜き（{s2['nobg']['tiers']['T3_wild_bg']:.0f}%）のような白装甲崩壊は回避できました。"
+        f"<strong>埋め込み検索の結論：1次検索は「BBoxクロップ」が全5モデルで圧勝</strong>"
+        f"<ul class=\"short-list\">"
+        f"<li><strong>全体 Top-1</strong>：BBoxクロップ（SigLIP 2: <strong>{s2['crop']['top1']:.1f}%</strong>）に対し、輪郭強調＋背景保持5手法は <strong>{s2['contour_dim_bg']['top1']:.0f}〜{s2['optical_halo']['top1']:.0f}%</strong> に低下。</li>"
+        f"<li><strong>低下の2要因</strong>：①背景を残すと被写体が小さく解像度が低下、②赤輪郭線や暗背景が白カタログとのコサイン類似度を汚染（⑦線なし {s2['dim_bg_noline']['top1']:.0f}% → ⑥赤線あり {s2['contour_dim_bg']['top1']:.0f}% で <strong>-14pt</strong>）。</li>"
+        f"<li><strong>良い点</strong>：T3実環境単体では生画像 {s2['raw']['tiers']['T3_wild_bg']:.0f}% → <strong>{s2['contour_line']['tiers']['T3_wild_bg']:.0f}%（+4pt）</strong> に改善し、rembg（{s2['nobg']['tiers']['T3_wild_bg']:.0f}%）の白装甲欠損は回避。</li>"
+        f"</ul>"
     )
 
     fl_raw = next(r for r in vlm_comp if r["model"] == "Gemini Flash" and r["treatment_key"] == "raw_bg")
@@ -261,10 +257,12 @@ def main():
     pr_ad = next(r for r in vlm_comp if r["model"] == "Gemini Pro" and r["treatment_key"] == "adaptive_contour")
 
     vlm_verdict_html = (
-        f"<strong>【最重要発見】埋め込みモデルと真逆！Gemini VLM では「赤輪郭線＋背景そのまま」が実環境 T3/T4 で劇的な Visual Prompting 効果を発揮</strong><br>"
-        f"① <strong>実環境背景（T3/T4）での大幅改善</strong>：元画像の背景を残したまま被写体外周に赤輪郭線を描くと、<strong>Gemini Flash の T3 実環境が {fl_raw['tiers']['T3_wild_bg']:.0f}% → {fl_cl['tiers']['T3_wild_bg']:.0f}%（+{fl_cl['tiers']['T3_wild_bg']-fl_raw['tiers']['T3_wild_bg']:.0f}pt！）</strong>へ急伸し、Flash 条件45%発動だけで <strong>{fl_cl['hybrid_top1']:.1f}%</strong>（従来の Pro 水準！）に到達。<strong>Gemini Pro でも T3 {pr_raw['tiers']['T3_wild_bg']:.0f}%→{pr_cl['tiers']['T3_wild_bg']:.0f}%・T4 {pr_raw['tiers']['T4_hard_deg']:.0f}%→{pr_cl['tiers']['T4_hard_deg']:.0f}%</strong> へ向上しました。<br>"
-        f"② <strong>クリーン背景（T1）への一律適用は逆効果（両モデルとも 100% → 88%）</strong>：誤認5件すべてが「同MSの HG/MG → RG 誤認」であり、単純背景では赤線が装甲エッジを過剰強調して RG の高精細ラインと錯覚させる副作用を確認。背景画素の標準偏差 <code>bg_std &gt; 30</code>（T3/T4を 49/50 自動検知・T1を 0/25 除外、正解リークなし）のときだけ赤輪郭線を付与する<strong>適応型輪郭プロンプト</strong>にすると、<strong>Flash 全件 {fl_ad['always_top1']:.1f}%（条件45% {fl_ad['hybrid_top1']:.1f}%）／ Pro 全件 {pr_ad['always_top1']:.1f}%（条件45% {pr_ad['hybrid_top1']:.1f}%・AUROC {pr_ad['auroc']:.3f}）</strong> へ過去最高精度を更新しました。<br>"
-        f"③ <strong>「輪郭線＋背景減光ボカシ」は未知品検知に特化効果</strong>：Top-1 は Flash/Pro とも {fl_cd['always_top1']:.1f}% へ下がる一方、カタログ外未知20件に対して <strong>Flash AUROC {fl_raw['auroc']:.3f} → {fl_cd['auroc']:.3f}（近似未知 {fl_cd['hard_unk_auroc']:.3f}）・Flash/Pro 両方で未知 20/20（100%）完全棄却</strong> を達成しました。"
+        f"<strong>VLM（2次照合）の結論：埋め込みと真逆！雑多背景での「赤輪郭線＋背景あり」が劇的に効く</strong>"
+        f"<ul class=\"short-list\">"
+        f"<li><strong>実環境 T3/T4 で急伸</strong>：赤輪郭線＋背景で <strong>Flash T3 が {fl_raw['tiers']['T3_wild_bg']:.0f}% → {fl_cl['tiers']['T3_wild_bg']:.0f}%（+16pt！）</strong>、<strong>Pro も T3 {pr_cl['tiers']['T3_wild_bg']:.0f}%・T4 {pr_cl['tiers']['T4_hard_deg']:.0f}%</strong> へ向上。</li>"
+        f"<li><strong>最適解は「適応型」</strong>：クリーン背景（T1）への一律赤線は HG→RG 誤認（100%→88%）を招くため、雑多背景（<code>bg_std &gt; 30</code>）のみ自動付与 → <strong>Flash/Pro とも全件 {fl_ad['always_top1']:.0f}%・条件45% {fl_ad['hybrid_top1']:.0f}%</strong>（過去最高）。</li>"
+        f"<li><strong>減光BG＋赤輪郭は未知検知特化</strong>：Top-1 は {fl_cd['always_top1']:.0f}% へ下がるが、<strong>Flash AUROC {fl_cd['auroc']:.3f}・Flash/Pro 両方で未知 20/20（100%）完全棄却</strong>。</li>"
+        f"</ul>"
     )
 
     study = {
