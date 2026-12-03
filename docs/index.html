@@ -30,6 +30,7 @@
       <a href="#openset">06 未知判定</a>
       <a href="#explorer">07 全100件</a>
       <a href="#architecture">08 設計</a>
+      <a href="#gpt-download" style="color:var(--cobalt);font-weight:700;">📦 DL</a>
     </nav>
   </div>
   <div class="progress-track"><div class="progress-bar" id="scroll-progress"></div></div>
@@ -43,7 +44,7 @@
     <h1>ガンプラ等のカタログ画像から評価画像の製品を特定するWebアプリは、どう作れば精度が出るのか？</h1>
     <p class="hero-lead">
       実在ガンプラ<strong>100製品（カタログ画像）</strong>と、ポーズ変化・近接撮影・雑多な背景・スマホ撮影劣化を含む<strong>評価画像100件＋カタログ外20件</strong>のベンチマークを構築。
-      古典特徴量・CNN・CLIP・SigLIP・SigLIP 2・DINOv2 の<strong>全11埋め込みモデル</strong>、<strong>8段階の累積改善</strong>に加え、<strong>Gemini（Flash / Pro）による完全ブラインド実測（計440判定：100枚直接照合 vs Top-5 2段階照合）</strong>の精度・応答時間・消費トークン・費用概算まで一気通貫でまとめました。
+      古典特徴量・CNN・CLIP・SigLIP・SigLIP 2・DINOv2 の<strong>全11埋め込みモデル</strong>、<strong>8段階の累積改善 ＋ 輪郭強調×背景保持8前処理</strong>に加え、<strong>Gemini（Flash / Pro）による完全ブラインド実測（計920判定：100枚直接照合 / Top-5 2段階 / 輪郭強調＋背景比較）</strong>の精度・応答時間・消費トークン・費用概算まで一気通貫でまとめました。
     </p>
     <div class="hero-meta">
       <span><strong>カタログ規模:</strong> 100製品（HG 58 / RG 26 / MG 15 / PG 1）＋ 3アングル拡張300枚</span>
@@ -442,6 +443,85 @@
       </div>
     </div>
 
+    <!-- Deep Dive 1-B: Contour-Emphasized + Surrounding Background Study -->
+    <h3 class="sub-heading" id="contour-study">深掘り検証①-B：【追加検証】「輪郭切り出し」vs「輪郭強調＋周辺背景あり」（5モデル × 8前処理 ＋ Step 7 統合）</h3>
+    <div class="figure-card">
+      <div class="figure-head">
+        <h3 class="figure-title">全5埋め込みモデル × 8前処理マトリクス：輪郭強調＋背景保持の5パターンを厳密比較</h3>
+        <span class="figure-caption">「着色輪郭線の有無」×「周辺背景の処理（そのまま / 減光ボカシ / クロップ / 完全消去）」の要因分解</span>
+      </div>
+      <div id="contour-matrix-wrap"></div>
+      <div class="callout" style="margin-top:14px;" id="contour-emb-verdict">検証データを集計中...</div>
+
+      <div class="contour-demo-grid">
+        <div class="contour-card">
+          <div class="contour-strip-6">
+            <div class="contour-cell"><img src="assets/eval/K003.jpg" alt="K003 元画像" loading="lazy"><span>① 元画像</span></div>
+            <div class="contour-cell"><img src="assets/contour_demo/K003_contour_line.jpg" alt="K003 赤輪郭線" loading="lazy"><span class="hi">④ 赤輪郭線+背景</span></div>
+            <div class="contour-cell"><img src="assets/contour_demo/K003_bbox_overlay.jpg" alt="K003 赤枠BBox" loading="lazy"><span>⑤ 赤枠+背景</span></div>
+            <div class="contour-cell"><img src="assets/contour_demo/K003_contour_dim_bg.jpg" alt="K003 輪郭+背景減光" loading="lazy"><span class="ok">⑥ 輪郭+減光BG</span></div>
+            <div class="contour-cell"><img src="assets/contour_demo/K003_dim_bg_noline.jpg" alt="K003 減光線なし" loading="lazy"><span class="ok">⑦ 減光(線なし)</span></div>
+            <div class="contour-cell"><img src="assets/contour_demo/K003_optical_halo.jpg" alt="K003 光学ハロー" loading="lazy"><span>⑧ 光学ハロー</span></div>
+          </div>
+          <div class="demo-pair-label"><strong>K003 RG RX-78-2（T3 実環境机）</strong>：白装甲を欠損させず外周シルエットのみ強調し周辺背景を保持</div>
+        </div>
+
+        <div class="contour-card">
+          <div class="contour-strip-6">
+            <div class="contour-cell"><img src="assets/eval/K009.jpg" alt="K009 元画像" loading="lazy"><span>① 元画像</span></div>
+            <div class="contour-cell"><img src="assets/contour_demo/K009_contour_line.jpg" alt="K009 赤輪郭線" loading="lazy"><span class="hi">④ 赤輪郭線+背景</span></div>
+            <div class="contour-cell"><img src="assets/contour_demo/K009_bbox_overlay.jpg" alt="K009 赤枠BBox" loading="lazy"><span>⑤ 赤枠+背景</span></div>
+            <div class="contour-cell"><img src="assets/contour_demo/K009_contour_dim_bg.jpg" alt="K009 輪郭+背景減光" loading="lazy"><span class="ok">⑥ 輪郭+減光BG</span></div>
+            <div class="contour-cell"><img src="assets/contour_demo/K009_dim_bg_noline.jpg" alt="K009 減光線なし" loading="lazy"><span class="ok">⑦ 減光(線なし)</span></div>
+            <div class="contour-cell"><img src="assets/contour_demo/K009_optical_halo.jpg" alt="K009 光学ハロー" loading="lazy"><span>⑧ 光学ハロー</span></div>
+          </div>
+          <div class="demo-pair-label"><strong>K009 RG シャア専用ザク（T3 作業マット）</strong>：作業マットの格子を残したまま被写体輪郭を浮き立たせる比較</div>
+        </div>
+
+        <div class="contour-card">
+          <div class="contour-strip-6">
+            <div class="contour-cell"><img src="assets/eval/K025.jpg" alt="K025 元画像" loading="lazy"><span>① 元画像</span></div>
+            <div class="contour-cell"><img src="assets/contour_demo/K025_contour_line.jpg" alt="K025 赤輪郭線" loading="lazy"><span class="hi">④ 赤輪郭線+背景</span></div>
+            <div class="contour-cell"><img src="assets/contour_demo/K025_bbox_overlay.jpg" alt="K025 赤枠BBox" loading="lazy"><span>⑤ 赤枠+背景</span></div>
+            <div class="contour-cell"><img src="assets/contour_demo/K025_contour_dim_bg.jpg" alt="K025 輪郭+背景減光" loading="lazy"><span class="ok">⑥ 輪郭+減光BG</span></div>
+            <div class="contour-cell"><img src="assets/contour_demo/K025_dim_bg_noline.jpg" alt="K025 減光線なし" loading="lazy"><span class="ok">⑦ 減光(線なし)</span></div>
+            <div class="contour-cell"><img src="assets/contour_demo/K025_optical_halo.jpg" alt="K025 光学ハロー" loading="lazy"><span>⑧ 光学ハロー</span></div>
+          </div>
+          <div class="demo-pair-label"><strong>K025 HGCE フリーダム（T4 強ノイズ背景）</strong>：雑多な遠景を弱ボカシ減光しつつ細長い翼シルエットを強調</div>
+        </div>
+
+        <div class="contour-card">
+          <div class="contour-strip-6">
+            <div class="contour-cell"><img src="assets/eval/K033.jpg" alt="K033 元画像" loading="lazy"><span>① 元画像</span></div>
+            <div class="contour-cell"><img src="assets/contour_demo/K033_contour_line.jpg" alt="K033 赤輪郭線" loading="lazy"><span class="hi">④ 赤輪郭線+背景</span></div>
+            <div class="contour-cell"><img src="assets/contour_demo/K033_bbox_overlay.jpg" alt="K033 赤枠BBox" loading="lazy"><span>⑤ 赤枠+背景</span></div>
+            <div class="contour-cell"><img src="assets/contour_demo/K033_contour_dim_bg.jpg" alt="K033 輪郭+背景減光" loading="lazy"><span class="ok">⑥ 輪郭+減光BG</span></div>
+            <div class="contour-cell"><img src="assets/contour_demo/K033_dim_bg_noline.jpg" alt="K033 減光線なし" loading="lazy"><span class="ok">⑦ 減光(線なし)</span></div>
+            <div class="contour-cell"><img src="assets/contour_demo/K033_optical_halo.jpg" alt="K033 光学ハロー" loading="lazy"><span>⑧ 光学ハロー</span></div>
+          </div>
+          <div class="demo-pair-label"><strong>K033 HG エアリアル改修型（T3 背面）</strong>：細いアンテナやビットも含め輪郭線で視認性を強調</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="two-col">
+      <div class="figure-card">
+        <div class="figure-head">
+          <h3 class="figure-title">SigLIP 2 難易度ティア別比較 ＆ カタログ側にも輪郭強調した両面検証</h3>
+          <span class="figure-caption">T3実環境・T4高難度での変化と「クエリのみ vs カタログ両面適用」の差</span>
+        </div>
+        <div id="contour-tier-both-wrap"></div>
+      </div>
+
+      <div class="figure-card">
+        <div class="figure-head">
+          <h3 class="figure-title">Step 7 最終構成への置換＆融合検証（クロップ置換 vs クロップ＋輪郭強調融合）</h3>
+          <span class="figure-caption">3アングル＋DINOv2パッチ＆Labリランク最終段での精度・未知AUROC変化</span>
+        </div>
+        <div id="contour-step7-wrap"></div>
+      </div>
+    </div>
+
     <!-- Deep Dive 2 & 3: Multi-View + CSLS Trap, and Patch/Lab Reranking -->
     <div class="two-col">
       <div class="figure-card">
@@ -591,6 +671,102 @@
           <strong>Claude（Anthropic）/ GPT（OpenAI）の計測について：</strong><br>
           本検証環境には Antigravity 内蔵 Gemini 以外の外部 API キー（<code>ANTHROPIC_API_KEY</code> / <code>OPENAI_API_KEY</code>）が未設定のため、Claude および GPT の実測値は未収録です。ただし Private リポジトリ同梱の <code>scripts/eval_external_vlms.py</code> に手元の API キーを渡すだけで、<strong>今回と完全に同一のブラインドシート120枚</strong>を使って <code>claude-sonnet-4</code>・<code>gpt-4.1</code>・<code>gemini-2.5-flash/pro</code> を一括計測・比較できます。
         </div>
+      </div>
+    </div>
+
+    <div class="figure-card" id="vlm-contour-card" style="margin-top:24px;">
+      <div class="figure-head">
+        <h3 class="figure-title">追加ブラインド実測：Gemini Flash / Pro へ「輪郭強調＋周辺背景あり」画像を渡した場合の精度・未知検知変化</h3>
+        <span class="figure-caption">同一Step 7 Top-5候補（再シャッフル120枚 × 2種 × Flash/Pro = 計480ブラインド追加実測）</span>
+      </div>
+      <div class="table-wrap" style="margin-bottom:14px;">
+        <table class="vlm-table">
+          <thead>
+            <tr>
+              <th>モデル / 入力クエリ処理</th>
+              <th class="num">全件 Top-1</th>
+              <th class="num">条件45% Top-1</th>
+              <th class="num">T1</th>
+              <th class="num">T2</th>
+              <th class="num">T3実環境</th>
+              <th class="num">T4高難度</th>
+              <th class="num">近似57</th>
+              <th class="num">未知AUROC</th>
+              <th class="num">未知棄却(/20)</th>
+            </tr>
+          </thead>
+          <tbody id="vlm-contour-tbody"></tbody>
+        </table>
+      </div>
+      <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(290px, 1fr)); gap:12px; margin-bottom:14px;">
+        <div>
+          <img src="assets/contour_demo/pattern_c_contour_line_sample.jpg" alt="赤輪郭線＋背景 Pattern C シート見本" style="width:100%;border-radius:4px;border:1px solid var(--border);" loading="lazy">
+          <div style="font-size:0.72rem;color:var(--ink-muted);margin-top:4px;"><strong>入力A（赤輪郭線＋背景そのまま）</strong>：元画像の背景を残したまま被写体外周のみ赤輪郭線で強調</div>
+        </div>
+        <div>
+          <img src="assets/contour_demo/pattern_c_contour_dim_bg_sample.jpg" alt="輪郭強調＋背景減光ボカシ Pattern C シート見本" style="width:100%;border-radius:4px;border:1px solid var(--border);" loading="lazy">
+          <div style="font-size:0.72rem;color:var(--ink-muted);margin-top:4px;"><strong>入力B（赤輪郭線＋背景減光ボカシ）</strong>：周辺背景の文脈を保ちつつ輝度・高周波ノイズを抑制し輪郭強調</div>
+        </div>
+      </div>
+      <div class="callout" style="margin:0;" id="vlm-contour-verdict">追加ブラインド実測を集計中...</div>
+    </div>
+
+    <!-- Encrypted Dataset & GPT Evaluation Kit Download Panel -->
+    <div class="figure-card" id="gpt-download" style="margin-top:24px; border-color:var(--cobalt); border-width:1.5px;">
+      <div class="figure-head">
+        <h3 class="figure-title">📦 別PCでの GPT / Claude 検証用：画像一式 ＆ 自動評価スクリプト ダウンロード</h3>
+        <span class="figure-caption">すべて AES-256-GCM 暗号化保管・ログイン済みのブラウザ上で自動復号して ZIP 保存（GitHubログイン不要）</span>
+      </div>
+      <p style="font-size:0.84rem; color:var(--ink-secondary); margin:0 0 14px; line-height:1.65;">
+        お手元の別PCから OpenAI GPT（<code>gpt-4.1</code> / <code>gpt-4o</code> / <code>o4-mini</code>）や Anthropic Claude で本レポートと<strong>完全同一条件の比較検証</strong>を行えるよう、ブラインドシート・元画像・輪郭強調画像・自動評価＆採点スクリプト（Python 3.9+ 標準ライブラリのみ・追加 <code>pip</code> 不要）を 3 パックに分けてダウンロード可能にしています。
+      </p>
+      <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:12px;">
+        <div style="background:var(--bg); border:1px solid var(--border); border-radius:var(--radius-sm); padding:14px; display:flex; flex-direction:column; gap:8px;">
+          <div style="font-size:0.72rem; font-family:var(--font-mono); color:var(--cobalt); font-weight:700;">PACK 1 · 最も手軽（推奨）</div>
+          <div style="font-weight:700; font-size:0.92rem;">GPT即戦力ブラインドシート3種＋自動評価スクリプト</div>
+          <div style="font-size:0.78rem; color:var(--ink-muted); line-height:1.55; flex:1;">
+            ・Pattern C シート 120枚×3種（生画像 / 赤輪郭線+背景 / 輪郭+減光BG）<br>
+            ・Direct-100 カタログ一覧シート 4枚<br>
+            ・<code>run_gpt_eval.py</code> ＋ 正解キー・自動採点・<code>README_GPT_EVAL.md</code>
+          </div>
+          <button type="button" class="dl-pack-btn" data-enc-url="downloads/pack_sheets.zip.enc" data-save-name="gunpla_pattern_c_sheets_ready.zip" style="padding:9px 12px; font-size:0.82rem; font-weight:700; color:#fff; background:var(--cobalt); border:none; border-radius:5px; cursor:pointer; font-family:inherit;">
+            ⬇ Pack 1 を復号ダウンロード（約41 MB）
+          </button>
+          <div class="dl-status" style="font-size:0.72rem; font-family:var(--font-mono); color:var(--ink-muted); min-height:1.1em;"></div>
+        </div>
+
+        <div style="background:var(--bg); border:1px solid var(--border); border-radius:var(--radius-sm); padding:14px; display:flex; flex-direction:column; gap:8px;">
+          <div style="font-size:0.72rem; font-family:var(--font-mono); color:var(--emerald); font-weight:700;">PACK 2 · 元画像＆マスク一式</div>
+          <div style="font-weight:700; font-size:0.92rem;">カタログ3面300枚＋評価100枚＋未知20枚＋マスク</div>
+          <div style="font-size:0.78rem; color:var(--ink-muted); line-height:1.55; flex:1;">
+            ・カタログ 正面/背面/斜め 各100枚（計300枚）<br>
+            ・評価クエリ元画像 100枚 ＋ カタログ外未知 20枚<br>
+            ・被写体マスク PNG 120枚 ＋ <code>dataset_meta.json</code> ＋ スクリプト
+          </div>
+          <button type="button" class="dl-pack-btn" data-enc-url="downloads/pack_base.zip.enc" data-save-name="gunpla_base_images_and_masks.zip" style="padding:9px 12px; font-size:0.82rem; font-weight:700; color:#fff; background:var(--emerald); border:none; border-radius:5px; cursor:pointer; font-family:inherit;">
+            ⬇ Pack 2 を復号ダウンロード（約33 MB）
+          </button>
+          <div class="dl-status" style="font-size:0.72rem; font-family:var(--font-mono); color:var(--ink-muted); min-height:1.1em;"></div>
+        </div>
+
+        <div style="background:var(--bg); border:1px solid var(--border); border-radius:var(--radius-sm); padding:14px; display:flex; flex-direction:column; gap:8px;">
+          <div style="font-size:0.72rem; font-family:var(--font-mono); color:var(--amber); font-weight:700;">PACK 3 · 前処理済み画像一式</div>
+          <div style="font-weight:700; font-size:0.92rem;">BBoxクロップ ＋ 輪郭強調5パターン（計640枚）</div>
+          <div style="font-size:0.78rem; color:var(--ink-muted); line-height:1.55; flex:1;">
+            ・被写体BBoxクロップ（評価100＋未知20）<br>
+            ・赤輪郭線+背景 ／ 赤輪郭+減光BG（各120枚）<br>
+            ・赤枠+背景 ／ 減光BG(線なし) ／ 光学ハロー（各100枚）
+          </div>
+          <button type="button" class="dl-pack-btn" data-enc-url="downloads/pack_preproc.zip.enc" data-save-name="gunpla_preprocessed_contour_crop.zip" style="padding:9px 12px; font-size:0.82rem; font-weight:700; color:#fff; background:#334155; border:none; border-radius:5px; cursor:pointer; font-family:inherit;">
+            ⬇ Pack 3 を復号ダウンロード（約45 MB）
+          </button>
+          <div class="dl-status" style="font-size:0.72rem; font-family:var(--font-mono); color:var(--ink-muted); min-height:1.1em;"></div>
+        </div>
+      </div>
+      <div class="callout" style="margin:14px 0 0; font-size:0.8rem;">
+        <strong>別PCでの実行コマンド例（Pack 1 解凍後・pip不要）：</strong><br>
+        <code>OPENAI_API_KEY="sk-..." python3 run_gpt_eval.py --provider openai --model gpt-4.1 --variant raw_bg</code><br>
+        <code>OPENAI_API_KEY="sk-..." python3 run_gpt_eval.py --provider openai --model gpt-4.1 --variant contour_line</code>
       </div>
     </div>
   </section>

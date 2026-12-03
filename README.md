@@ -51,9 +51,17 @@
   2. **未知製品（カタログ外）検知 AUROC が `0.723 → 0.971`（+0.248）へ劇的改善**し、20件中19件（95%）を正しく「該当なし」と棄却可能に。
   3. **Claude / GPT モデルとの横並び比較**: 本実行環境では `ANTHROPIC_API_KEY` / `OPENAI_API_KEY` が未設定のため未計測ですが、同一ブラインドシート上で Gemini / Claude / GPT を自動計測・レイテンシ＆実トークン記録できる再現スクリプト [`scripts/eval_external_vlms.py`](./scripts/eval_external_vlms.py) を同梱しています。
 
-### 4. 実測で判明した3つの落とし穴（ネガティブ検証）
+### 4. 追加検証：「輪郭切り出し」vs「輪郭強調＋周辺背景あり」（埋め込み5モデル × 8手法 ＋ Gemini VLM 480件ブラインド追加実測）
+- **埋め込みモデル（1次検索）**: 全5モデル中5モデルで **BBoxクロップ（背景切除）** が最高精度（SigLIP 2: `72.0%`、SigLIP 1: `73.0%`）。背景を残した輪郭強調5手法は解像度低下と着色線のOODシフトにより全体 Top-1 が低下（SigLIP 2: 光学ハロー `67.0%` / 減光BG線なし `66.0%` / 赤枠 `63.0%` / 赤輪郭線 `62.0%` / 赤輪郭＋減光BG `52.0%`）。カタログ側にも輪郭強調する両面適用も `59.0%` へ悪化。
+- **Gemini VLM（2次照合）では真逆の効果**:
+  - **赤輪郭線＋背景そのまま（全件一律）**: 実環境背景（T3）が **Gemini Flash `76% → 92% (+16pt!)`**、**Gemini Pro `84% → 88%`（T4 `68% → 72%`）** へ大幅改善。一方クリーン白背景（T1）は不要な赤線による HG→RG 誤認で `100% → 88%` へ低下。
+  - **【適応型】雑多背景時のみ自動で赤輪郭線付与（`bg_std > 30`、正解リークなし）**: **Gemini Flash 全件 `90.0%` / 条件45% `91.0%`（AUROC `0.961`・約¥80/1,000件）**、**Gemini Pro 全件 `90.0%` / 条件45% `91.0%`（AUROC `0.974`）** と過去最高精度を更新！
+  - **赤輪郭線＋背景減光ボカシ**: Top-1 は `82.0%` へ下がる一方、未知品検知では **Flash AUROC `0.938 → 0.987`・Flash/Pro ともに未知 `20/20 (100%)` 完全棄却** を達成。
+- **別PCでの GPT / Claude 検証用データ一式**: 暗号化公開ページ（`#gpt-download`）上からブラウザ復号で **3パック（Pack 1: ブラインドシート3種×120枚＋`run_gpt_eval.py`、Pack 2: 元画像＆マスク一式、Pack 3: 前処理済み画像全640枚）** を GitHub ログイン不要でダウンロード可能です。
+
+### 5. 実測で判明した3つの落とし穴（ネガティブ検証）
 1. **DINOv2 グローバル埋め込みの罠**: 関節可動モデルでは 2D ポーズ差に引きずられ `22.0%` に低迷 → **Top-12 前景空間パッチMaxSim リランク専用**に使うと真価を発揮。
-2. **白ガンプラ・ピクセル背景消去（rembg）の罠**: IS-Net ピクセル消去は白装甲を侵食し SigLIP 2 が `69.0% → 47.0% (-22.0pt)` へ暴落 → **自然画素を保つ被写体検出BBoxクロップ（5/5モデル全員改善）＋ Letterbox（単体 +6.0pt）**が正解。
+2. **白ガンプラ・ピクセル背景消去（rembg）の罠**: IS-Net ピクセル消去は白装甲を侵食し SigLIP 2 が `69.0% → 47.0% (-22.0pt)` へ暴落 → **1次検索は被写体検出BBoxクロップ＋Letterbox、2次VLMは適応型赤輪郭線＋背景そのまま**が最適。
 3. **カタログ平均中心化＆CSLS の罠**: 白スタジオ平均減算と近似クラスタ過減点により 3面 SigLIP 2 が `79.0% → 68.0% (-11.0pt)` へ悪化 → ガンプラDBでは素直な L2正規化コサイン空間＋3視点プロトタイプ平均が最適。
 
 ## ディレクトリ構成
@@ -61,10 +69,11 @@
 - `docs/`: レポート本体（`index.html`, `style.css`, `app.js`, `_headers`, `data/benchmark_data.json`, `assets/`）
 - `scripts/`:
   - `run_benchmarks.py`: 11手法・8段階アブレーション・前処理マトリクス・Open-Set ベンチマーク本体
-  - `prepare_vlm_blind_eval.py`: ブラインド照合シート生成（Direct-100 / Pattern C）
-  - `merge_vlm_results.py`: VLMブラインド予測の採点・AUROC・コスト集計および `docs/data/benchmark_data.json` 反映
-  - `eval_external_vlms.py`: 外部 API（Gemini / Claude / OpenAI GPT）同一条件ベンチマーク実行スクリプト
-  - `build_encrypted_site.py`: AES-256-GCM 暗号化 GitHub Pages サイトビルダー
+  - `run_contour_bg_benchmark.py`: 輪郭強調＋周辺背景あり 5パターン × 5モデル＆Step 7統合ベンチマーク
+  - `prepare_vlm_blind_eval.py` / `prepare_vlm_contour_eval.py`: ブラインド照合シート生成（Direct-100 / Pattern C / 輪郭強調2種）
+  - `merge_vlm_results.py` / `merge_contour_bg_results.py`: VLMブラインド予測の採点・AUROC・適応型集計および JSON 反映
+  - `run_gpt_eval.py`: 追加pip不要の別PC向け GPT / Claude / Gemini 評価＆自動採点スクリプト
+  - `build_gpt_download_packs.py` / `build_encrypted_site.py`: AES-256-GCM 暗号化サイト＆ダウンロードパック生成ビルダー
   - `verify_site.py`: Playwright による自動DOM・画像・レスポンシブ描画検証スクリプト
 - `CLOUDFLARE_ACCESS_SETUP.md`: Cloudflare Pages / Access 限定公開構成の参考手順
 

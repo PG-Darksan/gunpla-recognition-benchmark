@@ -68,6 +68,15 @@ def main():
             page.wait_for_timeout(400)
             page.screenshot(path=str(OUT_DIR / "03b_bg_demo.png"))
 
+            # Scroll to Contour+BG Deep Dive (Section 03 1-B)
+            if page.locator("#contour-study").count() > 0:
+                page.locator("#contour-study").scroll_into_view_if_needed()
+                page.wait_for_timeout(400)
+                page.screenshot(path=str(OUT_DIR / "03b2_contour_study.png"))
+                page.locator("#contour-step7-wrap").scroll_into_view_if_needed()
+                page.wait_for_timeout(300)
+                page.screenshot(path=str(OUT_DIR / "03b3_contour_step7.png"))
+
             # Scroll to VLM section (Section 04)
             page.locator("#vlm").scroll_into_view_if_needed()
             page.wait_for_timeout(500)
@@ -78,6 +87,11 @@ def main():
             page.locator("#vlm-cost-svg-wrap").scroll_into_view_if_needed()
             page.wait_for_timeout(400)
             page.screenshot(path=str(OUT_DIR / "03d_vlm_chart_demo.png"))
+
+            if page.locator("#vlm-contour-card").count() > 0:
+                page.locator("#vlm-contour-card").scroll_into_view_if_needed()
+                page.wait_for_timeout(400)
+                page.screenshot(path=str(OUT_DIR / "03e_vlm_contour.png"))
 
             # Scroll to Errors & OpenSet
             page.locator("#errors").scroll_into_view_if_needed()
