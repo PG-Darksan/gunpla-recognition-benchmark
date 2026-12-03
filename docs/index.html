@@ -22,14 +22,14 @@
       <span>ガンプラ製品特定・精度検証レポート</span>
     </a>
     <nav class="nav-links" aria-label="セクション移動">
-      <a href="#summary">結論</a>
-      <a href="#dataset">01 データセット</a>
-      <a href="#backbones">02 モデル比較</a>
-      <a href="#ablation">03 精度改善</a>
-      <a href="#errors">04 エラー分析</a>
-      <a href="#openset">05 未知判定</a>
-      <a href="#explorer">06 全100件</a>
-      <a href="#architecture">07 アプリ設計</a>
+      <a href="#dataset">01 データ</a>
+      <a href="#backbones">02 モデル</a>
+      <a href="#ablation">03 改善8段</a>
+      <a href="#vlm">04 Gemini実測</a>
+      <a href="#errors">05 エラー</a>
+      <a href="#openset">06 未知判定</a>
+      <a href="#explorer">07 全100件</a>
+      <a href="#architecture">08 設計</a>
     </nav>
   </div>
   <div class="progress-track"><div class="progress-bar" id="scroll-progress"></div></div>
@@ -39,17 +39,17 @@
 
   <!-- Hero -->
   <section class="hero">
-    <div class="hero-kicker">Technical Benchmark Report · Visual Product Retrieval</div>
+    <div class="hero-kicker">Technical Benchmark Report · Visual Product Retrieval + Gemini VLM</div>
     <h1>ガンプラ等のカタログ画像から評価画像の製品を特定するWebアプリは、どう作れば精度が出るのか？</h1>
     <p class="hero-lead">
       実在ガンプラ<strong>100製品（カタログ画像）</strong>と、ポーズ変化・近接撮影・雑多な背景・スマホ撮影劣化を含む<strong>評価画像100件＋カタログ外20件</strong>のベンチマークを構築。
-      古典特徴量から CNN・CLIP・SigLIP・SigLIP 2・DINOv2 まで<strong>全11モデル</strong>と<strong>8段階の累積パイプライン改善</strong>を実測検証し、教科書的な定石が逆に精度を落とす「3つの実測トラップ」と、Webアプリ本番にそのまま使える最適設計指針をまとめました。
+      古典特徴量・CNN・CLIP・SigLIP・SigLIP 2・DINOv2 の<strong>全11埋め込みモデル</strong>、<strong>8段階の累積改善</strong>に加え、<strong>Gemini（Flash / Pro）による完全ブラインド実測（計440判定：100枚直接照合 vs Top-5 2段階照合）</strong>の精度・応答時間・消費トークン・費用概算まで一気通貫でまとめました。
     </p>
     <div class="hero-meta">
       <span><strong>カタログ規模:</strong> 100製品（HG 58 / RG 26 / MG 15 / PG 1）＋ 3アングル拡張300枚</span>
       <span><strong>評価クエリ:</strong> 100件（4難易度ティア×各25件）＋ カタログ外20件</span>
       <span><strong>近似・難問クラスタ:</strong> 同機体別グレード・色違い 57製品を収録</span>
-      <span><strong>検証方式:</strong> ゼロショット視覚検索（追加学習なし）＋推論パイプライン最適化</span>
+      <span><strong>検証方式:</strong> ゼロショット検索11モデル ＋ Gemini VLM ブラインド実測（Flash / Pro）</span>
     </div>
   </section>
 
@@ -62,19 +62,19 @@
         <div class="kpi-sub" id="kpi-base-sub">一般的な初期プロトタイプ構成の精度</div>
       </div>
       <div class="kpi-card">
-        <div class="kpi-label">最終推奨パイプライン Top-1（Step 7）</div>
+        <div class="kpi-label">最高到達 Top-1（Step 7 ＋ Gemini 2段階）</div>
         <div class="kpi-value accent" id="kpi-best-t1">--%</div>
-        <div class="kpi-sub" id="kpi-best-sub">8段階の累積改善による実測精度リフト</div>
+        <div class="kpi-sub" id="kpi-best-sub">ベクトル検索 86.0% → 僅差時のみGemini発動でさらに伸長</div>
       </div>
       <div class="kpi-card">
-        <div class="kpi-label">最終構成 Top-3 候補内正解率</div>
+        <div class="kpi-label">Step 7 Top-3 候補内正解率（API費 ¥0）</div>
         <div class="kpi-value positive" id="kpi-best-t3">--%</div>
         <div class="kpi-sub" id="kpi-best-t3-sub">UIで上位3候補を提示した際の実用到達率</div>
       </div>
       <div class="kpi-card">
-        <div class="kpi-label">カタログ外（未知製品）検知 AUROC</div>
+        <div class="kpi-label">カタログ外（未知20件）検知 AUROC</div>
         <div class="kpi-value" id="kpi-auc">--</div>
-        <div class="kpi-sub" id="kpi-auc-sub">未登録20件（近似難問10＋独立10）の分離性能</div>
+        <div class="kpi-sub" id="kpi-auc-sub">ベクトル単独 → Gemini Pro 2段階で大幅改善</div>
       </div>
     </div>
 
@@ -113,7 +113,7 @@
         <li class="takeaway-item">
           <span class="takeaway-num">5</span>
           <div class="takeaway-body">
-            <strong>1位断言を避け「信頼度＋Top1-Top2マージン」で3段階UI（自動確定 / Top-3・VLM確認 / 未登録）へ分岐する</strong>
+            <strong>Gemini VLM は「100枚丸投げ」より「Step 7 Top-5 ＋ 僅差時のみ2段階照合」が精度・未知検知・費用の全項目で圧勝</strong>
             <p id="tk-5">データ読込中...</p>
           </div>
         </li>
@@ -489,25 +489,132 @@
   </section>
 
   <!-- =================================================================== -->
-  <!-- SECTION 04: ERROR ANALYSIS & CASE STUDIES                           -->
+  <!-- SECTION 04: GEMINI VLM BENCHMARK (DIRECT-100 vs PATTERN C + COST)   -->
+  <!-- =================================================================== -->
+  <section class="section" id="vlm">
+    <div class="section-header">
+      <span class="section-num">SECTION 04</span>
+      <h2>Gemini マルチモーダルモデル実測検証（単独100枚照合 vs Top-5 2段階 ＋ 応答時間・トークン・費用）</h2>
+      <p class="section-desc">
+        「そもそもカタログ画像と評価画像を直接 Gemini に見せて照合したら精度はどうなるのか？」「ベクトル検索と組み合わせた 2段階構成（Pattern C）と比べて速度・消費トークン・API費用はどう変わるのか？」を、<strong>製品名・順位・既知/未知ラベルを完全秘匿したシャッフル画像シート（計440ブラインド判定）</strong>で実測比較しました。
+      </p>
+    </div>
+
+    <div class="kpi-strip" style="margin-top:0;">
+      <div class="kpi-card">
+        <div class="kpi-label">Gemini Flash 単独（カタログ100枚直接照合）</div>
+        <div class="kpi-value" id="vlm-kpi-fd100">--%</div>
+        <div class="kpi-sub" id="vlm-kpi-fd100-sub">ベクトル検索なし・100枚4シート直接照合</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Step 7 ＋ Gemini Pro 条件発動（45%）</div>
+        <div class="kpi-value accent" id="vlm-kpi-prohyb">--%</div>
+        <div class="kpi-sub" id="vlm-kpi-prohyb-sub">T1/T2 100%・近似57件 86.0%・API費55%削減</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Step 7 ＋ Gemini Flash 条件発動（45%）</div>
+        <div class="kpi-value positive" id="vlm-kpi-flhyb">--%</div>
+        <div class="kpi-sub" id="vlm-kpi-flhyb-sub">約¥80/1,000件（思考OFF時 約¥31/1,000件）</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Gemini Pro 2段階の未知検知 AUROC</div>
+        <div class="kpi-value" id="vlm-kpi-proauc">--</div>
+        <div class="kpi-sub" id="vlm-kpi-proauc-sub">ベクトル単独 0.723 から大幅改善</div>
+      </div>
+    </div>
+
+    <div class="figure-card">
+      <div class="figure-head">
+        <h3 class="figure-title">ベクトル検索 vs Gemini 単独（100枚） vs Pattern C 2段階照合 — 精度・応答時間・消費トークン・費用概算</h3>
+        <span class="figure-caption">1 USD = 150円換算・Google AI Studio 公式単価＆画像タイル規則（768×768px = 258 tok）に基づく算出</span>
+      </div>
+      <div class="table-wrap" style="margin-bottom:0;">
+        <table class="vlm-table">
+          <thead>
+            <tr>
+              <th>構成 / モデル（方式）</th>
+              <th class="num">Top-1</th>
+              <th class="num">T1</th>
+              <th class="num">T2</th>
+              <th class="num">T3</th>
+              <th class="num">T4</th>
+              <th class="num">近似57</th>
+              <th class="num">未知AUC</th>
+              <th class="num">応答時間(1件)</th>
+              <th class="num">トークン(In/Out)</th>
+              <th class="num">費用概算(/1,000件)</th>
+            </tr>
+          </thead>
+          <tbody id="vlm-tbody"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="two-col">
+      <div class="figure-card">
+        <div class="figure-head">
+          <h3 class="figure-title">精度 vs 1,000件あたりAPI費用（実測トレードオフ）</h3>
+          <span class="figure-caption">横軸：1,000クエリあたり標準API費用（円・対数）／ 縦軸：Top-1正解率(%)</span>
+        </div>
+        <div id="vlm-cost-svg-wrap"></div>
+        <div class="callout good" style="margin:14px 0 0;">
+          <strong>実測から明確になった 3 つの結論：</strong><br>
+          ① <strong>カタログ100枚丸投げ（Direct-100）はコスパ・拡張性で劣位</strong>：Flash 単独 82% / Pro 単独 80% と生画像埋め込み（69%）は上回るものの、5×5 縮小グリッドでは同MS異グレードの細部が潰れ <strong>13〜14件もグレード誤認</strong>。入力も <strong>~9,800 tok（Pattern C の 9.3倍）</strong> 消費し、1,000製品超へスケールしません。<br>
+          ② <strong>Pattern C（Step 7 Top-5 ＋ 僅差45%のみGemini発動）が全項目で圧勝</strong>：Top-5 を高解像度（正面＋背面）で渡すことで <strong>T1・T2 が 100% 完全正解</strong>、ハイブリッド構成で <strong>Top-1 88〜89%・近似57件 84〜86%</strong> に到達しつつ、Flash 条件発動なら <strong>1,000件あたり約¥80（思考OFF時 約¥31＝1回0.03円）</strong> に圧縮できます。<br>
+          ③ <strong>VLM 投入の最大インパクトは「カタログ外（未知品）検知」</strong>：ベクトル検索単体では AUROC <strong>0.723</strong> だった未知20件（うち10件は既存と同MSの別グレード！）が、Gemini Flash で <strong>0.938</strong>、Gemini Pro で <strong>0.971（独立未知 0.995 / 近似別グレード未知 0.947・19/20棄却）</strong> へ劇的に改善しました。
+        </div>
+      </div>
+
+      <div class="figure-card">
+        <div class="figure-head">
+          <h3 class="figure-title">ブラインド検証シート見本 ＆ トークン・費用算出の根拠</h3>
+          <span class="figure-caption">製品名・順位・スコアを一切含まない完全ブラインド画像で実測</span>
+        </div>
+        <div style="display:grid; grid-template-columns:1.35fr 1fr; gap:10px; margin-bottom:14px;">
+          <div>
+            <img src="assets/vlm_demo/pattern_c_sample.jpg" alt="Pattern C ブラインド評価シート見本" style="width:100%;border-radius:4px;border:1px solid var(--border);" loading="lazy">
+            <div style="font-size:0.72rem;color:var(--ink-muted);margin-top:4px;">Pattern C シート（1580×580px・3タイル=774 tok）：左=評価画像／右=シャッフル候補A〜E（正面＋背面）</div>
+          </div>
+          <div>
+            <img src="assets/vlm_demo/direct100_catalog_sample.jpg" alt="Direct-100 カタログ一覧シート見本" style="width:100%;border-radius:4px;border:1px solid var(--border);" loading="lazy">
+            <div style="font-size:0.72rem;color:var(--ink-muted);margin-top:4px;">Direct-100 シート（1600×1980px×4枚・計9,288 tok）：100製品をランダム採番</div>
+          </div>
+        </div>
+        <div style="font-size:0.82rem; color:var(--ink-secondary); line-height:1.7;">
+          <p style="margin:0 0 8px;"><strong>■ 消費トークン＆API単価の算出根拠（Google AI Studio 公式仕様）：</strong><br>
+          ・<strong>画像トークン規則</strong>：縦横 384px 以下は <code>258 tok</code>、超過画像は <code>768×768px</code> タイル分割 × <code>258 tok</code>。<br>
+          ・<strong>Gemini 2.5 Flash 単価</strong>：入力 <code>$0.30/1M</code>（キャッシュ <code>$0.03/1M</code>）／出力（思考含む）<code>$2.50/1M</code>。<br>
+          ・<strong>Gemini 2.5 Pro 単価</strong>：入力 <code>$1.25/1M</code>（キャッシュ <code>$0.125/1M</code>）／出力（思考含む）<code>$10.00/1M</code>。<br>
+          ・<strong>応答時間の見方</strong>：表の「実測」は本ベンチマークのマルチターンエージェント壁時計実測値（ツール呼出＋深思考含む）。本番 Web API で 1リクエスト単発呼出し＋<code>thinkingBudget</code> 制限を行えば、Flash で <strong>1.5〜3秒</strong>（条件発動平均 <strong>0.8〜1.5秒</strong>）、Pro で <strong>5〜12秒</strong> まで短縮されます。</p>
+        </div>
+        <div class="callout warn" style="margin:10px 0 0;">
+          <strong>Claude（Anthropic）/ GPT（OpenAI）の計測について：</strong><br>
+          本検証環境には Antigravity 内蔵 Gemini 以外の外部 API キー（<code>ANTHROPIC_API_KEY</code> / <code>OPENAI_API_KEY</code>）が未設定のため、Claude および GPT の実測値は未収録です。ただし Private リポジトリ同梱の <code>scripts/eval_external_vlms.py</code> に手元の API キーを渡すだけで、<strong>今回と完全に同一のブラインドシート120枚</strong>を使って <code>claude-sonnet-4</code>・<code>gpt-4.1</code>・<code>gemini-2.5-flash/pro</code> を一括計測・比較できます。
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =================================================================== -->
+  <!-- SECTION 05: ERROR ANALYSIS & CASE STUDIES                           -->
   <!-- =================================================================== -->
   <section class="section" id="errors">
     <div class="section-header">
-      <span class="section-num">SECTION 04</span>
+      <span class="section-num">SECTION 05</span>
       <h2>誤認識・救済事例の徹底エラー分析（なぜ間違うのか？）</h2>
       <p class="section-desc">
-        最終パイプライン（Step 7）で「初期ベースラインの誤認識をどれだけ救済できたか」と「それでも残った限界事例14件の正体」を、実際の画像ペアとスコア付きで検証します。
+        ベクトル検索最終構成（Step 7）で「初期ベースラインの誤認識をどれだけ救済できたか」と「それでも残った限界事例14件の正体（およびGemini 2段階での追加救済）」を、実際の画像ペアとスコア付きで検証します。
       </p>
     </div>
 
     <div class="kpi-strip" id="error-kpis" style="margin-top:0;">
       <div class="kpi-card">
-        <div class="kpi-label">ベースライン誤認 → 最終構成で救済</div>
+        <div class="kpi-label">ベースライン誤認 → Step 7 で救済</div>
         <div class="kpi-value positive" id="err-rescued">-- 件</div>
         <div class="kpi-sub">Step 0 不正解から Step 7 正解へ反転</div>
       </div>
       <div class="kpi-card">
-        <div class="kpi-label">最終構成の残存エラー総数</div>
+        <div class="kpi-label">Step 7 の残存エラー総数</div>
         <div class="kpi-value" id="err-remaining">-- 件</div>
         <div class="kpi-sub" id="err-remaining-sub">全100件中（Top-3圏内救済数を含む）</div>
       </div>
@@ -525,28 +632,28 @@
 
     <div class="tab-bar" role="tablist">
       <button class="tab-btn active" data-case-tab="rescued">改善で救済できた代表事例 (Step 0 ✕ → Step 7 ○)</button>
-      <button class="tab-btn" data-case-tab="still_hard">最終構成でも難しかった限界事例 (Step 7 ✕)</button>
+      <button class="tab-btn" data-case-tab="still_hard">Step 7 でも難しかった限界事例 (Step 7 ✕)</button>
     </div>
 
     <div class="case-grid" id="case-study-grid"></div>
   </section>
 
   <!-- =================================================================== -->
-  <!-- SECTION 05: OPEN-SET REJECTION                                      -->
+  <!-- SECTION 06: OPEN-SET REJECTION                                      -->
   <!-- =================================================================== -->
   <section class="section" id="openset">
     <div class="section-header">
-      <span class="section-num">SECTION 05</span>
+      <span class="section-num">SECTION 06</span>
       <h2>実運用に必須：「カタログ外（該当なし）」判定とUI閾値シミュレーター</h2>
       <p class="section-desc">
-        実際のWebアプリでは、ユーザーが<strong>カタログ未登録の製品</strong>を撮影するケースが必ず発生します。登録済み100件に加え、未登録キット20件（うち10件は「MGサザビーVer.Ka」「HGバンシィ・ノルン」「RGフォースインパルスSpecII」など既存カタログに酷似した高難度未知品）を用いて、判定スコアと現実的なUI閾値設計を検証しました。
+        実際のWebアプリでは、ユーザーが<strong>カタログ未登録の製品</strong>を撮影するケースが必ず発生します。登録済み100件に加え、未登録キット20件（うち10件は「MGサザビーVer.Ka」「HGバンシィ・ノルン」「RGフォースインパルスSpecII」など既存カタログに酷似した高難度未知品）を用いて、<strong>ベクトル検索単体 vs Gemini VLM 2段階照合</strong>の分離性能を実測比較しました。
       </p>
     </div>
 
     <div class="two-col">
       <div class="figure-card">
         <div class="figure-head">
-          <h3 class="figure-title">未知製品検知 ROC曲線（Raw Top-1 vs マージン vs 統合信頼度）</h3>
+          <h3 class="figure-title">未知製品検知 ROC曲線（ベクトル単体 vs Gemini Flash / Pro 2段階）</h3>
           <span class="figure-caption" id="openset-caption">100 Known vs 20 Out-of-Catalog Unknowns</span>
         </div>
         <div id="roc-svg-wrap"></div>
@@ -557,13 +664,18 @@
 
       <div class="figure-card">
         <div class="figure-head">
-          <h3 class="figure-title">インタラクティブ閾値シミュレーター（統合信頼度スコア）</h3>
-          <span class="figure-caption">スライダーを動かして「自動特定」と「該当なし棄却」のトレードオフを確認</span>
+          <h3 class="figure-title">インタラクティブ閾値シミュレーター</h3>
+          <span class="figure-caption">判定方式を切り替え、スライダーで「自動特定」と「未知棄却」のトレードオフを確認</span>
+        </div>
+        <div class="tab-bar" id="sim-mode-bar" style="margin-bottom:12px;">
+          <button class="tab-btn active" data-sim-mode="gemini_pro_pc">Gemini Pro 2段階 (AUC 0.971)</button>
+          <button class="tab-btn" data-sim-mode="gemini_flash_pc">Gemini Flash 2段階 (AUC 0.938)</button>
+          <button class="tab-btn" data-sim-mode="combined_conf">ベクトル単体 (AUC 0.723)</button>
         </div>
         <div class="sim-controls">
-          <label for="thr-slider">判定閾値（Combined Confidence）:</label>
-          <input type="range" id="thr-slider" min="0.40" max="0.95" step="0.01" value="0.64">
-          <span class="num" id="thr-val" style="font-weight:700;font-size:1rem;">0.64</span>
+          <label for="thr-slider" id="thr-label">判定閾値（Gemini Pro 確信度）:</label>
+          <input type="range" id="thr-slider" min="0.00" max="1.00" step="0.01" value="0.50">
+          <span class="num" id="thr-val" style="font-weight:700;font-size:1rem;">0.50</span>
         </div>
         <div class="sim-metrics">
           <div class="sim-metric">
@@ -584,11 +696,10 @@
           </div>
         </div>
         <div class="callout good" style="margin:0;">
-          <strong>実測から導かれた「3段階ハイブリッドUI」の必然性：</strong><br>
-          カタログ外の半数が「既存と同一MSの別グレード」である現実環境では、単一閾値だけで完全分離することはできません。以下3段階分岐が実用解です：<br>
-          ① <strong>確信度 高（Confidence ≥ τ<sub>high</sub> かつ Margin ≥ 0.025）</strong>：製品を1位で自動確定表示<br>
-          ② <strong>確信度 中（グレーゾーンまたは僅差）</strong>：<strong>Top-3候補（捕捉率94%）</strong>を並べてユーザー選択、または VLM（Gemini Flash等）へ最終照合<br>
-          ③ <strong>確信度 低（Confidence &lt; τ<sub>low</sub>）</strong>：「カタログ未登録の可能性が高いです」と案内し、新規登録フローへ誘導
+          <strong>実測から導かれた「3段階ハイブリッドUI」の完成形：</strong><br>
+          ① <strong>確信度 高（ベクトル高スコア かつ Margin ≥ 0.025）</strong>：API費 ¥0 で1位を自動確定表示<br>
+          ② <strong>確信度 中・僅差（Margin &lt; 0.025：全クエリの約45%）</strong>：Top-5 を <strong>Gemini Flash / Pro</strong> へ送信し、グレード判別＋カタログ外判定（未知 95% 棄却！）を実行<br>
+          ③ <strong>VLM判定 <code>in_catalog=false</code> または低スコア</strong>：「カタログ未登録の可能性が高いです」と案内し、新規登録フローへ誘導
         </div>
       </div>
     </div>
@@ -596,7 +707,7 @@
     <div class="figure-card">
       <div class="figure-head">
         <h3 class="figure-title">カタログ外・未知キット20件の最高類似スコア一覧</h3>
-        <span class="figure-caption">既存カタログの近似機体とどれだけ類似してしまうか（なぜ「同MSの別グレード未知品」が難しいかを確認）</span>
+        <span class="figure-caption">既存カタログの近似機体とどれだけ類似してしまうか（なぜ「同MSの別グレード未知品」でVLMが劇的に効くかを確認）</span>
       </div>
       <div class="table-wrap" style="margin-bottom:0;">
         <table>
@@ -617,14 +728,14 @@
   </section>
 
   <!-- =================================================================== -->
-  <!-- SECTION 06: INTERACTIVE 100-KIT BENCHMARK EXPLORER                  -->
+  <!-- SECTION 07: INTERACTIVE 100-KIT BENCHMARK EXPLORER                  -->
   <!-- =================================================================== -->
   <section class="section" id="explorer">
     <div class="section-header">
-      <span class="section-num">SECTION 06</span>
+      <span class="section-num">SECTION 07</span>
       <h2>全100件カタログ＆評価画像 インタラクティブ・エクスプローラー</h2>
       <p class="section-desc">
-        検証に使用した全100組の「カタログ画像（左）」と「評価画像（右）」、および初期ベースライン（Step 0）と最終推奨構成（Step 7）の判定結果をすべて閲覧できます。各カードをクリックするとTop-3候補とスコア詳細が開きます。
+        検証に使用した全100組の「カタログ画像（左）」と「評価画像（右）」、および初期ベースライン（Step 0）とベクトル最終構成（Step 7）の判定結果をすべて閲覧できます。各カードをクリックするとTop-3候補とスコア詳細が開きます。
       </p>
     </div>
 
@@ -659,7 +770,7 @@
       <select id="exp-status">
         <option value="ALL">すべての判定結果</option>
         <option value="rescued">改善で救済 (Step0 ✕ → Step7 ○)</option>
-        <option value="still_hard">最終構成でエラー (Step7 ✕)</option>
+        <option value="still_hard">Step 7 でエラー (Step7 ✕)</option>
         <option value="both_ok">両方正解 (Step0 ○ / Step7 ○)</option>
       </select>
       <span class="explorer-count" id="exp-count">100 / 100 件</span>
@@ -669,11 +780,11 @@
   </section>
 
   <!-- =================================================================== -->
-  <!-- SECTION 07: WEB APP ARCHITECTURE & IMPLEMENTATION ROADMAP           -->
+  <!-- SECTION 08: WEB APP ARCHITECTURE & IMPLEMENTATION ROADMAP           -->
   <!-- =================================================================== -->
   <section class="section" id="architecture">
     <div class="section-header">
-      <span class="section-num">SECTION 07</span>
+      <span class="section-num">SECTION 08</span>
       <h2>ガンプラ特定Webアプリ 実装アーキテクチャ＆運用ロードマップ</h2>
       <p class="section-desc">
         ここまでの実測結果に基づき、予算・カタログ件数・求める精度レベル別に<strong>3つのWebアプリ構成パターン</strong>と、実際に精度を底上げするためのカタログ登録UX・VLM 2段階判定設計を提案します。

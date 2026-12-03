@@ -68,6 +68,17 @@ def main():
             page.wait_for_timeout(400)
             page.screenshot(path=str(OUT_DIR / "03b_bg_demo.png"))
 
+            # Scroll to VLM section (Section 04)
+            page.locator("#vlm").scroll_into_view_if_needed()
+            page.wait_for_timeout(500)
+            vlm_kpi = page.locator("#vlm .kpi-strip").inner_text()
+            print("VLM KPIs:\n", vlm_kpi)
+            page.screenshot(path=str(OUT_DIR / "03c_vlm_top.png"))
+
+            page.locator("#vlm-cost-svg-wrap").scroll_into_view_if_needed()
+            page.wait_for_timeout(400)
+            page.screenshot(path=str(OUT_DIR / "03d_vlm_chart_demo.png"))
+
             # Scroll to Errors & OpenSet
             page.locator("#errors").scroll_into_view_if_needed()
             page.wait_for_timeout(400)
@@ -75,6 +86,15 @@ def main():
 
             page.locator("#openset").scroll_into_view_if_needed()
             page.wait_for_timeout(400)
+            page.screenshot(path=str(OUT_DIR / "05_openset_pro.png"))
+
+            # Test Open-Set 3-mode switcher
+            for mode in ["gemini_flash_pc", "combined_conf", "gemini_pro_pc"]:
+                btn = page.locator(f'[data-sim-mode="{mode}"]')
+                if btn.count() > 0:
+                    btn.click()
+                    page.wait_for_timeout(200)
+                    print(f"OpenSet mode={mode} summary:", page.locator(".sim-metrics").inner_text().replace("\n", " | "))
             page.screenshot(path=str(OUT_DIR / "05_openset.png"))
 
             # Scroll to Explorer & open first kit modal
@@ -111,6 +131,12 @@ def main():
             overflow = page.evaluate("document.documentElement.scrollWidth > window.innerWidth + 2")
             print("Mobile horizontal overflow:", overflow)
             page.screenshot(path=str(OUT_DIR / "08_mobile.png"))
+
+            page.locator("#vlm").scroll_into_view_if_needed()
+            page.wait_for_timeout(300)
+            overflow_vlm = page.evaluate("document.documentElement.scrollWidth > window.innerWidth + 2")
+            print("Mobile horizontal overflow at #vlm:", overflow_vlm)
+            page.screenshot(path=str(OUT_DIR / "08b_mobile_vlm.png"))
 
             browser.close()
     finally:
