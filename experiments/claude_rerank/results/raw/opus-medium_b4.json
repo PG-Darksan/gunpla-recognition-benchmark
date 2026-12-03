@@ -1,0 +1,157 @@
+{
+ "config": "opus-medium",
+ "model": "opus",
+ "effort": "medium",
+ "batch": 4,
+ "served_family": "opus",
+ "wall_ms": 41432,
+ "image_reads": 25,
+ "api_calls": [
+  {
+   "model": "opus",
+   "request_start": "2026-12-03T03:13:11.151Z",
+   "response_end": "2026-12-03T03:13:12.468Z",
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 7369,
+   "cache_read_input_tokens": 53040,
+   "output_tokens": 120,
+   "thinking_tokens": 0,
+   "duration_ms": 1317
+  },
+  {
+   "model": "opus",
+   "request_start": "2026-12-03T03:13:12.510Z",
+   "response_end": "2026-12-03T03:13:22.474Z",
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 4391,
+   "cache_read_input_tokens": 60409,
+   "output_tokens": 1511,
+   "thinking_tokens": 0,
+   "duration_ms": 9964
+  },
+  {
+   "model": "opus",
+   "request_start": "2026-12-03T03:13:22.554Z",
+   "response_end": "2026-12-03T03:13:43.159Z",
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 20835,
+   "cache_read_input_tokens": 64800,
+   "output_tokens": 2379,
+   "thinking_tokens": 983,
+   "duration_ms": 20605
+  },
+  {
+   "model": "opus",
+   "request_start": "2026-12-03T03:13:43.212Z",
+   "response_end": "2026-12-03T03:13:52.556Z",
+   "input_tokens": 2,
+   "cache_creation_input_tokens": 20217,
+   "cache_read_input_tokens": 85635,
+   "output_tokens": 1099,
+   "thinking_tokens": 491,
+   "duration_ms": 9344
+  }
+ ],
+ "answers": {
+  "q004": {
+   "answer": "B",
+   "confidence": "low"
+  },
+  "q008": {
+   "answer": "C",
+   "confidence": "low"
+  },
+  "q012": {
+   "answer": "E",
+   "confidence": "medium"
+  },
+  "q016": {
+   "answer": "E",
+   "confidence": "medium"
+  },
+  "q020": {
+   "answer": "D",
+   "confidence": "medium"
+  },
+  "q024": {
+   "answer": "D",
+   "confidence": "low"
+  },
+  "q028": {
+   "answer": "D",
+   "confidence": "medium"
+  },
+  "q032": {
+   "answer": "B",
+   "confidence": "low"
+  },
+  "q036": {
+   "answer": "B",
+   "confidence": "low"
+  },
+  "q040": {
+   "answer": "A",
+   "confidence": "high"
+  },
+  "q044": {
+   "answer": "G",
+   "confidence": "low"
+  },
+  "q048": {
+   "answer": "C",
+   "confidence": "high"
+  },
+  "q052": {
+   "answer": "A",
+   "confidence": "high"
+  },
+  "q056": {
+   "answer": "I",
+   "confidence": "high"
+  },
+  "q060": {
+   "answer": "C",
+   "confidence": "low"
+  },
+  "q064": {
+   "answer": "A",
+   "confidence": "medium"
+  },
+  "q068": {
+   "answer": "F",
+   "confidence": "medium"
+  },
+  "q072": {
+   "answer": "A",
+   "confidence": "high"
+  },
+  "q076": {
+   "answer": "C",
+   "confidence": "high"
+  },
+  "q080": {
+   "answer": "C",
+   "confidence": "high"
+  },
+  "q084": {
+   "answer": "A",
+   "confidence": "high"
+  },
+  "q088": {
+   "answer": "C",
+   "confidence": "high"
+  },
+  "q092": {
+   "answer": "B",
+   "confidence": "high"
+  },
+  "q096": {
+   "answer": "E",
+   "confidence": "high"
+  },
+  "q100": {
+   "answer": "A",
+   "confidence": "high"
+  }
+ }
+}
