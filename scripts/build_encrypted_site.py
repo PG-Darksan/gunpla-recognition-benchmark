@@ -21,7 +21,7 @@ from cryptography.hazmat.primitives import hashes
 from cryptography.hazmat.primitives.ciphers.aead import AESGCM
 from cryptography.hazmat.primitives.kdf.pbkdf2 import PBKDF2HMAC
 
-ROOT = Path("/home/antigravity/gunpla-id-benchmark")
+ROOT = Path(__file__).resolve().parent.parent
 DOCS_DIR = ROOT / "docs"
 ITERATIONS = 600_000
 
@@ -376,18 +376,18 @@ LOCK_HTML = """<!DOCTYPE html>
           img.removeAttribute("data-enc-src");
         });
 
-        // Add subtle Lock button to topbar for shared PCs
-        const nav = document.querySelector(".nav-links");
-        if (nav) {
+        // Add subtle Lock button to topbar for shared PCs (visible on all report tabs)
+        const topbarInner = document.querySelector(".topbar-inner");
+        if (topbarInner) {
           const lockBtn = document.createElement("button");
           lockBtn.type = "button";
-          lockBtn.textContent = "🔒 ロック";
-          lockBtn.style.cssText = "margin-left:6px;padding:4px 9px;font-size:0.75rem;font-weight:600;color:var(--ink-secondary);background:var(--surface-alt);border:1px solid var(--border);border-radius:4px;cursor:pointer;white-space:nowrap;font-family:inherit;";
+          lockBtn.textContent = "ロック";
+          lockBtn.style.cssText = "margin-left:6px;padding:4px 10px;font-size:0.75rem;font-weight:600;color:var(--ink-secondary);background:var(--surface-alt);border:1px solid var(--border);border-radius:4px;cursor:pointer;white-space:nowrap;font-family:inherit;flex-shrink:0;";
           lockBtn.addEventListener("click", () => {
             try { sessionStorage.removeItem(SESSION_KEY); } catch (_) {}
             location.reload();
           });
-          nav.appendChild(lockBtn);
+          topbarInner.appendChild(lockBtn);
         }
 
         // Execute decrypted interactive report script
