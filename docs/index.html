@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ガンプラ画像特定Webアプリ 精度検証レポート（100カタログ × 100評価画像）</title>
-  <meta name="description" content="ガンプラ100製品カタログと4段階難易度の評価画像100件＋カタログ外20件を用いた視覚製品特定（Visual Product Retrieval）の技術検証レポート。全11モデル比較・8段階累積アブレーション・実測から判明した3つの落とし穴・未知判定・Webアプリ設計指針。">
+  <title>ガンプラ画像特定Webアプリ 技術検証レポート（型番識別・部品識別）</title>
+  <meta name="description" content="ガンプラ完成品100製品の型番識別および分解部品表80部品の微細部品照合に関する技術検証レポート。埋め込みモデル比較・累積アブレーション・マルチモーダルLLMブラインド実測・未知検知・実装アーキテクチャ設計。">
   <meta name="robots" content="noindex, nofollow">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -14,42 +14,73 @@
 </head>
 <body>
 
-<!-- Sticky Top Bar -->
+<!-- Sticky Top Bar + Mode Switcher -->
 <header class="topbar">
   <div class="topbar-inner">
     <a class="brand" href="#top">
       <span class="brand-mark">GP</span>
-      <span>ガンプラ製品特定・精度検証レポート</span>
+      <span>ガンプラ画像特定 技術検証レポート</span>
     </a>
-    <nav class="nav-links" aria-label="セクション移動">
+    <nav class="nav-links" id="nav-model" aria-label="型番識別セクション移動">
       <a href="#dataset">01 データ</a>
       <a href="#backbones">02 モデル</a>
       <a href="#ablation">03 改善8段</a>
       <a href="#vlm">04 Gemini実測</a>
       <a href="#errors">05 エラー</a>
-      <a href="#openset">06 未知判定</a>
+      <a href="#openset">06 未知検知</a>
       <a href="#explorer">07 全100件</a>
       <a href="#architecture">08 設計</a>
-      <a href="#gpt-download" style="color:var(--cobalt);font-weight:700;">📦 DL</a>
+      <a href="#gpt-download" style="color:var(--cobalt);font-weight:700;">データ配布</a>
     </nav>
+    <nav class="nav-links" id="nav-parts" aria-label="部品識別セクション移動" style="display:none;">
+      <a href="#p-dataset">01 データ</a>
+      <a href="#p-models">02 モデル</a>
+      <a href="#p-ablation">03 改善6段</a>
+      <a href="#p-formats">04 部品表</a>
+      <a href="#p-vlm">05 Gemini実測</a>
+      <a href="#p-errors">06 エラー</a>
+      <a href="#p-openset">07 未知検知</a>
+      <a href="#p-explorer">08 全80部品</a>
+      <a href="#p-architecture">09 設計</a>
+    </nav>
+  </div>
+  <div class="mode-bar">
+    <div class="mode-bar-inner">
+      <div class="mode-tabs" role="tablist" aria-label="検証レポート切替">
+        <button type="button" class="mode-tab-btn active" role="tab" aria-selected="true" data-report-tab="model" id="tab-btn-model">
+          <span>型番識別（完成品）</span>
+          <span class="mode-tab-meta">100製品</span>
+        </button>
+        <button type="button" class="mode-tab-btn" role="tab" aria-selected="false" data-report-tab="parts" id="tab-btn-parts">
+          <span>部品識別（分解部品表）</span>
+          <span class="mode-tab-meta">80部品</span>
+        </button>
+      </div>
+      <div class="mode-context-note" id="mode-context-note">対象：完成品カタログ 100製品 × 評価100件＋未登録20件</div>
+    </div>
   </div>
   <div class="progress-track"><div class="progress-bar" id="scroll-progress"></div></div>
 </header>
 
 <main id="top" class="container">
 
+<!-- ========================================================================= -->
+<!-- TAB 1 PANE: MODEL-NUMBER IDENTIFICATION (型番識別・完成品 100製品)         -->
+<!-- ========================================================================= -->
+<div id="pane-model" class="report-pane" role="tabpanel" aria-labelledby="tab-btn-model">
+
   <!-- Hero -->
   <section class="hero">
     <div class="hero-kicker">Technical Benchmark Report · Visual Product Retrieval + Gemini VLM</div>
-    <h1>ガンプラ等のカタログ画像から評価画像の製品を特定するWebアプリは、どう作れば精度が出るのか？</h1>
+    <h1>カタログ画像に基づく製品型番特定Webアプリの精度検証レポート</h1>
     <p class="hero-lead">
-      実在ガンプラ<strong>100製品 × 評価100件（＋未知20件）</strong>で、埋め込み11モデル・8段階改善・輪郭強調比較・<strong>Gemini ブラインド実測（計920判定）</strong>の精度と費用を検証しました。
+      実在ガンプラ<strong>100製品・評価100件（および未登録20件）</strong>を対象に、埋め込みモデル11手法・8段階累積改善・輪郭強調前処理・<strong>Gemini ブラインド実測（計920判定）</strong>の識別精度、応答時間、運用コストを定量検証いたしました。
     </p>
     <div class="hero-meta">
       <span><strong>カタログ:</strong> 100製品（HG 58 / RG 26 / MG 15 / PG 1）＋ 3視点300枚</span>
-      <span><strong>評価:</strong> 100件（4難易度×25件）＋ 未知20件</span>
-      <span><strong>近似クラスタ:</strong> 同機体別グレード・色違い 57製品</span>
-      <span><strong>検証:</strong> 埋め込み11モデル ＋ Gemini Flash / Pro 実測</span>
+      <span><strong>評価対象:</strong> 100件（4難易度×25件）＋ 未登録20件</span>
+      <span><strong>近似クラスタ:</strong> 同一機体の異グレード・配色差分 57製品</span>
+      <span><strong>検証範囲:</strong> 埋め込み11モデル ＋ Gemini Flash / Pro ブラインド実測</span>
     </div>
   </section>
 
@@ -57,63 +88,63 @@
   <section id="summary">
     <div class="kpi-strip" id="kpi-strip">
       <div class="kpi-card">
-        <div class="kpi-label">初期ベースライン Top-1（CLIP ViT-B/32・生画像）</div>
+        <div class="kpi-label">初期基準構成 Top-1（CLIP ViT-B/32・生画像）</div>
         <div class="kpi-value" id="kpi-base-t1">--%</div>
-        <div class="kpi-sub" id="kpi-base-sub">一般的な初期プロトタイプ構成の精度</div>
+        <div class="kpi-sub" id="kpi-base-sub">一般的な初期プロトタイプ構成における精度</div>
       </div>
       <div class="kpi-card">
-        <div class="kpi-label">最高到達 Top-1（Step 7 ＋ Gemini 2段階）</div>
+        <div class="kpi-label">最高到達 Top-1（Step 7 ＋ Gemini 2段階照合）</div>
         <div class="kpi-value accent" id="kpi-best-t1">--%</div>
-        <div class="kpi-sub" id="kpi-best-sub">ベクトル検索 86.0% → 適応型Gemini 2段階で伸長</div>
+        <div class="kpi-sub" id="kpi-best-sub">ベクトル検索 86.0% から適応型Gemini 2段階照合により向上</div>
       </div>
       <div class="kpi-card">
-        <div class="kpi-label">Step 7 Top-3 候補内正解率（API費 ¥0）</div>
+        <div class="kpi-label">Step 7 Top-3 候補内正解率（API費用 ¥0）</div>
         <div class="kpi-value positive" id="kpi-best-t3">--%</div>
-        <div class="kpi-sub" id="kpi-best-t3-sub">候補3件UIで実用レベル到達</div>
+        <div class="kpi-sub" id="kpi-best-t3-sub">上位3候補提示UIにおいて実用水準に到達</div>
       </div>
       <div class="kpi-card">
-        <div class="kpi-label">カタログ外（未知20件）検知 AUROC</div>
+        <div class="kpi-label">未登録製品（未知20件）検知 AUROC</div>
         <div class="kpi-value" id="kpi-auc">--</div>
-        <div class="kpi-sub" id="kpi-auc-sub">ベクトル単独 → Gemini 2段階で大幅改善</div>
+        <div class="kpi-sub" id="kpi-auc-sub">ベクトル検索単独から Gemini 2段階照合で大幅改善</div>
       </div>
     </div>
 
     <!-- Executive Summary Takeaways -->
     <div class="takeaway-panel">
-      <h2>結論ファースト：精度を出すための「5つの鉄則」</h2>
+      <h2>要旨：高精度な製品型番特定を実現するための5つの設計指針</h2>
       <ul class="takeaway-list" id="takeaway-list">
         <li class="takeaway-item">
           <span class="takeaway-num">1</span>
           <div class="takeaway-body">
-            <strong>1次検索は「SigLIP 2」＋「SigLIP 1」融合</strong>
+            <strong>1次検索には「SigLIP 2」と「SigLIP 1」の異モデル融合を採用</strong>
             <p id="tk-1">データ読込中...</p>
           </div>
         </li>
         <li class="takeaway-item">
           <span class="takeaway-num">2</span>
           <div class="takeaway-body">
-            <strong>背景消去（rembg）は逆効果！1次検索は「BBoxクロップ」</strong>
+            <strong>1次検索の前処理はピクセル背景消去ではなく「BBoxクロップ」を適用</strong>
             <p id="tk-2">データ読込中...</p>
           </div>
         </li>
         <li class="takeaway-item">
           <span class="takeaway-num">3</span>
           <div class="takeaway-body">
-            <strong>DINOv2 は「Top-12 局所パッチ＆色彩リランク」専用</strong>
+            <strong>DINOv2 は「上位12候補の局所パッチ・色度リランク」に特化して活用</strong>
             <p id="tk-3">データ読込中...</p>
           </div>
         </li>
         <li class="takeaway-item">
           <span class="takeaway-num">4</span>
           <div class="takeaway-body">
-            <strong>「正面・背面・斜め」3アングル登録（CSLSは使わない）</strong>
+            <strong>「正面・背面・斜め」の3視点登録を実施（CSLS中心化は不採用）</strong>
             <p id="tk-4">データ読込中...</p>
           </div>
         </li>
         <li class="takeaway-item">
           <span class="takeaway-num">5</span>
           <div class="takeaway-body">
-            <strong>Gemini は「Top-5 僅差45% ＋ 適応型・赤輪郭線」が最強</strong>
+            <strong>2次照合は「低マージン時条件付きVLM照合 ＋ 適応型赤輪郭線」が最良</strong>
             <p id="tk-5">データ読込中...</p>
           </div>
         </li>
@@ -296,17 +327,17 @@
 
       <div class="figure-card">
         <div class="figure-head">
-          <h3 class="figure-title">実測から見えた3つのポイント</h3>
-          <span class="figure-caption">SigLIP 2 が圧勝し、DINOv2 グローバルが沈んだ理由</span>
+          <h3 class="figure-title">実測から確認された3つの技術的知見</h3>
+          <span class="figure-caption">SigLIP 2 の優位性と DINOv2 グローバル特徴量の限界</span>
         </div>
         <div id="backbone-insights" style="font-size:0.84rem; color:var(--ink-secondary);">
           <ul class="short-list" style="margin-top:0;">
-            <li><strong>① SigLIP 2（69%）と SigLIP 1（65%）が圧勝</strong>：384px 高解像度により CLIP（45%）や ConvNeXt（45%）に <strong>+20〜24pt 差</strong>。SigLIP 1 はポーズ変化 T1 で 100%。</li>
-            <li><strong>② DINOv2 グローバルの罠（22%）</strong>：姿勢・2D配置を強く記憶するため、関節が動くガンプラでは別機体の同じポーズに誤誘導される。</li>
-            <li><strong>③ 古典手法（ORB 8% / SIFT 16%）は不向き</strong>：立体・曲面・無地装甲では幾何照合が成立せず、実環境 T3/T4 で 0% に崩壊。</li>
+            <li><strong>① SigLIP 2（69.0%）および SigLIP 1（65.0%）が有意に高水準</strong>：384px 高解像度入力により CLIP（45.0%）や ConvNeXt（45.0%）を <strong>+20〜24pt</strong> 上回りました。SigLIP 1 は姿勢変化（T1）で 100% を記録しております。</li>
+            <li><strong>② DINOv2 グローバル特徴量の課題（22.0%）</strong>：姿勢や2次元配置の情報を強く保持するため、関節可動モデルでは別機体の類似姿勢に誤誘導される傾向が顕著でした。</li>
+            <li><strong>③ 古典的局所特徴量（ORB 8.0% / SIFT 16.0%）の適用限界</strong>：曲面や無地装甲が多い立体物では幾何照合が成立しにくく、実環境（T3/T4）では 0% まで低下しました。</li>
           </ul>
           <div class="callout good" style="margin:12px 0 0;" id="dinov2-discovery-box">
-            <strong>DINOv2 の正しい使い所：</strong>グローバル平均せず 16×16 <strong>前景パッチ MaxSim（パーツ照合）</strong>にすると単独で <strong id="dino-g-val">25.0%</strong> → <strong id="dino-p-val">38.0%（+13.0pt）</strong> へ急回復。<strong>「1次＝SigLIP、2次リランク＝DINOv2パッチ」</strong>の分業が正解です。
+            <strong>DINOv2 の適切な適用領域：</strong>グローバル平均化を行わず 16×16 <strong>前景パッチ MaxSim（局所構造照合）</strong>として用いると、単独精度が <strong id="dino-g-val">25.0%</strong> から <strong id="dino-p-val">38.0%（+13.0pt）</strong> へ大幅に改善します。<strong>「1次検索＝SigLIP、2次リランク＝DINOv2パッチ」</strong>の役割分担が有効です。
           </div>
         </div>
       </div>
@@ -321,14 +352,14 @@
       <span class="section-num">SECTION 03</span>
       <h2>8段階 累積アブレーション検証（Step 0 → Step 7）</h2>
       <p class="section-desc">
-        初期構成（CLIP-B/32・生画像・1枚）から技術を1つずつ積み上げ、各手法の純増リフトを実測しました。
+        初期基準構成（CLIP-B/32・生画像・カタログ1枚）から各技術要素を段階的に追加し、純増精度を定量評価しました。
       </p>
     </div>
 
     <div class="figure-card">
       <div class="figure-head">
-        <h3 class="figure-title">ステップ別 累積精度リフト（Top-1 / Top-3 / ティア別推移）</h3>
-        <span class="figure-caption">Step 0（43.0%）→ Step 7（86.0%・2.0倍、Top-3 94.0%）まで単調増加</span>
+        <h3 class="figure-title">ステップ別 累積精度推移（Top-1 / Top-3 / ティア別）</h3>
+        <span class="figure-caption">Step 0（43.0%）から Step 7（86.0%・2.0倍、Top-3 94.0%）まで単調に向上</span>
       </div>
       <div id="ablation-chart-wrap"></div>
       <div class="table-wrap" style="margin-top:20px; margin-bottom:0;">
@@ -354,20 +385,20 @@
     </div>
 
     <!-- Deep Dive 1: White-Gunpla Pixel Erasure Trap vs Subject BBox Crop -->
-    <h3 class="sub-heading">深掘り検証①：背景処理の落とし穴 —「ピクセル背景消去（rembg）」vs「BBoxクロップ」</h3>
+    <h3 class="sub-heading">詳細検証①：背景前処理の比較 —「ピクセル背景消去（rembg）」と「BBoxクロップ」</h3>
     <div class="figure-card">
       <div class="figure-head">
         <h3 class="figure-title">5モデル横断比較：生画像 vs ピクセル背景消去 vs 被写体BBoxクロップ</h3>
-        <span class="figure-caption">全5モデルで「BBoxクロップ」が勝利、VL系全3モデルで「ピクセル消去」が悪化</span>
+        <span class="figure-caption">全5モデルで「BBoxクロップ」が最良精度を記録、Vision-Language系全3モデルで「ピクセル消去」が低下</span>
       </div>
       <div id="bg-impact-wrap"></div>
 
       <div class="callout danger" style="margin-top:14px;">
-        <strong>なぜ「背景切り抜き（rembg）」で -22pt も暴落したのか？</strong>
+        <strong>ピクセル背景消去（rembg）により -22.0pt 精度が低下した技術的要因</strong>
         <ul class="short-list">
-          <li><strong>原因① 白装甲の侵食</strong>：明るい背景上で IS-Net を使うと、白い太腿やアンテナまで背景と誤認して削り取る（下図 K032）。</li>
-          <li><strong>原因② 人工エッジのOOD化</strong>：単色グレーへの切り貼りエッジが自然画像学習済みの SigLIP / CLIP に強いノイズになる。</li>
-          <li><strong>対策</strong>：軽量 <code>u2netp</code>（4.6MB）で<strong>外接矩形（BBox＋余白10%）を自然画素のままクロップ</strong>（全5モデル改善）＋ <strong>Letterbox</strong>（単独 +6.0pt）。</li>
+          <li><strong>要因① 白色装甲の欠損</strong>：明度の高い背景上で IS-Net を適用すると、白色装甲やアンテナ部分が背景と誤判定され欠落します（下図 K032）。</li>
+          <li><strong>要因② 人工境界によるドメインシフト</strong>：単色背景への切り抜き境界が、自然画像で事前学習された SigLIP / CLIP の表現空間においてノイズとして作用します。</li>
+          <li><strong>改善策</strong>：軽量モデル <code>u2netp</code>（4.6MB）により<strong>外接矩形（BBox＋余白10%）を自然画素のまま切り出す手法</strong>（全5モデルで改善）と <strong>Letterbox 変換</strong>（単独 +6.0pt）の組み合わせが有効です。</li>
         </ul>
       </div>
 
@@ -529,8 +560,8 @@
     <div class="two-col">
       <div class="figure-card">
         <div class="figure-head">
-          <h3 class="figure-title">深掘り検証②：3アングル登録と「CSLS中心化の罠」</h3>
-          <span class="figure-caption">背面・強角度クエリ（T3実環境）で大幅改善</span>
+          <h3 class="figure-title">詳細検証②：3視点カタログ登録と CSLS 中心化による精度低下要因</h3>
+          <span class="figure-caption">背面・強角度クエリ（T3実環境）における識別性能の改善</span>
         </div>
         <div id="multiview-table-wrap"></div>
         <div style="display:grid; grid-template-columns:repeat(3,1fr); gap:8px; margin-top:14px;">
@@ -548,25 +579,25 @@
           </div>
         </div>
         <div class="callout warn" style="margin:14px 0 0;" id="csls-trap-box">
-          <strong>罠②：「平均中心化＆CSLS」は -11.0pt 悪化（79% → 68%）：</strong>
+          <strong>負の検証結果：「平均中心化および CSLS」は -11.0pt 低下（79.0% → 68.0%）：</strong>
           <ul class="short-list">
-            <li>白背景カタログ平均を引くと、実環境クエリとのドメイン差が増幅。</li>
-            <li>近似製品が多い人気機体（RX-78-2・SEED等）ほど誤減点されるため、素直なコサイン＋3視点平均が最適。</li>
+            <li>白背景カタログの平均ベクトルを減算すると、実環境クエリとのドメイン差がかえって増幅されます。</li>
+            <li>近似バリエーションを多く含む機体（RX-78-2・SEED系等）ほど近傍ペナルティが過剰に作用するため、標準的なコサイン類似度と3視点平均の併用が適切です。</li>
           </ul>
         </div>
       </div>
 
       <div class="figure-card">
         <div class="figure-head">
-          <h3 class="figure-title">深掘り検証③：マスクの正しい使い所（Top-12 リランク）</h3>
-          <span class="figure-caption">Top-12のみ +20ms 再計算で 1枚 81%→84% / 3面 86%</span>
+          <h3 class="figure-title">詳細検証③：前景マスクの有効な活用方法（上位12候補リランク）</h3>
+          <span class="figure-caption">上位12候補のみ +20ms の再評価により 1枚登録 81%→84% / 3視点 86% へ向上</span>
         </div>
         <div style="font-size:0.84rem; color:var(--ink-secondary);">
-          <p style="margin:0 0 8px;">背景消去画像は 1次検索には逆効果ですが、<strong>マスク自体は 2次リランクの領域指定</strong>で絶大な効果を発揮します。</p>
+          <p style="margin:0 0 8px;">背景消去画像は1次検索において精度低下を招きますが、<strong>マスク自体は2次リランクの領域指定</strong>として高い効果を発揮します。</p>
           <ul class="short-list">
-            <li><strong>① 前景 Lab 色度リランク（81% → 83%）</strong>：背景を除外した色度分布で照合し、シャア赤 vs 量産緑・Mk-II白黒などの色違いを分離。</li>
-            <li><strong>② DINOv2 前景パッチ MaxSim（83% → 84%）</strong>：前景パッチ同士の最大一致を平均化し、ポーズ崩れ下でも頭部・胸部パーツで一致判定。</li>
-            <li><strong>③ 3視点プロトタイプ × 3視点パッチ（86.0%）</strong>：1次で3視点平均から Top-12 を捕捉（Top-5 95%）、2次で3視点の最大一致を取り <strong>Top-3 94.0%</strong> に到達。</li>
+            <li><strong>① 前景 Lab 色度リランク（81.0% → 83.0%）</strong>：背景を除外した色度分布で照合し、色違いバリエーションを安定して分離します。</li>
+            <li><strong>② DINOv2 前景パッチ MaxSim（83.0% → 84.0%）</strong>：前景パッチ間の最大類似度を平均化し、姿勢差が大きい場合でも頭部・胸部等の局所構造で一致判定を行います。</li>
+            <li><strong>③ 3視点プロトタイプ × 3視点パッチ（86.0%）</strong>：1次検索で3視点平均により上位12候補を捕捉し（Top-5 95.0%）、2次リランクで3視点の最大一致を取ることで <strong>Top-3 94.0%</strong> に到達しました。</li>
           </ul>
         </div>
       </div>
@@ -579,39 +610,39 @@
   <section class="section" id="vlm">
     <div class="section-header">
       <span class="section-num">SECTION 04</span>
-      <h2>Gemini 実測検証（100枚直接照合 vs Top-5 2段階 ＋ 速度・費用・輪郭強調）</h2>
+      <h2>Gemini マルチモーダルLLM 実測検証（100件直接照合 vs Top-5 2段階照合）</h2>
       <p class="section-desc">
-        製品名・順位を秘匿したブラインドシート（計920判定）で、精度・応答時間・トークン・費用を実測比較しました。
+        製品名および順位情報を秘匿したブラインド評価シート（計920判定）を用い、識別精度・応答時間・消費トークン・API費用を定量比較しました。
       </p>
     </div>
 
     <div class="kpi-strip" style="margin-top:0;">
       <div class="kpi-card">
-        <div class="kpi-label">Gemini Flash 単独（100枚直接照合）</div>
+        <div class="kpi-label">Gemini Flash 単独（100件一括直接照合）</div>
         <div class="kpi-value" id="vlm-kpi-fd100">--%</div>
-        <div class="kpi-sub" id="vlm-kpi-fd100-sub">ベクトル検索なし・4シート直接照合</div>
+        <div class="kpi-sub" id="vlm-kpi-fd100-sub">ベクトル検索なし・一覧4シート直接照合</div>
       </div>
       <div class="kpi-card">
-        <div class="kpi-label">Step 7 ＋ Gemini Pro 条件発動（45%）</div>
+        <div class="kpi-label">Step 7 ＋ Gemini Pro 条件付き照合（対象率45%）</div>
         <div class="kpi-value accent" id="vlm-kpi-prohyb">--%</div>
-        <div class="kpi-sub" id="vlm-kpi-prohyb-sub">T1/T2 100%・近似57件 86.0%・API費55%削減</div>
+        <div class="kpi-sub" id="vlm-kpi-prohyb-sub">T1/T2 100%・近似57件 86.0%・API費用55%削減</div>
       </div>
       <div class="kpi-card">
-        <div class="kpi-label">Step 7 ＋ Gemini Flash 条件発動（45%）</div>
+        <div class="kpi-label">Step 7 ＋ Gemini Flash 条件付き照合（対象率45%）</div>
         <div class="kpi-value positive" id="vlm-kpi-flhyb">--%</div>
         <div class="kpi-sub" id="vlm-kpi-flhyb-sub">約¥80/1,000件（思考OFF時 約¥31/1,000件）</div>
       </div>
       <div class="kpi-card">
-        <div class="kpi-label">Gemini Pro 2段階の未知検知 AUROC</div>
+        <div class="kpi-label">Gemini Pro 2段階照合の未知検知 AUROC</div>
         <div class="kpi-value" id="vlm-kpi-proauc">--</div>
-        <div class="kpi-sub" id="vlm-kpi-proauc-sub">ベクトル単独 0.723 から大幅改善</div>
+        <div class="kpi-sub" id="vlm-kpi-proauc-sub">ベクトル検索単独 0.723 から大幅に向上</div>
       </div>
     </div>
 
     <div class="figure-card">
       <div class="figure-head">
-        <h3 class="figure-title">ベクトル検索 vs Gemini 単独（100枚） vs 2段階照合 — 精度・速度・トークン・費用</h3>
-        <span class="figure-caption">1 USD = 150円・Google AI Studio 公式単価＆画像タイル規則（768×768px = 258 tok）</span>
+        <h3 class="figure-title">ベクトル検索 vs Gemini 単独（100件） vs 2段階照合 — 精度・速度・トークン・費用</h3>
+        <span class="figure-caption">1 USD = 150円換算・Google AI Studio 公式単価および画像タイル規則（768×768px = 258 tok）に基づく算出</span>
       </div>
       <div class="table-wrap" style="margin-bottom:0;">
         <table class="vlm-table">
@@ -638,61 +669,61 @@
     <div class="two-col">
       <div class="figure-card">
         <div class="figure-head">
-          <h3 class="figure-title">精度 vs 1,000件あたりAPI費用（実測トレードオフ）</h3>
+          <h3 class="figure-title">識別精度 vs 1,000件あたりAPI費用（実測トレードオフ）</h3>
           <span class="figure-caption">横軸：1,000件あたり標準API費用（円・対数）／ 縦軸：Top-1(%)</span>
         </div>
         <div id="vlm-cost-svg-wrap"></div>
         <div class="callout good" style="margin:14px 0 0;">
-          <strong>実測の 3 つの結論：</strong>
+          <strong>実測評価から得られた3つの結論：</strong>
           <ul class="short-list">
-            <li><strong>① 100枚丸投げは非効率</strong>：縮小一覧でグレード誤認 13〜14件、入力も約 <strong>9,800 tok（9.3倍）</strong> 消費し大規模化不可。</li>
-            <li><strong>② Top-5 ＋ 僅差45%発動が全項目で圧勝</strong>：<strong>Top-1 88〜89%</strong>（適応型赤輪郭で <strong>91%</strong>）、Flash なら <strong>約¥80/1,000件（思考OFF 約¥31）</strong>。</li>
-            <li><strong>③ 最大効果は「未知品検知」</strong>：AUROC がベクトル単体 <strong>0.723 → Pro 0.971 / Flash 0.938（19/20棄却）</strong> へ劇的改善。</li>
+            <li><strong>① 100件一括直接照合の限界</strong>：縮小一覧による細部欠落のため異グレード誤認が 13〜14件発生し、入力トークンも約 <strong>9,800 tok（9.3倍）</strong> を要するため大規模カタログへの拡張が困難です。</li>
+            <li><strong>② Top-5 ＋ 低マージン時条件付き照合（対象率45%）の優位性</strong>：<strong>Top-1 88.0〜89.0%</strong>（適応型赤輪郭線併用で <strong>91.0%</strong>）を達成しつつ、Flash 利用時の API 費用は <strong>約¥80/1,000件（思考OFF 約¥31）</strong> に抑制可能です。</li>
+            <li><strong>③ 未登録製品検知における顕著な改善</strong>：AUROC がベクトル検索単独の <strong>0.723 から Pro 0.971 / Flash 0.938（20件中19件棄却）</strong> へと大幅に向上しました。</li>
           </ul>
         </div>
       </div>
 
       <div class="figure-card">
         <div class="figure-head">
-          <h3 class="figure-title">ブラインドシート見本 ＆ トークン・費用算出の根拠</h3>
-          <span class="figure-caption">製品名・順位・スコアを含まない完全ブラインド画像</span>
+          <h3 class="figure-title">ブラインド評価シート見本 ＆ トークン・費用算出根拠</h3>
+          <span class="figure-caption">製品名・順位・スコア情報を含まない完全ブラインド形式</span>
         </div>
         <div style="display:grid; grid-template-columns:1.35fr 1fr; gap:10px; margin-bottom:12px;">
           <div>
             <img src="assets/vlm_demo/pattern_c_sample.jpg" alt="Pattern C ブラインド評価シート見本" style="width:100%;border-radius:4px;border:1px solid var(--border);" loading="lazy">
-            <div style="font-size:0.71rem;color:var(--ink-muted);margin-top:4px;">Pattern C（3タイル=774 tok）：左=評価／右=候補A〜E</div>
+            <div style="font-size:0.71rem;color:var(--ink-muted);margin-top:4px;">Pattern C（3タイル=774 tok）：左=評価画像／右=候補A〜E</div>
           </div>
           <div>
             <img src="assets/vlm_demo/direct100_catalog_sample.jpg" alt="Direct-100 カタログ一覧シート見本" style="width:100%;border-radius:4px;border:1px solid var(--border);" loading="lazy">
-            <div style="font-size:0.71rem;color:var(--ink-muted);margin-top:4px;">Direct-100（4枚=9,288 tok）：100製品ランダム採番</div>
+            <div style="font-size:0.71rem;color:var(--ink-muted);margin-top:4px;">Direct-100（4枚=9,288 tok）：100製品ランダム採番一覧</div>
           </div>
         </div>
         <div style="font-size:0.81rem; color:var(--ink-secondary);">
-          <strong>算出根拠（Google AI Studio 公式）：</strong>
+          <strong>算出根拠（Google AI Studio 公式仕様）：</strong>
           <ul class="short-list">
-            <li><strong>画像トークン</strong>：≤384px = <code>258 tok</code>、超過は <code>768×768</code> タイル分割 × <code>258 tok</code>。</li>
-            <li><strong>単価</strong>：Flash <code>$0.30 / $2.50</code>、Pro <code>$1.25 / $10.00</code>（1M tok あたり入/出力）。</li>
-            <li><strong>応答時間</strong>：表の「実測」はマルチターン壁時計値。本番単発 API なら Flash <strong>1.5〜3s</strong>（条件発動平均 <strong>0.8〜1.5s</strong>）。</li>
+            <li><strong>画像トークン換算</strong>：≤384px = <code>258 tok</code>、超過時は <code>768×768</code> タイル分割 × <code>258 tok</code>。</li>
+            <li><strong>単価設定</strong>：Flash <code>$0.30 / $2.50</code>、Pro <code>$1.25 / $10.00</code>（100万トークンあたり入力/出力）。</li>
+            <li><strong>応答時間</strong>：表内の「実測」はマルチターン処理の経過時間です。単発 API 実行時は Flash <strong>1.5〜3s</strong>（条件付き照合平均 <strong>0.8〜1.5s</strong>）が見込まれます。</li>
           </ul>
         </div>
         <div class="callout warn" style="margin:10px 0 0;">
-          <strong>Claude / GPT の計測：</strong>本環境では外部 API キー未設定のため未収録ですが、下の <strong>Pack 1</strong> を使えば別PCから同一シート120枚で <code>gpt-4.1</code>・<code>claude-sonnet-4</code> をそのまま比較できます。
+          <strong>Claude / GPT モデルの比較手順：</strong>本検証環境では外部 API キー未設定のため未計測ですが、下記の <strong>Pack 1</strong> を利用することで別環境から同一ブラインドシート120枚による <code>gpt-4.1</code>・<code>claude-sonnet-4</code> の比較検証が可能です。
         </div>
       </div>
     </div>
 
     <div class="figure-card" id="vlm-contour-card" style="margin-top:24px;">
       <div class="figure-head">
-        <h3 class="figure-title">追加実測：Gemini へ「輪郭強調＋周辺背景あり」画像を渡した場合の比較</h3>
-        <span class="figure-caption">同一Step 7 Top-5候補（再シャッフル120枚 × 2種 × Flash/Pro = 計480ブラインド実測）</span>
+        <h3 class="figure-title">追加実測：Gemini への「輪郭強調＋周辺背景保持」画像入力の比較</h3>
+        <span class="figure-caption">同一 Step 7 Top-5 候補（再シャッフル120枚 × 2種 × Flash/Pro = 計480ブラインド実測）</span>
       </div>
       <div class="table-wrap" style="margin-bottom:14px;">
         <table class="vlm-table">
           <thead>
             <tr>
-              <th>モデル / 入力クエリ処理</th>
+              <th>モデル / 入力クエリ前処理</th>
               <th class="num">全件 Top-1</th>
-              <th class="num">条件45% Top-1</th>
+              <th class="num">条件付き45% Top-1</th>
               <th class="num">T1</th>
               <th class="num">T2</th>
               <th class="num">T3実環境</th>
@@ -708,11 +739,11 @@
       <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(290px, 1fr)); gap:12px; margin-bottom:14px;">
         <div>
           <img src="assets/contour_demo/pattern_c_contour_line_sample.jpg" alt="赤輪郭線＋背景 Pattern C シート見本" style="width:100%;border-radius:4px;border:1px solid var(--border);" loading="lazy">
-          <div style="font-size:0.72rem;color:var(--ink-muted);margin-top:4px;"><strong>入力A（赤輪郭線＋背景そのまま）</strong>：背景を残したまま外周を赤輪郭線で強調</div>
+          <div style="font-size:0.72rem;color:var(--ink-muted);margin-top:4px;"><strong>入力A（赤輪郭線＋背景保持）</strong>：背景を残した状態で被写体外周を赤輪郭線で明示</div>
         </div>
         <div>
           <img src="assets/contour_demo/pattern_c_contour_dim_bg_sample.jpg" alt="輪郭強調＋背景減光ボカシ Pattern C シート見本" style="width:100%;border-radius:4px;border:1px solid var(--border);" loading="lazy">
-          <div style="font-size:0.72rem;color:var(--ink-muted);margin-top:4px;"><strong>入力B（赤輪郭線＋背景減光ボカシ）</strong>：背景の文脈を保ちつつ輝度・ノイズを抑制</div>
+          <div style="font-size:0.72rem;color:var(--ink-muted);margin-top:4px;"><strong>入力B（赤輪郭線＋背景減光ボカシ）</strong>：背景文脈を保持しつつ背景輝度とノイズを抑制</div>
         </div>
       </div>
       <div class="callout" style="margin:0;" id="vlm-contour-verdict">追加ブラインド実測を集計中...</div>
@@ -721,35 +752,35 @@
     <!-- Encrypted Dataset & GPT Evaluation Kit Download Panel -->
     <div class="figure-card" id="gpt-download" style="margin-top:24px; border-color:var(--cobalt); border-width:1.5px;">
       <div class="figure-head">
-        <h3 class="figure-title">📦 別PCでの GPT / Claude 検証用：画像一式 ＆ 自動評価スクリプト ダウンロード</h3>
+        <h3 class="figure-title">外部環境向け GPT / Claude 再現検証用データセット ＆ 自動評価スクリプト配布</h3>
         <span class="figure-caption">暗号化保管・ブラウザ内で自動復号して ZIP 保存（GitHubログイン不要）</span>
       </div>
       <p style="font-size:0.83rem; color:var(--ink-secondary); margin:0 0 12px;">
-        別PCから <code>gpt-4.1</code> / <code>gpt-4o</code> / <code>claude-sonnet-4</code> で同一条件検証できる3パックです（同梱スクリプトは Python 3.9+ 標準ライブラリのみ・<code>pip</code> 不要）。
+        別環境から <code>gpt-4.1</code> / <code>gpt-4o</code> / <code>claude-sonnet-4</code> を同一条件で評価可能な3種類のデータパックです（同梱スクリプトは Python 3.9 以上の標準ライブラリのみで動作し、追加パッケージ不要）。
       </p>
       <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:12px;">
         <div style="background:var(--bg); border:1px solid var(--border); border-radius:var(--radius-sm); padding:14px; display:flex; flex-direction:column; gap:8px;">
-          <div style="font-size:0.72rem; font-family:var(--font-mono); color:var(--cobalt); font-weight:700;">PACK 1 · 最も手軽（推奨）</div>
-          <div style="font-weight:700; font-size:0.9rem;">GPT即戦力ブラインドシート3種＋評価スクリプト</div>
+          <div style="font-size:0.72rem; font-family:var(--font-mono); color:var(--cobalt); font-weight:700;">PACK 1 · 推奨パッケージ</div>
+          <div style="font-weight:700; font-size:0.9rem;">即時実行可能ブラインドシート3種＋自動評価スクリプト</div>
           <div style="font-size:0.77rem; color:var(--ink-muted); line-height:1.5; flex:1;">
-            ・Pattern C シート 120枚×3種（生 / 赤輪郭 / 減光BG）<br>
+            ・Pattern C シート 120枚×3種（生画像 / 赤輪郭 / 減光背景）<br>
             ・Direct-100 一覧4枚 ＋ 正解キー ＋ <code>run_gpt_eval.py</code>
           </div>
           <button type="button" class="dl-pack-btn" data-enc-url="downloads/pack_sheets.zip.enc" data-save-name="gunpla_pattern_c_sheets_ready.zip" style="padding:9px 12px; font-size:0.82rem; font-weight:700; color:#fff; background:var(--cobalt); border:none; border-radius:5px; cursor:pointer; font-family:inherit;">
-            ⬇ Pack 1 を復号ダウンロード（約41 MB）
+            Pack 1 を復号ダウンロード（約41 MB）
           </button>
           <div class="dl-status" style="font-size:0.72rem; font-family:var(--font-mono); color:var(--ink-muted); min-height:1.1em;"></div>
         </div>
 
         <div style="background:var(--bg); border:1px solid var(--border); border-radius:var(--radius-sm); padding:14px; display:flex; flex-direction:column; gap:8px;">
-          <div style="font-size:0.72rem; font-family:var(--font-mono); color:var(--emerald); font-weight:700;">PACK 2 · 元画像＆マスク一式</div>
-          <div style="font-weight:700; font-size:0.9rem;">カタログ3面300枚＋評価100＋未知20＋マスク</div>
+          <div style="font-size:0.72rem; font-family:var(--font-mono); color:var(--emerald); font-weight:700;">PACK 2 · 原画像・マスク一式</div>
+          <div style="font-weight:700; font-size:0.9rem;">カタログ3視点300枚＋評価100＋未登録20＋マスク</div>
           <div style="font-size:0.77rem; color:var(--ink-muted); line-height:1.5; flex:1;">
             ・カタログ 正面/背面/斜め 各100枚（計300枚）<br>
-            ・評価100枚 ＋ 未知20枚 ＋ マスクPNG 120枚
+            ・評価100枚 ＋ 未登録20枚 ＋ マスクPNG 120枚
           </div>
           <button type="button" class="dl-pack-btn" data-enc-url="downloads/pack_base.zip.enc" data-save-name="gunpla_base_images_and_masks.zip" style="padding:9px 12px; font-size:0.82rem; font-weight:700; color:#fff; background:var(--emerald); border:none; border-radius:5px; cursor:pointer; font-family:inherit;">
-            ⬇ Pack 2 を復号ダウンロード（約33 MB）
+            Pack 2 を復号ダウンロード（約33 MB）
           </button>
           <div class="dl-status" style="font-size:0.72rem; font-family:var(--font-mono); color:var(--ink-muted); min-height:1.1em;"></div>
         </div>
@@ -758,17 +789,17 @@
           <div style="font-size:0.72rem; font-family:var(--font-mono); color:var(--amber); font-weight:700;">PACK 3 · 前処理済み画像一式</div>
           <div style="font-weight:700; font-size:0.9rem;">BBoxクロップ ＋ 輪郭強調5パターン（640枚）</div>
           <div style="font-size:0.77rem; color:var(--ink-muted); line-height:1.5; flex:1;">
-            ・BBoxクロップ / 赤輪郭+背景 / 赤輪郭+減光BG（各120枚）<br>
+            ・BBoxクロップ / 赤輪郭+背景 / 赤輪郭+減光背景（各120枚）<br>
             ・赤枠+背景 / 減光線なし / 光学ハロー（各100枚）
           </div>
           <button type="button" class="dl-pack-btn" data-enc-url="downloads/pack_preproc.zip.enc" data-save-name="gunpla_preprocessed_contour_crop.zip" style="padding:9px 12px; font-size:0.82rem; font-weight:700; color:#fff; background:#334155; border:none; border-radius:5px; cursor:pointer; font-family:inherit;">
-            ⬇ Pack 3 を復号ダウンロード（約45 MB）
+            Pack 3 を復号ダウンロード（約45 MB）
           </button>
           <div class="dl-status" style="font-size:0.72rem; font-family:var(--font-mono); color:var(--ink-muted); min-height:1.1em;"></div>
         </div>
       </div>
       <div class="callout" style="margin:12px 0 0; font-size:0.79rem;">
-        <strong>実行コマンド例（Pack 1 解凍後）：</strong><br>
+        <strong>実行コマンド例（Pack 1 展開後）：</strong><br>
         <code>OPENAI_API_KEY="sk-..." python3 run_gpt_eval.py --provider openai --model gpt-4.1 --variant raw_bg</code><br>
         <code>OPENAI_API_KEY="sk-..." python3 run_gpt_eval.py --provider openai --model gpt-4.1 --variant contour_line</code>
       </div>
@@ -1001,8 +1032,8 @@
         </div>
         <div class="pipe-step">
           <div class="p-idx">STAGE 05</div>
-          <div class="p-title">信頼度分岐 / VLM確認</div>
-          <div class="p-desc">高確信→確定 / 僅差45%→適応型赤輪郭線VLM / 低確信→未登録案内</div>
+          <div class="p-title">信頼度分岐・VLM再照合</div>
+          <div class="p-desc">高信頼度→自動確定 / 低マージン45%→適応型赤輪郭線VLM / 低信頼度→未登録案内</div>
         </div>
       </div>
     </div>
@@ -1011,36 +1042,36 @@
       <div class="arch-card">
         <span class="arch-tag">PATTERN A · ¥0 / 静的配信</span>
         <h3>完全クライアントサイド構成</h3>
-        <p>ブラウザ（WebGPU/WASM）だけで完結するゼロコスト構成。</p>
+        <p>ブラウザ（WebGPU / WASM）のみで完結するサーバーレス・ゼロコスト構成です。</p>
         <ul class="arch-specs">
           <li><strong>モデル:</strong> <code>SigLIP 2 (ONNX)</code> + <code>u2netp (4.6MB)</code></li>
-          <li><strong>規模:</strong> 〜1,500製品（DB 約4.5MB）</li>
-          <li><strong>費用:</strong> <strong>¥0 / 月</strong>（画像を外部送信しない）</li>
-          <li><strong>注意点:</strong> 初回モデルDL 約80〜120MB</li>
+          <li><strong>想定規模:</strong> 〜1,500製品（DB 約4.5MB）</li>
+          <li><strong>運用費用:</strong> <strong>¥0 / 月</strong>（画像の外部送信なし）</li>
+          <li><strong>留意事項:</strong> 初回モデル読込 約80〜120MB</li>
         </ul>
       </div>
 
       <div class="arch-card recommended">
         <span class="arch-tag">PATTERN B · 標準本番構成</span>
         <h3>ハイブリッド Web API 構成</h3>
-        <p>Step 7 パイプライン（Top-1 86% / Top-3 94%）をそのまま実装する王道構成。</p>
+        <p>Step 7 パイプライン（Top-1 86.0% / Top-3 94.0%）をそのまま実装する標準本番アーキテクチャです。</p>
         <ul class="arch-specs">
           <li><strong>構成:</strong> Next.js/Vite ＋ FastAPI ＋ Qdrant / pgvector</li>
-          <li><strong>規模:</strong> 100 〜 50,000製品以上</li>
-          <li><strong>速度:</strong> GPU <strong>~90ms</strong> ／ CPU 4コア ~1.2s</li>
-          <li><strong>強み:</strong> カタログ即時共有・高精度リランク両立</li>
+          <li><strong>想定規模:</strong> 100 〜 50,000製品以上</li>
+          <li><strong>推論速度:</strong> GPU <strong>~90ms</strong> ／ CPU 4コア ~1.2s</li>
+          <li><strong>特長:</strong> カタログ即時共有と高精度リランクの両立</li>
         </ul>
       </div>
 
       <div class="arch-card">
-        <span class="arch-tag">PATTERN C · 最高精度（Top-1 91%）</span>
-        <h3>ベクトル検索 ＋ 適応型 VLM 2段階</h3>
-        <p>僅差（約45%）の時だけ Top-5 を Gemini へ送り最終識別＋未知棄却。</p>
+        <span class="arch-tag">PATTERN C · 最高精度（Top-1 91.0%）</span>
+        <h3>ベクトル検索 ＋ 適応型 VLM 2段階照合</h3>
+        <p>類似度マージンが小さい約45%のクエリのみ上位5候補を Gemini へ送信し、最終識別および未登録棄却を行います。</p>
         <ul class="arch-specs">
           <li><strong>前処理:</strong> 雑多背景（<code>bg_std &gt; 30</code>）のみ赤輪郭線を自動付与</li>
           <li><strong>実測精度:</strong> <strong>Top-1 91.0%</strong> ／ 未知 AUROC <strong>0.961〜0.974</strong></li>
-          <li><strong>API費:</strong> Flash <strong>約¥80 / 1,000件</strong>（思考OFF 約¥31）</li>
-          <li><strong>用途:</strong> 同MS別グレード識別・未知品ブロック必須の現場</li>
+          <li><strong>API費用:</strong> Flash <strong>約¥80 / 1,000件</strong>（思考OFF 約¥31）</li>
+          <li><strong>適用用途:</strong> 異グレード識別・未登録製品ブロックが必須の業務</li>
         </ul>
       </div>
     </div>
@@ -1049,12 +1080,12 @@
       <table>
         <thead>
           <tr>
-            <th>アプローチ比較</th>
-            <th>学習データ</th>
-            <th>新製品追加</th>
-            <th>同MS別グレード識別</th>
-            <th>コスト目安</th>
-            <th>推奨フェーズ</th>
+            <th>構成方式の比較</th>
+            <th>追加学習</th>
+            <th>新製品登録</th>
+            <th>同一機体・異グレード識別</th>
+            <th>費用目安</th>
+            <th>推奨適用フェーズ</th>
           </tr>
         </thead>
         <tbody>
@@ -1062,9 +1093,9 @@
             <td><strong>Pattern A（ブラウザ推論）</strong></td>
             <td>不要</td>
             <td>即時</td>
-            <td>高（SigLIP 2＋BBox＋3面）</td>
+            <td>高（SigLIP 2＋BBox＋3視点）</td>
             <td class="num">¥0</td>
-            <td>MVP・個人管理（〜1,500件）</td>
+            <td>プロトタイプ・小規模管理（〜1,500件）</td>
           </tr>
           <tr class="highlight-row">
             <td><strong>Pattern B（Web API）</strong></td>
@@ -1072,23 +1103,23 @@
             <td>即時（&lt;1秒）</td>
             <td>高（Step 7 全機能）</td>
             <td class="num">¥1,500〜8,000/月</td>
-            <td>一般公開アプリ標準</td>
+            <td>一般向け標準Webサービス</td>
           </tr>
           <tr>
             <td><strong>Pattern C（＋適応型VLM）</strong></td>
             <td>不要</td>
             <td>即時</td>
-            <td>最高（91.0%＋未知棄却）</td>
+            <td>最高（91.0%＋未登録棄却）</td>
             <td class="num">Flash +¥80/1k件</td>
-            <td>査定・買取・EC出品支援</td>
+            <td>査定・在庫検品・EC出品支援業務</td>
           </tr>
           <tr>
             <td><strong>追加学習（LoRA / ArcFace）</strong></td>
             <td>各製品複数枚</td>
-            <td>定期更新</td>
-            <td>最高（専用空間）</td>
-            <td class="num">学習GPU＋API費</td>
-            <td>投稿が数万枚貯まった後</td>
+            <td>定期再学習</td>
+            <td>最高（専用埋め込み空間）</td>
+            <td class="num">学習GPU＋推論費</td>
+            <td>実撮影データが数万件蓄積された段階</td>
           </tr>
         </tbody>
       </table>
@@ -1096,8 +1127,8 @@
 
     <div class="figure-card">
       <div class="figure-head">
-        <h3 class="figure-title">Pattern C 用：Top-5 最終識別プロンプト例</h3>
-        <span class="figure-caption">クエリ画像＋候補5枚の番号付きシートから JSON 出力</span>
+        <h3 class="figure-title">Pattern C 用：上位5候補 最終識別プロンプト設計例</h3>
+        <span class="figure-caption">クエリ画像および候補5枚の番号付き比較シートから構造化JSONを出力</span>
       </div>
       <pre class="code-block">あなたはガンプラ（HG/RG/MG/PG）の製品同定スペシャリストです。
 画像1はユーザーが撮影した評価画像、画像2は候補1〜5のカタログ一覧です。
@@ -1111,29 +1142,777 @@
 
     <div class="figure-card">
       <div class="figure-head">
-        <h3 class="figure-title">運用で精度をさらに伸ばす3つのUX設計</h3>
-        <span class="figure-caption">モデル選定と同じくらいデータ登録UXが効く</span>
+        <h3 class="figure-title">実運用における精度向上のための3つのUX設計指針</h3>
+        <span class="figure-caption">推論モデル選定と同様にカタログ登録UXの整備が識別精度に寄与</span>
       </div>
       <div class="three-col" style="margin-bottom:0;">
         <div>
-          <h4 style="margin:0 0 6px;font-size:0.92rem;">1. 登録時の3視点ガイド</h4>
-          <p style="margin:0;font-size:0.83rem;color:var(--ink-secondary);">「正面（必須）・背面（推奨）・斜め（任意）」の3枠を用意。複数登録を促すだけで背面・アクション撮影に強くなります。</p>
+          <h4 style="margin:0 0 6px;font-size:0.92rem;">1. 登録時の3視点撮影ガイド</h4>
+          <p style="margin:0;font-size:0.83rem;color:var(--ink-secondary);">「正面（必須）・背面（推奨）・斜め（任意）」の3枠を設けることで、背面やアクション姿勢での照合耐性を安定的に確保できます。</p>
         </div>
         <div>
-          <h4 style="margin:0 0 6px;font-size:0.92rem;">2. メタデータ任意フィルタ</h4>
-          <p style="margin:0;font-size:0.83rem;color:var(--ink-secondary);">グレード（HG/RG/MG）や作品シリーズの任意フィルタを併設すると、同機体別グレード衝突を確実に回避できます。</p>
+          <h4 style="margin:0 0 6px;font-size:0.92rem;">2. メタデータ任意フィルタの併設</h4>
+          <p style="margin:0;font-size:0.83rem;color:var(--ink-secondary);">グレード（HG/RG/MG）や作品シリーズの任意フィルタを併設することで、同一機体の異グレード間衝突を確実に抑制できます。</p>
         </div>
         <div>
-          <h4 style="margin:0 0 6px;font-size:0.92rem;">3. 選択結果の自動蓄積</h4>
-          <p style="margin:0;font-size:0.83rem;color:var(--ink-secondary);">Top-3（94%）からユーザーが選んだ実写を該当製品の参照ベクトルへ追加すると、使うほど実環境に強いDBへ成長します。</p>
+          <h4 style="margin:0 0 6px;font-size:0.92rem;">3. ユーザー確定結果の参照DB蓄積</h4>
+          <p style="margin:0;font-size:0.83rem;color:var(--ink-secondary);">上位3候補（94.0%）から選択・確定された実写を参照ベクトルへ追加することで、実環境への適応性を継続的に高めることが可能です。</p>
         </div>
       </div>
     </div>
   </section>
 
+</div><!-- /#pane-model -->
+
+<!-- ========================================================================= -->
+<!-- TAB 2 PANE: FINE-GRAINED PARTS IDENTIFICATION (部品識別・分解部品表 80部品) -->
+<!-- ========================================================================= -->
+<div id="pane-parts" class="report-pane hidden" role="tabpanel" aria-labelledby="tab-btn-parts">
+
+  <!-- Parts Hero -->
+  <section class="hero">
+    <div class="hero-kicker">Technical Benchmark Report · Fine-Grained Parts Retrieval from Disassembled Parts Lists</div>
+    <h1>分解部品表のカタログ登録による微細部品照合の技術検証</h1>
+    <p class="hero-lead">
+      型番識別（完成品100製品）で高評価を得た上位モデル（<strong>SigLIP 2 / SigLIP 1 / DINOv2</strong> および <strong>Gemini Flash / Pro</strong>）と最良前処理条件に絞り込み、<strong>製品を分解した部品表（実写ランナー部品表・取扱説明書パーツリスト線画）</strong>をカタログ登録した上で、切り離し済みの微細単体部品<strong>80部品（4製品×20部品）および未登録20部品</strong>との照合精度を定量検証いたしました。
+    </p>
+    <div class="hero-meta">
+      <span><strong>対象カタログ:</strong> 4製品 × 20部品 = 80部品（実写ランナー ＆ 説明書パーツリスト線画）</span>
+      <span><strong>評価クエリ:</strong> 分解単体部品 80件（3段階難易度）＋ 全80件×3難易度（240照合）＋ 未登録20部品</span>
+      <span><strong>照合スコープ:</strong> 4製品80部品横断検索 ＆ 型番既知・製品内20部品検索</span>
+      <span><strong>検証モデル:</strong> SigLIP 2 / SigLIP 1 / DINOv2-B ＋ Gemini Flash / Pro ブラインド実測</span>
+    </div>
+  </section>
+
+  <!-- Parts KPI Strip & Executive Summary -->
+  <section id="p-summary">
+    <div class="kpi-strip" id="p-kpi-strip">
+      <div class="kpi-card">
+        <div class="kpi-label">基準構成 Top-1（SigLIP 2・生画像・0°単一）</div>
+        <div class="kpi-value" id="pkpi-base-t1">--%</div>
+        <div class="kpi-sub" id="pkpi-base-sub">型番識別の最良単体モデルを無改造で部品に適用</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">ベクトル最終構成 Top-1（P-Step 5・API費用 ¥0）</div>
+        <div class="kpi-value positive" id="pkpi-vec-t1">--%</div>
+        <div class="kpi-sub" id="pkpi-vec-sub">4方向回転不変＋異モデル融合＋パッチ＆Labリランク</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">2段階VLM 最高到達 Top-1（P-Step 5 ＋ Gemini）</div>
+        <div class="kpi-value accent" id="pkpi-vlm-t1">--%</div>
+        <div class="kpi-sub" id="pkpi-vlm-sub">信頼度閾値に基づく条件付き2段階照合による到達精度</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">未登録部品（未知20件）検知 AUROC</div>
+        <div class="kpi-value" id="pkpi-auc">--</div>
+        <div class="kpi-sub" id="pkpi-auc-sub">近似グレード・色違い未登録部品の棄却性能</div>
+      </div>
+    </div>
+
+    <div class="takeaway-panel">
+      <h2>要旨：分解部品表からの微細部品照合における5つの設計指針</h2>
+      <ul class="takeaway-list" id="p-takeaway-list">
+        <li class="takeaway-item">
+          <span class="takeaway-num">1</span>
+          <div class="takeaway-body">
+            <strong>部品固有の最重要要件は「4方向回転不変インデックス」の導入</strong>
+            <p id="ptk-1">データ読込中...</p>
+          </div>
+        </li>
+        <li class="takeaway-item">
+          <span class="takeaway-num">2</span>
+          <div class="takeaway-body">
+            <strong>1次検索は SigLIP 1/2 が牽引、DINOv2 は剛体部品で2.4倍向上し Top-5 95.0% 捕捉に寄与</strong>
+            <p id="ptk-2">データ読込中...</p>
+          </div>
+        </li>
+        <li class="takeaway-item">
+          <span class="takeaway-num">3</span>
+          <div class="takeaway-body">
+            <strong>部品表形式の差：実写ランナーはベクトル＋VLMで 85.0%、モノクロ線画は1次ベクトル捕捉が律速</strong>
+            <p id="ptk-3">データ読込中...</p>
+          </div>
+        </li>
+        <li class="takeaway-item">
+          <span class="takeaway-num">4</span>
+          <div class="takeaway-body">
+            <strong>シート全体直接入力の対照結果：実写ランナー一括は低迷（40〜55%）、型番既知・説明書1枚図面は有効（75%）</strong>
+            <p id="ptk-4">データ読込中...</p>
+          </div>
+        </li>
+        <li class="takeaway-item">
+          <span class="takeaway-num">5</span>
+          <div class="takeaway-body">
+            <strong>型番識別との2段階連携により、製品内探索（20部品）で実用上限精度を確保</strong>
+            <p id="ptk-5">データ読込中...</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- =================================================================== -->
+  <!-- SECTION P-01: PARTS DATASET DESIGN                                  -->
+  <!-- =================================================================== -->
+  <section class="section" id="p-dataset">
+    <div class="section-header">
+      <span class="section-num">SECTION 01</span>
+      <h2>データセット設計（3ソース独立収集・80カタログ部品＋未登録20部品）</h2>
+      <p class="section-desc">
+        同一物理部品に対し「実写ランナー部品表」「取扱説明書パーツリスト（線画）」「切り離し済み単体部品実写」の完全に独立した3ソースを対応付け、ゼロリーク環境で検証しました。
+      </p>
+    </div>
+
+    <div class="parts-trio-grid">
+      <article class="parts-sheet-card">
+        <img src="assets/parts/demo/h191_runner_a_sheet.jpg" alt="実写ランナー部品表の例（h191 Aランナー）" loading="lazy">
+        <div class="psc-body">
+          <span class="tier-tag">カタログ形式 A · 実写部品表</span>
+          <h4>実写ランナー部品表（枠付き・成形色あり）</h4>
+          <p style="margin:0;">切り離し前のランナー全体写真から各部品番号領域を登録。実際の成形色と表面質感を保持する一方、周囲にゲート・ランナー枠ノイズを含む実運用条件を再現しています。</p>
+        </div>
+      </article>
+
+      <article class="parts-sheet-card">
+        <img src="assets/parts/demo/h191_manual_parts_list.jpg" alt="取扱説明書パーツリスト線画の例（h191）" loading="lazy">
+        <div class="psc-body">
+          <span class="tier-tag">カタログ形式 B · 図面・線画部品表</span>
+          <h4>取扱説明書「パーツリスト」（線画・番号付き）</h4>
+          <p style="margin:0;">製品同梱の公式取扱説明書「パーツリスト」をスキャン登録するケースを想定。色彩情報が原則欠落したモノクロ線画図面と実写単体部品のクロスドメイン照合を検証します。</p>
+        </div>
+      </article>
+
+      <article class="parts-sheet-card">
+        <img src="assets/parts/demo/h191_loose_gun_sheet.jpg" alt="切り離し済み分解部品実写の例（h191 武装類）" loading="lazy">
+        <div class="psc-body">
+          <span class="tier-tag">評価クエリ源 · 完全別撮影</span>
+          <h4>切り離し済み単体部品実写（評価クエリ）</h4>
+          <p style="margin:0;">ランナーから切り離した後に別工程で撮影された分解部品写真から単体部品を抽出。ランナー写真とは撮影角度・陰影・向きが異なる完全ゼロリーク構成です。</p>
+        </div>
+      </article>
+    </div>
+
+    <div class="parts-trio-grid">
+      <article class="tier-card">
+        <div class="tier-pair">
+          <div class="tier-img-box">
+            <img src="assets/parts/runner/P01.jpg" alt="P01 ランナーカタログ" loading="lazy">
+            <span class="img-tag">Runner</span>
+          </div>
+          <div class="tier-img-box">
+            <img src="assets/parts/demo/P01_query_t1.jpg" alt="P01 評価P-T1" loading="lazy">
+            <span class="img-tag">Query P-T1</span>
+          </div>
+        </div>
+        <div class="tier-body">
+          <span class="tier-tag">P-T1 · 27件（全80件でも評価）</span>
+          <h4>基準単体撮影（スタジオ白地・向き変化）</h4>
+          <p>均一背景上に単体部品を配置した基準条件。ランナー配置との90°/180°の向き差およびゲート有無の耐性を評価します。</p>
+        </div>
+      </article>
+
+      <article class="tier-card">
+        <div class="tier-pair">
+          <div class="tier-img-box">
+            <img src="assets/parts/runner/P16.jpg" alt="P16 ランナーカタログ" loading="lazy">
+            <span class="img-tag">Runner</span>
+          </div>
+          <div class="tier-img-box">
+            <img src="assets/parts/demo/P16_query_t2.jpg" alt="P16 評価P-T2" loading="lazy">
+            <span class="img-tag">Query P-T2</span>
+          </div>
+        </div>
+        <div class="tier-body">
+          <span class="tier-tag">P-T2 · 27件（全80件でも評価）</span>
+          <h4>任意回転（±25°〜165°）＋照明・色温度変化</h4>
+          <p>完成品と異なり単体部品には一定の天地が存在しないため、任意角度回転および作業灯による明度・色温度変化を再現しました。</p>
+        </div>
+      </article>
+
+      <article class="tier-card">
+        <div class="tier-pair">
+          <div class="tier-img-box">
+            <img src="assets/parts/runner/P09.jpg" alt="P09 ランナーカタログ" loading="lazy">
+            <span class="img-tag">Runner</span>
+          </div>
+          <div class="tier-img-box">
+            <img src="assets/parts/demo/P09_query_t3.jpg" alt="P09 評価P-T3" loading="lazy">
+            <span class="img-tag">Query P-T3</span>
+          </div>
+        </div>
+        <div class="tier-body">
+          <span class="tier-tag">P-T3 · 26件（全80件でも評価）</span>
+          <h4>実環境作業台（カッティングマット・木目机・ESDマット）</h4>
+          <p>方眼カッティングマット、木目作業机、暗色ESDマット上に任意角度で配置し、落下影・手ブレ・圧縮劣化を重畳した実運用想定条件です。</p>
+        </div>
+      </article>
+    </div>
+
+    <div class="figure-card">
+      <div class="figure-head">
+        <h3 class="figure-title">収録製品（4製品×20部品＝80部品）および未登録検証部品（20部品）の内訳</h3>
+        <span class="figure-caption">近似トリコロール系ガンダム3製品（RX-78-2 / エアリアル / エールストライク）を混在させた高難度構成</span>
+      </div>
+      <div class="cluster-list" style="margin-bottom:10px;">
+        <span class="cluster-chip">HGUC RX-78-2 ガンダム (REVIVE)<b>20部品</b></span>
+        <span class="cluster-chip">HGUC シャア専用ザクII (REVIVE)<b>20部品</b></span>
+        <span class="cluster-chip">HG ガンダムエアリアル<b>20部品</b></span>
+        <span class="cluster-chip">HGCE エールストライクガンダム<b>20部品</b></span>
+        <span class="cluster-chip">有彩色外装 / 白・単色外装 / 濃灰フレーム / 武装<b>各20部品</b></span>
+      </div>
+      <div class="callout" style="margin:0;">
+        <strong>未登録（カタログ外）検証部品 20件およびゼロリーク設計：</strong>
+        <ul class="short-list">
+          <li><strong>高難度近似・未登録部品（10件）</strong>：<code>RG RX-78-2 Ver.2.0</code>（同一機体の別グレード部品 5件）および <code>HGUC 量産型ザクII</code>（シャア専用ザクと同一金型・緑成形色 5件）。</li>
+          <li><strong>独立機体・未登録部品（10件）</strong>：<code>HGUC グフ (REVIVE)</code>（5件）および <code>HG ガンダムキャリバーン</code>（5件）。</li>
+          <li><strong>データ衛生</strong>：全クエリ画像の被写体領域検出（BBoxクロップ・前景マスク・赤輪郭線抽出）は合成後画像に対し <code>u2netp / IS-Net</code> で完全ブラインド実行しています。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- =================================================================== -->
+  <!-- SECTION P-02: TOP BACKBONES & ROTATION INVARIANCE                   -->
+  <!-- =================================================================== -->
+  <section class="section" id="p-models">
+    <div class="section-header">
+      <span class="section-num">SECTION 02</span>
+      <h2>上位モデルの部品照合性能比較と「4方向回転不変性」の検証</h2>
+      <p class="section-desc">
+        型番識別で有効性が確認された上位3モデル（SigLIP 2 / SigLIP 1 / DINOv2-B）に絞り、実写ランナー部品表に対する「0°単一登録」と「BBox＋4方向回転不変登録」の差を計測しました。
+      </p>
+    </div>
+
+    <div class="figure-card">
+      <div class="figure-head">
+        <h3 class="figure-title">モデル・回転条件別 部品識別精度ランキング（製品横断80部品 Top-1 / Top-5）</h3>
+        <span class="figure-caption">濃いバー：製品横断 Top-1 ／ 薄いバー：製品横断 Top-5（実写ランナーカタログ）</span>
+      </div>
+      <div class="legend-row">
+        <span><i class="legend-dot" style="background:var(--emerald)"></i>Vision-Language（SigLIP 2 / SigLIP 1）</span>
+        <span><i class="legend-dot" style="background:var(--cobalt)"></i>自己教師ありViT（DINOv2 ViT-B/14）</span>
+      </div>
+      <div class="bar-list" id="p-backbone-bars"></div>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>モデル / 条件（実写ランナーカタログ）</th>
+            <th>系統</th>
+            <th class="num">横断 Top-1</th>
+            <th class="num">横断 Top-3</th>
+            <th class="num">横断 Top-5</th>
+            <th class="num">横断 MRR</th>
+            <th class="num">製品内 Top-1</th>
+            <th class="num">P-T1</th>
+            <th class="num">P-T2</th>
+            <th class="num">P-T3</th>
+          </tr>
+        </thead>
+        <tbody id="p-backbone-tbody"></tbody>
+      </table>
+    </div>
+
+    <div class="callout good" id="p-backbone-insight">検証データを集計中...</div>
+  </section>
+
+  <!-- =================================================================== -->
+  <!-- SECTION P-03: 6-STAGE FOCUSED ABLATION & TIER/CATEGORY ANALYSIS     -->
+  <!-- =================================================================== -->
+  <section class="section" id="p-ablation">
+    <div class="section-header">
+      <span class="section-num">SECTION 03</span>
+      <h2>6段階 累積アブレーション検証（P-Step 0 → P-Step 5）および難易度・部位別分析</h2>
+      <p class="section-desc">
+        型番識別の上位構成を微細部品向けに最適化した6段階の累積改善リフトと、同一母集団（全80部品×3難易度＝240照合）および部位カテゴリ別の性能特性を示します。
+      </p>
+    </div>
+
+    <div class="figure-card">
+      <div class="figure-head">
+        <h3 class="figure-title">ステップ別 累積精度推移（製品横断80部品 Top-1 / Top-3 ＆ 製品内20部品 Top-1）</h3>
+        <span class="figure-caption">棒グラフ：製品横断 Top-1 ／ 破線：製品横断 Top-3 ／ 点線：型番既知・製品内 Top-1</span>
+      </div>
+      <div id="p-ablation-chart-wrap"></div>
+      <div class="table-wrap" style="margin-top:20px; margin-bottom:0;">
+        <table>
+          <thead>
+            <tr>
+              <th>Step</th>
+              <th>追加した技術要素</th>
+              <th class="num">横断 Top-1</th>
+              <th class="num">前段比</th>
+              <th class="num">横断 Top-3</th>
+              <th class="num">横断 Top-5</th>
+              <th class="num">製品内 Top-1</th>
+              <th class="num">P-T1</th>
+              <th class="num">P-T2</th>
+              <th class="num">P-T3</th>
+            </tr>
+          </thead>
+          <tbody id="p-ablation-tbody"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="two-col">
+      <div class="figure-card">
+        <div class="figure-head">
+          <h3 class="figure-title">同一母集団・全80部品 × 3難易度ティア比較（計240照合）</h3>
+          <span class="figure-caption">サンプリング偏りを排した P-Step 5 の純粋な環境耐性評価</span>
+        </div>
+        <div id="p-full-tier-wrap"></div>
+      </div>
+
+      <div class="figure-card">
+        <div class="figure-head">
+          <h3 class="figure-title">部品カテゴリ別 識別精度内訳（P-Step 5・各20部品）</h3>
+          <span class="figure-caption">有彩色・白装甲・濃灰フレーム・武装ごとの難易度差</span>
+        </div>
+        <div id="p-category-wrap"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =================================================================== -->
+  <!-- SECTION P-04: CATALOG FORMAT COMPARISON (RUNNER vs MANUAL LINE-ART) -->
+  <!-- =================================================================== -->
+  <section class="section" id="p-formats">
+    <div class="section-header">
+      <span class="section-num">SECTION 04</span>
+      <h2>カタログ登録形式の比較：実写ランナー部品表 vs 説明書パーツリスト（線画）</h2>
+      <p class="section-desc">
+        同一80部品に対し、「実写ランナー部品表」と「公式取扱説明書パーツリスト（線画図面）」および両者の「複合登録」をベクトル検索単体で横並び比較しました。
+      </p>
+    </div>
+
+    <div class="figure-card">
+      <div class="figure-head">
+        <h3 class="figure-title">部品表カタログ形式別 識別精度マトリクス（同一80部品・実写単体クエリ）</h3>
+        <span class="figure-caption">モノクロ線画図面↔実写のクロスドメイン格差と、実写登録・複合登録の優位性</span>
+      </div>
+      <div class="table-wrap" style="margin-bottom:14px;">
+        <table>
+          <thead>
+            <tr>
+              <th>カタログ登録形式・構成</th>
+              <th class="num">横断 Top-1</th>
+              <th class="num">横断 Top-3</th>
+              <th class="num">横断 Top-5</th>
+              <th class="num">製品内 Top-1</th>
+              <th class="num">有彩色</th>
+              <th class="num">白・単色</th>
+              <th class="num">濃灰枠</th>
+              <th class="num">武装類</th>
+            </tr>
+          </thead>
+          <tbody id="p-formats-tbody"></tbody>
+        </table>
+      </div>
+      <div class="callout" style="margin:0;" id="p-formats-verdict">検証データを集計中...</div>
+    </div>
+  </section>
+
+  <!-- =================================================================== -->
+  <!-- SECTION P-05: GEMINI VLM BLIND EVALUATION (PARTS)                   -->
+  <!-- =================================================================== -->
+  <section class="section" id="p-vlm">
+    <div class="section-header">
+      <span class="section-num">SECTION 05</span>
+      <h2>Gemini マルチモーダルLLM ブラインド実測検証（2段階照合・線画照合・シート直接照合）</h2>
+      <p class="section-desc">
+        型番識別で実績のある <strong>Gemini Flash</strong> および <strong>Gemini Pro</strong> に絞り、部品名・番号・順位を完全秘匿したブラインド評価シートを用いて、実写ランナー2段階照合、適応型赤輪郭線付与、説明書線画クロスドメイン照合、および部品表シート全体直接入力を定量比較しました。
+      </p>
+    </div>
+
+    <div class="kpi-strip" style="margin-top:0;">
+      <div class="kpi-card">
+        <div class="kpi-label">P-Step 5 ＋ Gemini Pro 条件付き照合</div>
+        <div class="kpi-value accent" id="pvlm-kpi-pro">--%</div>
+        <div class="kpi-sub" id="pvlm-kpi-pro-sub">低マージン候補のみ精密照合</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">P-Step 5 ＋ Gemini Flash 条件付き照合</div>
+        <div class="kpi-value positive" id="pvlm-kpi-flash">--%</div>
+        <div class="kpi-sub" id="pvlm-kpi-flash-sub">低コスト運用と高精度の両立</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">説明書線画 Top-5 ＋ Gemini Pro 2段階照合</div>
+        <div class="kpi-value" id="pvlm-kpi-manual">--%</div>
+        <div class="kpi-sub" id="pvlm-kpi-manual-sub">ベクトル単独（モノクロ線画）からの改善幅</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">部品表シート全体直接入力（h191 20部品）</div>
+        <div class="kpi-value" id="pvlm-kpi-whole">--%</div>
+        <div class="kpi-sub" id="pvlm-kpi-whole-sub">切り出しなし一括照合 vs 部品単位2段階照合</div>
+      </div>
+    </div>
+
+    <div class="figure-card">
+      <div class="figure-head">
+        <h3 class="figure-title">部品識別におけるベクトル検索 vs Gemini 2段階照合 — 精度・未知検知・応答時間・API費用</h3>
+        <span class="figure-caption">1 USD = 150円換算・Google AI Studio 公式 Gemini 2.5 単価および画像タイル規則（768×768px = 258 tok）</span>
+      </div>
+      <div class="table-wrap" style="margin-bottom:0;">
+        <table class="vlm-table">
+          <thead>
+            <tr>
+              <th>構成 / モデル（照合方式）</th>
+              <th class="num">横断 Top-1</th>
+              <th class="num">P-T1</th>
+              <th class="num">P-T2</th>
+              <th class="num">P-T3</th>
+              <th class="num">白・単色</th>
+              <th class="num">濃灰枠</th>
+              <th class="num">未知AUC</th>
+              <th class="num">応答時間(1件)</th>
+              <th class="num">トークン(In/Out)</th>
+              <th class="num">費用概算(/1,000件)</th>
+            </tr>
+          </thead>
+          <tbody id="p-vlm-tbody"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="two-col">
+      <div class="figure-card">
+        <div class="figure-head">
+          <h3 class="figure-title">構造検証：部品表シート全体直接入力 vs 部品単位切り出し2段階照合</h3>
+          <span class="figure-caption">HGUC RX-78-2 (REVIVE) 全20部品における一括シート照合の限界比較</span>
+        </div>
+        <div class="table-wrap" style="margin-bottom:12px;">
+          <table class="matrix8-table">
+            <thead>
+              <tr>
+                <th>照合アプローチ（対象：h191 全20部品）</th>
+                <th class="num">部品番号 Top-1</th>
+                <th class="num">ランナー一致率</th>
+                <th class="num">入力tok</th>
+                <th class="num">費用(/1k件)</th>
+              </tr>
+            </thead>
+            <tbody id="p-whole-tbody"></tbody>
+          </table>
+        </div>
+        <div class="callout warn" style="margin:0;" id="p-whole-verdict">集計中...</div>
+      </div>
+
+      <div class="figure-card">
+        <div class="figure-head">
+          <h3 class="figure-title">部品識別ブラインド評価シート見本（3形式）</h3>
+          <span class="figure-caption">部品名・型番・番号・順位を完全に秘匿した評価用画像シート</span>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:10px;">
+          <div>
+            <img src="assets/parts/demo/blind_sheet_runner_sample.jpg" alt="実写ランナー Top-5 ブラインドシート見本" style="width:100%;border-radius:4px;border:1px solid var(--border);" loading="lazy">
+            <div style="font-size:0.71rem;color:var(--ink-muted);margin-top:3px;"><strong>① 実写ランナー Top-5 シート</strong>（2タイル＝516画像tok）：左=実写単体部品／右=候補A〜E</div>
+          </div>
+          <div>
+            <img src="assets/parts/demo/blind_sheet_contour_sample.jpg" alt="赤輪郭線付き P-T3 ブラインドシート見本" style="width:100%;border-radius:4px;border:1px solid var(--border);" loading="lazy">
+            <div style="font-size:0.71rem;color:var(--ink-muted);margin-top:3px;"><strong>② 適応型・赤輪郭線付与シート（P-T3実環境）</strong>：雑多な作業台背景上で部品外周を明示</div>
+          </div>
+          <div>
+            <img src="assets/parts/demo/blind_sheet_manual_sample.jpg" alt="説明書線画パーツリスト Top-5 ブラインドシート見本" style="width:100%;border-radius:4px;border:1px solid var(--border);" loading="lazy">
+            <div style="font-size:0.71rem;color:var(--ink-muted);margin-top:3px;"><strong>③ 説明書パーツリスト線画 Top-5 シート</strong>：モノクロ線画図面候補A〜Eとのクロスドメイン照合</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="callout good" id="p-vlm-verdict" style="margin-top:4px;">集計中...</div>
+  </section>
+
+  <!-- =================================================================== -->
+  <!-- SECTION P-06: PARTS ERROR ANALYSIS & CASE STUDIES                   -->
+  <!-- =================================================================== -->
+  <section class="section" id="p-errors">
+    <div class="section-header">
+      <span class="section-num">SECTION 06</span>
+      <h2>誤認識・救済事例のエラー分析（微細部品固有の失敗傾向）</h2>
+      <p class="section-desc">
+        基準構成（P-Step 0）から最終構成（P-Step 5）で救済された代表事例と、残存エラーの要因を実画像ペアで確認します。
+      </p>
+    </div>
+
+    <div class="kpi-strip" style="margin-top:0;">
+      <div class="kpi-card">
+        <div class="kpi-label">基準構成誤認 → P-Step 5 で救済</div>
+        <div class="kpi-value positive" id="perr-rescued">-- 件</div>
+        <div class="kpi-sub">P-Step 0 ✕ → P-Step 5 ○</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">P-Step 5 残存エラー（横断80部品）</div>
+        <div class="kpi-value" id="perr-remaining">-- 件</div>
+        <div class="kpi-sub" id="perr-remaining-sub">上位5候補内捕捉件数を含む</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">うち「別製品の近似部品への誤認」</div>
+        <div class="kpi-value accent" id="perr-crosskit">-- 件</div>
+        <div class="kpi-sub">型番識別タブとの事前連携により回避可能</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">うち「同一製品内の別部品への誤認」</div>
+        <div class="kpi-value" id="perr-samekit">-- 件</div>
+        <div class="kpi-sub">白色小装甲・濃灰関節フレームの形状類似</div>
+      </div>
+    </div>
+
+    <div class="tab-bar" role="tablist">
+      <button type="button" class="tab-btn active" data-pcase-tab="rescued">改善で救済された代表事例 (P-Step 0 ✕ → P-Step 5 ○)</button>
+      <button type="button" class="tab-btn" data-pcase-tab="still_hard">P-Step 5 の残存エラー事例 (P-Step 5 ✕)</button>
+    </div>
+    <div class="case-grid" id="p-case-study-grid"></div>
+  </section>
+
+  <!-- =================================================================== -->
+  <!-- SECTION P-07: OPEN-SET UNKNOWN PARTS DETECTION                      -->
+  <!-- =================================================================== -->
+  <section class="section" id="p-openset">
+    <div class="section-header">
+      <span class="section-num">SECTION 07</span>
+      <h2>カタログ外（未登録）部品の検知性能と判定閾値シミュレーター</h2>
+      <p class="section-desc">
+        登録済み80部品に対し、未登録20部品（高難度近似：RG RX-78-2 Ver.2.0 / 量産型ザクII 10件＋独立機体10件）を混入し、ベクトル検索単独と Gemini 2段階照合の棄却性能を比較しました。
+      </p>
+    </div>
+
+    <div class="two-col">
+      <div class="figure-card">
+        <div class="figure-head">
+          <h3 class="figure-title">未登録部品検知 ROC 曲線（ベクトル検索単独 vs Gemini 2段階照合）</h3>
+          <span class="figure-caption">登録済み80部品 vs 未登録20部品</span>
+        </div>
+        <div id="p-roc-svg-wrap"></div>
+        <div class="callout" style="margin:14px 0 0;" id="p-openset-note">集計中...</div>
+      </div>
+
+      <div class="figure-card">
+        <div class="figure-head">
+          <h3 class="figure-title">インタラクティブ閾値シミュレーター（部品識別）</h3>
+          <span class="figure-caption">スライダーにより正受容率（TPR）と未登録部品棄却率（TNR）の均衡を確認</span>
+        </div>
+        <div class="tab-bar" id="p-sim-mode-bar" style="margin-bottom:12px;">
+          <button type="button" class="tab-btn active" data-psim-mode="gemini_pro_pc">Gemini Pro 2段階</button>
+          <button type="button" class="tab-btn" data-psim-mode="gemini_flash_pc">Gemini Flash 2段階</button>
+          <button type="button" class="tab-btn" data-psim-mode="combined_conf">ベクトル検索単独</button>
+        </div>
+        <div class="sim-controls">
+          <label for="p-thr-slider" id="p-thr-label">判定閾値（Gemini Pro 確信度）:</label>
+          <input type="range" id="p-thr-slider" min="0.00" max="1.00" step="0.01" value="0.50">
+          <span class="num" id="p-thr-val" style="font-weight:700;font-size:1rem;">0.50</span>
+        </div>
+        <div class="sim-metrics">
+          <div class="sim-metric">
+            <div class="k">登録済み部品の受容率 (TPR)</div>
+            <div class="v" id="psim-tpr" style="color:var(--emerald)">--%</div>
+          </div>
+          <div class="sim-metric">
+            <div class="k">未登録部品の棄却率 (TNR)</div>
+            <div class="v" id="psim-tnr" style="color:var(--cobalt)">--%</div>
+          </div>
+          <div class="sim-metric">
+            <div class="k">未登録部品の誤通過数 (/20)</div>
+            <div class="v" id="psim-fp" style="color:var(--vermilion)">--</div>
+          </div>
+          <div class="sim-metric">
+            <div class="k">登録済み部品の棄却数 (/80)</div>
+            <div class="v" id="psim-fn" style="color:var(--amber)">--</div>
+          </div>
+        </div>
+        <div class="callout good" style="margin:0;">
+          <strong>実務推奨・3段階信頼度ゲーティング運用：</strong>
+          <ul class="short-list">
+            <li><strong>① 高信頼度（Margin ≥ 閾値）</strong>：API費用 ¥0 でベクトル検索1位を確定提示</li>
+            <li><strong>② 低マージン（境界領域）</strong>：上位5候補を Gemini 2段階照合へ転送し、微細造形差と未登録判定を実施</li>
+            <li><strong>③ 未登録判定（<code>in_catalog=false</code>）</strong>：該当なしとして他製品カタログ検索または新規登録へ誘導</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="figure-card">
+      <div class="figure-head">
+        <h3 class="figure-title">未登録部品20件の最類似ヒット一覧（ベクトル検索 P-Step 5）</h3>
+        <span class="figure-caption">RG異グレード部品や色違い同金型部品が既存カタログへどの程度類似度を示すかを確認</span>
+      </div>
+      <div class="table-wrap" style="margin-bottom:0;">
+        <table>
+          <thead>
+            <tr>
+              <th>未登録ID</th>
+              <th>未登録部品名（出典製品）</th>
+              <th>難易度区分</th>
+              <th>既存カタログ内 最類似ヒット（誤誘引先）</th>
+              <th class="num">Top-1 類似度</th>
+              <th class="num">Top1-Top2 差</th>
+            </tr>
+          </thead>
+          <tbody id="p-unknown-tbody"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- =================================================================== -->
+  <!-- SECTION P-08: INTERACTIVE 80-PART EXPLORER                          -->
+  <!-- =================================================================== -->
+  <section class="section" id="p-explorer">
+    <div class="section-header">
+      <span class="section-num">SECTION 08</span>
+      <h2>全80部品 カタログ＆評価画像エクスプローラー</h2>
+      <p class="section-desc">
+        全80部品の「説明書パーツリスト線画（左）」「実写ランナー部品表（中央）」「評価単体部品（右）」および判定結果を一覧表示します。カード選択により上位3候補の詳細を確認できます。
+      </p>
+    </div>
+
+    <div class="explorer-toolbar">
+      <input type="search" id="pexp-search" placeholder="部品名・部品番号・製品名で検索（例: A15, シールド, ザク, エアリアル）">
+      <select id="pexp-kit">
+        <option value="ALL">すべての対象製品（4製品）</option>
+        <option value="h191">HGUC RX-78-2 ガンダム (REVIVE)</option>
+        <option value="h234">HGUC シャア専用ザクII (REVIVE)</option>
+        <option value="wmh03">HG ガンダムエアリアル</option>
+        <option value="h171">HGCE エールストライクガンダム</option>
+      </select>
+      <select id="pexp-tier">
+        <option value="ALL">すべての評価難易度</option>
+        <option value="P-T1">P-T1: スタジオ基準単体</option>
+        <option value="P-T2">P-T2: 任意回転＋照明変化</option>
+        <option value="P-T3">P-T3: 実環境作業台背景</option>
+      </select>
+      <select id="pexp-cat">
+        <option value="ALL">すべての部品カテゴリ</option>
+        <option value="armor_color">有彩色・特徴外装 (20件)</option>
+        <option value="armor_white">白・単色外装 (20件)</option>
+        <option value="frame_gray">濃灰フレーム・関節 (20件)</option>
+        <option value="weapon_equip">武装・シールド・装備 (20件)</option>
+      </select>
+      <select id="pexp-status">
+        <option value="ALL">すべての判定結果</option>
+        <option value="rescued">改善により救済 (P0 ✕ → P5 ○)</option>
+        <option value="still_hard">P-Step 5 で誤認 (P5 ✕)</option>
+        <option value="both_ok">両方正解 (P0 ○ / P5 ○)</option>
+      </select>
+      <span class="explorer-count" id="pexp-count">80 / 80 件</span>
+    </div>
+
+    <div class="kit-grid" id="part-grid"></div>
+  </section>
+
+  <!-- =================================================================== -->
+  <!-- SECTION P-09: PARTS WEB APP ARCHITECTURE                            -->
+  <!-- =================================================================== -->
+  <section class="section" id="p-architecture">
+    <div class="section-header">
+      <span class="section-num">SECTION 09</span>
+      <h2>分解部品表登録・部品識別Webアプリの推奨実装アーキテクチャ</h2>
+      <p class="section-desc">
+        型番識別（Tab 1）と部品識別（Tab 2）を統合し、部品表アップロードから微細単体部品の特定までを一貫運用するための設計指針です。
+      </p>
+    </div>
+
+    <div class="figure-card">
+      <div class="figure-head">
+        <h3 class="figure-title">推奨・部品登録および照合パイプライン（5ステージ構成）</h3>
+        <span class="figure-caption">部品表自動分割 → 4方向回転インデックス → 型番連携フィルタ → パッチ＆色度リランク → 条件付きVLM照合</span>
+      </div>
+      <div class="pipeline-flow">
+        <div class="pipe-step">
+          <div class="p-idx">STAGE 01</div>
+          <div class="p-title">部品表アップロード・自動分割</div>
+          <div class="p-desc">実写ランナー/分解一覧表または説明書PDFから各部品領域と部品番号を抽出・登録</div>
+        </div>
+        <div class="pipe-step">
+          <div class="p-idx">STAGE 02</div>
+          <div class="p-title">4方向回転インデックス化</div>
+          <div class="p-desc">各部品を 0°/90°/180°/270° で SigLIP 2/1 ＋ DINOv2 パッチ抽出し DB へ格納</div>
+        </div>
+        <div class="pipe-step">
+          <div class="p-idx">STAGE 03</div>
+          <div class="p-title">被写体検出・型番スコープ絞込</div>
+          <div class="p-desc">クエリ部品を BBox クロップ。製品型番が既知の場合は該当製品の部品集合へ絞り込み</div>
+        </div>
+        <div class="pipe-step">
+          <div class="p-idx">STAGE 04</div>
+          <div class="p-title">4方向パッチ＆Lab色度リランク</div>
+          <div class="p-desc">上位12候補に対し前景マスク内 DINOv2 パッチMaxSim＋Lab色度（実写時）で再順位</div>
+        </div>
+        <div class="pipe-step">
+          <div class="p-idx">STAGE 05</div>
+          <div class="p-title">信頼度分岐型 VLM 精密照合</div>
+          <div class="p-desc">高信頼度→即確定 / 低マージンまたは線画カタログ→上位5候補を Gemini で最終判定・未登録棄却</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>部品表カタログ登録方式</th>
+            <th>登録工数</th>
+            <th>ベクトル単独精度</th>
+            <th>2段階VLM併用精度</th>
+            <th>推奨運用・適用場面</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="highlight-row">
+            <td><strong>実写ランナー / 分解写真（部品単位分割＋4方向回転）</strong></td>
+            <td>中（自動分割＋番号紐付）</td>
+            <td>高（横断 80.0% / 製品内 83.8%）</td>
+            <td>最高水準（85.0%・未知20/20棄却・AUC 0.961）</td>
+            <td>量産検品・部品欠品管理・修理パーツ特定（標準推奨）</td>
+          </tr>
+          <tr>
+            <td><strong>取扱説明書パーツリスト（部品単位分割＋ベクトル検索）</strong></td>
+            <td>低（既存PDF/スキャン活用）</td>
+            <td>低（横断 18.8% / Top-5 41.2%）</td>
+            <td>中（全体 35.0%／Top-5捕捉内は 84.8%）</td>
+            <td>実写ランナーとの複合登録（Top-5 96.2%）の補助データ</td>
+          </tr>
+          <tr>
+            <td><strong>型番既知・説明書1ページ図面の一括直接 VLM 照合</strong></td>
+            <td>最小（製品ごと図面1枚）</td>
+            <td>非対応（VLM直接読解）</td>
+            <td>実用（Flash 75.0% / Pro 65.0%・ランナー100%）</td>
+            <td>実物撮影が困難な旧製品で、Tab 1 型番特定後に図面照合する用途</td>
+          </tr>
+          <tr>
+            <td><strong>実写ランナー複数枚の一括直接 VLM 照合（切り出しなし）</strong></td>
+            <td>最小（ランナー写真3枚）</td>
+            <td>非対応</td>
+            <td>低（Flash 40.0% / Pro 55.0%・入力2,130 tok）</td>
+            <td>実写ランナー上の刻印番号が視認困難なため本番運用には不適</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="figure-card">
+      <div class="figure-head">
+        <h3 class="figure-title">部品識別 2段階照合用：上位5候補 精密照合プロンプト設計例</h3>
+        <span class="figure-caption">回転・ランナー枠ノイズ・線画ドメイン差を考慮した構造化JSON出力プロンプト</span>
+      </div>
+      <pre class="code-block">あなたは工業製品・プラスチックモデル部品の精密照合スペシャリストです。
+左枠（QUERY）は切り離された単体部品の実写、右枠（CAND A〜E）は登録済み部品表の候補5件です。
+以下の観点で比較し、QUERY と同一の物理部品を JSON で回答してください：
+  1) 部品は机上で任意の角度（0°〜360°）に回転している可能性があるため、回転不変に外形輪郭・縦横比・切欠き・ダボ穴・モールド溝の配置を比較すること
+  2) 候補画像に含まれるランナー枠・ゲート（切り離し前の外枠）や、クエリ画像の作業台背景・影は無視し、部品本体の幾何形状のみを評価すること
+  3) 実写カタログの場合は成形色も照合し、モノクロ線画パーツリストの場合は色差を無視して純粋な輪郭・構造特徴で一致判定を行うこと
+  4) 同一機体の別グレード部品や色違い・別製品部品など、候補A〜Eのいずれとも明確に一致しない場合は choice: "NONE", in_catalog: false を返すこと
+出力形式: {"choice": "A"|"B"|"C"|"D"|"E"|"NONE", "in_catalog": true|false, "confidence": 0.0..1.0, "reason_jp": "判定根拠を1文で"}</pre>
+    </div>
+  </section>
+
+</div><!-- /#pane-parts -->
+
 </main>
 
-<!-- Kit Detail Modal -->
+<!-- Kit Detail Modal (Tab 1) -->
 <div class="modal-backdrop" id="kit-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
   <div class="modal-dialog">
     <div class="modal-top">
@@ -1141,7 +1920,7 @@
         <div class="case-sub" id="modal-sub"></div>
         <h3 id="modal-title" style="margin:4px 0 0; font-size:1.15rem;"></h3>
       </div>
-      <button class="modal-close" id="modal-close" aria-label="閉じる">×</button>
+      <button type="button" class="modal-close" id="modal-close" aria-label="閉じる">×</button>
     </div>
     <div class="modal-photos">
       <figure class="modal-photo-box" style="margin:0;">
@@ -1160,11 +1939,41 @@
   </div>
 </div>
 
+<!-- Part Detail Modal (Tab 2) -->
+<div class="modal-backdrop" id="part-modal" role="dialog" aria-modal="true" aria-labelledby="pmodal-title">
+  <div class="modal-dialog">
+    <div class="modal-top">
+      <div>
+        <div class="case-sub" id="pmodal-sub"></div>
+        <h3 id="pmodal-title" style="margin:4px 0 0; font-size:1.15rem;"></h3>
+      </div>
+      <button type="button" class="modal-close" id="pmodal-close" aria-label="閉じる">×</button>
+    </div>
+    <div class="modal-photos-3">
+      <figure style="margin:0;">
+        <img id="pmodal-manual-img" alt="説明書パーツリスト線画">
+        <figcaption>説明書パーツリスト（線画）</figcaption>
+      </figure>
+      <figure style="margin:0;">
+        <img id="pmodal-runner-img" alt="実写ランナー部品表">
+        <figcaption>実写ランナー部品表（枠付き）</figcaption>
+      </figure>
+      <figure style="margin:0;">
+        <img id="pmodal-query-img" alt="評価クエリ単体部品">
+        <figcaption id="pmodal-query-cap">評価クエリ（単体部品）</figcaption>
+      </figure>
+    </div>
+    <div id="pmodal-comparison" style="margin-bottom:14px; font-size:0.85rem;"></div>
+    <h4 style="margin:0 0 10px; font-size:0.9rem;">部品識別 最終推奨パイプライン（P-Step 5）上位3候補</h4>
+    <div id="pmodal-cands"></div>
+  </div>
+</div>
+
 <footer>
   <div class="container">
-    <p><strong>ガンプラ等の製品特定Webアプリ 技術検証レポート（100カタログ × 100評価＋未知20件）</strong></p>
+    <p><strong>ガンプラ画像特定Webアプリ 技術検証レポート（型番識別：100製品 ／ 部品識別：分解部品表80部品）</strong></p>
     <p>
-      <strong>画像出典：</strong>ガンプラ写真は <a href="https://www.dalong.net/" target="_blank" rel="noopener">Dalong.net</a>（非営利個人利用規約に基づく技術検証利用）、背景写真は Wikimedia Commons（CC0 / Public Domain / CC BY）を使用しています。
+      <strong>画像出典：</strong>ガンプラ実写写真・ランナー写真・取扱説明書パーツリストは <a href="https://www.dalong.net/" target="_blank" rel="noopener">Dalong.net</a>（非営利個人利用規約に基づく技術検証利用）、実環境背景写真は Wikimedia Commons（CC0 / Public Domain / CC BY）および作業台合成背景を使用しています。
     </p>
   </div>
 </footer>
