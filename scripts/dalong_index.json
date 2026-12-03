@@ -1,0 +1,5594 @@
+{
+  "HG": [
+    {
+      "href": "h01/h01_p_j.htm",
+      "name": "RX-77 ガンキャノン",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h02/h02_p_j.htm",
+      "name": "YMS-15 ギャン",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h06/h06_p_j.htm",
+      "name": "MSM-07 ズゴック",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h07/h07_p_j.htm",
+      "name": "RX-75 ガンタンク",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h08/h08_p_j.htm",
+      "name": "MSM-03 ゴッグ",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h09/h09_p_j.htm",
+      "name": "MS-07 グフ",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h19/h19_p_j.htm",
+      "name": "MSM-07S ズゴック（シャア専用）",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h20/h20_p_j.htm",
+      "name": "RGM-79 ジム",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h21/h21_p_j.htm",
+      "name": "RX-78-2 ガンダム",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h22/h22_p_j.htm",
+      "name": "ジオング",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h32/h32_p_j.htm",
+      "name": "MS-06S シャア専用ザクII",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h40/h40_p_j.htm",
+      "name": "量産型ザク",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h50/h50_p_j.htm",
+      "name": "Gアーマー",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h59/h59_p_j.htm",
+      "name": "ドム/リック・ドム",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h64/h64_p_j.htm",
+      "name": "ザクI",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h70/h70_p_j.htm",
+      "name": "シャア専用ゲルググ",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h76/h76_p_j.htm",
+      "name": "量産型ゲルググ/ゲルググキャノン",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h78/h78_p_j.htm",
+      "name": "アッガイ",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h81/h81_p_j.htm",
+      "name": "MSM-10 ゾック",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h114/h114_p_j.htm",
+      "name": "RB-79 ボール ツインセット",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h190/h190_p_j.htm",
+      "name": "ガンキャノン",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h191/h191_p_j.htm",
+      "name": "RX-78-2 ガンダム",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h196/h196_p_j.htm",
+      "name": "グフ",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h197/h197_p_j.htm",
+      "name": "ギャン",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h234/h234_p_j.htm",
+      "name": "シャア専用ザクII",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h241/h241_p_j.htm",
+      "name": "ザクII",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h34/h34_p_j.htm",
+      "name": "ザクII (ガルマ専用機)",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h68/h68_p_j.htm",
+      "name": "ザクI 黒い三連星仕様",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h151/h151_p_j.htm",
+      "name": "MS-06R-1A 黒い三連星ザク",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h154/h154_p_j.htm",
+      "name": "MS-06R-1A シン・マツナガ専用ザク",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h166/h166_p_j.htm",
+      "name": "MS-06R-2 ジョニー・ライデン専用ザク",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h03/h03_p_j.htm",
+      "name": "AMX-001ザクIII改",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h04/h04_p_j.htm",
+      "name": "キュベレイ",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h05/h05_p_j.htm",
+      "name": "MSN-100 百式",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h10/h10_p_j.htm",
+      "name": "リックディアス",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h11/h11_p_j.htm",
+      "name": "キュベレイMk-II",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h12/h12_p_j.htm",
+      "name": "ハイザック",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h14/h14_p_j.htm",
+      "name": "ザクIII 量産型",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h15/h15_p_j.htm",
+      "name": "AMX-107 バウ",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h30/h30_p_j.htm",
+      "name": "ガンダムMk-II(ティターンズ)",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h31/h31_p_j.htm",
+      "name": "バウ量産型",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h33/h33_p_j.htm",
+      "name": "リックディアス（クワトロ・バジーナカラー）",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h35/h35_p_j.htm",
+      "name": "スーパーガンダム",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h36/h36_p_j.htm",
+      "name": "ジ・オ",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h41/h41_p_j.htm",
+      "name": "ゼータガンダム",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h42/h42_p_j.htm",
+      "name": "ギャプラン",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h48/h48_p_j.htm",
+      "name": "百式＋メガバズーカランチャー",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h49/h49_p_j.htm",
+      "name": "サイコガンダム",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h52/h52_p_j.htm",
+      "name": "マラサイ",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h53/h53_p_j.htm",
+      "name": "ガンダムMk-II＋フライングアーマー",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h54/h54_p_j.htm",
+      "name": "アッシマー",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h55/h55_p_j.htm",
+      "name": "ハイザック 連邦軍カラー",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h58/h58_p_j.htm",
+      "name": "ガブスレイ",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h60/h60_p_j.htm",
+      "name": "PMX-001 パラス・アテネ",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h61/h61_p_j.htm",
+      "name": "MSA-005 メタス",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h62/h62_p_j.htm",
+      "name": "ガザC ハマーン専用機",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h63/h63_p_j.htm",
+      "name": "ガザC",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h94/h94_p_j.htm",
+      "name": "シュツルム・ディアス",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h96/h96_p_j.htm",
+      "name": "アイザック",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h111/h111_p_j.htm",
+      "name": "ダブルゼータガンダム",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h126/h126_p_j.htm",
+      "name": "ジムIII",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h131/h131_p_j.htm",
+      "name": "ジムII",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h143/h143_p_j.htm",
+      "name": "ザク・マリナー",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h145/h145_p_j.htm",
+      "name": "ハンブラビ",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h150/h150_p_j.htm",
+      "name": "ネモ",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h157/h157_p_j.htm",
+      "name": "メッサーラ",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h172/h172_p_j.htm",
+      "name": "ドライセン",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h173/h173_p_j.htm",
+      "name": "ドーベン・ウルフ",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h193/h193_p_j.htm",
+      "name": "ガンダムMk-II（エゥーゴ仕様）",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h194/h194_p_j.htm",
+      "name": "ガンダムMk-II（ティターンズ仕様）",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h195/h195_p_j.htm",
+      "name": "キュベレイ",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h200/h200_p_j.htm",
+      "name": "百式",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h203/h203_p_j.htm",
+      "name": "ゼータガンダム",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h204/h204_p_j.htm",
+      "name": "バーザム",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h212/h212_p_j.htm",
+      "name": "ガルバルディβ",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h214/h214_p_j.htm",
+      "name": "バイアラン",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h219/h219_p_j.htm",
+      "name": "ディジェ",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h220/h220_p_j.htm",
+      "name": "R・ジャジャ",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h235/h235_p_j.htm",
+      "name": "バウンド・ドック",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h259/h259_p_j.htm",
+      "name": "ボリノーク・サマーン",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h261/h261_p_j.htm",
+      "name": "サイコ・ガンダムMk-II",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h262/h262_p_j.htm",
+      "name": "ガルスJ",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h23/h23_p_j.htm",
+      "name": "MSA-0011 Sガンダム",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h24/h24_p_j.htm",
+      "name": "ゼクアイン",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h29/h29_p_j.htm",
+      "name": "Ex-S ガンダム",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h83/h83_p_j.htm",
+      "name": "ヤクト・ドーガ(ギュネイ・ガス専用機)",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h84/h84_p_j.htm",
+      "name": "ヤクト・ドーガ(クェス・エア専用機)",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h85/h85_p_j.htm",
+      "name": "リ・ガズィ",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h86/h86_p_j.htm",
+      "name": "RX-93 νガンダム",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h88/h88_p_j.htm",
+      "name": "サザビー",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h91/h91_p_j.htm",
+      "name": "ギラ・ドーガ",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h92/h92_p_j.htm",
+      "name": "ギラ・ドーガ(レズン・シュナイダー専用機)",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h97/h97_p_j.htm",
+      "name": "ジェガン",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h37/h37_p_j.htm",
+      "name": "ハイゴッグ",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h38/h38_p_j.htm",
+      "name": "ジム寒冷地仕様",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h39/h39_p_j.htm",
+      "name": "ズゴックＥ",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h43/h43_p_j.htm",
+      "name": "リック・ドムII",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h44/h44_p_j.htm",
+      "name": "ガンキャノン量産型",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h45/h45_p_j.htm",
+      "name": "ゲルググJ",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h46/h46_p_j.htm",
+      "name": "ジム・コマンド",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h47/h47_p_j.htm",
+      "name": "ガンダム NT-1",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h51/h51_p_j.htm",
+      "name": "ジム・コマンド(宇宙仕様)",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h87/h87_p_j.htm",
+      "name": "MS-06Fz ザクII改",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h89/h89_p_j.htm",
+      "name": "ケンプファー",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h90/h90_p_j.htm",
+      "name": "リック・ドムII ライトグリーンバージョン",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h146/h146_p_j.htm",
+      "name": "ジム・スナイパーII",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h167/h167_p_j.htm",
+      "name": "ガンダムF91",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h168/h168_p_j.htm",
+      "name": "ガンダムF91 ハリソン・マディン専用機",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h187/h187_p_j.htm",
+      "name": "クロスボーン・ガンダムＸ1",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h13/h13_p_j.htm",
+      "name": "ガンダムGP01 ゼフィランサス",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h16/h16_p_j.htm",
+      "name": "MS-14F ゲルググマリーネ",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h17/h17_p_j.htm",
+      "name": "ドムトローペン",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h18/h18_p_j.htm",
+      "name": "ガンダム GP-01Fb",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h25/h25_p_j.htm",
+      "name": "ガンダムGP03S ステイメン",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h26/h26_p_j.htm",
+      "name": "MS-14Fs ゲルググマリーネシーマカスタム",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h27/h27_p_j.htm",
+      "name": "ドムトローペン サンドブラウン",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h28/h28_p_j.htm",
+      "name": "ガンダムGP03 デンドロビウム",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h66/h66_p_j.htm",
+      "name": "ガンダムGP02A サイサリス",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h67/h67_p_j.htm",
+      "name": "パワード・ジム",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h105/h105_p_j.htm",
+      "name": "MS-06F-2 ザクII(ジオン軍仕様)",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h107/h107_p_j.htm",
+      "name": "MS-06F-2 ザクII(連邦軍仕様)",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h113/h113_p_j.htm",
+      "name": "RGM-79C ジム改",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h120/h120_p_j.htm",
+      "name": "ジム・カスタム",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h125/h125_p_j.htm",
+      "name": "ジム・キャノンII",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h133/h133_p_j.htm",
+      "name": "ドラッツェ",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h159/h159_p_j.htm",
+      "name": "ガーベラ・テトラ",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h165/h165_p_j.htm",
+      "name": "ヴィクトリーガンダム",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h169/h169_p_j.htm",
+      "name": "V2ガンダム",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h188/h188_p_j.htm",
+      "name": "Vダッシュガンダム",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h189/h189_p_j.htm",
+      "name": "V2アサルトバスターガンダム",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h110/h110_p_j.htm",
+      "name": "Gガンダム",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h119/h119_p_j.htm",
+      "name": "ノーベルガンダム",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h127/h127_p_j.htm",
+      "name": "シャイニングガンダム",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h128/h128_p_j.htm",
+      "name": "マスターガンダム＆風雲再起",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h129/h129_p_j.htm",
+      "name": "ノーベルガンダム バーサーカーモード",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h230/h230_p_j.htm",
+      "name": "デスアーミー",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h162/h162_p_j.htm",
+      "name": "ウイングガンダム",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h174/h174_p_j.htm",
+      "name": "ウイングガンダムゼロ",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h211/h211_p_j.htm",
+      "name": "リーオー",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h223/h223_p_j.htm",
+      "name": "マグアナック",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h228/h228_p_j.htm",
+      "name": "ガンダムサンドロック",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h236/h236_p_j.htm",
+      "name": "ガンダムヘビーアームズ",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h239/h239_p_j.htm",
+      "name": "ガンダムデスサイズ",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h242/h242_p_j.htm",
+      "name": "シェンロンガンダム",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h268/h268_p_j.htm",
+      "name": "ガンダムサンドロック改 EW",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h79/h79_p_j.htm",
+      "name": "RX-79〔G〕 陸戦型ガンダム",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h117/h117_p_j.htm",
+      "name": "グフカスタム",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h155/h155_p_j.htm",
+      "name": "ガンダムEz8",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h202/h202_p_j.htm",
+      "name": "陸戦型ジム",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h210/h210_p_j.htm",
+      "name": "陸戦型ガンダム",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h109/h109_p_j.htm",
+      "name": "ガンダムX(エックス)",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h118/h118_p_j.htm",
+      "name": "ガンダムXディバイダー",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h163/h163_p_j.htm",
+      "name": "ガンダムダブルエックス",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h184/h184_p_j.htm",
+      "name": "ガンダムエアマスター",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h270/h270_p_j.htm",
+      "name": "ガンダムレオパルド",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h271/h271_p_j.htm",
+      "name": "ガンダムヴァサーゴ",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h56/h56_p_j.htm",
+      "name": "ヘイズル改",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h57/h57_p_j.htm",
+      "name": "ガンダムTR-1[アドバンスドヘイズル]",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h69/h69_p_j.htm",
+      "name": "ガンダムTR-1 ヘイズル2号機",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h73/h73_p_j.htm",
+      "name": "ギャプラン TR-5［フライルー］",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h74/h74_p_j.htm",
+      "name": "ジムクゥエル",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h177/h177_p_j.htm",
+      "name": "WD-M01 ターンエーガンダム",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h171/h171_p_j.htm",
+      "name": "エールストライクガンダム",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h176/h176_p_j.htm",
+      "name": "ストライクルージュ",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h192/h192_p_j.htm",
+      "name": "フリーダムガンダム",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h198/h198_p_j.htm",
+      "name": "フォースインパルスガンダム",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h201/h201_p_j.htm",
+      "name": "ストライクフリーダムガンダム",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h224/h224_p_j.htm",
+      "name": "デスティニーガンダム",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h226/h226_p_j.htm",
+      "name": "デスティニーガンダム(ハイネ専用機)",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h231/h231_p_j.htm",
+      "name": "インフィニットジャスティスガンダム",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h232/h232_p_j.htm",
+      "name": "ウィンダム",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h237/h237_p_j.htm",
+      "name": "ダガーL",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h243/h243_p_j.htm",
+      "name": "ライジングフリーダムガンダム",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h244/h244_p_j.htm",
+      "name": "イモータルジャスティスガンダム",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h245/h245_p_j.htm",
+      "name": "ブラックナイトスコードシヴァ",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h246/h246_p_j.htm",
+      "name": "デストロイガンダム",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h247/h247_p_j.htm",
+      "name": "ブラックナイトスコードルドラ（グリフィン・アルバレスト専用機）",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h248/h248_p_j.htm",
+      "name": "ゲルググメナース（ルナマリア・ホーク専用機）",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h249/h249_p_j.htm",
+      "name": "ギャンシュトローム（アグネス・ギーベンラート専用機）",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h250/h250_p_j.htm",
+      "name": "マイティーストライクフリーダムガンダム",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h251/h251_p_j.htm",
+      "name": "インフィニットジャスティスガンダム弐式",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h252/h252_p_j.htm",
+      "name": "デュエルブリッツガンダム",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h253/h253_p_j.htm",
+      "name": "ライトニングバスターガンダム",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h256/h256_p_j.htm",
+      "name": "ムラサメ改",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h257/h257_p_j.htm",
+      "name": "ブラックナイトスコードカルラ",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h258/h258_p_j.htm",
+      "name": "デスティニーガンダムSpecII&ゼウスシルエット",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h260/h260_p_j.htm",
+      "name": "ズゴック(SEED FREEDOM Ver.)",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h263/h263_p_j.htm",
+      "name": "レジェンドガンダム",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h269/h269_p_j.htm",
+      "name": "グフイグナイテッド(ハイネ・ヴェステンフルス専用機)",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h99/h99_p_j.htm",
+      "name": "クシャトリヤ",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h100/h100_p_j.htm",
+      "name": "ユニコーンガンダム デストロイモード",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h101/h101_p_j.htm",
+      "name": "ユニコーンガンダム ユニコーンモード",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h102/h102_p_j.htm",
+      "name": "ギラ・ズール",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h103/h103_p_j.htm",
+      "name": "リゼル",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h104/h104_p_j.htm",
+      "name": "スタークジェガン",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h106/h106_p_j.htm",
+      "name": "ロト ツインセット",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h108/h108_p_j.htm",
+      "name": "リゼル（隊長機）",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h112/h112_p_j.htm",
+      "name": "ギラ・ズール(アンジェロ・ザウパー専用機)",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h115/h115_p_j.htm",
+      "name": "デルタプラス",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h116/h116_p_j.htm",
+      "name": "シナンジュ",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h122/h122_p_j.htm",
+      "name": "ギラ・ズール（親衛隊仕様）",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h123/h123_p_j.htm",
+      "name": "ジェガン（エコーズ仕様）",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h124/h124_p_j.htm",
+      "name": "ドライセン（ユニコーンVer.）",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h130/h130_p_j.htm",
+      "name": "ジェスタ",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h132/h132_p_j.htm",
+      "name": "ゼー・ズール",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h134/h134_p_j.htm",
+      "name": "ユニコーンガンダム2号機 バンシィ(デストロイモード)",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h135/h135_p_j.htm",
+      "name": "ユニコーンガンダム2号機 バンシィ(ユニコーンモード)",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h136/h136_p_j.htm",
+      "name": "デルタガンダム",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h137/h137_p_j.htm",
+      "name": "ザクＩ・スナイパータイプ(ヨンム・カークス機)",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h138/h138_p_j.htm",
+      "name": "マラサイ(ユニコーンVer.)",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h139/h139_p_j.htm",
+      "name": "ジュアッグ(ユニコーンVer.)",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h140/h140_p_j.htm",
+      "name": "ネモ（ユニコーンVer.）",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h141/h141_p_j.htm",
+      "name": "アンクシャ",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h142/h142_p_j.htm",
+      "name": "リゼルC型（ディフェンサーbユニット／ゼネラル・レビル配備機）",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h144/h144_p_j.htm",
+      "name": "ベースジャバー（ユニコーンVer.）",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h147/h147_p_j.htm",
+      "name": "バイアラン・カスタム",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h148/h148_p_j.htm",
+      "name": "ガンダムデルタカイ",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h149/h149_p_j.htm",
+      "name": "ローゼン・ズール",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h152/h152_p_j.htm",
+      "name": "ジェスタ・キャノン",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h153/h153_p_j.htm",
+      "name": "ユニコーンガンダム2号機 バンシィ・ノルン(ユニコーンモード)",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h156/h156_p_j.htm",
+      "name": "フルアーマー・ユニコーンガンダム(ユニコーンモード)",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h158/h158_p_j.htm",
+      "name": "89式ベースジャバー",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h160/h160_p_j.htm",
+      "name": "ドーベン・ウルフ（ユニコーンVer.）",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h161/h161_p_j.htm",
+      "name": "ゾゴック（ユニコーンVer.）",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h164/h164_p_j.htm",
+      "name": "MSA-003 ネモ(ユニコーンデザートカラーVer.)",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h170/h170_p_j.htm",
+      "name": "シルヴァ・バレト",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h175/h175_p_j.htm",
+      "name": "ユニコーンガンダム2号機 バンシィ・ノルン(デストロイモード)",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h178/h178_p_j.htm",
+      "name": "フルアーマー・ユニコーンガンダム(デストロイモード)",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h179/h179_p_j.htm",
+      "name": "クシャトリヤ・リペアード",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h180/h180_p_j.htm",
+      "name": "ズサ（ユニコーンVer.）",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h181/h181_p_j.htm",
+      "name": "ネオ・ジオング",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h182/h182_p_j.htm",
+      "name": "ゼータプラス(ユニコーンVer.)",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h183/h183_p_j.htm",
+      "name": "シュツルム・ガルス",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h185/h185_p_j.htm",
+      "name": "ローゼン・ズール （episode 7 Ver.）",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h199/h199_p_j.htm",
+      "name": "フルアーマー・ユニコーンガンダム(デストロイモード/レッドカラーVer.)",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h206/h206_p_j.htm",
+      "name": "イフリート・シュナイド",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h213/h213_p_j.htm",
+      "name": "ユニコーンガンダム3号機 フェネクス (デストロイモード) (ナラティブVer.)",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h216/h216_p_j.htm",
+      "name": "ユニコーンガンダム3号機 フェネクス (デストロイモード) (ナラティブVer.) [ゴールドコーティング]",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h217/h217_p_j.htm",
+      "name": "シナンジュ・スタイン (ナラティブVer.)",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h218/h218_p_j.htm",
+      "name": "ナラティブガンダム A装備",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h221/h221_p_j.htm",
+      "name": "グスタフ・カール(ユニコーンVer.)",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h222/h222_p_j.htm",
+      "name": "ナラティブガンダム C装備",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h225/h225_p_j.htm",
+      "name": "シルヴァ・バレト・サプレッサー",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h227/h227_p_j.htm",
+      "name": "ユニコーンガンダム3号機 フェネクス(ユニコーンモード)(ナラティブVer.)[ゴールドコーティング]",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h229/h229_p_j.htm",
+      "name": "ペーネロペー",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h233/h233_p_j.htm",
+      "name": "メッサーF01型",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h238/h238_p_j.htm",
+      "name": "Ξガンダム",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h264/h264_p_j.htm",
+      "name": "グスタフ･カール００型",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h265/h265_p_j.htm",
+      "name": "アリュゼウス",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h266/h266_p_j.htm",
+      "name": "Ξガンダム (機動戦士ガンダム 閃光のハサウェイ キルケーの魔女)",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h267/h267_p_j.htm",
+      "name": "メッサーＭ０１型 (ガウマン機)",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h65/h65_p_j.htm",
+      "name": "ヅダ",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h71/h71_p_j.htm",
+      "name": "ザクＩスナイパー",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h72/h72_p_j.htm",
+      "name": "ジム・ストライカー",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h75/h75_p_j.htm",
+      "name": "ガンダムGP02A（MLRS仕様）サイサリス",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h77/h77_p_j.htm",
+      "name": "ブルーディスティニー2号機",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h80/h80_p_j.htm",
+      "name": "ブルーディスティニー1号機",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h82/h82_p_j.htm",
+      "name": "ブルーディスティニー3号機",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h93/h93_p_j.htm",
+      "name": "νガンダム(ヘビー・ウエポン・システム装備型)",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h95/h95_p_j.htm",
+      "name": "Hi-νガンダム",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h98/h98_p_j.htm",
+      "name": "フルアーマーガンダム７号機",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "hex1/hex1_p_j.htm",
+      "name": "エクストリームガンダム",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h186/h186_p_j.htm",
+      "name": "ZII",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h205/h205_p_j.htm",
+      "name": "ガンダムAN-01 トリスタン",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h207/h207_p_j.htm",
+      "name": "ブルーディスティニー1号機“EXAM”",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h208/h208_p_j.htm",
+      "name": "ブルーディスティニー２号機“EXAM”",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h209/h209_p_j.htm",
+      "name": "ブルーディスティニー3号機“EXAM”",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h215/h215_p_j.htm",
+      "name": "ムーンガンダム",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h240/h240_p_j.htm",
+      "name": "ナイチンゲール",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h254/h254_p_j.htm",
+      "name": "ザクII F型 ソラリ機 (復讐のレクイエム)",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h255/h255_p_j.htm",
+      "name": "ガンダムEX (復讐のレクイエム)",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "hg1/hg1_p_j.htm",
+      "name": "ガンダムRX－78",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "hg2/hg2_p_j.htm",
+      "name": "ガンダムMK2",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "hg3/hg3_p_j.htm",
+      "name": "ゼータガンダム",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "hg4/hg4_p_j.htm",
+      "name": "ダブルゼータガンダム",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "hcu01/hcu01_p_j.htm",
+      "name": "ガンキャノン(ククルス・ドアンの島版)",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "ho01/ho01_p_j.htm",
+      "name": "シャア専用ザクII（オリジン）",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "ho02/ho02_p_j.htm",
+      "name": "ガンタンク初期型",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "ho03/ho03_p_j.htm",
+      "name": "高機動型ザクII（ガイア/マッシュ専用機）",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "ho04/ho04_p_j.htm",
+      "name": "プロトタイプグフ（戦術実証機）",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "ho05/ho05_p_j.htm",
+      "name": "高機動型ザクII オルテガ専用機",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "ho06/ho06_p_j.htm",
+      "name": "モビルワーカーMW-01 01式後期型（マッシュ機）",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "ho07/ho07_p_j.htm",
+      "name": "ドム試作実験機",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "ho08/ho08_p_j.htm",
+      "name": "YMS-03 ヴァッフ",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "ho09/ho09_p_j.htm",
+      "name": "ザクI（デニム／スレンダー機）",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "ho10/ho10_p_j.htm",
+      "name": "局地型ガンダム",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "ho11/ho11_p_j.htm",
+      "name": "ガンキャノン 最初期型（鉄騎兵中隊機）",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "ho12/ho12_p_j.htm",
+      "name": "MS-04 ブグ（ランバ・ラル機）",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "ho13/ho13_p_j.htm",
+      "name": "MS-05S シャア専用ザクI",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "ho14/ho14_p_j.htm",
+      "name": "ガンキャノン機動試験型/火力試験型",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "ho15/ho15_p_j.htm",
+      "name": "ザクＩ (シャア・アズナブル機)",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "ho16/ho16_p_j.htm",
+      "name": "ザクII C型/C-5型",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "ho17/ho17_p_j.htm",
+      "name": "局地型ガンダム(北米戦仕様)",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "ho18/ho18_p_j.htm",
+      "name": "ザクI（キシリア部隊機）",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "ho19/ho19_p_j.htm",
+      "name": "ザク・ハーフキャノン",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "ho20/ho20_p_j.htm",
+      "name": "アクト・ザク(キシリア部隊機)",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "ho21/ho21_p_j.htm",
+      "name": "ガンダムFSD",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "ho22/ho22_p_j.htm",
+      "name": "ジム・ガードカスタム",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "ho23/ho23_p_j.htm",
+      "name": "ジム・インターセプトカスタム",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "ho24/ho24_p_j.htm",
+      "name": "シャア専用ザクII 赤い彗星Ver.",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "ho25/ho25_p_j.htm",
+      "name": "ザクII C-6/R6型",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "ho26/ho26_p_j.htm",
+      "name": "RX-78-02 ガンダム(GUNDAM THE ORIGIN版)",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "ho27/ho27_p_j.htm",
+      "name": "ジム (ショルダー・キャノン装備/ミサイルポッド装備)",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "ht01/ht01_p_j.htm",
+      "name": "フルアーマーガンダム(ガンダムサンダーボルト版)",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "ht02/ht02_p_j.htm",
+      "name": "ジム(ガンダムサンダーボルト版)",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "ht03/ht03_p_j.htm",
+      "name": "量産型ザク+ビッグガン(ガンダムサンダーボルト版)",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "ht04/ht04_p_j.htm",
+      "name": "量産型ザク（ガンダムサンダーボルト版）",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "ht05/ht05_p_j.htm",
+      "name": "高機動型ザク “サイコ・ザク”（ガンダムサンダーボルト版）",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "ht06/ht06_p_j.htm",
+      "name": "ザクI “旧ザク”(ガンダムサンダーボルト版)",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "ht07/ht07_p_j.htm",
+      "name": "フルアーマー・ガンダム(GUNDAM THUNDERBOLT Ver.)",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "ht08/ht08_p_j.htm",
+      "name": "量産型ザク+ビッグ・ガン(GUNDAM THUNDERBOLT Ver.)",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "ht09/ht09_p_j.htm",
+      "name": "高機動型ザク“サイコ・ザク”（GUNDAM THUNDERBOLT Ver.）",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "ht10/ht10_p_j.htm",
+      "name": "ジム（GUNDAM THUNDERBOLT Ver.）",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "ht11/ht11_p_j.htm",
+      "name": "ザクI“旧ザク”(GUNDAM THUNDERBOLT Ver.)",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "ht12/ht12_p_j.htm",
+      "name": "アトラスガンダム（GUNDAM THUNDERBOLT Ver.）",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "ht13/ht13_p_j.htm",
+      "name": "陸戦型ガンダムS型（GUNDAM THUNDERBOLT Ver.）",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "hgq01/hgq01_p_j.htm",
+      "name": "GQuuuuuuX",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "hgq02/hgq02_p_j.htm",
+      "name": "軍警ザク",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "hgq03/hgq03_p_j.htm",
+      "name": "ゲルググ スガイ機(GQ)",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "hgq04/hgq04_p_j.htm",
+      "name": "赤いガンダム",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "hgq05/hgq05_p_j.htm",
+      "name": "ゲルググ ボカタ機(GQ)",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "hgq06/hgq06_p_j.htm",
+      "name": "軽キャノン",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "hgq07/hgq07_p_j.htm",
+      "name": "エグザベ専用ギャン(ハクジ装備)",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "hgq08/hgq08_p_j.htm",
+      "name": "GFreD",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "hgq09/hgq09_p_j.htm",
+      "name": "リック・ドム ガイア機/オルテガ機(GQ)",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "hgq10/hgq10_p_j.htm",
+      "name": "ザク(GQ)",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "hgq11/hgq11_p_j.htm",
+      "name": "白いガンダム",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "hgq12/hgq12_p_j.htm",
+      "name": "シャア専用ザク(GQ)",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "hgq13/hgq13_p_j.htm",
+      "name": "GQuuuuuuX(エンディミオン・ユニット覚醒時)",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "hgq14/hgq14_p_j.htm",
+      "name": "シャリア専用リック・ドム(GQ)",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "hgq15/hgq15_p_j.htm",
+      "name": "ハンブラビ(GQ)",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "wmh01/wmh01_p_j.htm",
+      "name": "ガンダムルブリス",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "wmh02/wmh02_p_j.htm",
+      "name": "ベギルベウ",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "wmh03/wmh03_p_j.htm",
+      "name": "ガンダムエアリアル",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "wmh04/wmh04_p_j.htm",
+      "name": "ディランザ (グエル専用機)",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "wmh05/wmh05_p_j.htm",
+      "name": "ディランザ（一般機/ラウダ専用機）",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "wmh06/wmh06_p_j.htm",
+      "name": "デミトレーナー （チュチュ専用機）",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "wmh07/wmh07_p_j.htm",
+      "name": "ガンダムファラクト",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "wmh08/wmh08_p_j.htm",
+      "name": "ダリルバルデ",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "wmh09/wmh09_p_j.htm",
+      "name": "デミトレーナー",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "wmh10/wmh10_p_j.htm",
+      "name": "デミトレーナー用拡張パーツセット",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "wmh11/wmh11_p_j.htm",
+      "name": "ミカエリス",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "wmh12/wmh12_p_j.htm",
+      "name": "ベギルペンデ",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "wmh13/wmh13_p_j.htm",
+      "name": "ミラソウル社製フライトユニット装備",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "wmh14/wmh14_p_j.htm",
+      "name": "ザウォート",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "wmh15/wmh15_p_j.htm",
+      "name": "ティックバラン",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "wmh16/wmh16_p_j.htm",
+      "name": "ハインドリー",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "wmh17/wmh17_p_j.htm",
+      "name": "ガンダムルブリスウル",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "wmh18/wmh18_p_j.htm",
+      "name": "ガンダムルブリスソーン",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "wmh19/wmh19_p_j.htm",
+      "name": "ガンダムエアリアル(改修型)",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "wmh20/wmh20_p_j.htm",
+      "name": "ザウォートヘヴィ",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "wmh21/wmh21_p_j.htm",
+      "name": "ディランザソル",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "wmf01/wmf01_p_j.htm",
+      "name": "ガンダムエアリアル",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "wmh22/wmh22_p_j.htm",
+      "name": "ハインドリーシュトルム",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "wmh23/wmh23_p_j.htm",
+      "name": "デミバーディング",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "wmh24/wmh24_p_j.htm",
+      "name": "ガンヴォルヴァ",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "wmh25/wmh25_p_j.htm",
+      "name": "ガンダムシュバルゼッテ",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "wmh26/wmh26_p_j.htm",
+      "name": "ガンダムキャリバーン",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "gs01/gs01_p_j.htm",
+      "name": "ガンダム G-セルフ(大気圏用パック装備型)",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "gs02/gs02_p_j.htm",
+      "name": "グリモア",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "gs03/gs03_p_j.htm",
+      "name": "モンテーロ(クリム・ニック専用機)",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "gs04/gs04_p_j.htm",
+      "name": "ガンダムG-アルケイン",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "gs05/gs05_p_j.htm",
+      "name": "ガンダム G-セルフ用オプションユニット宇宙用パック",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "gs06/gs06_p_j.htm",
+      "name": "宇宙用ジャハナム（量産型）)",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "gs07/gs07_p_j.htm",
+      "name": "宇宙用ジャハナム(クリム・ニック専用機）",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "gs08/gs08_p_j.htm",
+      "name": "エルフ・ブルック(マスク専用機)",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "gs09/gs09_p_j.htm",
+      "name": "ジャイオーン",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "gs10/gs10_p_j.htm",
+      "name": "マックナイフ(マスク専用機)",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "gs11/gs11_p_j.htm",
+      "name": "ガンダム Ｇ-ルシファー",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "gs12/gs12_p_j.htm",
+      "name": "ガンダム G-セルフ（アサルトパック装備型）",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "gs13/gs13_p_j.htm",
+      "name": "カットシー",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "gs14/gs14_p_j.htm",
+      "name": "ダハック",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "gs15/gs15_p_j.htm",
+      "name": "ジャスティマ",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "gs16/gs16_p_j.htm",
+      "name": "カバカーリー",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "gs17/gs17_p_j.htm",
+      "name": "ガンダム G-セルフ(パーフェクトパック装備型)",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "hgn1/hgn1_p_j.htm",
+      "name": "RX-78-2 ガンダム Ver.G30th",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "hgn17/hgn17_p_j.htm",
+      "name": "RX-78-2 ガンダム Ver.G30th セブン-イレブンカラー",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "hgn1s/hgn1s_p_j.htm",
+      "name": "RX-78-2 ガンダム Ver.G30th REAL GRADE 1/1 GUNDAM PROJECT",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "hgn1a/hgn1a_p_j.htm",
+      "name": "RX-78-2 ガンダム Ver.G30th ANAオリジナルカラーVer.",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "hgn1g/hgn1g_p_j.htm",
+      "name": "RX-78-3 G-3ガンダム Ver.G30th",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "hgn1cl/hgn1cl_p_j.htm",
+      "name": "RX-78-3 G-3ガンダム クリアカラー",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "hgn172/hgn172_p_j.htm",
+      "name": "RX-78-2 ガンダム Ver.G30th セブン-イレブンカラー Ver.1.5",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "hgn173/hgn173_p_j.htm",
+      "name": "RX-78-2 ガンダム Ver.GFT セブン-イレブンオリジナルカラーVer.2012",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "g40/g40_p_j.htm",
+      "name": "ガンダムG40 (Industrial Design Ver.)",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "hbg/hbg_p_j.htm",
+      "name": "RX-78-2 ガンダム [BEYOND GLOBAL]",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "hu93/hu93_p_j.htm",
+      "name": "ザク地上戦セット",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "hu2/hu2_p_j.htm",
+      "name": "陸戦型ガンダム地上戦セット",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "hs1/hs1_p_j.htm",
+      "name": "ガンダムV作戦セット",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "hs2/hs2_p_j.htm",
+      "name": "トリプルドムセット",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "hs3/hs3_p_j.htm",
+      "name": "グリプス戦役セット",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "hs4/hs4_p_j.htm",
+      "name": "キュベレイ エクストラパールバージョン",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "hs5/hs5_p_j.htm",
+      "name": "水陸両用モビルスーツセット",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "hs6/hs6_p_j.htm",
+      "name": "G3ガンダム＋シャア専用リックドムセット",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h86c/h86c_p_j.htm",
+      "name": "RX-93 νガンダム メタリックコーティングVer.",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h88c/h88c_p_j.htm",
+      "name": "MSN-04 サザビー メタリックコーティングVer.",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "hst/hst_p_j.htm",
+      "name": "ガンプラスターターセット",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "hst2/hst2_p_j.htm",
+      "name": "ガンプラスターターセットVol.2 ガンダム+ガンダムマーカー",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h100t/h100t_p_j.htm",
+      "name": "ユニコーンガンダム デストロイモード チタニウムフィニッシュ",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h116t/h116t_p_j.htm",
+      "name": "シナンジュ チタニウムフィニッシュ",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h238s/h238s_p_j.htm",
+      "name": "ΞガンダムVSペーネロペー ファンネル・ミサイル エフェクトセット",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "he1/he1_p_j.htm",
+      "name": "キュベレイ（エクストラフィニッシュホワイトパール)",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "he2/he2_p_j.htm",
+      "name": "キュベレイMk-II エクストラフィニッシュバージョン（ブルーメタリック、ピンクメタル",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "he3/he3_p_j.htm",
+      "name": "キュベレイMk-II エクストラフィニッシュバージョン（レッドメタリック、イエローメタル)",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "he4/he4_p_j.htm",
+      "name": "グフ（エクストラフィニッシュブルーメタリック)",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "he5/he5_p_j.htm",
+      "name": "ガンダムMk-II エクストラフィニッシュVer.",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "he6/he6_p_j.htm",
+      "name": "マラサイ エクストラフィニッシュVer.",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "he7/he7_p_j.htm",
+      "name": "Zガンダム エクストラフィニッシュVer.",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "hsp1/hsp1_p_j.htm",
+      "name": "百式 レッドメタリックコーティングバージョン",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "hsp2/hsp2_p_j.htm",
+      "name": "ジオン公国軍MA ジオング（レッドバージョン）",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "hsp3/hsp3_p_j.htm",
+      "name": "RX-78-3 G-3ガンダム＆MSN-02 ジオング シャアカラーVer.（ガンダムワールド2002 in C3限定）",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "hsp4/hsp4_p_j.htm",
+      "name": "Zガンダムコーティングセット",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "hes/hes_p_j.htm",
+      "name": "RX-78-2 ガンダム+ガンダムトレーラー ガンダム大地に立つセット（エクストラフィニッシュバージョン)",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "hcl1/hcl1_p_j.htm",
+      "name": "RX-78-2 ガンダム 限定クリアカラーVer. (ガンダム展限定)",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "hcl2/hcl2_p_j.htm",
+      "name": "ガンダムMk-II エゥーゴ クリアカラーバージョン",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "hcl3/hcl3_p_j.htm",
+      "name": "百式 クリアカラーバージョン",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "hcl4/hcl4_p_j.htm",
+      "name": "Zガンダム クリアカラーバージョン",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "hsp6/hsp6_p_j.htm",
+      "name": "MS-06F ザクII（MS IGLOO版）バンダイミュージアム限定バージョン",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "hsp5/hsp5_p_j.htm",
+      "name": "MS-06 ザクII（セモベンテ隊仕様）バンダイミュージアム限定バージョン",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "hsp7/hsp7_p_j.htm",
+      "name": "RGM-79 ジム（ガンダム・ザ・ライド版）",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "hsp9/hsp9_p_j.htm",
+      "name": "MS-06S シャア専用ザク クリアカラーバージョン",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "hsp8/hsp8_p_j.htm",
+      "name": "RX-78-2 ガンダム グロスインジェクションバージョン",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "hgi2/hgi2_p_j.htm",
+      "name": "MSZ-006 ゼータガンダム グロスインジェクションバージョン",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h21c/h21c_p_j.htm",
+      "name": "RX-78-2 ガンダム クリアカラーバージョン",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h32c/h32c_p_j.htm",
+      "name": "MS-06S シャア専用ザク エクストラフィニッシュバージョン",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h59c/h59c_p_j.htm",
+      "name": "MS-09R シャア専用リック・ドム エクストラフィニッシュバージョン",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "hvcs/hvcs_p_j.htm",
+      "name": "ガンダムV作戦セット クリアカラーバージョン",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "hscs/hscs_p_j.htm",
+      "name": "シャア専用MSセット クリアカラーバージョン (ガンダム THE FIRST限定)",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "hgn1c/hgn1c_p_j.htm",
+      "name": "ガンダムVer.G30th＆EXガンダムトレーラー フルカラーメッキバージョン",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h327/h327_p_j.htm",
+      "name": "MS-06S シャア専用ザク セブン-イレブンカラー",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h100a/h100a_p_j.htm",
+      "name": "ユニコーンガンダム デストロイモード ANA オリジナルカラーVer.",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h41cl2/h41cl2_p_j.htm",
+      "name": "ゼータガンダム[クリアカラー]",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h111cl/h111cl_p_j.htm",
+      "name": "MSZ-010 ZZ ガンダム クリアカラーバージョン",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h18cd/h18cd_p_j.htm",
+      "name": "ガンダムGP01Fb フルバーニアン LINKIN PARK EDITION",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h100g/h100g_p_j.htm",
+      "name": "ユニコーンガンダム デストロイモード グリーンフレームVer.",
+      "base": "https://www.dalong.net/reviews/hg/"
+    },
+    {
+      "href": "h191ec/h191ec_p_j.htm",
+      "name": "RX-78-2 ガンダム [アースカラー]",
+      "base": "https://www.dalong.net/reviews/hg/"
+    }
+  ],
+  "RG": [
+    {
+      "href": "rg01/rg01_p_j.htm",
+      "name": "RX-78-2 ガンダム",
+      "base": "https://www.dalong.net/reviews/rg/"
+    },
+    {
+      "href": "rg02/rg02_p_j.htm",
+      "name": "MS-06S シャア専用ザク",
+      "base": "https://www.dalong.net/reviews/rg/"
+    },
+    {
+      "href": "rg03/rg03_p_j.htm",
+      "name": "エールストライクガンダム",
+      "base": "https://www.dalong.net/reviews/rg/"
+    },
+    {
+      "href": "rg04/rg04_p_j.htm",
+      "name": "MS-06F 量産型ザク",
+      "base": "https://www.dalong.net/reviews/rg/"
+    },
+    {
+      "href": "rg05/rg05_p_j.htm",
+      "name": "ZGMF-X10A フリーダムガンダム",
+      "base": "https://www.dalong.net/reviews/rg/"
+    },
+    {
+      "href": "rg06/rg06_p_j.htm",
+      "name": "スカイグラスパー[ランチャー・ソードパック]",
+      "base": "https://www.dalong.net/reviews/rg/"
+    },
+    {
+      "href": "rg07/rg07_p_j.htm",
+      "name": "RX-178 ガンダムMk-II（ティターンズ仕様）",
+      "base": "https://www.dalong.net/reviews/rg/"
+    },
+    {
+      "href": "rg08/rg08_p_j.htm",
+      "name": "RX-178 ガンダムMk-II（エゥーゴ仕様）",
+      "base": "https://www.dalong.net/reviews/rg/"
+    },
+    {
+      "href": "rg09/rg09_p_j.htm",
+      "name": "ジャスティスガンダム",
+      "base": "https://www.dalong.net/reviews/rg/"
+    },
+    {
+      "href": "rg10/rg10_p_j.htm",
+      "name": "Zガンダム",
+      "base": "https://www.dalong.net/reviews/rg/"
+    },
+    {
+      "href": "rg11/rg11_p_j.htm",
+      "name": "ZGMF-X42S デスティニーガンダム",
+      "base": "https://www.dalong.net/reviews/rg/"
+    },
+    {
+      "href": "rg12/rg12_p_j.htm",
+      "name": "RX-78GP01 ガンダム試作1号機ゼフィランサス",
+      "base": "https://www.dalong.net/reviews/rg/"
+    },
+    {
+      "href": "rg13/rg13_p_j.htm",
+      "name": "RX-78GP01Fb ガンダム試作1号機フルバーニアン",
+      "base": "https://www.dalong.net/reviews/rg/"
+    },
+    {
+      "href": "rg14/rg14_p_j.htm",
+      "name": "ストライクフリーダムガンダム",
+      "base": "https://www.dalong.net/reviews/rg/"
+    },
+    {
+      "href": "rg15/rg15_p_j.htm",
+      "name": "GN-001 ガンダムエクシア",
+      "base": "https://www.dalong.net/reviews/rg/"
+    },
+    {
+      "href": "rg16/rg16_p_j.htm",
+      "name": "MSM-07S シャア専用ズゴック",
+      "base": "https://www.dalong.net/reviews/rg/"
+    },
+    {
+      "href": "rg17/rg17_p_j.htm",
+      "name": "XXXG-00W0 ウイングガンダムゼロ EW",
+      "base": "https://www.dalong.net/reviews/rg/"
+    },
+    {
+      "href": "rg18/rg18_p_j.htm",
+      "name": "GN-0000+GNR-010 ダブルオーライザー",
+      "base": "https://www.dalong.net/reviews/rg/"
+    },
+    {
+      "href": "rg19/rg19_p_j.htm",
+      "name": "MBF-P02 ガンダムアストレイレッドフレーム",
+      "base": "https://www.dalong.net/reviews/rg/"
+    },
+    {
+      "href": "rg20/rg20_p_j.htm",
+      "name": "XXXG-01W ウイングガンダム EW",
+      "base": "https://www.dalong.net/reviews/rg/"
+    },
+    {
+      "href": "rg21/rg21_p_j.htm",
+      "name": "GNT-0000 ダブルオークアンタ",
+      "base": "https://www.dalong.net/reviews/rg/"
+    },
+    {
+      "href": "rg22/rg22_p_j.htm",
+      "name": "MSN-06S シナンジュ",
+      "base": "https://www.dalong.net/reviews/rg/"
+    },
+    {
+      "href": "rg23/rg23_p_j.htm",
+      "name": "GAT-X105B/FP ビルドストライクガンダム フルパッケージ",
+      "base": "https://www.dalong.net/reviews/rg/"
+    },
+    {
+      "href": "rg24/rg24_p_j.htm",
+      "name": "ガンダムアストレイ ゴールドフレーム天ミナ",
+      "base": "https://www.dalong.net/reviews/rg/"
+    },
+    {
+      "href": "rg25/rg25_p_j.htm",
+      "name": "ユニコーンガンダム",
+      "base": "https://www.dalong.net/reviews/rg/"
+    },
+    {
+      "href": "rg26/rg26_p_j.htm",
+      "name": "MS-06R-2 ジョニー・ライデン専用ザクII",
+      "base": "https://www.dalong.net/reviews/rg/"
+    },
+    {
+      "href": "rg27/rg27_p_j.htm",
+      "name": "ユニコーンガンダム2号機 バンシィ・ノルン［プレミアム”ユニコーンモード”ボックス］",
+      "base": "https://www.dalong.net/reviews/rg/"
+    },
+    {
+      "href": "rg28/rg28_p_j.htm",
+      "name": "トールギス EW",
+      "base": "https://www.dalong.net/reviews/rg/"
+    },
+    {
+      "href": "rg29/rg29_p_j.htm",
+      "name": "サザビー",
+      "base": "https://www.dalong.net/reviews/rg/"
+    },
+    {
+      "href": "rg30/rg30_p_j.htm",
+      "name": "フルアーマー・ユニコーンガンダム",
+      "base": "https://www.dalong.net/reviews/rg/"
+    },
+    {
+      "href": "rg31/rg31_p_j.htm",
+      "name": "クロスボーン・ガンダムX1",
+      "base": "https://www.dalong.net/reviews/rg/"
+    },
+    {
+      "href": "rg32/rg32_p_j.htm",
+      "name": "νガンダム",
+      "base": "https://www.dalong.net/reviews/rg/"
+    },
+    {
+      "href": "rg33/rg33_p_j.htm",
+      "name": "フォースインパルスガンダム",
+      "base": "https://www.dalong.net/reviews/rg/"
+    },
+    {
+      "href": "rg34/rg34_p_j.htm",
+      "name": "ジオング",
+      "base": "https://www.dalong.net/reviews/rg/"
+    },
+    {
+      "href": "rg35/rg35_p_j.htm",
+      "name": "ウイングガンダム",
+      "base": "https://www.dalong.net/reviews/rg/"
+    },
+    {
+      "href": "rg36/rg36_p_j.htm",
+      "name": "Hi-νガンダム",
+      "base": "https://www.dalong.net/reviews/rg/"
+    },
+    {
+      "href": "rg37/rg37_p_j.htm",
+      "name": "ゴッドガンダム",
+      "base": "https://www.dalong.net/reviews/rg/"
+    },
+    {
+      "href": "rg38/rg38_p_j.htm",
+      "name": "ガンダムエピオン",
+      "base": "https://www.dalong.net/reviews/rg/"
+    },
+    {
+      "href": "rg39/rg39_p_j.htm",
+      "name": "フォースインパルスガンダム SpecII",
+      "base": "https://www.dalong.net/reviews/rg/"
+    },
+    {
+      "href": "rg40/rg40_p_j.htm",
+      "name": "RX-78-2 ガンダム Ver.2.0",
+      "base": "https://www.dalong.net/reviews/rg/"
+    },
+    {
+      "href": "rg41/rg41_p_j.htm",
+      "name": "アカツキガンダム(オオワシ装備)",
+      "base": "https://www.dalong.net/reviews/rg/"
+    },
+    {
+      "href": "rg42/rg42_p_j.htm",
+      "name": "シャイニングガンダム",
+      "base": "https://www.dalong.net/reviews/rg/"
+    },
+    {
+      "href": "rg43/rg43_p_j.htm",
+      "name": "ウイングガンダムゼロ",
+      "base": "https://www.dalong.net/reviews/rg/"
+    },
+    {
+      "href": "rg32s/rg32s_p_j.htm",
+      "name": "νガンダム フィン・ファンネルエフェクトセット",
+      "base": "https://www.dalong.net/reviews/rg/"
+    },
+    {
+      "href": "rg34s/rg34s_p_j.htm",
+      "name": "機動戦士ガンダム ラストシューティング ジオングエフェクトセット",
+      "base": "https://www.dalong.net/reviews/rg/"
+    },
+    {
+      "href": "rgev01/rgev01_p_j.htm",
+      "name": "汎用ヒト型決戦兵器 人造人間エヴァンゲリオン初号機",
+      "base": "https://www.dalong.net/reviews/rg/"
+    },
+    {
+      "href": "rgev01s/rgev01s_p_j.htm",
+      "name": "汎用ヒト型決戦兵器 人造人間エヴァンゲリオン初号機DX 輸送台セット",
+      "base": "https://www.dalong.net/reviews/rg/"
+    },
+    {
+      "href": "rgev02/rgev02_p_j.htm",
+      "name": "汎用ヒト型決戦兵器 人造人間エヴァンゲリオン試作零号機",
+      "base": "https://www.dalong.net/reviews/rg/"
+    },
+    {
+      "href": "rgev02s/rgev02s_p_j.htm",
+      "name": "汎用ヒト型決戦兵器 人造人間エヴァンゲリオン試作零号機DX 陽電子砲セット",
+      "base": "https://www.dalong.net/reviews/rg/"
+    },
+    {
+      "href": "rgev03/rgev03_p_j.htm",
+      "name": "汎用ヒト型決戦兵器 人造人間エヴァンゲリオン 正規実用型 2号機（先行量産機）",
+      "base": "https://www.dalong.net/reviews/rg/"
+    },
+    {
+      "href": "rgev04/rgev04_p_j.htm",
+      "name": "汎用ヒト型決戦兵器 人造人間エヴァンゲリオン 正規実用型(ヴィレカスタム) 8号機α",
+      "base": "https://www.dalong.net/reviews/rg/"
+    },
+    {
+      "href": "rgev05/rgev05_p_j.htm",
+      "name": "エヴァンゲリオン Mark.06",
+      "base": "https://www.dalong.net/reviews/rg/"
+    },
+    {
+      "href": "rgev06/rgev06_p_j.htm",
+      "name": "汎用ヒト型決戦兵器 人造人間エヴァンゲリオン 正規実用型 3号機 ESVシールド セット",
+      "base": "https://www.dalong.net/reviews/rg/"
+    },
+    {
+      "href": "rgevs1/rgevs1_p_j.htm",
+      "name": "ＲＧ エヴァンゲリオン用武器セット",
+      "base": "https://www.dalong.net/reviews/rg/"
+    },
+    {
+      "href": "rgev01s2/rgev01s2_p_j.htm",
+      "name": "ＲＧ 汎用ヒト型決戦兵器 人造人間エヴァンゲリオン初号機（夜間戦闘仕様）",
+      "base": "https://www.dalong.net/reviews/rg/"
+    },
+    {
+      "href": "rgga1/rgga1_p_j.htm",
+      "name": "ガオガイガー",
+      "base": "https://www.dalong.net/reviews/rg/"
+    },
+    {
+      "href": "rgga2/rgga2_p_j.htm",
+      "name": "ゴルディーマーグ",
+      "base": "https://www.dalong.net/reviews/rg/"
+    },
+    {
+      "href": "rgpat01/rgpat01_p_j.htm",
+      "name": "AV-98Plus (イングラム・プラス)",
+      "base": "https://www.dalong.net/reviews/rg/"
+    }
+  ],
+  "MG": [
+    {
+      "href": "mgex01/mgex01_p_j.htm",
+      "name": "ユニコーンガンダム Ver.Ka",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "mgex02/mgex02_p_j.htm",
+      "name": "ストライクフリーダムガンダム",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m01/m01_p_j.htm",
+      "name": "RX-78 ガンダム",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m02/m02_p_j.htm",
+      "name": "MS-06S ザクII",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m03/m03_p_j.htm",
+      "name": "MS-06F/J ザクII",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m08/m08_p_j.htm",
+      "name": "シャア専用ゲルググ",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m11/m11_p_j.htm",
+      "name": "量産型ゲルググ",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m17/m17_p_j.htm",
+      "name": "RGM-79 ジム",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m18/m18_p_j.htm",
+      "name": "MS-05B ザクI",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m21/m21_p_j.htm",
+      "name": "MS-09 ドム",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m23/m23_p_j.htm",
+      "name": "MS-09R リックドム",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m28/m28_p_j.htm",
+      "name": "RX-78-2 ガンダム ver1.5",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m32/m32_p_j.htm",
+      "name": "MS-07B グフ",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m45/m45_p_j.htm",
+      "name": "RX-77-2 ガンキャノン",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m51/m51_p_j.htm",
+      "name": "ジオング",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m61/m61_p_j.htm",
+      "name": "量産型ズゴック",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m62/m62_p_j.htm",
+      "name": "ゴッグ",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m66/m66_p_j.htm",
+      "name": "シャア専用ズゴック",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m76/m76_p_j.htm",
+      "name": "ボール Ver.Ka",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m84/m84_p_j.htm",
+      "name": "MSM-04 アッガイ",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m90/m90_p_j.htm",
+      "name": "YMS-15 ギャン",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "mg97/mg97_p_j.htm",
+      "name": "MS-06J 量産型ザク Ver.2.0",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "mg98/mg98_p_j.htm",
+      "name": "MS-06S シャア専用ザク Ver.2.0",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "mg99/mg99_p_j.htm",
+      "name": "シャア専用ゲルググVer.2.0",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m106/m106_p_j.htm",
+      "name": "MS-06F ザク Ver.2.0",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m107/m107_p_j.htm",
+      "name": "量産型ゲルググ Ver.2.0",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m111/m111_p_j.htm",
+      "name": "RX-78-2ガンダム Ver2.0",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m117/m117_p_j.htm",
+      "name": "Gファイター (ガンダムVer.2.0用 V作戦モデル)",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m118/m118_p_j.htm",
+      "name": "RGM-79 ジム Ver.2.0",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m120/m120_p_j.htm",
+      "name": "MS-07B グフ Ver.2.0",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m123/m123_p_j.htm",
+      "name": "RX-75ガンタンク",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m172/m172_p_j.htm",
+      "name": "RX-78-2 ガンダムVer.3.0",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m219/m219_p_j.htm",
+      "name": "ドム",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m220/m220_p_j.htm",
+      "name": "リック・ドム",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m04/m04_p_j.htm",
+      "name": "RX-78-3 G-3ガンダム",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m06/m06_p_j.htm",
+      "name": "シン・マツナガ専用ザクII",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m07/m07_p_j.htm",
+      "name": "ジョニー・ライデン専用ザクII",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m09/m09_p_j.htm",
+      "name": "ゲルググキャノン",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m19/m19_p_j.htm",
+      "name": "MS-05 旧型ザク（黒い三連星）",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m20/m20_p_j.htm",
+      "name": "MS-06R ザクII（黒い三連星）",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m31/m31_p_j.htm",
+      "name": "MS-05B ザクＩ（ランバ・ラル専用機）",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m52/m52_p_j.htm",
+      "name": "RX-78/C.A. キャスバル専用ガンダム",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m58/m58_p_j.htm",
+      "name": "MS-09RS シャア専用リックドム",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m59/m59_p_j.htm",
+      "name": "MS-14A ゲルググ(アナベル・ガトー専用機)",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m67/m67_p_j.htm",
+      "name": "パーフェクトガンダム",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m71/m71_p_j.htm",
+      "name": "パーフェクトジオング",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m103/m103_p_j.htm",
+      "name": "MS-06R 黒い三連星ザク Ver.2.0",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m105/m105_p_j.htm",
+      "name": "ザクマインレイヤー",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m112/m112_p_j.htm",
+      "name": "ザクキャノン",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m113/m113_p_j.htm",
+      "name": "MS-06R-2 ジョニー・ライデン専用ザク Ver.2.0",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m115/m115_p_j.htm",
+      "name": "MS-06R-1A シン・マツナガ専用ザク Ver.2.0",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m121/m121_p_j.htm",
+      "name": "Gアーマー リアルタイプカラー",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m97w/m97w_p_j.htm",
+      "name": "MS-06J ザク Ver.2.0 “ホワイトオーガー”",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m127/m127_p_j.htm",
+      "name": "RX-78-3 G-3ガンダム Ver.2.0",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m133/m133_p_j.htm",
+      "name": "フルアーマーガンダム",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m199/m199_p_j.htm",
+      "name": "ジム・スナイパー カスタム",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m05/m05_p_j.htm",
+      "name": "Zガンダム",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m14/m14_p_j.htm",
+      "name": "ガンダムMk-II（エゥーゴ）",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m15/m15_p_j.htm",
+      "name": "ガンダムMk-2ティターンズ(黒)",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m16/m16_p_j.htm",
+      "name": "スーパーガンダム",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m26/m26_p_j.htm",
+      "name": "MSZ-010 ZZガンダム",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m30/m30_p_j.htm",
+      "name": "FA-010S フルアーマーZZガンダム",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m37/m37_p_j.htm",
+      "name": "MSN-00100 百式",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m41/m41_p_j.htm",
+      "name": "AMX-004 キュベレイ",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m68/m68_p_j.htm",
+      "name": "キュベレイMk-II（プルツー専用機）",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m70/m70_p_j.htm",
+      "name": "リックディアス",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m73/m73_p_j.htm",
+      "name": "ハイザック",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m77/m77_p_j.htm",
+      "name": "リックディアス(クワトロ機)",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m85/m85_p_j.htm",
+      "name": "百式＋バリュートシステム",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m86/m86_p_j.htm",
+      "name": "ガンダムMk-2 Ver.2.0（エゥーゴ）",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m87/m87_p_j.htm",
+      "name": "Zガンダム Ver.2.0",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m88/m88_p_j.htm",
+      "name": "ネモ",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m89/m89_p_j.htm",
+      "name": "RX-178 ガンダムMk-II Ver.2.0（ティターンズ）",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m125/m125_p_j.htm",
+      "name": "キュベレイMk-II （エルピー・プル専用機）",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m136/m136_p_j.htm",
+      "name": "PMX-003 ジ・O",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m156/m156_p_j.htm",
+      "name": "RMS-108 マラサイ",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m187/m187_p_j.htm",
+      "name": "百式 Ver.2.0",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m198/m198_p_j.htm",
+      "name": "ダブルゼータガンダム Ver.Ka",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m221/m221_p_j.htm",
+      "name": "ゼータガンダム Ver.Ka",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m226/m226_p_j.htm",
+      "name": "フルアーマーZZガンダム Ver.Ka",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m42/m42_p_j.htm",
+      "name": "FA-010A ＦＡＺＺ（ファッツ）",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m43/m43_p_j.htm",
+      "name": "ゼータプラステストカラー",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m46/m46_p_j.htm",
+      "name": "MSZ-006C1 ゼータプラス C1",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m55/m55_p_j.htm",
+      "name": "MSA-0011 Ｓガンダム",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m60/m60_p_j.htm",
+      "name": "MSA-0011[Ext] Ex-Sガンダム",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m202/m202_p_j.htm",
+      "name": "PLAN303E ディープストライカー",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m209/m209_p_j.htm",
+      "name": "Ex-Sガンダム/Sガンダム",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m213/m213_p_j.htm",
+      "name": "FAZZ Ver.Ka",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m29/m29_p_j.htm",
+      "name": "MSN-04 サザビー",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m34/m34_p_j.htm",
+      "name": "RX-93 νガンダム（ニューガンダム）",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m39/m39_p_j.htm",
+      "name": "RGZ-91 リ・ガズィ",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m162/m162_p_j.htm",
+      "name": "νガンダム Ver.ka",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m171/m171_p_j.htm",
+      "name": "ギラ・ドーガ",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m175/m175_p_j.htm",
+      "name": "MSN-04 サザビーVer.ka",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m204/m204_p_j.htm",
+      "name": "ジェガン",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m22/m22_p_j.htm",
+      "name": "ガンダムNT-1",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m35/m35_p_j.htm",
+      "name": "MS-18E ケンプファー",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m195/m195_p_j.htm",
+      "name": "ジム・スナイパーII",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m200/m200_p_j.htm",
+      "name": "ジム・コマンド(コロニー戦仕様)",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m210/m210_p_j.htm",
+      "name": "ガンダムNT-1 Ver.2.0",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m91/m91_p_j.htm",
+      "name": "ガンダムＦ９１",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m93/m93_p_j.htm",
+      "name": "クロスボーンガンダムX-1 Ver.Ka",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m95/m95_p_j.htm",
+      "name": "ガンダムＦ９１（ハリソン・マディン専用機）",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m98/m98_p_j.htm",
+      "name": "クロスボーンガンダムX-1フルクロス",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m203/m203_p_j.htm",
+      "name": "ガンダムF91 Ver.2.0",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m10/m10_p_j.htm",
+      "name": "ガンダムRX-78GP01",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m12/m12_p_j.htm",
+      "name": "ガンダムGP01Fb",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m13/m13_p_j.htm",
+      "name": "ガンダムGP02A",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m24/m24_p_j.htm",
+      "name": "RGM-79N ジムカスタム",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m25/m25_p_j.htm",
+      "name": "RGM-79Q ジムクゥエル",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m38/m38_p_j.htm",
+      "name": "ガンダム GP03S(ステイメン)",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m48/m48_p_j.htm",
+      "name": "MS-06F-2 ザクII F2型",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m50/m50_p_j.htm",
+      "name": "RGM-79C ジム改",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m54/m54_p_j.htm",
+      "name": "MS-06F-2 ザクII F2型 (連邦軍仕様)",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m56/m56_p_j.htm",
+      "name": "RGM-79C ジム改（スタンダードカラー）",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m126/m126_p_j.htm",
+      "name": "LM312V04 Vガンダム Ver.Ka",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m134/m134_p_j.htm",
+      "name": "コア・ブースター Ver.ka",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m135/m135_p_j.htm",
+      "name": "Vダッシュガンダム Ver.Ka",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m191/m191_p_j.htm",
+      "name": "V2ガンダム Ver.Ka",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m44/m44_p_j.htm",
+      "name": "Gガンダム",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m47/m47_p_j.htm",
+      "name": "マスターガンダム",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m49/m49_p_j.htm",
+      "name": "シャイニングガンダム",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m53/m53_p_j.htm",
+      "name": "ガンダムシュピーゲル",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m69/m69_p_j.htm",
+      "name": "ウイングガンダム（Ver.Ka）",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m75/m75_p_j.htm",
+      "name": "ウイングガンダムゼロ（エンドレスワルツ版）",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m131/m131_p_j.htm",
+      "name": "ウイングガンダム",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m137/m137_p_j.htm",
+      "name": "XXXG-01D ガンダムデスサイズEW(エンドレスワルツ版)",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m141/m141_p_j.htm",
+      "name": "ガンダムデスサイズヘル EW",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m142/m142_p_j.htm",
+      "name": "XXXG-01S シェンロンガンダム EW",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m143/m143_p_j.htm",
+      "name": "XXXG-01W ウイングガンダム EW",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m145/m145_p_j.htm",
+      "name": "ガンダムエピオン EW",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m148/m148_p_j.htm",
+      "name": "XXXG-01SR ガンダムサンドロック EW",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m150/m150_p_j.htm",
+      "name": "ガンダムヘビーアームズ EW",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m164/m164_p_j.htm",
+      "name": "トールギス EW",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m174/m174_p_j.htm",
+      "name": "ウイングガンダム プロトゼロ EW",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m215/m215_p_j.htm",
+      "name": "ウイングガンダムゼロEW Ver.Ka",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m27/m27_p_j.htm",
+      "name": "RX-79[G] 陸戦型ガンダム",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m33/m33_p_j.htm",
+      "name": "RX-79[G] ガンダムEz-8",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m36/m36_p_j.htm",
+      "name": "MS-07B3 グフカスタム",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m40/m40_p_j.htm",
+      "name": "RGM-79[G] 陸戦型ジム",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m83/m83_p_j.htm",
+      "name": "ボール(第08MS小隊版)",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m96/m96_p_j.htm",
+      "name": "ジムスナイパー",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m177/m177_p_j.htm",
+      "name": "ガンダムX",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m186/m186_p_j.htm",
+      "name": "ガンダムダブルエックス",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "mg100/mg100_p_j.htm",
+      "name": "WD-M01 ターンエーガンダム",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m182/m182_p_j.htm",
+      "name": "Concept-X 6-1-2 ターンX",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m65/m65_p_j.htm",
+      "name": "エールストライクガンダム",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m72/m72_p_j.htm",
+      "name": "フリーダムガンダム",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m74/m74_p_j.htm",
+      "name": "ストライクルージュ",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m94/m94_p_j.htm",
+      "name": "ストライクガンダム＋I.W.S.P.",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m97/m97_p_j.htm",
+      "name": "ストライクフリーダムガンダム",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m100/m100_p_j.htm",
+      "name": "ストライクノワールガンダム",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "mg101/mg101_p_j.htm",
+      "name": "デスティニーガンダム",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m104/m104_p_j.htm",
+      "name": "ストライクE＋I.W.S.P.(ルカス・オドネル専用機)",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m108/m108_p_j.htm",
+      "name": "ランチャー/ソードストライクガンダム",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m109/m109_p_j.htm",
+      "name": "フォースインパルスガンダム",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m114/m114_p_j.htm",
+      "name": "インフィニットジャスティスガンダム",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m119/m119_p_j.htm",
+      "name": "ソードインパルスガンダム",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m124/m124_p_j.htm",
+      "name": "ガンダムアストレイ ブルーフレームセカンドリバイ",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m129/m129_p_j.htm",
+      "name": "ガンダムアストレイレッドフレーム改",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m151/m151_p_j.htm",
+      "name": "デュエルガンダム アサルトシュラウド",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m157/m157_p_j.htm",
+      "name": "ブリッツガンダム",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m159/m159_p_j.htm",
+      "name": "バスターガンダム",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m160/m160_p_j.htm",
+      "name": "イージスガンダム",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m169/m169_p_j.htm",
+      "name": "エールストライクガンダム Ver.RM",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m173/m173_p_j.htm",
+      "name": "ストライクルージュ オオトリ装備 Ver.RM",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m184/m184_p_j.htm",
+      "name": "ガンダムアストレイ ブルーフレームＤ",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m192/m192_p_j.htm",
+      "name": "フリーダムガンダム Ver.2.0",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m196/m196_p_j.htm",
+      "name": "プロヴィデンスガンダム",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m197/m197_p_j.htm",
+      "name": "ジャスティスガンダム",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m211/m211_p_j.htm",
+      "name": "ガナーザクウォーリア（ルナマリア・ホーク専用機）",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m216/m216_p_j.htm",
+      "name": "モビルジン",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m217/m217_p_j.htm",
+      "name": "エクリプスガンダム",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m122/m122_p_j.htm",
+      "name": "ガンダムエクシア",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m128/m128_p_j.htm",
+      "name": "ジンクス",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m139/m139_p_j.htm",
+      "name": "ダブルオークアンタ",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m144/m144_p_j.htm",
+      "name": "ダブルオーライザー",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m147/m147_p_j.htm",
+      "name": "ダブルオーガンダム セブンソード/G",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m205/m205_p_j.htm",
+      "name": "ダブルオークアンタフルセイバー",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m207/m207_p_j.htm",
+      "name": "ガンダムデュナメス",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m214/m214_p_j.htm",
+      "name": "ガンダムキュリオス",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m218/m218_p_j.htm",
+      "name": "ガンダムヴァーチェ",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "mg102/mg102_p_j.htm",
+      "name": "ユニコーンガンダム Ver.Ka",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m116/m116_p_j.htm",
+      "name": "MSN-06S シナンジュVer.Ka",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m130/m130_p_j.htm",
+      "name": "RX-0 ユニコーンガンダム",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m138/m138_p_j.htm",
+      "name": "RGZ-95 リゼル",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m140/m140_p_j.htm",
+      "name": "RGZ-95C リゼル(隊長機)",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m146/m146_p_j.htm",
+      "name": "デルタプラス",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m149/m149_p_j.htm",
+      "name": "RX-0 フルアーマーユニコーンガンダムVer.Ka",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m154/m154_p_j.htm",
+      "name": "RX-0 ユニコーンガンダム2号機 バンシィ",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m165/m165_p_j.htm",
+      "name": "MSN-06S シナンジュ・スタイン Ver.Ka",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m166/m166_p_j.htm",
+      "name": "リゼルC型(ディフェンサーa+bユニット/ゼネラル・レビル配備機)",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m167/m167_p_j.htm",
+      "name": "シナンジュ",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m168/m168_p_j.htm",
+      "name": "ジェスタ",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m178/m178_p_j.htm",
+      "name": "ユニコーンガンダム3号機フェネクス",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m201/m201_p_j.htm",
+      "name": "ユニコーンガンダム2号機 バンシィ Ver.Ka",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m206/m206_p_j.htm",
+      "name": "シナンジュ・スタイン（ナラティブVer.）",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m222/m222_p_j.htm",
+      "name": "ナラティブガンダム C装備 Ver.Ka",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m223/m223_p_j.htm",
+      "name": "シナンジュ・スタイン (ナラティブ Ver.) Ver.Ka",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m152/m152_p_j.htm",
+      "name": "ガンダムAGE-1 ノーマル",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m153/m153_p_j.htm",
+      "name": "ガンダムAGE-1 タイタス",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m155/m155_p_j.htm",
+      "name": "ガンダムAGE-1 スパロー",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m158/m158_p_j.htm",
+      "name": "ガンダムAGE-2 ノーマル",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m161/m161_p_j.htm",
+      "name": "ガンダムAGE-2 ダークハウンド",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m170/m170_p_j.htm",
+      "name": "ガンダムAGE-2 ダブルバレット",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m176/m176_p_j.htm",
+      "name": "ビルドストライクガンダム フルパッケージ",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m179/m179_p_j.htm",
+      "name": "戦国アストレイ頑駄無",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m180/m180_p_j.htm",
+      "name": "ビルドガンダムMk-II",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m181/m181_p_j.htm",
+      "name": "ユニバースブースター",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m185/m185_p_j.htm",
+      "name": "ガンダムエクシアダークマター",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m188/m188_p_j.htm",
+      "name": "ガンダムフェニーチェリナーシタ",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m189/m189_p_j.htm",
+      "name": "ガンダムアメイジングレッドウォーリア",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m208/m208_p_j.htm",
+      "name": "ガンダムAGEIIマグナム",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m212/m212_p_j.htm",
+      "name": "ガンダムバルバトス",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m224/m224_p_j.htm",
+      "name": "ガンダムヴィダール",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m225/m225_p_j.htm",
+      "name": "ガンダムバルバトスルプス",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m57/m57_p_j.htm",
+      "name": "RX-78-2 ガンダム Ver.Ka",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m63/m63_p_j.htm",
+      "name": "RX-78-4 ガンダム4号機",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m64/m64_p_j.htm",
+      "name": "RX-78-5 ガンダム5号機",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m78/m78_p_j.htm",
+      "name": "RX-78-2ガンダム Ver.ONE YEAR WAR 0079",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m92/m92_p_j.htm",
+      "name": "ボール(シャークマウス仕様)",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m99/m99_p_j.htm",
+      "name": "Hi-νガンダム",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m110/m110_p_j.htm",
+      "name": "真武者頑駄無",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m132/m132_p_j.htm",
+      "name": "武者ガンダムMk-II",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m183/m183_p_j.htm",
+      "name": "Ｈｉ-νガンダム Ver.Ka",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m190/m190_p_j.htm",
+      "name": "RX-78-02 ガンダム(GUNDAM THE ORIGIN版)",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m193/m193_p_j.htm",
+      "name": "フルアーマー・ガンダム Ver.Ka（GUNDAM THUNDERBOLT版）",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m194/m194_p_j.htm",
+      "name": "高機動型ザク“サイコ・ザク” Ver.Ka(GUNDAM THUNDERBOLT版)",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "ing1/ing1_p_j.htm",
+      "name": "イングラム1号機",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "ing2/ing2_p_j.htm",
+      "name": "イングラム2号機",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "ing3/ing3_p_j.htm",
+      "name": "イングラム3号機",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "gri_a/gri_a_p_j.htm",
+      "name": "TYPE-J9 グリフォン アクアタイプ",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "gri_f/gri_f_p_j.htm",
+      "name": "グリフォン フライトタイプ",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "ing1r/ing1r_p_j.htm",
+      "name": "イングラム1号機 リアクティブアーマー装備",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "ing2f/ing2f_p_j.htm",
+      "name": "WXIII版 イングラム2号機 LED電飾ユニット付",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "ing3r/ing3r_p_j.htm",
+      "name": "イングラム3号機 リアクティブアーマー装備",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "ings/ings_p_j.htm",
+      "name": "パトレイバー スペシャルセット",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "mgd/mgd_p_j.htm",
+      "name": "ダンバイン",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "mgc1/mgc1_p_j.htm",
+      "name": "RX-78-2 ガンダム クリスタルバージョン",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "mgc2/mgc2_p_j.htm",
+      "name": "MS-06S シャア専用ザクII クリスタルバージョン",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "mgc3/mgc3_p_j.htm",
+      "name": "MS-06F/J 量産型ザクII クリスタルバージョン",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "mco1/mco1_p_j.htm",
+      "name": "RX-78-2 コーティングバージョン",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "mco2/mco2_p_j.htm",
+      "name": "Zガンダム コーティングバージョン",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "mco3/mco3_p_j.htm",
+      "name": "MS-06S ザク2 コーティングver.",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "mco4/mco4_p_j.htm",
+      "name": "GP01Fb ガンダム試作1号機 フルバーニアン コーティングバージョン",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "mco5/mco5_p_j.htm",
+      "name": "MS-06F/Jザク2コーティングV",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "mco6/mco6_p_j.htm",
+      "name": "GP02A ガンダム試作2号機 コーティングバージョン",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "mh1/mh1_p_j.htm",
+      "name": "ハイパーモード Gガンダム",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "mh2/mh2_p_j.htm",
+      "name": "ハイパーモード マスターガンダム",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "me1/me1_p_j.htm",
+      "name": "フリーダムガンダムエクストラフィニッシュ",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m97e/m97e_p_j.htm",
+      "name": "ストライクフリーダムガンダム エクストラフィニッシュVer.",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m29s/m29s_p_j.htm",
+      "name": "サザビー メタリックコーティングバージョン",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m34s/m34s_p_j.htm",
+      "name": "νガンダム メタリックコーティングVer.",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m102t/m102t_p_j.htm",
+      "name": "ユニコーンガンダム Ver.Ka チタニウムフィニッシュ",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m116t/m116t_p_j.htm",
+      "name": "MSN-06S シナンジュ 〔Ver.Ka〕 チタニウムフィニッシュ",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m111t/m111t_p_j.htm",
+      "name": "RX-78-2 ガンダム Ver.2.0 チタニウムフィニッシュ",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m154t/m154t_p_j.htm",
+      "name": "RX-0 ユニコーンガンダム2号機 バンシィ チタニウムフィニッシュVer.",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m163t/m163t_p_j.htm",
+      "name": "RX-93 νガンダム 〔Ver.Ka〕 チタニウムフィニッシュ",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m102t2/m102t2_p_j.htm",
+      "name": "ユニコーンガンダム(レッド/グリーン TWIN FRAME EDITION)チタニウムフィニッシュ",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m10th/m10th_p_j.htm",
+      "name": "RX-78-2 ガンダム (MG 10周年記念モデル)",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "mz3/mz3_p_j.htm",
+      "name": "MSZ-006 ゼータガンダム Ver.2.0 [ホワイトユニコーンカラーVer.]",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m78a/m78a_p_j.htm",
+      "name": "ガンダム〔Ver.ONE YEAR WAR 0079〕アニメーションカラー",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m122t/m122t_p_j.htm",
+      "name": "ガンダムエクシア（トランザムモード）グロスインジェクションVer.",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m132s/m132s_p_j.htm",
+      "name": "武者ガンダムMk-II 徳川家康 南蛮胴具足Ver.",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m79/m79_p_j.htm",
+      "name": "MS-06F/J ザクII “ONE YEAR WAR 0079” 設定カラーVer.",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m80/m80_p_j.htm",
+      "name": "MS-07B グフ “ONE YEAR WAR 0079” 設定カラーVer.",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m81/m81_p_j.htm",
+      "name": "MS-09 ドム “ONE YEAR WAR 0079” 設定カラーVer.",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m82/m82_p_j.htm",
+      "name": "MS-14Sゲルググ シャア・アズナブル大佐機 “ONE YEAR WAR 0079” 設定カラーVer.",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m82s/m82s_p_j.htm",
+      "name": "ガンダムMk-2 Ver.2.0（エゥーゴ）HDカラー",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m85s/m85s_p_j.htm",
+      "name": "RX-178 ガンダムMk-II Ver.2.0（ティターンズ）HDカラー",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m83s/m83s_p_j.htm",
+      "name": "Zガンダム Ver.2.0 HDカラー",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m37s/m37s_p_j.htm",
+      "name": "MSN-00100 百式 HDカラー",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m97s/m97s_p_j.htm",
+      "name": "ストライクフリーダムガンダム フルバーストモード",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "mg101s/mg101s_p_j.htm",
+      "name": "デスティニーガンダム エクストリームブラストモード",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m110g/m110g_p_j.htm",
+      "name": "真武者頑駄無 戦国ノ陣",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m122i/m122i_p_j.htm",
+      "name": "ガンダムエクシアイグニッションモード",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m130h/m130h_p_j.htm",
+      "name": "ユニコーンガンダム HDカラー+MS CAGE",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m192d/m192d_p_j.htm",
+      "name": "ドラマティックコンビネーション [MG フリーダムガンダムVer.2.0 & キラ・ヤマト]",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m190s/m190s_p_j.htm",
+      "name": "RX-78-02 ガンダム（GUNDAM THE ORIGIN版）スペシャルVer.",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m196p/m196p_p_j.htm",
+      "name": "プロヴィデンスガンダム G.U.N.D.A.M. プレミアムエディション",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "mu1/mu1_p_j.htm",
+      "name": "バージョンアップパーツ1~4",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "ml14/ml14_p_j.htm",
+      "name": "フリーダムガンダム クリアカラーバージョン",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m97c/m97c_p_j.htm",
+      "name": "ストライクフリーダムガンダム クリアカラーバージョン",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m74c/m74c_p_j.htm",
+      "name": "ストライクルージュ (スペシャルクリア外装パーツ付)",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m111c/m111c_p_j.htm",
+      "name": "RX-78-2ガンダム Ver2.0 [クリアカラー]",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m111mc/m111mc_p_j.htm",
+      "name": "RX-78-2 ガンダム Ver.2.0 メカニカルクリアVer.",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m111msc/m111msc_p_j.htm",
+      "name": "RX-78-2 ガンダム Ver.2.0 メカニカルスモークドクリアVer.",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m101c/m101c_p_j.htm",
+      "name": "デスティニーガンダム クリアカラーバージョン",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m98cl/m98cl_p_j.htm",
+      "name": "シャア専用ザク Ver.2.0 クリアカラーバージョン",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m97cl/m97cl_p_j.htm",
+      "name": "MS-06J 量産型ザクII Ver.2.0 クリアカラーバージョン",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m120cl/m120cl_p_j.htm",
+      "name": "グフ Ver.2.0 [クリアカラー]",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m28cl/m28cl_p_j.htm",
+      "name": "RX-78-2 ガンダム ver1.5 オールクリア仕様",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m34cl/m34cl_p_j.htm",
+      "name": "RX-93 νガンダム（ニューガンダム）[オールクリアVer.]",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m65cl/m65cl_p_j.htm",
+      "name": "エールストライクガンダム [オールクリアVer.]",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m139cl/m139cl_p_j.htm",
+      "name": "ダブルオークアンタ (スペシャルクリア外装パーツ付)",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "ml01/ml01_p_j.htm",
+      "name": "リック・ドム クリアメッキバージョン",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "ml04/ml04_p_j.htm",
+      "name": "RX-178+FXA-05D スーパーガンダム クリア＆コーティングVer.",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "ml05/ml05_p_j.htm",
+      "name": "ガンダムNT-1(メタルクリヤーバージョン）",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "ml03/ml03_p_j.htm",
+      "name": "MS-09 ランバ・ラル専用ドム コーティングVer.",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "ml02/ml02_p_j.htm",
+      "name": "シャア専用 リック・ドム(コーティングバージョン)",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "ml06/ml06_p_j.htm",
+      "name": "キャスバル専用ガンダム メタリックコーティングバージョン",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "ml07/ml07_p_j.htm",
+      "name": "MS-14A ガトー専用ゲルググ コーティングバージョン",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "ml08/ml08_p_j.htm",
+      "name": "RX-78GP03S ガンダム試作3号機 ステイメン(コーティングバージョン)",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "ml09/ml09_p_j.htm",
+      "name": "RX-78-2 ガンダム Ver.1.5(コーティングバージョン)",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "lmw0/lmw0_p_j.htm",
+      "name": "ウイングガンダム ゼロ(エンドレスワルツ版 パールミラーコーティングバージョン)",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "ml11/ml11_p_j.htm",
+      "name": "RX-78-2 ガンダム Ver.ONE YEAR WAR 0079 エクストラフィニッシュバージョン",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "ml13/ml13_p_j.htm",
+      "name": "ギャン エクストラフィニッシュバージョン",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m66c/m66c_p_j.htm",
+      "name": "MSM-07S シャア専用ズゴック エクストラフィニッシュバージョン",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m98co/m98co_p_j.htm",
+      "name": "MS-06S シャア専用ザクVer.2.0 エクストラフィニッシュバージョン",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m01t/m01t_p_j.htm",
+      "name": "RX-78-2 ガンダム チタニウムフィニッシュVer.",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m78ch/m78ch_p_j.htm",
+      "name": "RX-78-2 ガンダム Ver.O.Y.W.0079 クロームメッキVer.",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m78t/m78t_p_j.htm",
+      "name": "RX-78-2 ガンダム Ver.O.Y.W.0079 チタニウムフィニッシュVer.",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m111g/m111g_p_j.htm",
+      "name": "RX-78-2 ガンダム Ver.2.0 ゴールドメッキVer.",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m83ef/m83ef_p_j.htm",
+      "name": "MSZ-006 ゼータガンダム Ver.2.0 エクストラフィニッシュバージョン",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m97co/m97co_p_j.htm",
+      "name": "MS-06J 量産型ザクII Ver.2.0 エクストラフィニッシュバージョン",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "ml10/ml10_p_j.htm",
+      "name": "エールストライクガンダムディアクティブモード",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "ml12/ml12_p_j.htm",
+      "name": "RX-78-2 ガンダム Ver.ONE YEAR WAR 0079 スペシャル大河原邦男カラーVer.",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "mlp1/mlp1_p_j.htm",
+      "name": "RX-78-2 ガンダム Ver.1.5 川口名人プロデュース仕様",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "mlp2/mlp2_p_j.htm",
+      "name": "MS-06J 量産型ザクII Ver.2.0 川口名人プロデュース仕様",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "ml15/ml15_p_j.htm",
+      "name": "MS-06J 量産型ザク Ver.2.0 リアルタイプカラー仕様",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "mly/mly_p_j.htm",
+      "name": "RX-78-2 ガンダム Ver.ONE YEAR WAR 0079 劇場版イメージカラー",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "ml16/ml16_p_j.htm",
+      "name": "RX-78-3 G-3ガンダム Ver.ONE YEAR WAR 0079",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m78cr/m78cr_p_j.htm",
+      "name": "RX-78-2 ガンダム Ver.O.Y.W.0079 GUNDAM CRISIS 特製バージョン",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m65b/m65b_p_j.htm",
+      "name": "エールストライクガンダム (バズーカ付属)",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "mpr1/mpr1_p_j.htm",
+      "name": "MS-06R-1A 高機動型ザクII Ver.2.0 プロショップ専用商品",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m75pg/m75pg_p_j.htm",
+      "name": "ウイングガンダムゼロ カスタム パールグロスバージョン",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m79pr/m79pr_p_j.htm",
+      "name": "RB-79 ボール (ファクトリーイメージカラー)",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m101h/m101h_p_j.htm",
+      "name": "ハイネ専用デスティニーガンダム",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "mif/mif_p_j.htm",
+      "name": "RX-78-2 ガンダム METAL IN FRAME",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "myf1/myf1_p_j.htm",
+      "name": "陸戦型ガンダム 迷彩コーティングバージョン 森林用 A",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "myf2/myf2_p_j.htm",
+      "name": "陸戦型ガンダム 迷彩コーティングバージョン 森林用 B",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "myf3/myf3_p_j.htm",
+      "name": "陸戦型ガンダム 迷彩コーティングバージョン 森林用 C",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "myc1/myc1_p_j.htm",
+      "name": "陸戦型ガンダム 迷彩コーティングバージョン 寒冷地用 A",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "myc2/myc2_p_j.htm",
+      "name": "陸戦型ガンダム 迷彩コーティングバージョン 寒冷地用 B",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "myc3/myc3_p_j.htm",
+      "name": "陸戦型ガンダム 迷彩コーティングバージョン 寒冷地用 C",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "mys1/mys1_p_j.htm",
+      "name": "陸戦型ガンダム 迷彩コーティングバージョン 砂漠用 A",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "mys2/mys2_p_j.htm",
+      "name": "陸戦型ガンダム 迷彩コーティングバージョン 砂漠用 B",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "mys3/mys3_p_j.htm",
+      "name": "陸戦型ガンダム 迷彩コーティングバージョン 砂漠用 C",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "mlc1/mlc1_p_j.htm",
+      "name": "RX-78-2 ガンダム オールクリアバージョン",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "mlc2/mlc2_p_j.htm",
+      "name": "MS-06S シャア専用ザクII オールクリアバージョン",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "mlc3/mlc3_p_j.htm",
+      "name": "MS-06F/J 量産型ザクII オールクリアバージョン",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "mlg2/mlg2_p_j.htm",
+      "name": "MSZ-006 ゼータガンダム 24kゴールドメッキVer.",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "mlg3/mlg3_p_j.htm",
+      "name": "RX-78NT-1 ガンダムNT-1 24kゴールドメッキVer.",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m48cb/m48cb_p_j.htm",
+      "name": "MS-06F-2 ザクII F2型 [レッドクリアバージョン]",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m48cr/m48cr_p_j.htm",
+      "name": "MS-06F-2 ザクII F2型 [ブルークリアバージョン]",
+      "base": "https://www.dalong.net/reviews/mg/"
+    },
+    {
+      "href": "m48c/m48c_p_j.htm",
+      "name": "MS-06F-2 ザクII F2型 クリアバージョン",
+      "base": "https://www.dalong.net/reviews/mg/"
+    }
+  ],
+  "SEED": [
+    {
+      "href": "fms01/fms01_p_j.htm",
+      "name": "カラミティガンダム",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "fms02/fms02_p_j.htm",
+      "name": "レイダーガンダム",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "fms03/fms03_p_j.htm",
+      "name": "フォビドゥンガンダム",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "s60_1/s60_1_p_j.htm",
+      "name": "ストライクガンダム",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "s60_2/s60_2_p_j.htm",
+      "name": "ストライクガンダム・ストライカーウエポンシステム",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "s60_3/s60_3_p_j.htm",
+      "name": "フリーダムガンダム",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "s60_4/s60_4_p_j.htm",
+      "name": "フォースインパルスガンダム",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "le1/le1_p_j.htm",
+      "name": "ストライクフリーダム ライトニングエディション",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "s1/s1_p_j.htm",
+      "name": "エールストライクガンダム",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "s2/s2_p_j.htm",
+      "name": "イージスガンダム",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "s3/s3_p_j.htm",
+      "name": "バスターガンダム",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "s4/s4_p_j.htm",
+      "name": "ソードストライクガンダム",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "s5/s5_p_j.htm",
+      "name": "ランチャーストライクガンダム",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "s6/s6_p_j.htm",
+      "name": "デュエルガンダムアサルトシュラウド",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "s7/s7_p_j.htm",
+      "name": "フリーダムガンダム",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "s8/s8_p_j.htm",
+      "name": "ジャスティスガンダム",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "s9/s9_p_j.htm",
+      "name": "ブリッツガンダム",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "s10/s10_p_j.htm",
+      "name": "ガンダムアストレイ レッドフレーム",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "s11/s11_p_j.htm",
+      "name": "プロヴィデンスガンダム",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "s12/s12_p_j.htm",
+      "name": "ガンダムアストレイ ブルーフレームセカンドL",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "s113/s113_p_j.htm",
+      "name": "ガンダムアストレイ ゴールドフレーム",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "d101/d101_p_j.htm",
+      "name": "フォースインパルスガンダム",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "d102/d102_p_j.htm",
+      "name": "カオスガンダム",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "d103/d103_p_j.htm",
+      "name": "ガナーザクウォーリア（ルナマリア・ホーク専用機）",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "d104/d104_p_j.htm",
+      "name": "ブレイズザクファントム（レイ・ザ・バレル専用機）",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "d105/d105_p_j.htm",
+      "name": "ソードインパルスガンダム",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "d106/d106_p_j.htm",
+      "name": "ザクウォーリア+ブレイズウィザード＆ガナーウィザード",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "d107/d107_p_j.htm",
+      "name": "ブレイズザクファントム（ハイネ・ヴェステンフルス専用機）",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "d108/d108_p_j.htm",
+      "name": "デスティニーガンダム",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "d109/d109_p_j.htm",
+      "name": "ストライクフリーダムガンダム",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "d110/d110_p_j.htm",
+      "name": "フォースインパルスガンダム＋ソードシルエットエクストラフィニッシュバージョン",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "d111/d111_p_j.htm",
+      "name": "インフィニットジャスティスガンダム",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "d112/d112_p_j.htm",
+      "name": "レジェンドガンダム",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "d113/d113_p_j.htm",
+      "name": "ガンダムアストレイ ゴールドフレームアマツ",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "d114/d114_p_j.htm",
+      "name": "セイバーガンダム",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "d115/d115_p_j.htm",
+      "name": "アカツキガンダム（オオワシパック／シラヌイパック フルセット）",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "d116/d116_p_j.htm",
+      "name": "ガンダムアストレイ グリーンフレーム",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "d117/d117_p_j.htm",
+      "name": "ゲイルストライクガンダム",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "d118/d118_p_j.htm",
+      "name": "ヘイルバスタ－ガンダム",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "d119/d119_p_j.htm",
+      "name": "レ－ゲンデュエルガンダム",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "d120/d120_p_j.htm",
+      "name": "ニクスプロヴィデンスガンダム",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "d121/d121_p_j.htm",
+      "name": "ガンダムアストレイ ミラージュフレーム",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "d122/d122_p_j.htm",
+      "name": "ヴァンセイバーガンダム",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "d123/d123_p_j.htm",
+      "name": "ネブラブリッツガンダム",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "d124/d124_p_j.htm",
+      "name": "ガンダムアストレイ ミラージュフレーム セカンドイシュー",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "sh01/sh01_p_j.htm",
+      "name": "HG エールストライクガンダム",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "sh02/sh02_p_j.htm",
+      "name": "HG デュエルガンダム アサルトシュラウド",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "sh03/sh03_p_j.htm",
+      "name": "HG イージスガンダム",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "sh04/sh04_p_j.htm",
+      "name": "HG バスターガンダム",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "sh05/sh05_p_j.htm",
+      "name": "HG ブリッツガンダム",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "sh06/sh06_p_j.htm",
+      "name": "HG モビルジン",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "sh07/sh07_p_j.htm",
+      "name": "HG フリーダムガンダム",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "sh08/sh08_p_j.htm",
+      "name": "HG ジャスティスガンダム",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "sh09/sh09_p_j.htm",
+      "name": "カラミティガンダム",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "sh10/sh10_p_j.htm",
+      "name": "フォビドゥンガンダム",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "sh11/sh11_p_j.htm",
+      "name": "レイダーガンダム",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "sh12/sh12_p_j.htm",
+      "name": "ガンダムアストレイ レッドフレーム",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "sh13/sh13_p_j.htm",
+      "name": "ガンダムアストレイ ブルーフレーム",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "sh14/sh14_p_j.htm",
+      "name": "プロヴィデンスガンダム",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "sh15/sh15_p_j.htm",
+      "name": "モビルシグー",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "sh16/sh16_p_j.htm",
+      "name": "ミーティアユニット＋フリーダムガンダム",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "shv1/shv1_p_j.htm",
+      "name": "ストライクルージュ＋I.W.S.P.",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "shv2/shv2_p_j.htm",
+      "name": "モビルジン (ミゲル・アイマン専用機)",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "shv3/shv3_p_j.htm",
+      "name": "ジンハイマニューバ",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "shv4/shv4_p_j.htm",
+      "name": "ハイペリオンガンダム",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "shv5/shv5_p_j.htm",
+      "name": "シグーディープアームズ",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "shv6/shv6_p_j.htm",
+      "name": "HG 105ダガー＋ガンバレル",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "shv7/shv7_p_j.htm",
+      "name": "ドレッドノートガンダム",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "sh17/sh17_p_j.htm",
+      "name": "フォースインパルスガンダム",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "sh18/sh18_p_j.htm",
+      "name": "ザクウォーリア",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "sh19/sh19_p_j.htm",
+      "name": "カオスガンダム",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "sh20/sh20_p_j.htm",
+      "name": "ガイアガンダム",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "sh21/sh21_p_j.htm",
+      "name": "ソードインパルスガンダム",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "sh22/sh22_p_j.htm",
+      "name": "ガナーザクウォーリア（ルナマリア・ホーク専用機）",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "sh23/sh23_p_j.htm",
+      "name": "ガナーザクウォーリア",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "sh24/sh24_p_j.htm",
+      "name": "セイバーガンダム",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "sh25/sh25_p_j.htm",
+      "name": "ザクウォーリア(ライブコンサートバージョン)",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "sh26/sh26_p_j.htm",
+      "name": "HG アビスガンダム",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "sh27/sh27_p_j.htm",
+      "name": "HG グフイグナイテッド（ハイネ・ヴェステンフルス専用機）",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "sh28/sh28_p_j.htm",
+      "name": "HG ブレイズザクファントム（レイ・ザ・バレル専用機）",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "sh29/sh29_p_j.htm",
+      "name": "ジンハイマニューバ2型",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "sh30/sh30_p_j.htm",
+      "name": "HG ドムトルーパー",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "sh31/sh31_p_j.htm",
+      "name": "グフ イグナイテッド(量産機)",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "sh32/sh32_p_j.htm",
+      "name": "インフィニットジャスティスガンダム",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "sh33/sh33_p_j.htm",
+      "name": "ガイアガンダム(アンドリュー・バルトフェルド専用機)",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "sh34/sh34_p_j.htm",
+      "name": "ストライクフリーダムガンダム",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "sh35/sh35_p_j.htm",
+      "name": "レジェンドガンダム",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "sh36/sh36_p_j.htm",
+      "name": "HG デスティニーガンダム",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "sh37/sh37_p_j.htm",
+      "name": "ムラサメ(アンドリュー・バルトフェルド専用機)",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "sh38/sh38_p_j.htm",
+      "name": "シラヌイアカツキガンダム",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "sh39/sh39_p_j.htm",
+      "name": "ムラサメ(量産機)",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "sh40/sh40_p_j.htm",
+      "name": "オオワシアカツキガンダム",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "sh48/sh48_p_j.htm",
+      "name": "モビルバクゥ",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "sh50/sh50_p_j.htm",
+      "name": "グフ イグナイテッド〔イザーク・ジュール専用機〕",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "sh51/sh51_p_j.htm",
+      "name": "ブレイズザクファントム(ディアッカ・エルスマン専用機)",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "sh41/sh41_p_j.htm",
+      "name": "ストライクノワールガンダム",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "sh42/sh42_p_j.htm",
+      "name": "ヴェルデバスターガンダム",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "sh43/sh43_p_j.htm",
+      "name": "105スローターダガー",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "sh44/sh44_p_j.htm",
+      "name": "ブルデュエルガンダム",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "sh45/sh45_p_j.htm",
+      "name": "ジン タイプ インサージェント",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "sh46/sh46_p_j.htm",
+      "name": "ケルベロス・バクゥハウンド",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "sh47/sh47_p_j.htm",
+      "name": "スターゲイザーガンダム",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "sh49/sh49_p_j.htm",
+      "name": "シビリアンアストレイ DSSDカスタム",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "sh52/sh52_p_j.htm",
+      "name": "グフイグナイテッド（ルドルフ・ヴィトゲンシュタイン専用機）",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "sh53/sh53_p_j.htm",
+      "name": "ケルベロスバクゥハウンド(アレック・ラッド専用機)",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "sh54/sh54_p_j.htm",
+      "name": "モビルシグー(ジスト・エルウェス専用機)",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "sh55/sh55_p_j.htm",
+      "name": "ガンダムアストレイ グリーンフレーム(トロヤ・ノワレ専用機)",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "sh56/sh56_p_j.htm",
+      "name": "アームズアストレイPMCカスタム(レオンズ・グレイブス専用機)",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "sr01/sr01_p_j.htm",
+      "name": "R01 エールストライクガンダム",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "sr02/sr02_p_j.htm",
+      "name": "R02 デュエルガンダム アサルトシュラウド",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "sr03/sr03_p_j.htm",
+      "name": "R03 バスターガンダム",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "sr04/sr04_p_j.htm",
+      "name": "R04 ブリッツガンダム",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "sr05/sr05_p_j.htm",
+      "name": "R05 イージスガンダム",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "sr06/sr06_p_j.htm",
+      "name": "R06 モビルジン",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "sr07/sr07_p_j.htm",
+      "name": "R07 モビルシグー",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "sr08/sr08_p_j.htm",
+      "name": "R08 カラミティガンダム",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "sr09/sr09_p_j.htm",
+      "name": "R09 フォビドゥンガンダム",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "sr10/sr10_p_j.htm",
+      "name": "R10 レイダーガンダム",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "sr11/sr11_p_j.htm",
+      "name": "R11 ラゴゥ",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "sr12/sr12_p_j.htm",
+      "name": "R12 モビルバクゥ",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "sr13/sr13_p_j.htm",
+      "name": "R13 プロヴィデンスガンダム",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "sr14/sr14_p_j.htm",
+      "name": "R14 ジャスティスガンダム",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "sr15/sr15_p_j.htm",
+      "name": "R15 フリーダムガンダム",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "sr16/sr16_p_j.htm",
+      "name": "R16 M1アストレイ",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "sr17/sr17_p_j.htm",
+      "name": "R17 パーフェクトストライクガンダム",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "sh57/sh57_p_j.htm",
+      "name": "ガンダムアストレイ ブルーフレーム セカンドL",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "sh58/sh58_p_j.htm",
+      "name": "ガンダムアストレイレッドフレーム（フライトユニット装備）",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "sh59/sh59_p_j.htm",
+      "name": "ガンダムアストレイゴールドフレーム天（アマツ）ミナ",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "sl1/sl1_p_j.htm",
+      "name": "ガンダムアストレイ ゴールドフレーム ゴールドメッキバージョン",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "sl2/sl2_p_j.htm",
+      "name": "MBF-P03 ガンダムアストレイ ブルーフレーム セカンドL(レッドバージョン)",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "s109c/s109c_p_j.htm",
+      "name": "ブリッツガンダム ミラージュコロイド クリアーバージョン",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "s110c/s110c_p_j.htm",
+      "name": "ガンダムアストレイ レッドフレーム クリアーバージョン",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "s112c/s112c_p_j.htm",
+      "name": "ガンダムアストレイ ブルーフレーム セカンドL クリアーバージョン 정확",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "s112s/s112s_p_j.htm",
+      "name": "ガンダムアストレイブルーフレーム セカンドL(エクストラフィニッシュバージョン)",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "s1c1/s1c1_p_j.htm",
+      "name": "ストライクフリーダムガンダム VS レジェンドガンダム クリアーカラーバージョン",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "s1c2/s1c2_p_j.htm",
+      "name": "デスティニーガンダム VS インフィニットジャスティスガンダム クリアーカラーバージョン",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "sh36c/sh36c_p_j.htm",
+      "name": "デスティニーガンダム クリアカラーバージョン",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "sl3/sl3_p_j.htm",
+      "name": "ZGMF-X10A フリーダムガンダム ディアクティブモード",
+      "base": "https://www.dalong.net/reviews/seed/"
+    },
+    {
+      "href": "dzwc/dzwc_p_j.htm",
+      "name": "ライブコンサートカラー ザクウォーリア (エクストラフィニッシュバージョン)",
+      "base": "https://www.dalong.net/reviews/seed/"
+    }
+  ],
+  "00": [
+    {
+      "href": "0601/0601_p_j.htm",
+      "name": "ガンダムエクシア",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0101/0101_p_j.htm",
+      "name": "ガンダムエクシア",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0102/0102_p_j.htm",
+      "name": "ガンダムデュナメス",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0103/0103_p_j.htm",
+      "name": "ガンダムキュリオス",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0104/0104_p_j.htm",
+      "name": "ガンダムヴァーチェ",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0105/0105_p_j.htm",
+      "name": "ガンダムアストレア",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0106/0106_p_j.htm",
+      "name": "オーバーフラッグ",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0107/0107_p_j.htm",
+      "name": "ティエレン地上型",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0108/0108_p_j.htm",
+      "name": "ガンダムアストレアTYPE-F",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0109/0109_p_j.htm",
+      "name": "ガンダムアヴァランチエクシア",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0110/0110_p_j.htm",
+      "name": "ガンダムエクシア トランザムモード エクストラフィニッシュVer.",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0111/0111_p_j.htm",
+      "name": "ダブルオーガンダム",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0112/0112_p_j.htm",
+      "name": "オーライザー",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0113/0113_p_j.htm",
+      "name": "ダブルオーライザー",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0114/0114_p_j.htm",
+      "name": "ケルディムガンダム",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0115/0115_p_j.htm",
+      "name": "アリオスガンダム",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0116/0116_p_j.htm",
+      "name": "セラヴィーガンダム",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0117/0117_p_j.htm",
+      "name": "ダブルオーライザー デザイナーズカラーバージョン",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0118/0118_p_j.htm",
+      "name": "ケルディムガンダム デザイナーズカラーバージョン",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0119/0119_p_j.htm",
+      "name": "アリオスガンダム デザイナーズカラーバージョン",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0120/0120_p_j.htm",
+      "name": "セラヴィーガンダム デザイナーズカラーバージョン",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0h01/0h01_p_j.htm",
+      "name": "ガンダムエクシア",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0h02/0h02_p_j.htm",
+      "name": "ユニオンフラッグ",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0h03/0h03_p_j.htm",
+      "name": "ガンダムデュナメス",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0h04/0h04_p_j.htm",
+      "name": "ティエレン 地上型",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0h05/0h05_p_j.htm",
+      "name": "ガンダムキュリオス",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0h06/0h06_p_j.htm",
+      "name": "ガンダムヴァーチェ",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0h07/0h07_p_j.htm",
+      "name": "グラハム専用ユニオンフラッグカスタム",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0h08/0h08_p_j.htm",
+      "name": "ティエレンタオツー",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0h09/0h09_p_j.htm",
+      "name": "ガンダムスローネアイン",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0h10/0h10_p_j.htm",
+      "name": "ティエレン 宇宙型",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0h11/0h11_p_j.htm",
+      "name": "オーバーフラッグ",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0h12/0h12_p_j.htm",
+      "name": "ガンダムスローネ ツヴァイ",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0h13/0h13_p_j.htm",
+      "name": "GNアームズTYPE-E＋ガンダムエクシア（トランザムモード)",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0h14/0h14_p_j.htm",
+      "name": "ガンダムスローネ ドライ",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0h15/0h15_p_j.htm",
+      "name": "ガンダムナドレ",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0h16/0h16_p_j.htm",
+      "name": "ティエレン宇宙指揮官型",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0h17/0h17_p_j.htm",
+      "name": "サーシェス専用AEUイナクトカスタム（アグリッサ型）",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0h18/0h18_p_j.htm",
+      "name": "GN-X（ジンクス）",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0h19/0h19_p_j.htm",
+      "name": "AEUイナクト（デモカラー）",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0h20/0h20_p_j.htm",
+      "name": "サーシェス専用ＡＥＵイナクトカスタム（モラリア開発実験型）",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0h21/0h21_p_j.htm",
+      "name": "GNアームズ TYPE-D＋ガンダムデュナメス",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0h22/0h22_p_j.htm",
+      "name": "ダブルオーガンダム",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0h23/0h23_p_j.htm",
+      "name": "GN-X（ジンクス）III（アロウズ型）",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0h24/0h24_p_j.htm",
+      "name": "ケルディムガンダム",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0h25/0h25_p_j.htm",
+      "name": "アヘッド",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0h26/0h26_p_j.htm",
+      "name": "セラヴィーガンダム",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0h27/0h27_p_j.htm",
+      "name": "ミスター・ブシドー専用アヘッド",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0h28/0h28_p_j.htm",
+      "name": "アリオスガンダム",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0h29/0h29_p_j.htm",
+      "name": "GNアーチャー（ガンアーチャー）",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0h30/0h30_p_j.htm",
+      "name": "ガデッサ",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0h31/0h31_p_j.htm",
+      "name": "ガンダムエクシア（トランザムモード） グロスインジェクションバージョン",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0h32/0h32_p_j.htm",
+      "name": "ガンダムデュナメス（トランザムモード） グロスインジェクションバージョン",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0h33/0h33_p_j.htm",
+      "name": "ガンダムキュリオス（トランザムモード） グロスインジェクションバージョン",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0h34/0h34_p_j.htm",
+      "name": "ガンダムヴァーチェ（トランザムモード） グロスインジェクションバージョン",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0h35/0h35_p_j.htm",
+      "name": "オーライザー",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0h36/0h36_p_j.htm",
+      "name": "GN-X（ジンクス）III（地球連邦型）",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0h37/0h37_p_j.htm",
+      "name": "ダブルオーライザー デザイナーズカラーVer.",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0h38/0h38_p_j.htm",
+      "name": "セラフィムガンダム",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0h39/0h39_p_j.htm",
+      "name": "セルゲイ専用ティエレンタオツー",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0h40/0h40_p_j.htm",
+      "name": "ガラッゾ",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0h41/0h41_p_j.htm",
+      "name": "アヘッドスマルトロン",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0h42/0h42_p_j.htm",
+      "name": "トランザムライザー グロスインジェクションバージョン",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0h43/0h43_p_j.htm",
+      "name": "アルケーガンダム",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0h44/0h44_p_j.htm",
+      "name": "ガンダムエクシア リペアII",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0h45/0h45_p_j.htm",
+      "name": "オーガンダム（実戦配備型）",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0h46/0h46_p_j.htm",
+      "name": "スサノオ",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0h47/0h47_p_j.htm",
+      "name": "ヒリング・ケア専用 ガラッゾ",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0h48/0h48_p_j.htm",
+      "name": "ケルディムガンダムGNHW/R",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0h49/0h49_p_j.htm",
+      "name": "ガッデス",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0h50/0h50_p_j.htm",
+      "name": "アリオスガンダム ＧＮＨW／Ｍ",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0h51/0h51_p_j.htm",
+      "name": "セラヴィーガンダムGNHW/B",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0h52/0h52_p_j.htm",
+      "name": "オーガンダム",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0h53/0h53_p_j.htm",
+      "name": "リボーンズガンダム",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0h54/0h54_p_j.htm",
+      "name": "ダブルオーライザー＋GNソードIII",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0h55/0h55_p_j.htm",
+      "name": "マスラオ",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0h56/0h56_p_j.htm",
+      "name": "ケルディムガンダム（トランザムモード）グロスインジェクションVer.",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0h57/0h57_p_j.htm",
+      "name": "アリオスガンダム（トランザムモード）グロスインジェクションVer.",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0h58/0h58_p_j.htm",
+      "name": "セラヴィーガンダム＆セラフィムガンダム（トランザムモード）グロスインジェクションVer.",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0h59/0h59_p_j.htm",
+      "name": "スサノオ（トランザムモード）グロスインジェクションVer.",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0h60/0h60_p_j.htm",
+      "name": "リボーンズガンダム（トランザムモード）グロスインジェクションVer.",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0h61/0h61_p_j.htm",
+      "name": "ダブルオーガンダム セブンソード/G",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0h62/0h62_p_j.htm",
+      "name": "ガンダムアストレア Type F",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0h63/0h63_p_j.htm",
+      "name": "1.5（アイズ）ガンダム",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0h64/0h64_p_j.htm",
+      "name": "ガンダム アヴァランチエクシアダッシュ",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0h65/0h65_p_j.htm",
+      "name": "ガンダムアストレア",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0h66/0h66_p_j.htm",
+      "name": "ダブルオークアンタ",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0h67/0h67_p_j.htm",
+      "name": "ガンダムサバーニャ",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0h68/0h68_p_j.htm",
+      "name": "ガンダムハルート",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0h69/0h69_p_j.htm",
+      "name": "ラファエルガンダム",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0h70/0h70_p_j.htm",
+      "name": "ダブルオーライザー（粒子貯蔵タンク型）",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0h71/0h71_p_j.htm",
+      "name": "ブレイヴ指揮官用試験機",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0h72/0h72_p_j.htm",
+      "name": "ブレイヴ一般用試験機",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0f01/0f01_p_j.htm",
+      "name": "ガンダムエクシア",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0f02/0f02_p_j.htm",
+      "name": "ガンダムデュナメス",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0f03/0f03_p_j.htm",
+      "name": "ガンダムキュリオス",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0f04/0f04_p_j.htm",
+      "name": "ガンダムヴァーチェ",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0s01/0s01_p_j.htm",
+      "name": "ガンダムエクシア クリアカラーバージョン",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0s02/0s02_p_j.htm",
+      "name": "ガンダムエクシア メタリックバージョン",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0101r/0101r_p_j.htm",
+      "name": "ガンダムエクシアロールアウトカラーバージョン",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0601c/0601c_p_j.htm",
+      "name": "ガンダムエクシア クリアカラーバージョン",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0601t/0601t_p_j.htm",
+      "name": "ガンダムエクシア クリアカラー(トランザムモード)",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0h37c/0h37c_p_j.htm",
+      "name": "ダブルオーライザー (ダブルオーガンダム+オーライザー) クリアカラーバージョン",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0hoec/0hoec_p_j.htm",
+      "name": "ガンダムエクシア リペアII & Oガンダム(実践配備型)クリアカラーバージョン",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0h37a/0h37a_p_j.htm",
+      "name": "ダブルオーライザー ANA オリジナルカラーVer.",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0hocc/0hocc_p_j.htm",
+      "name": "ダブルオーライザー & ケルディムガンダム クリアカラーバージョン",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0hssc/0hssc_p_j.htm",
+      "name": "セラヴィーガンダム & セラフィムガンダム クリアカラーバージョン",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0h63d/0h63d_p_j.htm",
+      "name": "アイズガンダム タイプ ダーク＋スペシャルアクションベース",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0hfas/0hfas_p_j.htm",
+      "name": "オーバーフラッグ ＆ ミスター・ブシドー専用アヘッド(グロスインジェクションバージョン)",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0h37co/0h37co_p_j.htm",
+      "name": "ダブルオーライザー＋GNソードIII メタリックバージョン",
+      "base": "https://www.dalong.net/reviews/00/"
+    },
+    {
+      "href": "0haac/0haac_p_j.htm",
+      "name": "アリオスガンダム&GNアーチャー クリアカラーバージョン",
+      "base": "https://www.dalong.net/reviews/00/"
+    }
+  ],
+  "PG": [
+    {
+      "href": "p01/p01_p_j.htm",
+      "name": "RX-78-2 ガンダム",
+      "base": "https://www.dalong.net/reviews/pg/"
+    },
+    {
+      "href": "p02/p02_p_j.htm",
+      "name": "MS-06F 量産型ザク2",
+      "base": "https://www.dalong.net/reviews/pg/"
+    },
+    {
+      "href": "p03/p03_p_j.htm",
+      "name": "MS-06S シャア専用ザク2",
+      "base": "https://www.dalong.net/reviews/pg/"
+    },
+    {
+      "href": "p04/p04_p_j.htm",
+      "name": "MSZ-006 ゼータガンダム",
+      "base": "https://www.dalong.net/reviews/pg/"
+    },
+    {
+      "href": "p05/p05_p_j.htm",
+      "name": "ウイングガンダムゼロカスタム",
+      "base": "https://www.dalong.net/reviews/pg/"
+    },
+    {
+      "href": "p06/p06_p_j.htm",
+      "name": "ガンダムMk-II",
+      "base": "https://www.dalong.net/reviews/pg/"
+    },
+    {
+      "href": "p07/p07_p_j.htm",
+      "name": "ガンダムMk-II(ティターンズカラー)",
+      "base": "https://www.dalong.net/reviews/pg/"
+    },
+    {
+      "href": "p09/p09_p_j.htm",
+      "name": "ストライクガンダム",
+      "base": "https://www.dalong.net/reviews/pg/"
+    },
+    {
+      "href": "p10/p10_p_j.htm",
+      "name": "ストライクルージュ＋スカイグラスパー",
+      "base": "https://www.dalong.net/reviews/pg/"
+    },
+    {
+      "href": "p11/p11_p_j.htm",
+      "name": "ガンダムアストレイ レッドフレーム",
+      "base": "https://www.dalong.net/reviews/pg/"
+    },
+    {
+      "href": "p11s/p11s_p_j.htm",
+      "name": "ガンダムアストレイ レッドフレーム 予約特典セット",
+      "base": "https://www.dalong.net/reviews/pg/"
+    },
+    {
+      "href": "p12/p12_p_j.htm",
+      "name": "ダブルオーライザー",
+      "base": "https://www.dalong.net/reviews/pg/"
+    },
+    {
+      "href": "p12c/p12c_p_j.htm",
+      "name": "ダブルオーライザー カラークリアボディ",
+      "base": "https://www.dalong.net/reviews/pg/"
+    },
+    {
+      "href": "p13/p13_p_j.htm",
+      "name": "ストライクフリーダムガンダム",
+      "base": "https://www.dalong.net/reviews/pg/"
+    },
+    {
+      "href": "p14/p14_p_j.htm",
+      "name": "RX-0 ユニコーンガンダム",
+      "base": "https://www.dalong.net/reviews/pg/"
+    },
+    {
+      "href": "p14L/p14L_p_j.htm",
+      "name": "RX-0 ユニコーンガンダム用 LEDユニット",
+      "base": "https://www.dalong.net/reviews/pg/"
+    },
+    {
+      "href": "p15/p15_p_j.htm",
+      "name": "RX-0[N] ユニコーンガンダム2号機 バンシィ・ノルン",
+      "base": "https://www.dalong.net/reviews/pg/"
+    },
+    {
+      "href": "p16/p16_p_j.htm",
+      "name": "ガンダムエクシア",
+      "base": "https://www.dalong.net/reviews/pg/"
+    },
+    {
+      "href": "p17/p17_p_j.htm",
+      "name": "ダブルオーガンダムセブンソード/G",
+      "base": "https://www.dalong.net/reviews/pg/"
+    },
+    {
+      "href": "p18/p18_p_j.htm",
+      "name": "パーフェクトストライクガンダム",
+      "base": "https://www.dalong.net/reviews/pg/"
+    },
+    {
+      "href": "p19/p19_p_j.htm",
+      "name": "RX-78-2 ガンダム",
+      "base": "https://www.dalong.net/reviews/pg/"
+    },
+    {
+      "href": "p20/p20_p_j.htm",
+      "name": "νガンダム",
+      "base": "https://www.dalong.net/reviews/pg/"
+    },
+    {
+      "href": "p20led/p20led_p_j.htm",
+      "name": "νガンダム用 LEDユニット",
+      "base": "https://www.dalong.net/reviews/pg/"
+    },
+    {
+      "href": "pc1/pc1_p_j.htm",
+      "name": "RX-78-2 ガンダム カスタムセット＃1",
+      "base": "https://www.dalong.net/reviews/pg/"
+    },
+    {
+      "href": "pc2/pc2_p_j.htm",
+      "name": "RX-78-2 ガンダム カスタムセット＃2",
+      "base": "https://www.dalong.net/reviews/pg/"
+    },
+    {
+      "href": "pc3/pc3_p_j.htm",
+      "name": "MS-06 ザクII カスタムセット＃1",
+      "base": "https://www.dalong.net/reviews/pg/"
+    },
+    {
+      "href": "pc4/pc4_p_j.htm",
+      "name": "MS-06 ザクII カスタムセット＃2",
+      "base": "https://www.dalong.net/reviews/pg/"
+    }
+  ]
+}

@@ -1,0 +1,885 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ガンプラ画像特定Webアプリ 精度検証レポート（100カタログ × 100評価画像）</title>
+  <meta name="description" content="ガンプラ100製品カタログと4段階難易度の評価画像100件＋カタログ外20件を用いた視覚製品特定（Visual Product Retrieval）の技術検証レポート。全11モデル比較・8段階累積アブレーション・実測から判明した3つの落とし穴・未知判定・Webアプリ設計指針。">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Sticky Top Bar -->
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="#top">
+      <span class="brand-mark">GP</span>
+      <span>ガンプラ製品特定・精度検証レポート</span>
+    </a>
+    <nav class="nav-links" aria-label="セクション移動">
+      <a href="#summary">結論</a>
+      <a href="#dataset">01 データセット</a>
+      <a href="#backbones">02 モデル比較</a>
+      <a href="#ablation">03 精度改善</a>
+      <a href="#errors">04 エラー分析</a>
+      <a href="#openset">05 未知判定</a>
+      <a href="#explorer">06 全100件</a>
+      <a href="#architecture">07 アプリ設計</a>
+    </nav>
+  </div>
+  <div class="progress-track"><div class="progress-bar" id="scroll-progress"></div></div>
+</header>
+
+<main id="top" class="container">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-kicker">Technical Benchmark Report · Visual Product Retrieval</div>
+    <h1>ガンプラ等のカタログ画像から評価画像の製品を特定するWebアプリは、どう作れば精度が出るのか？</h1>
+    <p class="hero-lead">
+      実在ガンプラ<strong>100製品（カタログ画像）</strong>と、ポーズ変化・近接撮影・雑多な背景・スマホ撮影劣化を含む<strong>評価画像100件＋カタログ外20件</strong>のベンチマークを構築。
+      古典特徴量から CNN・CLIP・SigLIP・SigLIP 2・DINOv2 まで<strong>全11モデル</strong>と<strong>8段階の累積パイプライン改善</strong>を実測検証し、教科書的な定石が逆に精度を落とす「3つの実測トラップ」と、Webアプリ本番にそのまま使える最適設計指針をまとめました。
+    </p>
+    <div class="hero-meta">
+      <span><strong>カタログ規模:</strong> 100製品（HG 58 / RG 26 / MG 15 / PG 1）＋ 3アングル拡張300枚</span>
+      <span><strong>評価クエリ:</strong> 100件（4難易度ティア×各25件）＋ カタログ外20件</span>
+      <span><strong>近似・難問クラスタ:</strong> 同機体別グレード・色違い 57製品を収録</span>
+      <span><strong>検証方式:</strong> ゼロショット視覚検索（追加学習なし）＋推論パイプライン最適化</span>
+    </div>
+  </section>
+
+  <!-- KPI Strip (Hydrated by app.js) -->
+  <section id="summary">
+    <div class="kpi-strip" id="kpi-strip">
+      <div class="kpi-card">
+        <div class="kpi-label">初期ベースライン Top-1（CLIP ViT-B/32・生画像）</div>
+        <div class="kpi-value" id="kpi-base-t1">--%</div>
+        <div class="kpi-sub" id="kpi-base-sub">一般的な初期プロトタイプ構成の精度</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">最終推奨パイプライン Top-1（Step 7）</div>
+        <div class="kpi-value accent" id="kpi-best-t1">--%</div>
+        <div class="kpi-sub" id="kpi-best-sub">8段階の累積改善による実測精度リフト</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">最終構成 Top-3 候補内正解率</div>
+        <div class="kpi-value positive" id="kpi-best-t3">--%</div>
+        <div class="kpi-sub" id="kpi-best-t3-sub">UIで上位3候補を提示した際の実用到達率</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">カタログ外（未知製品）検知 AUROC</div>
+        <div class="kpi-value" id="kpi-auc">--</div>
+        <div class="kpi-sub" id="kpi-auc-sub">未登録20件（近似難問10＋独立10）の分離性能</div>
+      </div>
+    </div>
+
+    <!-- Executive Summary Takeaways -->
+    <div class="takeaway-panel">
+      <h2>結論ファースト：実測で判明したガンプラ製品特定「5つの鉄則」</h2>
+      <ul class="takeaway-list" id="takeaway-list">
+        <li class="takeaway-item">
+          <span class="takeaway-num">1</span>
+          <div class="takeaway-body">
+            <strong>第1段検索の主軸は「SigLIP 2 Base-384」＋「SigLIP 1」融合</strong>
+            <p id="tk-1">データ読込中...</p>
+          </div>
+        </li>
+        <li class="takeaway-item">
+          <span class="takeaway-num">2</span>
+          <div class="takeaway-body">
+            <strong>【要注意】素朴なピクセル背景消去（rembg）は白装甲を侵食し -22pt 急落！正解は「被写体検出BBoxクロップ＋Letterbox」</strong>
+            <p id="tk-2">データ読込中...</p>
+          </div>
+        </li>
+        <li class="takeaway-item">
+          <span class="takeaway-num">3</span>
+          <div class="takeaway-body">
+            <strong>DINOv2 はグローバル検索ではなく「Top-12 局所パッチMaxSim＋前景Lab色彩リランク」に使う</strong>
+            <p id="tk-3">データ読込中...</p>
+          </div>
+        </li>
+        <li class="takeaway-item">
+          <span class="takeaway-num">4</span>
+          <div class="takeaway-body">
+            <strong>「正面＋背面＋斜め」3アングル登録が背面ポーズの物理限界を突破（かつCSLS中心化の罠を回避）</strong>
+            <p id="tk-4">データ読込中...</p>
+          </div>
+        </li>
+        <li class="takeaway-item">
+          <span class="takeaway-num">5</span>
+          <div class="takeaway-body">
+            <strong>1位断言を避け「信頼度＋Top1-Top2マージン」で3段階UI（自動確定 / Top-3・VLM確認 / 未登録）へ分岐する</strong>
+            <p id="tk-5">データ読込中...</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- =================================================================== -->
+  <!-- SECTION 01: DATASET DESIGN                                          -->
+  <!-- =================================================================== -->
+  <section class="section" id="dataset">
+    <div class="section-header">
+      <span class="section-num">SECTION 01</span>
+      <h2>ベンチマークデータセット設計（100カタログ × 100評価画像＋未知20件）</h2>
+      <p class="section-desc">
+        実アプリの難しさを正確に再現するため、単純な別機体分類ではなく<strong>「同一MSの別グレード混在（例：RX-78-2をHG/RG/MG/PGで6種収録）」「色違いバリエーション」「4段階の撮影難易度ティア」</strong>を意図的に組み込んだ100×100評価セットを構築しました。
+      </p>
+    </div>
+
+    <div class="tier-grid">
+      <article class="tier-card">
+        <div class="tier-pair">
+          <div class="tier-img-box">
+            <img src="assets/catalog/K001.jpg" alt="K001 カタログ画像" loading="lazy">
+            <span class="img-tag">Catalog</span>
+          </div>
+          <div class="tier-img-box">
+            <img src="assets/eval/K001.jpg" alt="K001 評価画像 (Tier 1)" loading="lazy">
+            <span class="img-tag">Eval T1</span>
+          </div>
+        </div>
+        <div class="tier-body">
+          <span class="tier-tag">Tier 1 · 25件</span>
+          <h4>ポーズ・アングル変化</h4>
+          <p>素立ちのカタログ画像に対し、ライフル構え・抜刀・飛行などのアクションポーズ実写。関節変形とシルエット変化への耐性を検証。</p>
+        </div>
+      </article>
+
+      <article class="tier-card">
+        <div class="tier-pair">
+          <div class="tier-img-box">
+            <img src="assets/catalog/K032.jpg" alt="K032 カタログ画像" loading="lazy">
+            <span class="img-tag">Catalog</span>
+          </div>
+          <div class="tier-img-box">
+            <img src="assets/eval/K032.jpg" alt="K032 評価画像 (Tier 2)" loading="lazy">
+            <span class="img-tag">Eval T2</span>
+          </div>
+        </div>
+        <div class="tier-body">
+          <span class="tier-tag">Tier 2 · 25件</span>
+          <h4>近接・部分ショット</h4>
+          <p>上半身・頭部・胸部ディテール等のアップ実写。全身カタログから部分画像だけで特定できるか（スケール・欠損耐性）を検証。</p>
+        </div>
+      </article>
+
+      <article class="tier-card">
+        <div class="tier-pair">
+          <div class="tier-img-box">
+            <img src="assets/catalog/K003.jpg" alt="K003 カタログ画像" loading="lazy">
+            <span class="img-tag">Catalog</span>
+          </div>
+          <div class="tier-img-box">
+            <img src="assets/eval/K003.jpg" alt="K003 評価画像 (Tier 3)" loading="lazy">
+            <span class="img-tag">Eval T3</span>
+          </div>
+        </div>
+        <div class="tier-body">
+          <span class="tier-tag">Tier 3 · 25件</span>
+          <h4>実環境・雑多背景</h4>
+          <p>別ポーズ実写をPCデスク・本棚・作業台・カッティングマット等の実写背景へ合成し、照明色温度変化と傾きを付与したスマホ撮影再現。</p>
+        </div>
+      </article>
+
+      <article class="tier-card">
+        <div class="tier-pair">
+          <div class="tier-img-box">
+            <img src="assets/catalog/K019.jpg" alt="K019 カタログ画像" loading="lazy">
+            <span class="img-tag">Catalog</span>
+          </div>
+          <div class="tier-img-box">
+            <img src="assets/eval/K019.jpg" alt="K019 評価画像 (Tier 4)" loading="lazy">
+            <span class="img-tag">Eval T4</span>
+          </div>
+        </div>
+        <div class="tier-body">
+          <span class="tier-tag">Tier 4 · 25件</span>
+          <h4>高難度・強角度＋スマホ劣化</h4>
+          <p>雑多背景に加え、大きな傾き（±14°）・逆光/暗所ムラ・手ブレぼけ・部分見切れ・SNS低解像度再圧縮を重畳した過酷条件。</p>
+        </div>
+      </article>
+    </div>
+
+    <div class="figure-card">
+      <div class="figure-head">
+        <h3 class="figure-title">意図的に組み込んだ「高難度・近似機体クラスタ」（全100件中 57件）</h3>
+        <span class="figure-caption">残り43件は単独収録の人気機体（ガンキャノン・クシャトリヤ・ペーネロペー・バルバトス等）</span>
+      </div>
+      <p style="margin:0 0 10px; font-size:0.86rem; color:var(--ink-secondary);">
+        ガンプラ特定アプリで最も難しいのは「ザクとガンダムを見分けること」ではなく、<strong>「同じRX-78-2のHGUC REVIVEとRG Ver.2.0とMG Ver.3.0を見分けること」</strong>や<strong>「量産型ザクとシャア専用ザク、Mk-IIのエゥーゴとティターンズを見分けること」</strong>です。本ベンチマークでは全15クラスタ・57件の近似機体を収録しています。
+      </p>
+      <div class="cluster-list">
+        <span class="cluster-chip">RX-78-2系（HG旧/REVIVE・RG/2.0・MG3.0・PGU）<b>6種</b></span>
+        <span class="cluster-chip">ザクII系（HG/RG/MG × シャア/量産型）<b>5種</b></span>
+        <span class="cluster-chip">ユニコーン・バンシィ系（形態/色/グレード差）<b>5種</b></span>
+        <span class="cluster-chip">ν・Hi-ν・サザビー系（HG/RG/MG Ver.Ka）<b>6種</b></span>
+        <span class="cluster-chip">SEED ストライク/フリーダム系<b>8種</b></span>
+        <span class="cluster-chip">水星の魔女 ガンダム系（エアリアル/改修型/キャリバーン等）<b>5種</b></span>
+        <span class="cluster-chip">純カラバリ対（Mk-II 2色・ズゴック 2色）<b>4種</b></span>
+        <span class="cluster-chip">同MS異グレード対（Z/Wゼロ/エクシア/デスティニー/インパルス/シナンジュ/百式/ジオング）<b>18種</b></span>
+      </div>
+    </div>
+
+    <div class="callout">
+      <strong>データ衛生とゼロリーク評価プロトコル：</strong>
+      全画像は非営利複製・改変が明示許可されている <strong>Dalong.net</strong> の実写キット写真を使用しています。評価の公平性を保つため、(1) 全画像の右上透かし領域は特徴抽出前に除去しショートカット学習を防止、(2) 評価画像はカタログ3視点（正面・背面・斜め）と完全に重複しない別カットを選定（武装のみ・内部フレームのみの外れ値カットも全件目視監査で差し替え済み）、(3) 推論時の被写体検出・マスク抽出は合成済みの評価画像に対して完全にブラインド実行しています。
+    </div>
+  </section>
+
+  <!-- =================================================================== -->
+  <!-- SECTION 02: BACKBONE COMPARISON                                     -->
+  <!-- =================================================================== -->
+  <section class="section" id="backbones">
+    <div class="section-header">
+      <span class="section-num">SECTION 02</span>
+      <h2>バックボーンモデル徹底比較（全11手法・カタログ1枚・生画像）</h2>
+      <p class="section-desc">
+        まずは前処理なしの同一条件（カタログ正面1枚 vs 評価画像100件生入力）で、古典CV・教師ありCNN・Vision-Language（CLIP / SigLIP / SigLIP 2）・自己教師ありViT（DINOv2）の基礎実力を比較しました。
+      </p>
+    </div>
+
+    <div class="figure-card">
+      <div class="figure-head">
+        <h3 class="figure-title">モデル別 識別精度ランキング（Top-1 / Top-5 正解率）</h3>
+        <span class="figure-caption">濃いバー：Top-1正解率 ／ 薄いバー：Top-5正解率（カタログ1枚・生画像条件）</span>
+      </div>
+      <div class="legend-row">
+        <span><i class="legend-dot" style="background:var(--emerald)"></i>Vision-Language（SigLIP 2 / SigLIP / CLIP）</span>
+        <span><i class="legend-dot" style="background:var(--amber)"></i>教師ありCNN（ConvNeXt / ResNet）</span>
+        <span><i class="legend-dot" style="background:var(--cobalt)"></i>自己教師ありViT（DINOv2）</span>
+        <span><i class="legend-dot" style="background:var(--slate-bar)"></i>古典特徴量（HSV / SIFT / ORB）</span>
+      </div>
+      <div class="bar-list" id="backbone-bars"></div>
+    </div>
+
+    <div class="table-wrap">
+      <table id="backbone-table">
+        <thead>
+          <tr>
+            <th class="sortable" data-sort="method">モデル / 手法</th>
+            <th>系統</th>
+            <th class="sortable num" data-sort="top1">Top-1 ↓</th>
+            <th class="sortable num" data-sort="top3">Top-3</th>
+            <th class="sortable num" data-sort="top5">Top-5</th>
+            <th class="sortable num" data-sort="mrr">MRR</th>
+            <th class="num">T1 ポーズ</th>
+            <th class="num">T2 近接</th>
+            <th class="num">T3 実環境</th>
+            <th class="num">T4 高難度</th>
+            <th class="sortable num" data-sort="hard_group_top1">近似クラスタ</th>
+            <th class="num">同MS異グレード誤認</th>
+            <th class="sortable num" data-sort="latency_ms">CPU速度(ms)</th>
+          </tr>
+        </thead>
+        <tbody id="backbone-tbody"></tbody>
+      </table>
+    </div>
+
+    <div class="two-col">
+      <div class="figure-card">
+        <div class="figure-head">
+          <h3 class="figure-title">精度 vs 推論速度（パレート・フロンティア）</h3>
+          <span class="figure-caption">横軸：1枚あたりCPU推論時間(ms, 対数) ／ 縦軸：Top-1(%)</span>
+        </div>
+        <div id="pareto-svg-wrap"></div>
+      </div>
+
+      <div class="figure-card">
+        <div class="figure-head">
+          <h3 class="figure-title">実測から見えた3つの重要な技術的発見</h3>
+          <span class="figure-caption">一般的な予想と異なり、なぜ SigLIP 2 が圧勝し DINOv2 単体が苦戦したか</span>
+        </div>
+        <div id="backbone-insights" style="font-size:0.86rem; color:var(--ink-secondary); line-height:1.75;">
+          <p style="margin-top:0;"><strong>① 高解像度384pxの <code>SigLIP 2</code>（69%）と <code>SigLIP 1</code>（65%）が圧勝：</strong><br>
+          Web規模の画像・テキスト対照学習に加え、高解像度384pxで細部ディテールを保持できる SigLIP 2 / SigLIP 1 が、CLIP ViT-B/16（45%）や ConvNeXt-Small 384（45%）に <strong>+20〜24pt の大差</strong>をつけました。特に SigLIP 1 はアクションポーズ（T1）で驚異の <strong>100%</strong>、SigLIP 2 は実環境・劣化（T3/T4）で単独最高を記録しています。</p>
+          <p><strong>② 【重要発見】「DINOv2 グローバル埋め込みの罠」— 可動フィギュアのポーズ変化に極端に弱い：</strong><br>
+          静止物体の画像検索で定評のある <code>DINOv2 ViT-B/14</code> を通常のグローバルベクトル（CLS＋平均）で使うと <strong>Top-1 22.0%（HSVカラーヒストグラム27%未満！）</strong>に沈みました。自己教師ありグローバル表現は「2Dレイアウトと姿勢（素立ち vs 抜刀ポーズ）」を強く符号化するため、関節が大きく動くガンプラでは別機体の同じポーズに引っ張られます。</p>
+          <div class="callout good" style="margin:10px 0 12px;" id="dinov2-discovery-box">
+            <strong>解決策の証明（DINOv2 の正しい使い方）：</strong>
+            同じ DINOv2-B/14 の出力をグローバル平均せず、16×16 空間パッチの<strong>「前景パッチ MaxSim（パーツ単位照合）」</strong>に切り替えるだけで、単独精度が <strong id="dino-g-val">25.0%</strong> → <strong id="dino-p-val">38.0%（+13.0pt）</strong> へ劇的にジャンプしました。つまり <strong>「1次検索＝SigLIP 2/1」「Top-12 精密再順位＝DINOv2 空間パッチ」</strong>という役割分担こそが最適解です。
+          </div>
+          <p style="margin-bottom:0;"><strong>③ 古典手法（ORB 8% / SIFT+RANSAC 16%）は立体関節モデルに不向き：</strong><br>
+          平面のパッケージ箱やトレカでは強力な SIFT も、曲面・無地プラ装甲・関節変形が絡む立体物では幾何ホモグラフィが成立せず実環境（T3/T4）で 0% に崩壊します。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =================================================================== -->
+  <!-- SECTION 03: 8-STAGE CUMULATIVE ABLATION LADDER                      -->
+  <!-- =================================================================== -->
+  <section class="section" id="ablation">
+    <div class="section-header">
+      <span class="section-num">SECTION 03</span>
+      <h2>「どうしたら精度が出るのか」8段階 累積アブレーション検証（Step 0 → Step 7）</h2>
+      <p class="section-desc">
+        典型的な初期プロトタイプ（Step 0：CLIP ViT-B/32・生画像・カタログ1枚）から出発し、前処理・モデル融合・前景Lab色度・DINOv2局所パッチ・3アングル登録を<strong>1つずつ厳密に積み上げた（途中で前段を外さない）</strong>累積リフトを実測しました。
+      </p>
+    </div>
+
+    <div class="figure-card">
+      <div class="figure-head">
+        <h3 class="figure-title">ステップ別 累積精度リフト（Top-1 / Top-3 / ティア別推移）</h3>
+        <span class="figure-caption">Step 0（43.0%）→ Step 7（86.0%・ちょうど2.0倍、Top-3 94.0%）まで全段で単調増加</span>
+      </div>
+      <div id="ablation-chart-wrap"></div>
+      <div class="table-wrap" style="margin-top:20px; margin-bottom:0;">
+        <table>
+          <thead>
+            <tr>
+              <th>Step</th>
+              <th>追加した技術要素</th>
+              <th class="num">Top-1</th>
+              <th class="num">前段比</th>
+              <th class="num">Top-3</th>
+              <th class="num">MRR</th>
+              <th class="num">T1 ポーズ</th>
+              <th class="num">T2 近接</th>
+              <th class="num">T3 実環境</th>
+              <th class="num">T4 高難度</th>
+              <th class="num">近似57件</th>
+            </tr>
+          </thead>
+          <tbody id="ablation-tbody"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Deep Dive 1: White-Gunpla Pixel Erasure Trap vs Subject BBox Crop -->
+    <h3 class="sub-heading">深掘り検証①：【重要発見】背景処理の落とし穴 —「ピクセル背景消去（rembg）」vs「被写体検出BBoxクロップ」</h3>
+    <div class="figure-card">
+      <div class="figure-head">
+        <h3 class="figure-title">5モデル横断比較：生画像 vs ピクセル背景消去（IS-Net）vs 被写体検出BBoxクロップ（u2netp）</h3>
+        <span class="figure-caption">全5モデル中5モデルで「BBoxクロップ」が勝利、Vision-Language 全3モデルで「ピクセル消去」が大幅悪化</span>
+      </div>
+      <div id="bg-impact-wrap"></div>
+
+      <div class="callout danger" style="margin-top:16px;">
+        <strong>なぜ「背景を綺麗に切り抜く（rembg）」と逆に精度が -22pt も暴落したのか？</strong><br>
+        直感に反する結果ですが、切り抜き画像を監査して明確な2原因を特定しました。① ガンプラの約6割は<strong>白色装甲</strong>が主体のため、明るい背景上で IS-Net 等のピクセルセグメンテーションをかけると<strong>白い太腿・V字アンテナ・シールドが背景と誤認されて削り取られる</strong>（下図 K032 エアリアル参照）。② 単色グレー背景へ貼り替えた人工的なハードエッジは、自然画像で事前学習された SigLIP 2 / SigLIP / CLIP にとって強いドメイン外（OOD）ノイズになります。<br>
+        <strong>→ 解決策：</strong>カタログ画像はそのまま保持し、クエリ画像は軽量な <code>u2netp</code>（4.6MB）で<strong>「被写体の外接矩形（BBox）＋余白10%」を自然画素のままクロップ</strong>することで、白装甲を1ピクセルも壊さず全5モデル（特にT3実環境で +8〜+16pt）を安定改善できました。さらに <strong>Letterbox（縦横比維持パディング）単独でも SigLIP 2 の縦長潰れを防ぎ 69% → 75%（+6.0pt）</strong>と極めて高コスパです。
+      </div>
+
+      <div class="demo-trio-strip">
+        <div class="demo-pair-card">
+          <div class="demo-trio-imgs">
+            <div class="demo-trio-item">
+              <img src="assets/bg_demo/K032_before.jpg" alt="K032 元画像" loading="lazy">
+              <span class="demo-trio-cap">元画像 (Query)</span>
+            </div>
+            <div class="demo-trio-item">
+              <img src="assets/bg_demo/K032_nobg.jpg" alt="K032 rembg侵食" loading="lazy">
+              <span class="demo-trio-cap ng">rembg ✕ 白太腿が欠損</span>
+            </div>
+            <div class="demo-trio-item">
+              <img src="assets/bg_demo/K032_crop.jpg" alt="K032 BBoxクロップ" loading="lazy">
+              <span class="demo-trio-cap ok">BBoxクロップ ○ 装甲保全</span>
+            </div>
+          </div>
+          <div class="demo-pair-label"><strong>K032 HG ガンダムエアリアル（T2）</strong>：白装甲がピクセル消去で侵食される典型事例</div>
+        </div>
+
+        <div class="demo-pair-card">
+          <div class="demo-trio-imgs">
+            <div class="demo-trio-item">
+              <img src="assets/bg_demo/K003_before.jpg" alt="K003 元画像" loading="lazy">
+              <span class="demo-trio-cap">元画像 (実環境机)</span>
+            </div>
+            <div class="demo-trio-item">
+              <img src="assets/bg_demo/K003_nobg.jpg" alt="K003 rembg" loading="lazy">
+              <span class="demo-trio-cap ng">rembg ✕ 人工エッジ化</span>
+            </div>
+            <div class="demo-trio-item">
+              <img src="assets/bg_demo/K003_crop.jpg" alt="K003 BBoxクロップ" loading="lazy">
+              <span class="demo-trio-cap ok">BBoxクロップ ○ 背景削減</span>
+            </div>
+          </div>
+          <div class="demo-pair-label"><strong>K003 RG RX-78-2（T3）</strong>：自然画素と光沢を保ったまま周辺ノイズ面積を大幅圧縮</div>
+        </div>
+
+        <div class="demo-pair-card">
+          <div class="demo-trio-imgs">
+            <div class="demo-trio-item">
+              <img src="assets/bg_demo/K025_before.jpg" alt="K025 元画像" loading="lazy">
+              <span class="demo-trio-cap">元画像 (T4劣化)</span>
+            </div>
+            <div class="demo-trio-item">
+              <img src="assets/bg_demo/K025_nobg.jpg" alt="K025 rembg" loading="lazy">
+              <span class="demo-trio-cap ng">rembg ✕ 右脚が崩落</span>
+            </div>
+            <div class="demo-trio-item">
+              <img src="assets/bg_demo/K025_crop.jpg" alt="K025 BBoxクロップ" loading="lazy">
+              <span class="demo-trio-cap ok">BBoxクロップ ○ 全身保持</span>
+            </div>
+          </div>
+          <div class="demo-pair-label"><strong>K025 HGCE フリーダム（T4）</strong>：低コントラスト劣化下でも BBox クロップは破綻しない</div>
+        </div>
+
+        <div class="demo-pair-card">
+          <div class="demo-trio-imgs">
+            <div class="demo-trio-item">
+              <img src="assets/bg_demo/K033_before.jpg" alt="K033 元画像" loading="lazy">
+              <span class="demo-trio-cap">元画像 (背面・マット)</span>
+            </div>
+            <div class="demo-trio-item">
+              <img src="assets/bg_demo/K033_nobg.jpg" alt="K033 rembg" loading="lazy">
+              <span class="demo-trio-cap ng">rembg ✕ 緑枠が残存</span>
+            </div>
+            <div class="demo-trio-item">
+              <img src="assets/bg_demo/K033_crop.jpg" alt="K033 BBoxクロップ" loading="lazy">
+              <span class="demo-trio-cap ok">BBoxクロップ ○ 背面明瞭</span>
+            </div>
+          </div>
+          <div class="demo-pair-label"><strong>K033 HG エアリアル改修型（T3）</strong>：背面ポーズは次段の「3アングル登録」で劇的に救済</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Deep Dive 2 & 3: Multi-View + CSLS Trap, and Patch/Lab Reranking -->
+    <div class="two-col">
+      <div class="figure-card">
+        <div class="figure-head">
+          <h3 class="figure-title">深掘り検証②：3アングル登録の集約法と「CSLS中心化の罠」</h3>
+          <span class="figure-caption">背面・強角度クエリ（T3実環境）で +20pt 級の劇的改善</span>
+        </div>
+        <div id="multiview-table-wrap"></div>
+        <div style="display:grid; grid-template-columns:repeat(3,1fr); gap:8px; margin-top:14px;">
+          <div style="text-align:center;">
+            <img src="assets/multiview_demo/K001_v1.jpg" alt="正面" style="width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:4px;border:1px solid var(--border);" loading="lazy">
+            <span style="font-size:0.74rem;color:var(--ink-muted);">View 1：正面立ち</span>
+          </div>
+          <div style="text-align:center;">
+            <img src="assets/multiview_demo/K001_v2.jpg" alt="背面" style="width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:4px;border:1px solid var(--border);" loading="lazy">
+            <span style="font-size:0.74rem;color:var(--ink-muted);">View 2：背面（バックパック）</span>
+          </div>
+          <div style="text-align:center;">
+            <img src="assets/multiview_demo/K001_v3.jpg" alt="斜め" style="width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:4px;border:1px solid var(--border);" loading="lazy">
+            <span style="font-size:0.74rem;color:var(--ink-muted);">View 3：斜め・俯瞰</span>
+          </div>
+        </div>
+        <div class="callout warn" style="margin:14px 0 0;" id="csls-trap-box">
+          <strong>【検証で判明したもう1つの罠】「カタログ平均中心化＆CSLS」はガンプラDBで逆効果：</strong><br>
+          画像検索の定石とされる「カタログ平均ベクトル減算＋カタログ間CSLSハブネス補正」を実測したところ、3面SigLIP 2の精度が <strong>79.0% → 68.0%（-11.0pt、T4は 56%→28%）</strong> へ急落しました。原因は①白背景カタログ平均を引くと実環境クエリがカタログから離れる方向へ回転するドメインシフト増幅、②RX-78-2×6種・SEED×8種など近似製品が多い人気シリーズほど「近傍密度が高いハブ」と誤減点されるためです。ガンプラDBでは素直な L2正規化コサイン空間＋3視点プロトタイプ平均が最適です。
+        </div>
+      </div>
+
+      <div class="figure-card">
+        <div class="figure-head">
+          <h3 class="figure-title">深掘り検証③：セグメンテーションマスクの正しい使い所（Top-12 局所＆色彩リランク）</h3>
+          <span class="figure-caption">Top-12候補のみ高速再計算（+16〜22ms）で 1枚 81%→84% / 3面 81%→86%</span>
+        </div>
+        <div style="font-size:0.86rem; color:var(--ink-secondary); line-height:1.75;">
+          <p style="margin-top:0;">深掘り①の通り「ピクセル背景消去した画像」を Vision-Language モデルへ直接入力するのは逆効果ですが、<strong>セグメンテーションマスク自体は「リランク段の領域指定」に使うと絶大な威力</strong>を発揮します。</p>
+          <p><strong>1. 前景マスク限定 Lab 色度ヒストグラム（Step 5：81% → 83%）：</strong><br>
+          背景ピクセルを除外した前景領域のみで Lab 色空間の色度（a*, b*）と粗い明度（L）の Bhattacharyya 類似度を計算。照明明度変化に強く、シャア専用（赤）vs 量産機（緑）、Mk-II白 vs ティターンズ紺、ユニコーン白 vs バンシィ黒の色違い誤認を確実に引き剥がします。</p>
+          <p><strong>2. DINOv2 16×16 空間パッチ非対称 MaxSim（Step 6：83% → 84% / Step 7：86%）：</strong><br>
+          DINOv2 のパッチ特徴から前景マスクに重なるトークンのみを抽出し、クエリの各部位パッチに最も近いカタログ側パッチ類似度を平均化（ColBERT for Vision）。ポーズが大きく崩れた実環境（T3/T4）でも頭部アンテナ・胸部ダクト・バックパックの局所一致を高く評価できます。</p>
+          <p style="margin-bottom:0;"><strong>3. 3視点プロトタイプ × 3視点パッチ再順位の相乗効果：</strong><br>
+          1次検索は 3アングルの L2正規化プロトタイプ平均で単視点ノイズを抑えつつ Top-12 を広く捕捉し（Top-3 91%、Top-5 95%）、2次リランクで「正面・背面・斜め」それぞれの空間パッチ＆Lab色度の最大一致を取ることで、<strong>Top-1 86.0%・Top-3 94.0%・MRR 0.902</strong> に到達します。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =================================================================== -->
+  <!-- SECTION 04: ERROR ANALYSIS & CASE STUDIES                           -->
+  <!-- =================================================================== -->
+  <section class="section" id="errors">
+    <div class="section-header">
+      <span class="section-num">SECTION 04</span>
+      <h2>誤認識・救済事例の徹底エラー分析（なぜ間違うのか？）</h2>
+      <p class="section-desc">
+        最終パイプライン（Step 7）で「初期ベースラインの誤認識をどれだけ救済できたか」と「それでも残った限界事例14件の正体」を、実際の画像ペアとスコア付きで検証します。
+      </p>
+    </div>
+
+    <div class="kpi-strip" id="error-kpis" style="margin-top:0;">
+      <div class="kpi-card">
+        <div class="kpi-label">ベースライン誤認 → 最終構成で救済</div>
+        <div class="kpi-value positive" id="err-rescued">-- 件</div>
+        <div class="kpi-sub">Step 0 不正解から Step 7 正解へ反転</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">最終構成の残存エラー総数</div>
+        <div class="kpi-value" id="err-remaining">-- 件</div>
+        <div class="kpi-sub" id="err-remaining-sub">全100件中（Top-3圏内救済数を含む）</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">残存エラーのうち「同MS・別グレード誤認」</div>
+        <div class="kpi-value accent" id="err-same-ms">-- 件</div>
+        <div class="kpi-sub">MS名自体は正解だがHG/RG/MG等で取り違え</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">近似57件クラスタの最終 Top-1</div>
+        <div class="kpi-value" id="err-hard-acc">--%</div>
+        <div class="kpi-sub" id="err-uniq-acc">単独43機体の最終 Top-1: --%</div>
+      </div>
+    </div>
+
+    <div class="tab-bar" role="tablist">
+      <button class="tab-btn active" data-case-tab="rescued">改善で救済できた代表事例 (Step 0 ✕ → Step 7 ○)</button>
+      <button class="tab-btn" data-case-tab="still_hard">最終構成でも難しかった限界事例 (Step 7 ✕)</button>
+    </div>
+
+    <div class="case-grid" id="case-study-grid"></div>
+  </section>
+
+  <!-- =================================================================== -->
+  <!-- SECTION 05: OPEN-SET REJECTION                                      -->
+  <!-- =================================================================== -->
+  <section class="section" id="openset">
+    <div class="section-header">
+      <span class="section-num">SECTION 05</span>
+      <h2>実運用に必須：「カタログ外（該当なし）」判定とUI閾値シミュレーター</h2>
+      <p class="section-desc">
+        実際のWebアプリでは、ユーザーが<strong>カタログ未登録の製品</strong>を撮影するケースが必ず発生します。登録済み100件に加え、未登録キット20件（うち10件は「MGサザビーVer.Ka」「HGバンシィ・ノルン」「RGフォースインパルスSpecII」など既存カタログに酷似した高難度未知品）を用いて、判定スコアと現実的なUI閾値設計を検証しました。
+      </p>
+    </div>
+
+    <div class="two-col">
+      <div class="figure-card">
+        <div class="figure-head">
+          <h3 class="figure-title">未知製品検知 ROC曲線（Raw Top-1 vs マージン vs 統合信頼度）</h3>
+          <span class="figure-caption" id="openset-caption">100 Known vs 20 Out-of-Catalog Unknowns</span>
+        </div>
+        <div id="roc-svg-wrap"></div>
+        <div class="callout" style="margin:14px 0 0;" id="openset-breakdown-note">
+          データ読込中...
+        </div>
+      </div>
+
+      <div class="figure-card">
+        <div class="figure-head">
+          <h3 class="figure-title">インタラクティブ閾値シミュレーター（統合信頼度スコア）</h3>
+          <span class="figure-caption">スライダーを動かして「自動特定」と「該当なし棄却」のトレードオフを確認</span>
+        </div>
+        <div class="sim-controls">
+          <label for="thr-slider">判定閾値（Combined Confidence）:</label>
+          <input type="range" id="thr-slider" min="0.40" max="0.95" step="0.01" value="0.64">
+          <span class="num" id="thr-val" style="font-weight:700;font-size:1rem;">0.64</span>
+        </div>
+        <div class="sim-metrics">
+          <div class="sim-metric">
+            <div class="k">登録済みの受容率 (TPR)</div>
+            <div class="v" id="sim-tpr" style="color:var(--emerald)">--%</div>
+          </div>
+          <div class="sim-metric">
+            <div class="k">未知品の正しい棄却率 (TNR)</div>
+            <div class="v" id="sim-tnr" style="color:var(--cobalt)">--%</div>
+          </div>
+          <div class="sim-metric">
+            <div class="k">未知品の誤通過数 (/20)</div>
+            <div class="v" id="sim-fp" style="color:var(--vermilion)">--</div>
+          </div>
+          <div class="sim-metric">
+            <div class="k">登録済みの見逃し数 (/100)</div>
+            <div class="v" id="sim-fn" style="color:var(--amber)">--</div>
+          </div>
+        </div>
+        <div class="callout good" style="margin:0;">
+          <strong>実測から導かれた「3段階ハイブリッドUI」の必然性：</strong><br>
+          カタログ外の半数が「既存と同一MSの別グレード」である現実環境では、単一閾値だけで完全分離することはできません。以下3段階分岐が実用解です：<br>
+          ① <strong>確信度 高（Confidence ≥ τ<sub>high</sub> かつ Margin ≥ 0.025）</strong>：製品を1位で自動確定表示<br>
+          ② <strong>確信度 中（グレーゾーンまたは僅差）</strong>：<strong>Top-3候補（捕捉率94%）</strong>を並べてユーザー選択、または VLM（Gemini Flash等）へ最終照合<br>
+          ③ <strong>確信度 低（Confidence &lt; τ<sub>low</sub>）</strong>：「カタログ未登録の可能性が高いです」と案内し、新規登録フローへ誘導
+        </div>
+      </div>
+    </div>
+
+    <div class="figure-card">
+      <div class="figure-head">
+        <h3 class="figure-title">カタログ外・未知キット20件の最高類似スコア一覧</h3>
+        <span class="figure-caption">既存カタログの近似機体とどれだけ類似してしまうか（なぜ「同MSの別グレード未知品」が難しいかを確認）</span>
+      </div>
+      <div class="table-wrap" style="margin-bottom:0;">
+        <table>
+          <thead>
+            <tr>
+              <th>未知ID</th>
+              <th>未登録キット名</th>
+              <th>難易度</th>
+              <th>カタログ内 最類似ヒット（誤誘引先）</th>
+              <th class="num">Top-1 類似度</th>
+              <th class="num">Top1-Top2 差</th>
+            </tr>
+          </thead>
+          <tbody id="unknown-tbody"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- =================================================================== -->
+  <!-- SECTION 06: INTERACTIVE 100-KIT BENCHMARK EXPLORER                  -->
+  <!-- =================================================================== -->
+  <section class="section" id="explorer">
+    <div class="section-header">
+      <span class="section-num">SECTION 06</span>
+      <h2>全100件カタログ＆評価画像 インタラクティブ・エクスプローラー</h2>
+      <p class="section-desc">
+        検証に使用した全100組の「カタログ画像（左）」と「評価画像（右）」、および初期ベースライン（Step 0）と最終推奨構成（Step 7）の判定結果をすべて閲覧できます。各カードをクリックするとTop-3候補とスコア詳細が開きます。
+      </p>
+    </div>
+
+    <div class="explorer-toolbar">
+      <input type="search" id="exp-search" placeholder="キット名・シリーズ名・IDで検索（例: RX-78, ザク, エアリアル, RG）">
+      <select id="exp-tier">
+        <option value="ALL">すべての難易度ティア</option>
+        <option value="T1_pose">T1: ポーズ・アングル変化</option>
+        <option value="T2_closeup">T2: 近接・部分ショット</option>
+        <option value="T3_wild_bg">T3: 実環境・雑多背景</option>
+        <option value="T4_hard_deg">T4: 高難度・強角度劣化</option>
+      </select>
+      <select id="exp-grade">
+        <option value="ALL">すべてのグレード</option>
+        <option value="HG">HG</option>
+        <option value="RG">RG</option>
+        <option value="MG">MG</option>
+        <option value="PG">PG</option>
+      </select>
+      <select id="exp-group">
+        <option value="ALL">すべての機体グループ</option>
+        <option value="HARD_ONLY">近似クラスタのみ (57件)</option>
+        <option value="RX-78-2">RX-78-2系 (6種)</option>
+        <option value="ZAKU-II">ザクII系 (5種)</option>
+        <option value="UNICORN">ユニコーン・バンシィ系 (5種)</option>
+        <option value="NU-SAZABI">ν・Hi-ν・サザビー系 (6種)</option>
+        <option value="SEED-MAIN">SEED ストライク/フリーダム系 (8種)</option>
+        <option value="WFM-GUNDAM">水星の魔女 ガンダム系 (5種)</option>
+        <option value="COLOR-VAR">純カラバリ対 (Mk-II/ズゴック 4種)</option>
+        <option value="UNIQUE">単独機体 (43件)</option>
+      </select>
+      <select id="exp-status">
+        <option value="ALL">すべての判定結果</option>
+        <option value="rescued">改善で救済 (Step0 ✕ → Step7 ○)</option>
+        <option value="still_hard">最終構成でエラー (Step7 ✕)</option>
+        <option value="both_ok">両方正解 (Step0 ○ / Step7 ○)</option>
+      </select>
+      <span class="explorer-count" id="exp-count">100 / 100 件</span>
+    </div>
+
+    <div class="kit-grid" id="kit-grid"></div>
+  </section>
+
+  <!-- =================================================================== -->
+  <!-- SECTION 07: WEB APP ARCHITECTURE & IMPLEMENTATION ROADMAP           -->
+  <!-- =================================================================== -->
+  <section class="section" id="architecture">
+    <div class="section-header">
+      <span class="section-num">SECTION 07</span>
+      <h2>ガンプラ特定Webアプリ 実装アーキテクチャ＆運用ロードマップ</h2>
+      <p class="section-desc">
+        ここまでの実測結果に基づき、予算・カタログ件数・求める精度レベル別に<strong>3つのWebアプリ構成パターン</strong>と、実際に精度を底上げするためのカタログ登録UX・VLM 2段階判定設計を提案します。
+      </p>
+    </div>
+
+    <div class="figure-card">
+      <div class="figure-head">
+        <h3 class="figure-title">推奨推論パイプライン全体図（本検証の最高精度 Step 7 構成）</h3>
+        <span class="figure-caption">自然画素BBoxクロップ → SigLIP 2/1 TTA融合 → 3面プロトタイプ検索 → DINOv2パッチ＆前景Labリランク → 閾値/VLM分岐</span>
+      </div>
+      <div class="pipeline-flow">
+        <div class="pipe-step">
+          <div class="p-idx">STAGE 01</div>
+          <div class="p-title">被写体検出BBoxクロップ</div>
+          <div class="p-desc">軽量u2netpで外接矩形＋10%余白を自然画素のまま切出し（＋Letterbox）。白装甲を壊すピクセル消去は行わない</div>
+        </div>
+        <div class="pipe-step">
+          <div class="p-idx">STAGE 02</div>
+          <div class="p-title">2系統VLエンコード</div>
+          <div class="p-desc">SigLIP 2 Base-384（元/クロップ/反転/上半身TTA）とSigLIP Base-384を並列抽出しL2融合</div>
+        </div>
+        <div class="pipe-step">
+          <div class="p-idx">STAGE 03</div>
+          <div class="p-title">3面プロトタイプ検索</div>
+          <div class="p-desc">Qdrant / pgvectorで3アングル平均プロトタイプDBから素直なコサイン検索しTop-12を数msで抽出</div>
+        </div>
+        <div class="pipe-step">
+          <div class="p-idx">STAGE 04</div>
+          <div class="p-title">局所パッチ＆色彩リランク</div>
+          <div class="p-desc">ここで初めて前景マスクを使用。Top-12に対しDINOv2空間パッチMaxSim＋前景Lab色度で再順位（+20ms）</div>
+        </div>
+        <div class="pipe-step">
+          <div class="p-idx">STAGE 05</div>
+          <div class="p-title">信頼度分岐 / VLM確認</div>
+          <div class="p-desc">高確信→1位確定 / 僅差→Top-3候補(94%)提示 or VLM最終判定 / 低確信→未登録案内</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="arch-grid">
+      <div class="arch-card">
+        <span class="arch-tag">PATTERN A · コスト ¥0 / 静的配信</span>
+        <h3>完全クライアントサイド構成</h3>
+        <p>Cloudflare Pages / 静的ホスティング上で完結。ブラウザの WebGPU / WASM で推論し、カタログベクトルは IndexedDB / JSON に保持。</p>
+        <ul class="arch-specs">
+          <li><strong>モデル:</strong> <code>SigLIP-Base / SigLIP 2 (ONNX q4/fp16)</code> + <code>u2netp (4.6MB)</code></li>
+          <li><strong>推論基盤:</strong> Transformers.js v3 / ONNX Runtime Web（WebGPU）</li>
+          <li><strong>適した規模:</strong> カタログ 〜1,500製品（3視点プロトタイプ ≈ 約4.5MB）</li>
+          <li><strong>ランニング費:</strong> <strong>¥0 / 月</strong>（画像が外部送信されない完全プライバシー保護）</li>
+          <li><strong>注意点:</strong> 初回モデルDLが約80〜120MB発生。GPU非搭載スマホでは数秒待機。</li>
+        </ul>
+      </div>
+
+      <div class="arch-card recommended">
+        <span class="arch-tag">PATTERN B · 推奨・標準本番構成</span>
+        <h3>ハイブリッド Web API 構成</h3>
+        <p>本検証の最高精度パイプライン（SigLIP 2 + SigLIP 1 + DINOv2局所パッチ＆Lab色彩リランク + 3アングル登録）をそのまま本番実装する王道構成。</p>
+        <ul class="arch-specs">
+          <li><strong>フロント:</strong> Next.js / Vite（撮影ガイド枠・被写体BBox確認プレビューUI）</li>
+          <li><strong>バックエンド:</strong> FastAPI + ONNX Runtime / PyTorch + Qdrant（or Supabase pgvector）</li>
+          <li><strong>適した規模:</strong> 100 〜 50,000製品以上（HNSW検索は数ms）</li>
+          <li><strong>推論速度:</strong> GPU（T4/L4等）で <strong>~90ms</strong> ／ CPU 4コアで ~1.2s（軽量版SigLIP 2単独＋BBox＋3面でも約0.6s）</li>
+          <li><strong>強み:</strong> 全ユーザーでカタログ共有・即時登録・高精度リランクを両立。</li>
+        </ul>
+      </div>
+
+      <div class="arch-card">
+        <span class="arch-tag">PATTERN C · 同機体別グレード極限精度</span>
+        <h3>ベクトル検索 ＋ VLM 2段階判定</h3>
+        <p>Pattern B の出力で「Top-1 と Top-2 が僅差（Margin &lt; 0.025）」や「確信度中」の時だけ、クエリと候補Top-5をVLM（Gemini 2.5 Flash等）へ渡して最終識別。</p>
+        <ul class="arch-specs">
+          <li><strong>呼出条件:</strong> 全クエリの約20〜30%（同MS別グレード衝突時や低確信時のみ発動）</li>
+          <li><strong>VLMの役割:</strong> 「RG特有の精密モールド/デカール」「HGの簡潔な分割」「MGのプロポーション」や「該当なし（未知）」を視覚比較で言語推論</li>
+          <li><strong>APIコスト目安:</strong> 1,000判定あたり <strong>約15〜40円</strong>（Gemini Flash級・条件発動時）</li>
+          <li><strong>効果:</strong> Top-5到達率 <strong>95.0%</strong> の候補群から最終1位を厳選でき、残存エラーと近似未知品の誤認を大幅圧縮。</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>アプローチ比較</th>
+            <th>学習データ要否</th>
+            <th>新製品追加の即時性</th>
+            <th>同MS別グレード識別</th>
+            <th>月額運用コスト目安</th>
+            <th>推奨フェーズ</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Pattern A（静的・ブラウザ推論）</strong></td>
+            <td>不要（ゼロショット）</td>
+            <td>即時（JSON再生成のみ）</td>
+            <td>高（SigLIP 2単体＋BBox＋3面）</td>
+            <td class="num">¥0</td>
+            <td>MVP・個人コレクション管理（〜1,500件）</td>
+          </tr>
+          <tr class="highlight-row">
+            <td><strong>Pattern B（ハイブリッドWeb API）</strong></td>
+            <td>不要（ゼロショット）</td>
+            <td>即時（1製品&lt;1秒で登録）</td>
+            <td>高（SigLIP 2+1＋DINOv2パッチ＋Lab）</td>
+            <td class="num">¥1,500〜¥8,000</td>
+            <td>一般公開Webアプリ本番（推奨ベースライン）</td>
+          </tr>
+          <tr>
+            <td><strong>Pattern C（Pattern B ＋ 僅差時VLM）</strong></td>
+            <td>不要（ゼロショット）</td>
+            <td>即時</td>
+            <td>最高（Top-5 95%からVLM厳選）</td>
+            <td class="num">従量 +¥15〜40 / 1,000件</td>
+            <td>査定・買取・EC出品支援など高精度要件</td>
+          </tr>
+          <tr>
+            <td><strong>追加学習（SigLIP 2 LoRA / ArcFace）</strong></td>
+            <td>製品あたり複数枚必要</td>
+            <td>再学習なしで追加可（定期更新）</td>
+            <td>最高（ガンプラ専用空間へ最適化）</td>
+            <td class="num">学習GPU費 + API運用費</td>
+            <td>ユーザー投稿が数万枚貯まった第2フェーズ</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="figure-card">
+      <div class="figure-head">
+        <h3 class="figure-title">Pattern C 用：僅差Top-5候補をVLMで最終識別する実践プロンプト例</h3>
+        <span class="figure-caption">1枚のクエリ画像＋候補5枚の番号付きコンタクトシートを入力し構造化JSONで返却</span>
+      </div>
+      <pre class="code-block">あなたはガンプラ（HG/RG/MG/PG）の製品同定スペシャリストです。
+画像1はユーザーが撮影した評価画像、画像2は候補1〜5のカタログ一覧です。
+以下の観点で細部を比較し、最も一致する候補番号をJSONで回答してください：
+  1) パーツ分割・パネルライン密度（RG/MGは精密な色分け・モールドが多い、HGは面がシンプル）
+  2) 頭部アンテナ形状・胸部ダクト・肩アーマー・膝関節・足首の固有造形
+  3) 配色・マーキング・バックパック/武装の特徴（背景・ポーズ・照明差は無視すること）
+該当製品が候補1〜5のいずれにも明確に一致しない場合（別グレードの未登録キット等）は candidate_id: null を返してください。
+出力形式: {"candidate_id": 1..5 | null, "confidence": 0.0..1.0, "reason_jp": "判定根拠を1文で"}</pre>
+    </div>
+
+    <div class="figure-card">
+      <div class="figure-head">
+        <h3 class="figure-title">精度をさらに伸ばすための「カタログ登録UX」＆「継続改善」チェックリスト</h3>
+        <span class="figure-caption">モデル選定と同じくらい、データ登録時の運用設計が精度を左右する</span>
+      </div>
+      <div class="three-col" style="margin-bottom:0;">
+        <div>
+          <h4 style="margin:0 0 8px;font-size:0.92rem;">1. 登録時の3視点ガイド</h4>
+          <p style="margin:0;font-size:0.83rem;color:var(--ink-secondary);">カタログ登録画面で「①正面（必須）②背面（推奨）③斜め/武装展開（任意）」の3スロットを用意。1枚でも登録可能にしつつ、複数登録を促すだけで背面・アクション撮影の精度が大きく底上げされます。</p>
+        </div>
+        <div>
+          <h4 style="margin:0 0 8px;font-size:0.92rem;">2. 登録時メタデータ絞り込み</h4>
+          <p style="margin:0;font-size:0.83rem;color:var(--ink-secondary);">検索画面に任意の「グレード（HG/RG/MG）」「作品シリーズ」「メインカラー」フィルタを併設すると、最も難しい同機体異グレード衝突をユーザー補助で100%回避できます。</p>
+        </div>
+        <div>
+          <h4 style="margin:0 0 8px;font-size:0.92rem;">3. ユーザー選択フィードバック</h4>
+          <p style="margin:0;font-size:0.83rem;color:var(--ink-secondary);">Top-3（捕捉率94%）からユーザーが正解を選んだ評価画像を「追加参照ベクトル（Hard Example）」として該当製品のプロトタイプ群へ蓄積すれば、使われるほど実写ドメインに強いDBへ自動成長します。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- Kit Detail Modal -->
+<div class="modal-backdrop" id="kit-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+  <div class="modal-dialog">
+    <div class="modal-top">
+      <div>
+        <div class="case-sub" id="modal-sub"></div>
+        <h3 id="modal-title" style="margin:4px 0 0; font-size:1.15rem;"></h3>
+      </div>
+      <button class="modal-close" id="modal-close" aria-label="閉じる">×</button>
+    </div>
+    <div class="modal-photos">
+      <figure class="modal-photo-box" style="margin:0;">
+        <img id="modal-cat-img" alt="カタログ画像">
+        <figcaption>登録カタログ画像（正面素立ち）</figcaption>
+      </figure>
+      <figure class="modal-photo-box" style="margin:0;">
+        <img id="modal-eval-img" alt="評価画像">
+        <figcaption id="modal-eval-cap">評価クエリ画像</figcaption>
+      </figure>
+    </div>
+    <div id="modal-comparison" style="margin-bottom:14px; font-size:0.85rem;"></div>
+    <h4 style="margin:0 0 10px; font-size:0.9rem;">最終推奨パイプライン（Step 7）上位3候補</h4>
+    <div id="modal-cands"></div>
+    <div style="margin-top:14px; font-size:0.78rem; color:var(--ink-muted);" id="modal-source-link"></div>
+  </div>
+</div>
+
+<footer>
+  <div class="container">
+    <p><strong>ガンプラ等の製品特定Webアプリ 技術検証レポート（100カタログ × 100評価画像＋未知20件）</strong></p>
+    <p>
+      <strong>画像出典・ライセンス表記：</strong>
+      本検証で使用したガンプラ組み立て実写写真は <a href="https://www.dalong.net/" target="_blank" rel="noopener">Dalong.net</a>（非営利個人利用における自由複製・改変許可規約に基づく研究・技術検証利用）より取得・加工しています。実環境シミュレート（Tier 3 / Tier 4）の背景写真には Wikimedia Commons の CC0 / Public Domain / CC BY ライセンス写真を使用しています。
+    </p>
+    <p>本サイトは技術検証およびWebアプリ設計資料の共有を目的とした非営利プロジェクトです。</p>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

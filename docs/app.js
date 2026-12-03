@@ -1,0 +1,824 @@
+/* ==========================================================================
+   Gunpla Visual Identification Report — Interactive Data & Visualization App
+   ========================================================================== */
+
+const TIER_LABELS = {
+  T1_pose: "T1 ポーズ変化",
+  T2_closeup: "T2 近接・部分",
+  T3_wild_bg: "T3 実環境背景",
+  T4_hard_deg: "T4 高難度劣化",
+};
+
+const FAMILY_CLASS = {
+  "自己教師ありViT": "ssl",
+  "Vision-Language": "vl",
+  "教師ありCNN": "cnn",
+  "古典特徴量": "",
+};
+
+const FAMILY_BAR_CLASS = {
+  "自己教師ありViT": "",
+  "Vision-Language": "emerald",
+  "教師ありCNN": "amber",
+  "古典特徴量": "slate",
+};
+
+let DATA = null;
+let currentSort = { key: "top1", asc: false };
+let currentCaseTab = "rescued";
+
+function heatStyle(val) {
+  if (val >= 90) return "background:#dcfce7;color:#14532d;";
+  if (val >= 76) return "background:#e0f2fe;color:#0c4a6e;";
+  if (val >= 56) return "background:#fef9c3;color:#713f12;";
+  if (val >= 35) return "background:#ffedd5;color:#7c2d12;";
+  return "background:#fee2e2;color:#7f1d1d;";
+}
+
+function esc(s) {
+  return String(s ?? "")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
+}
+
+function fmtDelta(d, decimals = 1) {
+  const s = d >= 0 ? `+${d.toFixed(decimals)}` : d.toFixed(decimals);
+  return `<span class="delta-badge ${d < 0 ? "warn" : ""}">${s}</span>`;
+}
+
+// --------------------------------------------------------------------------
+// 1. Scroll progress & active nav highlight
+// --------------------------------------------------------------------------
+function setupScrollUI() {
+  const bar = document.getElementById("scroll-progress");
+  const navLinks = Array.from(document.querySelectorAll(".nav-links a"));
+  const sections = navLinks
+    .map((a) => document.querySelector(a.getAttribute("href")))
+    .filter(Boolean);
+
+  function onScroll() {
+    const h = document.documentElement;
+    const pct = (h.scrollTop / Math.max(1, h.scrollHeight - h.clientHeight)) * 100;
+    bar.style.width = `${Math.min(100, Math.max(0, pct))}%`;
+
+    const y = window.scrollY + 120;
+    let activeId = sections[0]?.id;
+    for (const sec of sections) {
+      if (sec.offsetTop <= y) activeId = sec.id;
+    }
+    navLinks.forEach((a) => {
+      a.classList.toggle("active", a.getAttribute("href") === `#${activeId}`);
+    });
+  }
+  window.addEventListener("scroll", onScroll, { passive: true });
+  onScroll();
+}
+
+// --------------------------------------------------------------------------
+// 2. Hero KPIs & Executive Summary Hydration
+// --------------------------------------------------------------------------
+function renderSummaryKPIs() {
+  const base = DATA.ablation[0];
+  const best = DATA.ablation[DATA.ablation.length - 1];
+  const delta = (best.top1 - base.top1).toFixed(1);
+  const auc = DATA.open_set.combined_conf.auroc;
+  const bd = DATA.open_set.breakdown || {};
+
+  document.getElementById("kpi-base-t1").textContent = `${base.top1.toFixed(1)}%`;
+  document.getElementById("kpi-base-sub").textContent =
+    `Top-3: ${base.top3.toFixed(1)}% / MRR: ${base.mrr.toFixed(3)}（実環境T3: ${base.tiers.T3_wild_bg.top1}%, 高難度T4: ${base.tiers.T4_hard_deg.top1}%）`;
+
+  document.getElementById("kpi-best-t1").innerHTML =
+    `${best.top1.toFixed(1)}% <span class="delta-badge">+${delta} pt</span>`;
+  document.getElementById("kpi-best-sub").textContent =
+    `MRR: ${best.mrr.toFixed(3)} ／ 実環境T3: ${best.tiers.T3_wild_bg.top1}% ／ 高難度T4: ${best.tiers.T4_hard_deg.top1}%`;
+
+  document.getElementById("kpi-best-t3").textContent = `${best.top3.toFixed(1)}%`;
+  document.getElementById("kpi-best-t3-sub").textContent =
+    `Top-5 到達率: ${best.top5.toFixed(1)}%（候補3件UIで実用レベル到達）`;
+
+  document.getElementById("kpi-auc").textContent = auc.toFixed(3);
+  document.getElementById("kpi-auc-sub").textContent =
+    `独立未知キット AUROC ${bd.easy_unk_auroc ? bd.easy_unk_auroc.toFixed(3) : "--"} ／ 近似別グレード未知 ${bd.hard_unk_auroc ? bd.hard_unk_auroc.toFixed(3) : "--"}`;
+
+  // Hydrate Executive Summary bullets with 100% real measured metrics
+  const s2 = DATA.backbones.find((b) => b.key === "siglip2_b384");
+  const s1 = DATA.backbones.find((b) => b.key === "siglip_b384");
+  const cb = DATA.backbones.find((b) => b.key === "clip_vit_b32");
+  const db = DATA.backbones.find((b) => b.key === "dinov2_vitb14");
+  const a2 = DATA.ablation.find((a) => a.key === "A2_bbox_crop");
+  const a4 = DATA.ablation.find((a) => a.key === "A4_ensemble");
+  const a6 = DATA.ablation.find((a) => a.key === "A6_patch_rerank");
+  const dp = DATA.dinov2_patch_discovery;
+  const nf = DATA.neg_findings;
+
+  if (s2 && s1 && cb && db) {
+    document.getElementById("tk-1").innerHTML =
+      `生画像・1枚登録の同一条件で <strong>SigLIP 2 Base-384（${s2.top1}%）</strong>・<strong>SigLIP Base-384（${s1.top1}%・T1ポーズ100%）</strong> が CLIP-B/32（${cb.top1}%）や DINOv2-B グローバル（${db.top1}%）を圧倒。2モデルの融合だけでカタログ1枚のまま <strong>${a4 ? a4.top1 : 81}%</strong> に到達します。`;
+  }
+  if (a2 && nf) {
+    document.getElementById("tk-2").innerHTML =
+      `白い装甲のガンプラにピクセル単位の背景消去（IS-Net）をかけると白太腿やアンテナが侵食され、SigLIP 2 が <strong>${nf.pixel_rembg_siglip2.before}% → ${nf.pixel_rembg_siglip2.after}%（${nf.pixel_rembg_siglip2.delta}pt）</strong> へ暴落。一方、自然画素を保つ<strong>「被写体検出BBoxクロップ」</strong>は全5モデルで一律改善（SigLIP 1で+8pt）、<strong>Letterbox単独</strong>でも <strong>${nf.letterbox_siglip2.before}% → ${nf.letterbox_siglip2.after}%（+${nf.letterbox_siglip2.delta}pt）</strong> を達成しました。`;
+  }
+  if (a6 && dp) {
+    document.getElementById("tk-3").innerHTML =
+      `DINOv2-B はグローバル表現ではポーズ差に弱く <strong>${dp.global_nobg}%</strong> に留まる一方、前景16×16パッチの<strong>局所MaxSim</strong>なら <strong>${dp.patch_maxsim_nobg}%（+${(dp.patch_maxsim_nobg - dp.global_nobg).toFixed(1)}pt）</strong> へ急回復。Top-12 候補に対する<strong>前景Lab色度＋DINOv2パッチ再順位</strong>で、カタログ1枚のまま <strong>Top-1 ${a6.top1}%（Top-3 ${a6.top3}%）</strong> まで伸ばせます。`;
+  }
+  if (a6 && best && nf) {
+    document.getElementById("tk-4").innerHTML =
+      `正面1枚では背面アクションポーズに物理的限界があります。正面・背面・斜めの3アングル登録＋3視点パッチ再順位で <strong>Top-1 ${best.top1}%（Top-3 ${best.top3}% / 実環境T3 ${best.tiers.T3_wild_bg.top1}%）</strong> へ到達。なおカタログ平均中心化＋CSLSは近似クラスタを誤減点し <strong>${nf.csls_centering_3v.before}% → ${nf.csls_centering_3v.after}%（${nf.csls_centering_3v.delta}pt）</strong> と逆効果でした。`;
+  }
+  const sameMsRatio = best.total_errors > 0
+    ? Math.round((best.same_ms_wrong_grade / best.total_errors) * 100)
+    : 0;
+  const top3Saved = DATA.kits.filter((k) => !k.af_hit1 && k.af_hit3).length;
+  document.getElementById("tk-5").innerHTML =
+    `最終構成の残存エラー ${best.total_errors} 件のうち <strong>${best.same_ms_wrong_grade} 件（${sameMsRatio}%）は「同MSの別グレード誤認」</strong>、かつ <strong>${top3Saved} 件は Top-3 候補内に正解を捕捉済み</strong>。統合信頼度とマージンによる「1位確定 / Top-3・VLM確認 / 未登録」の3段階UIが実用完成度を決めます。`;
+
+  // Hydrate DINOv2 discovery box in Section 02
+  if (dp) {
+    const gEl = document.getElementById("dino-g-val");
+    const pEl = document.getElementById("dino-p-val");
+    if (gEl) gEl.textContent = `${dp.global_nobg.toFixed(1)}%`;
+    if (pEl) pEl.textContent = `${dp.patch_maxsim_nobg.toFixed(1)}%（+${(dp.patch_maxsim_nobg - dp.global_nobg).toFixed(1)}pt）`;
+  }
+}
+
+// --------------------------------------------------------------------------
+// 3. Section 02: Backbone Bars, Sortable Table, Pareto Scatter SVG
+// --------------------------------------------------------------------------
+function renderBackbones() {
+  const sorted = [...DATA.backbones].sort((a, b) => b.top1 - a.top1);
+  const barsEl = document.getElementById("backbone-bars");
+  barsEl.innerHTML = sorted
+    .map((b) => {
+      const barCls = FAMILY_BAR_CLASS[b.family] || "";
+      return `
+      <div class="bar-row">
+        <div class="bar-label" title="${esc(b.method)}">
+          ${esc(b.method)}
+          <small>${esc(b.family)}${b.dim ? ` · ${b.dim}d` : ""}</small>
+        </div>
+        <div class="bar-track">
+          <div class="bar-fill-top5" style="width:${b.top5}%"></div>
+          <div class="bar-fill-top1 ${barCls}" style="width:${b.top1}%"></div>
+        </div>
+        <div class="bar-val">${b.top1.toFixed(1)}% <span>/ ${b.top5.toFixed(0)}%</span></div>
+      </div>`;
+    })
+    .join("");
+
+  renderBackboneTable();
+  renderParetoSVG(sorted);
+}
+
+function renderBackboneTable() {
+  const rows = [...DATA.backbones].sort((a, b) => {
+    const k = currentSort.key;
+    const va = typeof a[k] === "string" ? a[k] : Number(a[k]);
+    const vb = typeof b[k] === "string" ? b[k] : Number(b[k]);
+    if (va < vb) return currentSort.asc ? -1 : 1;
+    if (va > vb) return currentSort.asc ? 1 : -1;
+    return 0;
+  });
+
+  const bestTop1 = Math.max(...rows.map((r) => r.top1));
+  const tbody = document.getElementById("backbone-tbody");
+  tbody.innerHTML = rows
+    .map((r) => {
+      const fcls = FAMILY_CLASS[r.family] || "";
+      const t1 = r.tiers.T1_pose.top1;
+      const t2 = r.tiers.T2_closeup.top1;
+      const t3 = r.tiers.T3_wild_bg.top1;
+      const t4 = r.tiers.T4_hard_deg.top1;
+      return `
+      <tr class="${r.top1 === bestTop1 ? "highlight-row" : ""}">
+        <td><strong>${esc(r.method)}</strong></td>
+        <td><span class="family-pill ${fcls}">${esc(r.family)}</span></td>
+        <td class="num"><strong>${r.top1.toFixed(1)}%</strong></td>
+        <td class="num">${r.top3.toFixed(1)}%</td>
+        <td class="num">${r.top5.toFixed(1)}%</td>
+        <td class="num">${r.mrr.toFixed(3)}</td>
+        <td class="num"><span class="heat-cell" style="${heatStyle(t1)}">${t1.toFixed(0)}%</span></td>
+        <td class="num"><span class="heat-cell" style="${heatStyle(t2)}">${t2.toFixed(0)}%</span></td>
+        <td class="num"><span class="heat-cell" style="${heatStyle(t3)}">${t3.toFixed(0)}%</span></td>
+        <td class="num"><span class="heat-cell" style="${heatStyle(t4)}">${t4.toFixed(0)}%</span></td>
+        <td class="num">${r.hard_group_top1.toFixed(1)}%</td>
+        <td class="num">${r.same_ms_wrong_grade}件</td>
+        <td class="num">${r.latency_ms.toFixed(0)}</td>
+      </tr>`;
+    })
+    .join("");
+}
+
+function setupTableSort() {
+  document.querySelectorAll("#backbone-table th.sortable").forEach((th) => {
+    th.addEventListener("click", () => {
+      const key = th.dataset.sort;
+      if (currentSort.key === key) {
+        currentSort.asc = !currentSort.asc;
+      } else {
+        currentSort = { key, asc: key === "latency_ms" || key === "method" };
+      }
+      renderBackboneTable();
+    });
+  });
+}
+
+function renderParetoSVG(models) {
+  const W = 500, H = 315, padL = 48, padR = 26, padT = 22, padB = 42;
+  const minLog = Math.log10(4);
+  const maxLog = Math.log10(Math.max(2200, ...models.map((m) => m.latency_ms * 1.6)));
+  const xOf = (ms) => {
+    const lx = Math.log10(Math.max(4, ms));
+    return padL + ((lx - minLog) / (maxLog - minLog)) * (W - padL - padR);
+  };
+  const yOf = (acc) => H - padB - (acc / 100) * (H - padT - padB);
+
+  const colorMap = {
+    "自己教師ありViT": "#1d4ed8",
+    "Vision-Language": "#0f766e",
+    "教師ありCNN": "#b45309",
+    "古典特徴量": "#64748b",
+  };
+
+  let grid = "";
+  [0, 20, 40, 60, 80, 100].forEach((v) => {
+    const y = yOf(v);
+    grid += `<line x1="${padL}" y1="${y}" x2="${W - padR}" y2="${y}" stroke="#e2dfd7" stroke-dasharray="3,3"/>`;
+    grid += `<text x="${padL - 8}" y="${y + 4}" text-anchor="end" font-size="10" fill="#5b6673" font-family="IBM Plex Mono">${v}%</text>`;
+  });
+  [10, 100, 1000].forEach((ms) => {
+    const x = xOf(ms);
+    if (x >= padL && x <= W - padR) {
+      grid += `<line x1="${x}" y1="${padT}" x2="${x}" y2="${H - padB}" stroke="#edeae3"/>`;
+      grid += `<text x="${x}" y="${H - padB + 16}" text-anchor="middle" font-size="10" fill="#5b6673" font-family="IBM Plex Mono">${ms}ms</text>`;
+    }
+  });
+
+  const byLat = [...models].sort((a, b) => a.latency_ms - b.latency_ms);
+  const frontier = [];
+  let maxSoFar = -1;
+  for (const m of byLat) {
+    if (m.top1 > maxSoFar) {
+      frontier.push(m);
+      maxSoFar = m.top1;
+    }
+  }
+  const polyPts = frontier.map((m) => `${xOf(m.latency_ms).toFixed(1)},${yOf(m.top1).toFixed(1)}`).join(" ");
+
+  const placed = [];
+  const dots = [...models]
+    .sort((a, b) => b.top1 - a.top1)
+    .map((m) => {
+      const cx = xOf(m.latency_ms);
+      const cy = yOf(m.top1);
+      const col = colorMap[m.family] || "#475569";
+      const short = m.method
+        .replace(" (ImageNet-1K)", "")
+        .replace(" (IN-22K)", "")
+        .replace(" 空間カラーヒストグラム", "")
+        .replace(" 局所特徴点マッチング", "")
+        .replace(" + RANSAC 幾何照合", "")
+        .replace(" (Global)", "");
+      const anchor = cx > W - 165 ? "end" : "start";
+      const dx = anchor === "end" ? -9 : 9;
+      let ly = cy + 3;
+      for (const prev of placed) {
+        if (Math.abs(prev.x - cx) < 120 && Math.abs(prev.y - ly) < 14) {
+          ly = prev.y + 14;
+        }
+      }
+      ly = Math.max(padT + 9, Math.min(H - padB - 6, ly));
+      placed.push({ x: cx, y: ly });
+      return `
+      <g>
+        <circle cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="5.5" fill="${col}" stroke="#fff" stroke-width="1.5"/>
+        <text x="${(cx + dx).toFixed(1)}" y="${ly.toFixed(1)}" text-anchor="${anchor}" font-size="9.5" font-weight="600" fill="#14171a">${esc(short)}</text>
+      </g>`;
+    })
+    .join("");
+
+  document.getElementById("pareto-svg-wrap").innerHTML = `
+    <svg viewBox="0 0 ${W} ${H}" style="width:100%;height:auto;display:block;" role="img" aria-label="精度対推論速度のパレート散布図">
+      ${grid}
+      <polyline points="${polyPts}" fill="none" stroke="#0f766e" stroke-width="1.6" stroke-dasharray="5,4" opacity="0.6"/>
+      ${dots}
+      <text x="${(padL + W - padR) / 2}" y="${H - 6}" text-anchor="middle" font-size="10.5" fill="#5b6673">1画像あたりCPU推論時間（ms・対数スケール、左ほど高速）</text>
+    </svg>`;
+}
+
+// --------------------------------------------------------------------------
+// 4. Section 03: 8-Stage Cumulative Ablation + 5x3 Preprocessing + Multi-View
+// --------------------------------------------------------------------------
+function renderAblation() {
+  const steps = DATA.ablation;
+  const W = 980, H = 310, padL = 52, padR = 26, padT = 28, padB = 64;
+  const n = steps.length;
+  const colW = (W - padL - padR) / n;
+  const yOf = (v) => H - padB - (v / 100) * (H - padT - padB);
+
+  let grid = "";
+  [0, 20, 40, 60, 80, 100].forEach((v) => {
+    const y = yOf(v);
+    grid += `<line x1="${padL}" y1="${y}" x2="${W - padR}" y2="${y}" stroke="#e2dfd7" stroke-dasharray="3,3"/>`;
+    grid += `<text x="${padL - 8}" y="${y + 4}" text-anchor="end" font-size="11" fill="#5b6673" font-family="IBM Plex Mono">${v}%</text>`;
+  });
+
+  const t3Pts = steps.map((s, i) => `${(padL + i * colW + colW / 2).toFixed(1)},${yOf(s.top3).toFixed(1)}`).join(" ");
+  const bars = steps
+    .map((s, i) => {
+      const cx = padL + i * colW + colW / 2;
+      const bw = Math.min(58, colW * 0.56);
+      const y1 = yOf(s.top1);
+      const h1 = H - padB - y1;
+      const isLast = i === n - 1;
+      const isFirst = i === 0;
+      const fill = isLast ? "#0f766e" : isFirst ? "#64748b" : "#1d4ed8";
+      const delta = i > 0 ? s.top1 - steps[i - 1].top1 : 0;
+      const dTxt = i === 0 ? "基準" : `${delta >= 0 ? "+" : ""}${delta.toFixed(1)}`;
+      const [l1, l2] = (s.short_label || `${s.step}\n`).split("\n");
+      return `
+      <g>
+        <rect x="${(cx - bw / 2).toFixed(1)}" y="${y1.toFixed(1)}" width="${bw.toFixed(1)}" height="${h1.toFixed(1)}" rx="3" fill="${fill}" opacity="${isLast ? 1 : 0.88}"/>
+        <text x="${cx.toFixed(1)}" y="${(y1 - 6).toFixed(1)}" text-anchor="middle" font-size="11.5" font-weight="700" fill="#14171a" font-family="IBM Plex Mono">${s.top1.toFixed(1)}%</text>
+        <text x="${cx.toFixed(1)}" y="${(y1 + 17).toFixed(1)}" text-anchor="middle" font-size="9.5" font-weight="600" fill="#ffffff" font-family="IBM Plex Mono">${dTxt}</text>
+        <text x="${cx.toFixed(1)}" y="${H - padB + 18}" text-anchor="middle" font-size="10.5" font-weight="700" fill="#14171a" font-family="IBM Plex Mono">${l1}</text>
+        <text x="${cx.toFixed(1)}" y="${H - padB + 35}" text-anchor="middle" font-size="10.5" fill="#5b6673">${l2 || ""}</text>
+      </g>`;
+    })
+    .join("");
+
+  const t3Dots = steps
+    .map((s, i) => {
+      const cx = padL + i * colW + colW / 2;
+      const cy = yOf(s.top3);
+      return `<circle cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="4" fill="#0f766e" stroke="#fff" stroke-width="1.5"/>`;
+    })
+    .join("");
+
+  document.getElementById("ablation-chart-wrap").innerHTML = `
+    <div class="legend-row">
+      <span><i class="legend-dot" style="background:#1d4ed8"></i>棒グラフ：Top-1 正解率（バー内数値は前ステップ比）</span>
+      <span><i class="legend-dot" style="background:#0f766e"></i>折れ線：Top-3 候補内正解率 ／ 最終推奨ステップ（Step 7）</span>
+    </div>
+    <svg viewBox="0 0 ${W} ${H}" style="width:100%;height:auto;display:block;" role="img" aria-label="8段階累積アブレーション精度推移">
+      ${grid}
+      ${bars}
+      <polyline points="${t3Pts}" fill="none" stroke="#0f766e" stroke-width="2" stroke-dasharray="4,3"/>
+      ${t3Dots}
+    </svg>`;
+
+  document.getElementById("ablation-tbody").innerHTML = steps
+    .map((s, i) => {
+      const d = i === 0 ? null : s.top1 - steps[i - 1].top1;
+      const dHtml = d === null ? `<span style="color:var(--ink-muted)">—</span>` : fmtDelta(d, 1);
+      const isLast = i === steps.length - 1;
+      return `
+      <tr class="${isLast ? "highlight-row" : ""}">
+        <td class="num"><strong>${esc(s.step)}</strong></td>
+        <td><strong>${esc(s.method)}</strong><div style="font-size:0.75rem;color:var(--ink-muted)">${esc(s.desc)}</div></td>
+        <td class="num"><strong>${s.top1.toFixed(1)}%</strong></td>
+        <td class="num">${dHtml}</td>
+        <td class="num">${s.top3.toFixed(1)}%</td>
+        <td class="num">${s.mrr.toFixed(3)}</td>
+        <td class="num"><span class="heat-cell" style="${heatStyle(s.tiers.T1_pose.top1)}">${s.tiers.T1_pose.top1.toFixed(0)}%</span></td>
+        <td class="num"><span class="heat-cell" style="${heatStyle(s.tiers.T2_closeup.top1)}">${s.tiers.T2_closeup.top1.toFixed(0)}%</span></td>
+        <td class="num"><span class="heat-cell" style="${heatStyle(s.tiers.T3_wild_bg.top1)}">${s.tiers.T3_wild_bg.top1.toFixed(0)}%</span></td>
+        <td class="num"><span class="heat-cell" style="${heatStyle(s.tiers.T4_hard_deg.top1)}">${s.tiers.T4_hard_deg.top1.toFixed(0)}%</span></td>
+        <td class="num">${s.hard_group_top1.toFixed(1)}%</td>
+      </tr>`;
+    })
+    .join("");
+
+  // 5-Model x 3-Method Preprocessing Comparison Table
+  document.getElementById("bg-impact-wrap").innerHTML = `
+    <div class="table-wrap" style="margin-bottom:0;">
+      <table>
+        <thead>
+          <tr>
+            <th>バックボーンモデル</th>
+            <th class="num">① 生画像 Top-1</th>
+            <th class="num">② ピクセル消去 (IS-Net)</th>
+            <th class="num">③ 被写体BBoxクロップ (自然画素)</th>
+            <th class="num">T3 実環境 (生 → BBox)</th>
+            <th class="num">T4 高難度 (生 → BBox)</th>
+          </tr>
+        </thead>
+        <tbody>
+          ${DATA.bg_impact
+            .map((r) => {
+              const dNb = r.nobg - r.raw;
+              const dCr = r.crop - r.raw;
+              const dT3 = r.crop_t3 - r.raw_t3;
+              const dT4 = r.crop_t4 - r.raw_t4;
+              return `
+              <tr>
+                <td><strong>${esc(r.model)}</strong></td>
+                <td class="num">${r.raw.toFixed(1)}%</td>
+                <td class="num">${r.nobg.toFixed(1)}% ${fmtDelta(dNb, 1)}</td>
+                <td class="num"><strong>${r.crop.toFixed(1)}%</strong> ${fmtDelta(dCr, 1)}</td>
+                <td class="num">${r.raw_t3.toFixed(0)}% → <strong>${r.crop_t3.toFixed(0)}%</strong> ${fmtDelta(dT3, 0)}</td>
+                <td class="num">${r.raw_t4.toFixed(0)}% → <strong>${r.crop_t4.toFixed(0)}%</strong> ${fmtDelta(dT4, 0)}</td>
+              </tr>`;
+            })
+            .join("")}
+        </tbody>
+      </table>
+    </div>`;
+
+  // Multi-view Comparison Table
+  document.getElementById("multiview-table-wrap").innerHTML = `
+    <div class="table-wrap" style="margin-bottom:0;">
+      <table>
+        <thead>
+          <tr>
+            <th>カタログ登録・集約方式</th>
+            <th class="num">Top-1</th>
+            <th class="num">Top-3</th>
+            <th class="num">T3実環境</th>
+            <th class="num">T4高難度</th>
+          </tr>
+        </thead>
+        <tbody>
+          ${DATA.multiview_comparison
+            .map(
+              (m, idx) => `
+            <tr class="${idx === DATA.multiview_comparison.length - 1 ? "highlight-row" : ""}">
+              <td>${esc(m.mode)}</td>
+              <td class="num"><strong>${m.top1.toFixed(1)}%</strong></td>
+              <td class="num">${m.top3.toFixed(1)}%</td>
+              <td class="num">${m.t3.toFixed(0)}%</td>
+              <td class="num">${m.t4.toFixed(0)}%</td>
+            </tr>`
+            )
+            .join("")}
+        </tbody>
+      </table>
+    </div>`;
+}
+
+// --------------------------------------------------------------------------
+// 5. Section 04: Error Analysis & Case Studies
+// --------------------------------------------------------------------------
+function renderErrorSection() {
+  const best = DATA.ablation[DATA.ablation.length - 1];
+  const rescued = DATA.kits.filter((k) => k.status === "rescued");
+  const stillHard = DATA.kits.filter((k) => !k.af_hit1);
+  const top3Saved = stillHard.filter((k) => k.af_hit3).length;
+
+  document.getElementById("err-rescued").textContent = `${rescued.length} 件`;
+  document.getElementById("err-remaining").textContent = `${stillHard.length} 件`;
+  document.getElementById("err-remaining-sub").textContent =
+    `うち ${top3Saved} 件は Top-3 候補内に正解を捕捉済み`;
+  document.getElementById("err-same-ms").textContent = `${best.same_ms_wrong_grade} 件`;
+  document.getElementById("err-hard-acc").textContent = `${best.hard_group_top1.toFixed(1)}%`;
+  document.getElementById("err-uniq-acc").textContent =
+    `単独43機体の最終 Top-1: ${best.unique_top1.toFixed(1)}%`;
+
+  document.querySelectorAll("[data-case-tab]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      document.querySelectorAll("[data-case-tab]").forEach((b) => b.classList.remove("active"));
+      btn.classList.add("active");
+      currentCaseTab = btn.dataset.caseTab;
+      renderCaseCards();
+    });
+  });
+
+  renderCaseCards();
+}
+
+function renderCaseCards() {
+  const grid = document.getElementById("case-study-grid");
+  let list =
+    currentCaseTab === "rescued"
+      ? [...DATA.kits.filter((k) => k.status === "rescued")]
+          .sort((a, b) => b.a0_rank - a.a0_rank)
+          .slice(0, 6)
+      : DATA.kits.filter((k) => !k.af_hit1).slice(0, 14);
+
+  if (list.length === 0) {
+    grid.innerHTML = `<div class="callout good">該当するエラー事例は0件でした（100%正解）。</div>`;
+    return;
+  }
+
+  grid.innerHTML = list
+    .map((k) => {
+      if (currentCaseTab === "rescued") {
+        const wrong = k.a0_pred;
+        return `
+        <article class="case-card" onclick="openKitModal('${k.id}')" style="cursor:pointer;">
+          <div class="case-head">
+            <div>
+              <div class="case-sub">${k.id} · ${TIER_LABELS[k.eval_tier]} · ${k.grade}</div>
+              <div class="case-title">${esc(k.name)}</div>
+            </div>
+            <span class="badge rescued">救済済</span>
+          </div>
+          <div class="case-trio">
+            <div class="case-thumb">
+              <img src="assets/eval/${k.id}.jpg" alt="評価画像" loading="lazy">
+              <span class="case-thumb-lbl">評価画像 (Query)</span>
+            </div>
+            <div class="case-thumb">
+              <img src="assets/catalog/${wrong.id}.jpg" alt="Step0誤認" loading="lazy">
+              <span class="case-thumb-lbl ng">Step0 誤認: ${esc(wrong.name)}</span>
+            </div>
+            <div class="case-thumb">
+              <img src="assets/catalog/${k.id}.jpg" alt="Step7正解" loading="lazy">
+              <span class="case-thumb-lbl ok">Step7 正解 (1位)</span>
+            </div>
+          </div>
+          <div class="case-note">
+            初期CLIPでは <strong>${k.a0_rank}位</strong>（誤認先：${esc(wrong.name)}）だった難問が、被写体クロップ＋SigLIP 2/1融合＋3視点パッチ＆色彩リランクにより <strong>1位正解</strong>へ改善。
+          </div>
+        </article>`;
+      } else {
+        const pred = k.af_top3[0];
+        const tag = k.af_same_ms_err
+          ? `<span class="badge grade" style="background:var(--amber-soft);color:var(--amber)">同MS異グレード</span>`
+          : `<span class="badge fail">別機体誤認</span>`;
+        return `
+        <article class="case-card" onclick="openKitModal('${k.id}')" style="cursor:pointer;">
+          <div class="case-head">
+            <div>
+              <div class="case-sub">${k.id} · ${TIER_LABELS[k.eval_tier]} · 正解順位 ${k.af_rank}位</div>
+              <div class="case-title">${esc(k.name)}</div>
+            </div>
+            ${tag}
+          </div>
+          <div class="case-trio">
+            <div class="case-thumb">
+              <img src="assets/eval/${k.id}.jpg" alt="評価画像" loading="lazy">
+              <span class="case-thumb-lbl">評価画像 (Query)</span>
+            </div>
+            <div class="case-thumb">
+              <img src="assets/catalog/${pred.id}.jpg" alt="Step7 1位予測" loading="lazy">
+              <span class="case-thumb-lbl ng">1位誤認: ${esc(pred.name)}</span>
+            </div>
+            <div class="case-thumb">
+              <img src="assets/catalog/${k.id}.jpg" alt="正解カタログ" loading="lazy">
+              <span class="case-thumb-lbl ok">正解 (${k.af_rank}位)</span>
+            </div>
+          </div>
+          <div class="case-note">
+            ${
+              k.af_same_ms_err
+                ? `MS自体は正しく捕捉したが、同機体クラスタ（${esc(k.group)}）内の別グレード・派生版と僅差で入れ替わり。${k.af_hit3 ? "Top-3候補UIまたはVLM 2段階確認で救済可能。" : ""}`
+                : `強い角度変化・部分遮蔽・背景干渉によりシルエット特徴が接近。${k.af_hit3 ? "Top-3候補内には正解を捕捉済み。" : "多視点カタログ追加やVLM比較が有効。"}`
+            }
+          </div>
+        </article>`;
+      }
+    })
+    .join("");
+}
+
+// --------------------------------------------------------------------------
+// 6. Section 05: Open-Set ROC SVG & Interactive Threshold Simulator
+// --------------------------------------------------------------------------
+function renderOpenSet() {
+  const os = DATA.open_set;
+  const W = 480, H = 310, padL = 48, padR = 20, padT = 20, padB = 42;
+  const xOf = (v) => padL + v * (W - padL - padR);
+  const yOf = (v) => H - padB - v * (H - padT - padB);
+
+  let grid = "";
+  [0, 0.25, 0.5, 0.75, 1.0].forEach((v) => {
+    const x = xOf(v), y = yOf(v);
+    grid += `<line x1="${padL}" y1="${y}" x2="${W - padR}" y2="${y}" stroke="#e2dfd7" stroke-dasharray="3,3"/>`;
+    grid += `<line x1="${x}" y1="${padT}" x2="${x}" y2="${H - padB}" stroke="#edeae3"/>`;
+    grid += `<text x="${padL - 8}" y="${y + 4}" text-anchor="end" font-size="10" fill="#5b6673" font-family="IBM Plex Mono">${(v * 100).toFixed(0)}%</text>`;
+    grid += `<text x="${x}" y="${H - padB + 16}" text-anchor="middle" font-size="10" fill="#5b6673" font-family="IBM Plex Mono">${(v * 100).toFixed(0)}%</text>`;
+  });
+
+  const curves = [
+    { key: "combined_conf", label: `統合信頼度 (AUC ${os.combined_conf.auroc.toFixed(3)})`, col: "#1d4ed8", w: 2.6 },
+    { key: "margin_t1_t2", label: `Top1-Top2マージン (AUC ${os.margin_t1_t2.auroc.toFixed(3)})`, col: "#b45309", w: 2.0 },
+    { key: "raw_top1", label: `Raw Top-1類似度 (AUC ${os.raw_top1.auroc.toFixed(3)})`, col: "#0f766e", w: 1.8 },
+  ];
+
+  const paths = curves
+    .map((c) => {
+      const pts = os[c.key].roc.map((p) => `${xOf(p.fpr).toFixed(1)},${yOf(p.tpr).toFixed(1)}`).join(" ");
+      return `<polyline points="${pts}" fill="none" stroke="${c.col}" stroke-width="${c.w}"/>`;
+    })
+    .join("");
+
+  document.getElementById("roc-svg-wrap").innerHTML = `
+    <div class="legend-row">
+      ${curves.map((c) => `<span><i class="legend-dot" style="background:${c.col}"></i>${c.label}</span>`).join("")}
+    </div>
+    <svg viewBox="0 0 ${W} ${H}" style="width:100%;height:auto;display:block;" role="img" aria-label="未知製品検知ROC曲線">
+      ${grid}
+      <line x1="${xOf(0)}" y1="${yOf(0)}" x2="${xOf(1)}" y2="${yOf(1)}" stroke="#cbd5e1" stroke-dasharray="4,4"/>
+      ${paths}
+      <text x="${(padL + W - padR) / 2}" y="${H - 6}" text-anchor="middle" font-size="10.5" fill="#5b6673">未知キットの誤受容率 (FPR) ／ 縦軸：登録済キットの正受容率 (TPR)</text>
+    </svg>`;
+
+  if (os.breakdown) {
+    document.getElementById("openset-breakdown-note").innerHTML =
+      `<strong>難易度別の分離内訳：</strong> カタログに類似機体が存在しない<strong>独立未知キット10件に対しては AUROC ${os.breakdown.easy_unk_auroc.toFixed(3)}</strong> で分離できる一方、既存と同一MSの別グレード（例：未登録 MG サザビー Ver.Ka vs 登録済 RG サザビー）である<strong>高難度未知10件では AUROC ${os.breakdown.hard_unk_auroc.toFixed(3)}</strong> まで接近します。この現実的な重複こそが、右図の3段階UI＋僅差時VLM確認を推奨する根拠です。`;
+  }
+
+  // Interactive threshold slider
+  const kScores = os.combined_conf.known_scores;
+  const uScores = os.combined_conf.unk_scores;
+  const allS = [...kScores, ...uScores];
+  const minS = Math.floor(Math.min(...allS) * 100) / 100;
+  const maxS = Math.ceil(Math.max(...allS) * 100) / 100;
+
+  const slider = document.getElementById("thr-slider");
+  slider.min = minS.toFixed(2);
+  slider.max = maxS.toFixed(2);
+  slider.value = os.combined_conf.best_thr.toFixed(2);
+
+  function updateSim() {
+    const thr = parseFloat(slider.value);
+    document.getElementById("thr-val").textContent = thr.toFixed(2);
+    const tp = kScores.filter((s) => s >= thr).length;
+    const fn = kScores.length - tp;
+    const fp = uScores.filter((s) => s >= thr).length;
+    const tn = uScores.length - fp;
+    document.getElementById("sim-tpr").textContent = `${((tp / kScores.length) * 100).toFixed(1)}%`;
+    document.getElementById("sim-tnr").textContent = `${((tn / uScores.length) * 100).toFixed(1)}%`;
+    document.getElementById("sim-fp").textContent = `${fp} / ${uScores.length}`;
+    document.getElementById("sim-fn").textContent = `${fn} / ${kScores.length}`;
+  }
+  slider.addEventListener("input", updateSim);
+  updateSim();
+
+  // Unknowns table
+  const unkSorted = [...DATA.unknowns].sort((a, b) => b.top1_score - a.top1_score);
+  document.getElementById("unknown-tbody").innerHTML = unkSorted
+    .map((u) => {
+      const diffBadge =
+        u.difficulty === "HARD_UNK"
+          ? `<span class="badge grade" style="background:var(--vermilion-soft);color:var(--vermilion)">高難度近似</span>`
+          : `<span class="badge grade">独立機体</span>`;
+      return `
+      <tr>
+        <td class="num">${u.id}</td>
+        <td>
+          <div style="display:flex;align-items:center;gap:9px;">
+            <img src="assets/unknown/${u.id}.jpg" alt="${esc(u.name)}" style="width:36px;height:44px;object-fit:cover;border-radius:3px;border:1px solid var(--border);flex-shrink:0;" loading="lazy">
+            <strong>${esc(u.name)}</strong>
+          </div>
+        </td>
+        <td>${diffBadge}</td>
+        <td>
+          <div style="display:flex;align-items:center;gap:8px;">
+            <img src="assets/catalog/${u.closest_cat_id}.jpg" alt="${esc(u.closest_cat_name)}" style="width:32px;height:40px;object-fit:cover;border-radius:3px;border:1px solid var(--border);flex-shrink:0;" loading="lazy">
+            <span>${esc(u.closest_cat_name)} <span class="num" style="color:var(--ink-muted)">(${u.closest_cat_id})</span></span>
+          </div>
+        </td>
+        <td class="num"><strong>${u.top1_score.toFixed(3)}</strong></td>
+        <td class="num">${u.margin.toFixed(3)}</td>
+      </tr>`;
+    })
+    .join("");
+}
+
+// --------------------------------------------------------------------------
+// 7. Section 06: 100-Kit Interactive Benchmark Explorer & Modal
+// --------------------------------------------------------------------------
+function renderExplorer() {
+  const searchEl = document.getElementById("exp-search");
+  const tierEl = document.getElementById("exp-tier");
+  const gradeEl = document.getElementById("exp-grade");
+  const groupEl = document.getElementById("exp-group");
+  const statusEl = document.getElementById("exp-status");
+
+  function draw() {
+    const q = searchEl.value.trim().toLowerCase();
+    const tier = tierEl.value;
+    const grade = gradeEl.value;
+    const grp = groupEl ? groupEl.value : "ALL";
+    const st = statusEl.value;
+
+    const filtered = DATA.kits.filter((k) => {
+      if (tier !== "ALL" && k.eval_tier !== tier) return false;
+      if (grade !== "ALL" && k.grade !== grade) return false;
+      if (grp === "HARD_ONLY" && !k.is_hard_group) return false;
+      if (grp !== "ALL" && grp !== "HARD_ONLY" && k.group !== grp) return false;
+      if (st === "rescued" && k.status !== "rescued") return false;
+      if (st === "still_hard" && k.af_hit1) return false;
+      if (st === "both_ok" && k.status !== "both_ok") return false;
+      if (q) {
+        const hay = `${k.id} ${k.name} ${k.series} ${k.grade} ${k.group}`.toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      return true;
+    });
+
+    document.getElementById("exp-count").textContent = `${filtered.length} / ${DATA.kits.length} 件`;
+    document.getElementById("kit-grid").innerHTML = filtered
+      .map((k) => {
+        let bHtml = `<span class="badge ok">Step7 ○</span>`;
+        if (k.status === "rescued") bHtml = `<span class="badge rescued">救済 ○</span>`;
+        else if (!k.af_hit1) bHtml = `<span class="badge fail">Step7 ${k.af_rank}位</span>`;
+        return `
+        <article class="kit-card" onclick="openKitModal('${k.id}')">
+          <div class="kit-card-imgs">
+            <img src="assets/catalog/${k.id}.jpg" alt="${esc(k.name)} カタログ" loading="lazy">
+            <img src="assets/eval/${k.id}.jpg" alt="${esc(k.name)} 評価画像" loading="lazy">
+          </div>
+          <div class="kit-card-body">
+            <div class="kit-badges">
+              <span class="badge grade">${k.id} · ${k.grade}</span>
+              ${bHtml}
+            </div>
+            <div class="kit-name">${esc(k.name)}</div>
+            <div class="kit-meta-row">
+              <span>${TIER_LABELS[k.eval_tier]}</span>
+              <span>S0:${k.a0_rank}位 → S7:${k.af_rank}位</span>
+            </div>
+          </div>
+        </article>`;
+      })
+      .join("");
+  }
+
+  [searchEl, tierEl, gradeEl, groupEl, statusEl].filter(Boolean).forEach((el) => el.addEventListener("input", draw));
+  draw();
+}
+
+window.openKitModal = function (kid) {
+  const k = DATA.kits.find((x) => x.id === kid);
+  if (!k) return;
+  document.getElementById("modal-sub").textContent =
+    `${k.id} · ${k.grade} · ${k.series} · ${TIER_LABELS[k.eval_tier]}${k.is_hard_group ? ` · 近似クラスタ: ${k.group}` : ""}`;
+  document.getElementById("modal-title").textContent = k.name;
+  document.getElementById("modal-cat-img").src = `assets/catalog/${k.id}.jpg`;
+  document.getElementById("modal-eval-img").src = `assets/eval/${k.id}.jpg`;
+  document.getElementById("modal-eval-cap").textContent =
+    `評価クエリ（${TIER_LABELS[k.eval_tier]}）${k.eval_caption ? `：${k.eval_caption.slice(0, 48)}` : ""}`;
+
+  document.getElementById("modal-comparison").innerHTML = `
+    <div style="display:flex;flex-wrap:wrap;gap:12px;padding:10px 12px;background:var(--surface-alt);border-radius:6px;">
+      <span><strong>Step 0 (CLIP-B32):</strong> 正解順位 <span class="num">${k.a0_rank}位</span>（1位予測: ${esc(k.a0_pred.name)}）</span>
+      <span><strong>Step 3 (LB+クロップTTA):</strong> 正解順位 <span class="num">${k.a3_rank}位</span></span>
+      <span><strong>Step 6 (1枚到達点):</strong> 正解順位 <span class="num">${k.a6_rank}位</span></span>
+      <span><strong>Step 7 (最終推奨):</strong> 正解順位 <span class="num" style="color:${k.af_hit1 ? "var(--emerald)" : "var(--vermilion)"};font-weight:700;">${k.af_rank}位</span></span>
+    </div>`;
+
+  document.getElementById("modal-cands").innerHTML = k.af_top3
+    .map(
+      (c, i) => `
+    <div class="cand-row ${c.id === k.id ? "is-gt" : ""}">
+      <div class="num" style="font-weight:700;text-align:center;">#${i + 1}</div>
+      <img src="assets/catalog/${c.id}.jpg" alt="${esc(c.name)}">
+      <div>
+        <div style="font-weight:700;font-size:0.86rem;">${esc(c.name)} ${c.id === k.id ? '<span class="badge ok">正解</span>' : ""}</div>
+        <div class="num" style="font-size:0.74rem;color:var(--ink-muted);">${c.id} · ${c.grade}</div>
+      </div>
+      <div class="num" style="text-align:right;font-weight:700;">${c.score.toFixed(3)}</div>
+    </div>`
+    )
+    .join("");
+
+  document.getElementById("modal-source-link").innerHTML =
+    `出典レビュー参照: <a href="${esc(k.page_url)}" target="_blank" rel="noopener">${esc(k.page_url)}</a>`;
+
+  document.getElementById("kit-modal").classList.add("open");
+};
+
+function setupModal() {
+  const modal = document.getElementById("kit-modal");
+  document.getElementById("modal-close").addEventListener("click", () => modal.classList.remove("open"));
+  modal.addEventListener("click", (e) => {
+    if (e.target === modal) modal.classList.remove("open");
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") modal.classList.remove("open");
+  });
+}
+
+// --------------------------------------------------------------------------
+// Init
+// --------------------------------------------------------------------------
+async function init() {
+  setupScrollUI();
+  setupModal();
+  setupTableSort();
+
+  try {
+    const res = await fetch("data/benchmark_data.json");
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    DATA = await res.json();
+    renderSummaryKPIs();
+    renderBackbones();
+    renderAblation();
+    renderErrorSection();
+    renderOpenSet();
+    renderExplorer();
+  } catch (err) {
+    console.error("Failed to load benchmark_data.json:", err);
+    document.getElementById("kpi-strip").innerHTML =
+      `<div class="callout warn" style="grid-column:1/-1;">ベンチマークデータの読み込みに失敗しました: ${esc(err.message)}</div>`;
+  }
+}
+
+init();
