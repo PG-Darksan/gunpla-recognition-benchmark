@@ -89,10 +89,13 @@ function renderSummaryKPIs() {
   const vlm = DATA.vlm_benchmark;
   const proHyb = vlm ? vlm.rows.find((r) => r.key === "gemini_pro_pc_hybrid") : null;
   const flHyb = vlm ? vlm.rows.find((r) => r.key === "gemini_flash_pc_hybrid") : null;
-  const top1Final = proHyb ? proHyb.top1 : best.top1;
+  const cStudy = DATA.contour_bg_study;
+  const flAdap = cStudy?.vlm_comparison?.find((r) => r.model === "Gemini Flash" && r.treatment_key === "adaptive_contour");
+  const prAdap = cStudy?.vlm_comparison?.find((r) => r.model === "Gemini Pro" && r.treatment_key === "adaptive_contour");
+  const top1Final = prAdap ? prAdap.hybrid_top1 : (proHyb ? proHyb.top1 : best.top1);
   const delta = (top1Final - base.top1).toFixed(1);
   const aucVec = DATA.open_set.combined_conf.auroc;
-  const aucPro = DATA.open_set.gemini_pro_pc ? DATA.open_set.gemini_pro_pc.auroc : aucVec;
+  const aucBest = prAdap ? prAdap.auroc : (DATA.open_set.gemini_pro_pc ? DATA.open_set.gemini_pro_pc.auroc : aucVec);
 
   document.getElementById("kpi-base-t1").textContent = `${base.top1.toFixed(1)}%`;
   document.getElementById("kpi-base-sub").textContent =
@@ -100,17 +103,19 @@ function renderSummaryKPIs() {
 
   document.getElementById("kpi-best-t1").innerHTML =
     `${top1Final.toFixed(1)}% <span class="delta-badge">+${delta} pt</span>`;
-  document.getElementById("kpi-best-sub").textContent = proHyb
-    ? `ベクトル単独 ${best.top1}% → 僅差45%のみGemini発動で T1/T2 100%・T3 84%・T4 72%`
-    : `MRR: ${best.mrr.toFixed(3)} ／ 実環境T3: ${best.tiers.T3_wild_bg.top1}% ／ 高難度T4: ${best.tiers.T4_hard_deg.top1}%`;
+  document.getElementById("kpi-best-sub").textContent = prAdap
+    ? `ベクトル単独 ${best.top1}% → 適応型・輪郭強調＋背景あり Gemini 2段階で Flash/Pro とも 91.0% 到達`
+    : (proHyb
+      ? `ベクトル単独 ${best.top1}% → 僅差45%のみGemini発動で T1/T2 100%・T3 84%・T4 72%`
+      : `MRR: ${best.mrr.toFixed(3)} ／ 実環境T3: ${best.tiers.T3_wild_bg.top1}% ／ 高難度T4: ${best.tiers.T4_hard_deg.top1}%`);
 
   document.getElementById("kpi-best-t3").textContent = `${best.top3.toFixed(1)}%`;
   document.getElementById("kpi-best-t3-sub").textContent =
     `Top-5 到達率: ${best.top5.toFixed(1)}%（候補3件UIで実用レベル到達）`;
 
-  document.getElementById("kpi-auc").textContent = aucPro.toFixed(3);
+  document.getElementById("kpi-auc").textContent = aucBest.toFixed(3);
   document.getElementById("kpi-auc-sub").textContent = DATA.open_set.gemini_pro_pc
-    ? `ベクトル単体 ${aucVec.toFixed(3)} → Gemini Pro 2段階で +${(aucPro - aucVec).toFixed(3)}（未知 ${DATA.open_set.gemini_pro_pc.direct_unk_rejected}/20 棄却）`
+    ? `ベクトル単体 ${aucVec.toFixed(3)} → 適応型Pro ${aucBest.toFixed(3)}（Flash減光BG輪郭は 0.987・20/20棄却）`
     : `独立未知キット AUROC ${DATA.open_set.breakdown?.easy_unk_auroc?.toFixed(3) || "--"}`;
 
   // Hydrate Executive Summary bullets with 100% real measured metrics
@@ -130,7 +135,7 @@ function renderSummaryKPIs() {
   }
   if (a2 && nf) {
     document.getElementById("tk-2").innerHTML =
-      `白い装甲のガンプラにピクセル単位の背景消去（IS-Net）をかけると白太腿やアンテナが侵食され、SigLIP 2 が <strong>${nf.pixel_rembg_siglip2.before}% → ${nf.pixel_rembg_siglip2.after}%（${nf.pixel_rembg_siglip2.delta}pt）</strong> へ暴落。一方、自然画素を保つ<strong>「被写体検出BBoxクロップ」</strong>は全5モデルで一律改善（SigLIP 1で+8pt）、<strong>Letterbox単独</strong>でも <strong>${nf.letterbox_siglip2.before}% → ${nf.letterbox_siglip2.after}%（+${nf.letterbox_siglip2.delta}pt）</strong> を達成しました。`;
+      `ピクセル消去（rembg）は白装甲を侵食し SigLIP 2 が <strong>${nf.pixel_rembg_siglip2.before}% → ${nf.pixel_rembg_siglip2.after}%（${nf.pixel_rembg_siglip2.delta}pt）</strong> へ暴落。また「輪郭強調＋背景保持」も埋め込み検索では解像度損失と赤線OODで <strong>52〜67%</strong> に留まり、<strong>1次検索は「被写体BBoxクロップ＋Letterbox」</strong>が全5モデルで圧勝します（一方 <strong>2次VLMでは赤輪郭線＋背景が劇的に有効</strong>）。`;
   }
   if (a6 && dp) {
     document.getElementById("tk-3").innerHTML =
@@ -141,8 +146,9 @@ function renderSummaryKPIs() {
       `正面1枚では背面アクションポーズに物理的限界があります。正面・背面・斜めの3アングル登録＋3視点パッチ再順位で <strong>Top-1 ${best.top1}%（Top-3 ${best.top3}% / 実環境T3 ${best.tiers.T3_wild_bg.top1}%）</strong> へ到達。なおカタログ平均中心化＋CSLSは近似クラスタを誤減点し <strong>${nf.csls_centering_3v.before}% → ${nf.csls_centering_3v.after}%（${nf.csls_centering_3v.delta}pt）</strong> と逆効果でした。`;
   }
   if (vlm && proHyb && flHyb) {
-    document.getElementById("tk-5").innerHTML =
-      `Gemini に100枚カタログを丸投げすると <strong>Flash 82% / Pro 80%</strong>（約9,800 tok・¥610〜¥3,488/1,000件）に留まる一方、Step 7 の僅差45%のみ Top-5 を照合させると <strong>Top-1 ${proHyb.top1}%（Flash ${flHyb.top1}%・約¥${Math.round(flHyb.cost_1k_jpy_std)}/1,000件）</strong> かつ <strong>未知検知 AUROC ${aucPro.toFixed(3)}（19/20棄却）</strong> を達成します。`;
+    document.getElementById("tk-5").innerHTML = flAdap && prAdap
+      ? `Gemini 100枚丸投げ（80〜82%）より「Step 7 Top-5 ＋ 僅差45%のみ2段階照合」が全項目で圧勝。さらに雑多背景時のみ自動で赤輪郭線を付与する<strong>適応型・輪郭強調＋背景あり</strong>により、<strong>Flash 単体でも全件 ${flAdap.always_top1}%（条件45% ${flAdap.hybrid_top1}%・約¥${Math.round(flHyb.cost_1k_jpy_std)}/1k件・T3実環境 76%→92%！）</strong>、Pro と並ぶ最高精度へ到達します。`
+      : `Gemini に100枚カタログを丸投げすると <strong>Flash 82% / Pro 80%</strong>（約9,800 tok・¥610〜¥3,488/1,000件）に留まる一方、Step 7 の僅差45%のみ Top-5 を照合させると <strong>Top-1 ${proHyb.top1}%（Flash ${flHyb.top1}%・約¥${Math.round(flHyb.cost_1k_jpy_std)}/1,000件）</strong> かつ <strong>未知検知 AUROC ${aucBest.toFixed(3)}（19/20棄却）</strong> を達成します。`;
   }
 
   // Hydrate DINOv2 discovery box in Section 02
@@ -718,6 +724,225 @@ function renderVlmBenchmark() {
 }
 
 // --------------------------------------------------------------------------
+// 5c. Contour-Emphasized + Surrounding Background Study (Embeddings + VLM)
+// --------------------------------------------------------------------------
+function renderContourBgStudy() {
+  const study = DATA.contour_bg_study;
+  if (!study) return;
+
+  const cols = [
+    { key: "raw", label: "① 生画像" },
+    { key: "nobg", label: "② rembg切抜" },
+    { key: "crop", label: "③ BBoxクロップ" },
+    { key: "contour_line", label: "④ 赤輪郭線+背景" },
+    { key: "bbox_overlay", label: "⑤ 赤枠+背景" },
+    { key: "contour_dim_bg", label: "⑥ 輪郭+減光BG" },
+    { key: "dim_bg_noline", label: "⑦ 減光BG(線なし)" },
+    { key: "optical_halo", label: "⑧ 光学ハロー" },
+  ];
+
+  // 1. 5 Models x 8 Methods Matrix
+  const matWrap = document.getElementById("contour-matrix-wrap");
+  if (matWrap && study.matrix_5x8) {
+    matWrap.innerHTML = `
+      <div class="table-wrap" style="margin-bottom:0;">
+        <table class="matrix8-table">
+          <thead>
+            <tr>
+              <th>モデル</th>
+              ${cols.map((c) => `<th class="num">${c.label}</th>`).join("")}
+            </tr>
+          </thead>
+          <tbody>
+            ${study.matrix_5x8
+              .map((r) => {
+                const rawV = r.raw.top1;
+                const bestV = Math.max(...cols.map((c) => r[c.key].top1));
+                return `
+                <tr>
+                  <td><strong>${esc(r.model)}</strong></td>
+                  ${cols
+                    .map((c) => {
+                      const v = r[c.key].top1;
+                      const d = v - rawV;
+                      const isBest = v === bestV;
+                      const dStr = c.key === "raw" ? "" : `<div style="font-size:0.66rem;">${fmtDelta(d, 1)}</div>`;
+                      return `<td class="num" style="${isBest ? "background:var(--emerald-soft);" : ""}">${isBest ? `<strong>${v.toFixed(1)}%</strong>` : `${v.toFixed(1)}%`}${dStr}</td>`;
+                    })
+                    .join("")}
+                </tr>`;
+              })
+              .join("")}
+          </tbody>
+        </table>
+      </div>`;
+  }
+
+  // 2. SigLIP 2 Tier Breakdown + Both-Side Catalog Comparison
+  const tbWrap = document.getElementById("contour-tier-both-wrap");
+  if (tbWrap && study.matrix_5x8 && study.both_side_siglip2) {
+    const s2 = study.matrix_5x8[0];
+    const bs = study.both_side_siglip2;
+    const bsLabels = {
+      contour_line: "④ 赤輪郭線＋背景",
+      contour_dim_bg: "⑥ 輪郭＋減光BG",
+      dim_bg_noline: "⑦ 減光BG（線なし）",
+      optical_halo: "⑧ 光学ハロー＋背景",
+    };
+    tbWrap.innerHTML = `
+      <div class="table-wrap" style="margin-bottom:14px;">
+        <table class="matrix8-table">
+          <thead>
+            <tr>
+              <th>SigLIP 2 前処理（1枚登録）</th>
+              <th class="num">Top-1</th>
+              <th class="num">T1</th>
+              <th class="num">T2</th>
+              <th class="num">T3実環境</th>
+              <th class="num">T4高難度</th>
+              <th class="num">近似57</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${cols
+              .map((c) => {
+                const d = s2[c.key];
+                const t = d.tiers;
+                const isBest = d.top1 === Math.max(...cols.map((x) => s2[x.key].top1));
+                return `
+                <tr class="${isBest ? "highlight-row" : ""}">
+                  <td><strong>${c.label}</strong></td>
+                  <td class="num"><strong>${d.top1.toFixed(1)}%</strong></td>
+                  <td class="num">${t.T1_pose.toFixed(0)}%</td>
+                  <td class="num">${t.T2_closeup.toFixed(0)}%</td>
+                  <td class="num"><span class="heat-cell" style="${heatStyle(t.T3_wild_bg)}">${t.T3_wild_bg.toFixed(0)}%</span></td>
+                  <td class="num"><span class="heat-cell" style="${heatStyle(t.T4_hard_deg)}">${t.T4_hard_deg.toFixed(0)}%</span></td>
+                  <td class="num">${d.hard_group_top1.toFixed(1)}%</td>
+                </tr>`;
+              })
+              .join("")}
+          </tbody>
+        </table>
+      </div>
+      <div style="font-size:0.78rem;font-weight:700;color:var(--ink);margin-bottom:6px;">カタログ側にも同じ輪郭強調を適用した「両面適用」比較（SigLIP 2）</div>
+      <div class="table-wrap" style="margin-bottom:0;">
+        <table class="matrix8-table">
+          <thead>
+            <tr>
+              <th>輪郭強調方式</th>
+              <th class="num">クエリのみ適用</th>
+              <th class="num">カタログ＋クエリ両面</th>
+              <th class="num">差分</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${Object.entries(bsLabels)
+              .map(([k, lbl]) => {
+                const qo = bs[k].query_only.top1;
+                const bo = bs[k].both_sides.top1;
+                return `
+                <tr>
+                  <td>${lbl}</td>
+                  <td class="num">${qo.toFixed(1)}%</td>
+                  <td class="num"><strong>${bo.toFixed(1)}%</strong></td>
+                  <td class="num">${fmtDelta(bo - qo, 1)}</td>
+                </tr>`;
+              })
+              .join("")}
+          </tbody>
+        </table>
+      </div>`;
+  }
+
+  // 3. Step 7 Pipeline Replacement & Fusion Table
+  const s7Wrap = document.getElementById("contour-step7-wrap");
+  if (s7Wrap && study.step7_integration) {
+    const entries = Object.entries(study.step7_integration);
+    const baseT1 = study.step7_integration.step7_baseline_bbox_crop.top1;
+    const bestT1 = Math.max(...entries.map(([, d]) => d.top1));
+    s7Wrap.innerHTML = `
+      <div class="table-wrap" style="margin-bottom:0;">
+        <table class="matrix8-table">
+          <thead>
+            <tr>
+              <th>Step 7 構成バリエーション</th>
+              <th class="num">Top-1</th>
+              <th class="num">Top-3</th>
+              <th class="num">T3</th>
+              <th class="num">T4</th>
+              <th class="num">近似57</th>
+              <th class="num">未知AUC</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${entries
+              .map(([k, d]) => {
+                const isBase = k === "step7_baseline_bbox_crop";
+                const isBest = d.top1 === bestT1 && !isBase;
+                return `
+                <tr class="${isBase || isBest ? "highlight-row" : ""}">
+                  <td><strong>${esc(d.label)}</strong></td>
+                  <td class="num"><strong>${d.top1.toFixed(1)}%</strong>${isBase ? "" : ` ${fmtDelta(d.top1 - baseT1, 1)}`}</td>
+                  <td class="num">${d.top3.toFixed(1)}%</td>
+                  <td class="num">${d.tiers.T3_wild_bg.toFixed(0)}%</td>
+                  <td class="num">${d.tiers.T4_hard_deg.toFixed(0)}%</td>
+                  <td class="num">${d.hard_group_top1.toFixed(1)}%</td>
+                  <td class="num">${d.open_set_auroc.toFixed(3)}</td>
+                </tr>`;
+              })
+              .join("")}
+          </tbody>
+        </table>
+      </div>`;
+  }
+
+  // 4. Gemini VLM Contour+BG Blind Comparison Table
+  const vlmBody = document.getElementById("vlm-contour-tbody");
+  if (vlmBody && study.vlm_comparison && study.vlm_comparison.length > 0) {
+    const baseByModel = {};
+    study.vlm_comparison.forEach((r) => {
+      if (r.treatment_key === "raw_bg") baseByModel[r.model] = r;
+    });
+    vlmBody.innerHTML = study.vlm_comparison
+      .map((r) => {
+        const b = baseByModel[r.model];
+        const dAll = r.treatment_key === "raw_bg" ? "" : ` ${fmtDelta(r.always_top1 - b.always_top1, 1)}`;
+        const dHyb = r.treatment_key === "raw_bg" ? "" : ` ${fmtDelta(r.hybrid_top1 - b.hybrid_top1, 1)}`;
+        const isBase = r.treatment_key === "raw_bg";
+        const pillCls = r.model.includes("Pro") ? "vl" : "ssl";
+        const t = r.tiers;
+        return `
+        <tr class="${!isBase && r.always_top1 > b.always_top1 ? "highlight-row" : ""}">
+          <td>
+            <span class="family-pill ${pillCls}" style="margin-bottom:2px;display:inline-block;">${esc(r.model)}</span><br>
+            <strong>${esc(r.treatment)}</strong>
+          </td>
+          <td class="num"><strong>${r.always_top1.toFixed(1)}%</strong>${dAll}</td>
+          <td class="num"><strong>${r.hybrid_top1.toFixed(1)}%</strong>${dHyb}</td>
+          <td class="num"><span class="heat-cell" style="${heatStyle(t.T1_pose)}">${t.T1_pose.toFixed(0)}%</span></td>
+          <td class="num"><span class="heat-cell" style="${heatStyle(t.T2_closeup)}">${t.T2_closeup.toFixed(0)}%</span></td>
+          <td class="num"><span class="heat-cell" style="${heatStyle(t.T3_wild_bg)}">${t.T3_wild_bg.toFixed(0)}%</span></td>
+          <td class="num"><span class="heat-cell" style="${heatStyle(t.T4_hard_deg)}">${t.T4_hard_deg.toFixed(0)}%</span></td>
+          <td class="num">${r.hard_group_top1.toFixed(1)}%</td>
+          <td class="num"><strong>${r.auroc.toFixed(3)}</strong></td>
+          <td class="num">${r.unk_rejected} / 20</td>
+        </tr>`;
+      })
+      .join("");
+  }
+
+  // Dynamic Verdict Callouts if provided in JSON
+  if (study.emb_verdict_html) {
+    const el = document.getElementById("contour-emb-verdict");
+    if (el) el.innerHTML = study.emb_verdict_html;
+  }
+  if (study.vlm_verdict_html) {
+    const el = document.getElementById("vlm-contour-verdict");
+    if (el) el.innerHTML = study.vlm_verdict_html;
+  }
+}
+
+// --------------------------------------------------------------------------
 // 6. Section 06: Open-Set ROC SVG & Interactive Threshold Simulator
 // --------------------------------------------------------------------------
 function renderOpenSet() {
@@ -968,6 +1193,40 @@ function setupModal() {
   });
 }
 
+function setupDownloadButtons() {
+  document.querySelectorAll(".dl-pack-btn").forEach((btn) => {
+    btn.addEventListener("click", async () => {
+      const encUrl = btn.dataset.encUrl;
+      const saveName = btn.dataset.saveName;
+      const statusEl = btn.parentElement.querySelector(".dl-status");
+      if (typeof window.__DOWNLOAD_ENCRYPTED_FILE__ !== "function") {
+        if (statusEl) statusEl.textContent = "※暗号化公開ページ（GitHub Pages）上でログイン後にダウンロードできます。";
+        return;
+      }
+      btn.disabled = true;
+      const origText = btn.textContent;
+      btn.textContent = "処理中...";
+      try {
+        await window.__DOWNLOAD_ENCRYPTED_FILE__(encUrl, saveName, (msg) => {
+          if (statusEl) {
+            statusEl.style.color = "var(--cobalt)";
+            statusEl.textContent = msg;
+          }
+        });
+        if (statusEl) statusEl.style.color = "var(--emerald)";
+      } catch (err) {
+        if (statusEl) {
+          statusEl.style.color = "var(--vermilion)";
+          statusEl.textContent = `エラー: ${err.message}`;
+        }
+      } finally {
+        btn.disabled = false;
+        btn.textContent = origText;
+      }
+    });
+  });
+}
+
 // --------------------------------------------------------------------------
 // Init
 // --------------------------------------------------------------------------
@@ -975,6 +1234,7 @@ async function init() {
   setupScrollUI();
   setupModal();
   setupTableSort();
+  setupDownloadButtons();
 
   try {
     if (window.__PRELOADED_DATA__) {
@@ -988,6 +1248,7 @@ async function init() {
     renderBackbones();
     renderAblation();
     renderVlmBenchmark();
+    renderContourBgStudy();
     renderErrorSection();
     renderOpenSet();
     renderExplorer();

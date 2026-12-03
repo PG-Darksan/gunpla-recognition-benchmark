@@ -301,6 +301,64 @@ LOCK_HTML = """<!DOCTYPE html>
         window.__ASSET_MAP__ = assetMap;
         window.__PRELOADED_DATA__ = manifest.data;
 
+        // Expose secure browser-side decrypt-and-download helper backed by non-extractable PBKDF2 keyMaterial
+        window.__DOWNLOAD_ENCRYPTED_FILE__ = async function(encUrl, saveFilename, onProgress) {
+          if (onProgress) onProgress("暗号化アーカイブを取得中...");
+          const res = await fetch(encUrl, { cache: "no-cache" });
+          if (!res.ok) throw new Error(`取得失敗 (HTTP ${res.status})`);
+          const total = Number(res.headers.get("content-length") || 0);
+          let buf;
+          if (res.body && res.body.getReader) {
+            const reader = res.body.getReader();
+            const chunks = [];
+            let received = 0;
+            while (true) {
+              const { done, value } = await reader.read();
+              if (done) break;
+              chunks.push(value);
+              received += value.byteLength;
+              if (onProgress) {
+                const mb = (received / 1048576).toFixed(1);
+                const totStr = total > 0 ? ` / ${(total / 1048576).toFixed(1)} MB` : " MB";
+                onProgress(`ダウンロード中 ${mb}${totStr}...`);
+              }
+            }
+            const merged = new Uint8Array(received);
+            let off = 0;
+            for (const c of chunks) { merged.set(c, off); off += c.byteLength; }
+            buf = merged.buffer;
+          } else {
+            buf = await res.arrayBuffer();
+          }
+          if (onProgress) onProgress("ブラウザ内で AES-256-GCM 復号中...");
+          const dv = new DataView(buf);
+          const u8 = new Uint8Array(buf);
+          if (String.fromCharCode(u8[0], u8[1], u8[2], u8[3]) !== "GPEN") {
+            throw new Error("暗号化フォーマット不正");
+          }
+          const iters = dv.getUint32(4, false);
+          const fSalt = u8.subarray(8, 24);
+          const fIv = u8.subarray(24, 36);
+          const fCt = u8.subarray(36);
+          const fKey = await crypto.subtle.deriveKey(
+            { name: "PBKDF2", salt: fSalt, iterations: iters, hash: "SHA-256" },
+            keyMaterial,
+            { name: "AES-GCM", length: 256 },
+            false,
+            ["decrypt"]
+          );
+          const plainZip = await crypto.subtle.decrypt({ name: "AES-GCM", iv: fIv }, fKey, fCt);
+          const blobUrl = URL.createObjectURL(new Blob([plainZip], { type: "application/zip" }));
+          const a = document.createElement("a");
+          a.href = blobUrl;
+          a.download = saveFilename;
+          document.body.appendChild(a);
+          a.click();
+          a.remove();
+          setTimeout(() => URL.revokeObjectURL(blobUrl), 30000);
+          if (onProgress) onProgress(`復号完了・${saveFilename} の保存を開始しました`);
+        };
+
         // Swap styles & mount decrypted report
         const lockStyle = document.getElementById("lock-style");
         if (lockStyle) lockStyle.remove();
