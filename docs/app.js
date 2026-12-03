@@ -131,24 +131,24 @@ function renderSummaryKPIs() {
 
   if (s2 && s1 && cb && db) {
     document.getElementById("tk-1").innerHTML =
-      `生画像・1枚登録の同一条件で <strong>SigLIP 2 Base-384（${s2.top1}%）</strong>・<strong>SigLIP Base-384（${s1.top1}%・T1ポーズ100%）</strong> が CLIP-B/32（${cb.top1}%）や DINOv2-B グローバル（${db.top1}%）を圧倒。2モデルの融合だけでカタログ1枚のまま <strong>${a4 ? a4.top1 : 81}%</strong> に到達します。`;
+      `生画像・1枚登録で <strong>SigLIP 2（${s2.top1}%）</strong>・<strong>SigLIP 1（${s1.top1}%）</strong>が CLIP（${cb.top1}%）を圧倒。2モデル融合だけで <strong>${a4 ? a4.top1 : 81}%</strong> に到達。`;
   }
   if (a2 && nf) {
     document.getElementById("tk-2").innerHTML =
-      `ピクセル消去（rembg）は白装甲を侵食し SigLIP 2 が <strong>${nf.pixel_rembg_siglip2.before}% → ${nf.pixel_rembg_siglip2.after}%（${nf.pixel_rembg_siglip2.delta}pt）</strong> へ暴落。また「輪郭強調＋背景保持」も埋め込み検索では解像度損失と赤線OODで <strong>52〜67%</strong> に留まり、<strong>1次検索は「被写体BBoxクロップ＋Letterbox」</strong>が全5モデルで圧勝します（一方 <strong>2次VLMでは赤輪郭線＋背景が劇的に有効</strong>）。`;
+      `ピクセル消去（rembg）は白装甲を欠損させ <strong>${nf.pixel_rembg_siglip2.delta}pt 急落</strong>。1次検索は<strong>BBoxクロップ＋Letterbox</strong>が全5モデルで圧勝（輪郭線＋背景は2次VLM専用が最適）。`;
   }
   if (a6 && dp) {
     document.getElementById("tk-3").innerHTML =
-      `DINOv2-B はグローバル表現ではポーズ差に弱く <strong>${dp.global_nobg}%</strong> に留まる一方、前景16×16パッチの<strong>局所MaxSim</strong>なら <strong>${dp.patch_maxsim_nobg}%（+${(dp.patch_maxsim_nobg - dp.global_nobg).toFixed(1)}pt）</strong> へ急回復。Top-12 候補に対する<strong>前景Lab色度＋DINOv2パッチ再順位</strong>で、カタログ1枚のまま <strong>Top-1 ${a6.top1}%（Top-3 ${a6.top3}%）</strong> まで伸ばせます。`;
+      `グローバル検索では <strong>${dp.global_nobg}%</strong> に沈むが、前景パッチMaxSimなら <strong>${dp.patch_maxsim_nobg}%（+${(dp.patch_maxsim_nobg - dp.global_nobg).toFixed(1)}pt）</strong>。Top-12再順位でカタログ1枚のまま <strong>${a6.top1}%</strong>。`;
   }
   if (a6 && best && nf) {
     document.getElementById("tk-4").innerHTML =
-      `正面1枚では背面アクションポーズに物理的限界があります。正面・背面・斜めの3アングル登録＋3視点パッチ再順位で <strong>Top-1 ${best.top1}%（Top-3 ${best.top3}% / 実環境T3 ${best.tiers.T3_wild_bg.top1}%）</strong> へ到達。なおカタログ平均中心化＋CSLSは近似クラスタを誤減点し <strong>${nf.csls_centering_3v.before}% → ${nf.csls_centering_3v.after}%（${nf.csls_centering_3v.delta}pt）</strong> と逆効果でした。`;
+      `正面・背面・斜めの3視点統合で <strong>Top-1 ${best.top1}% / Top-3 ${best.top3}%</strong>。なお定番の CSLS 中心化は <strong>${nf.csls_centering_3v.delta}pt 悪化</strong>するため不採用。`;
   }
   if (vlm && proHyb && flHyb) {
     document.getElementById("tk-5").innerHTML = flAdap && prAdap
-      ? `Gemini 100枚丸投げ（80〜82%）より「Step 7 Top-5 ＋ 僅差45%のみ2段階照合」が全項目で圧勝。さらに雑多背景時のみ自動で赤輪郭線を付与する<strong>適応型・輪郭強調＋背景あり</strong>により、<strong>Flash 単体でも全件 ${flAdap.always_top1}%（条件45% ${flAdap.hybrid_top1}%・約¥${Math.round(flHyb.cost_1k_jpy_std)}/1k件・T3実環境 76%→92%！）</strong>、Pro と並ぶ最高精度へ到達します。`
-      : `Gemini に100枚カタログを丸投げすると <strong>Flash 82% / Pro 80%</strong>（約9,800 tok・¥610〜¥3,488/1,000件）に留まる一方、Step 7 の僅差45%のみ Top-5 を照合させると <strong>Top-1 ${proHyb.top1}%（Flash ${flHyb.top1}%・約¥${Math.round(flHyb.cost_1k_jpy_std)}/1,000件）</strong> かつ <strong>未知検知 AUROC ${aucBest.toFixed(3)}（19/20棄却）</strong> を達成します。`;
+      ? `100枚丸投げ（80〜82%）より「Step 7 Top-5 ＋ 僅差45%のみ VLM」が圧勝。雑多背景のみ赤輪郭線を付ける適応型で、<strong>Flash でも Top-1 ${flAdap.hybrid_top1}%（約¥${Math.round(flHyb.cost_1k_jpy_std)}/1k件）・AUROC ${flAdap.auroc.toFixed(3)}</strong>。`
+      : `僅差45%のみ Top-5 を VLM 照合すると <strong>Top-1 ${proHyb.top1}%（Flash ${flHyb.top1}%・約¥${Math.round(flHyb.cost_1k_jpy_std)}/1k件）</strong>、未知検知 <strong>AUROC ${aucBest.toFixed(3)}</strong>。`;
   }
 
   // Hydrate DINOv2 discovery box in Section 02
@@ -546,7 +546,7 @@ function renderCaseCards() {
             </div>
           </div>
           <div class="case-note">
-            初期CLIPでは <strong>${k.a0_rank}位</strong>（誤認先：${esc(wrong.name)}）だった難問が、被写体クロップ＋SigLIP 2/1融合＋3視点パッチ＆色彩リランクにより <strong>1位正解</strong>へ改善。
+            Step 0 は <strong>${k.a0_rank}位</strong>（誤認: ${esc(wrong.name)}） → Step 7 で <strong>1位正解</strong>へ救済。
           </div>
         </article>`;
       } else {
@@ -580,8 +580,8 @@ function renderCaseCards() {
           <div class="case-note">
             ${
               k.af_same_ms_err
-                ? `MS自体は正しく捕捉したが、同機体クラスタ（${esc(k.group)}）内の別グレード・派生版と僅差で入れ替わり。${k.af_hit3 ? "Top-3候補UIまたはVLM 2段階確認で救済可能。" : ""}`
-                : `強い角度変化・部分遮蔽・背景干渉によりシルエット特徴が接近。${k.af_hit3 ? "Top-3候補内には正解を捕捉済み。" : "多視点カタログ追加やVLM比較が有効。"}`
+                ? `同機体（${esc(k.group)}）の別グレードと僅差で入替わり。${k.af_hit3 ? "Top-3内捕捉済（VLMで救済可）。" : ""}`
+                : `強角度・遮蔽・背景干渉でシルエット接近。${k.af_hit3 ? "Top-3内捕捉済。" : "多視点登録やVLMが有効。"}`
             }
           </div>
         </article>`;
@@ -993,7 +993,10 @@ function renderOpenSet() {
 
   if (os.breakdown && os.gemini_pro_pc) {
     document.getElementById("openset-breakdown-note").innerHTML =
-      `<strong>ベクトル単体 vs Gemini VLM の決定的な差：</strong> ベクトル単体では独立未知 AUROC <strong>${os.breakdown.easy_unk_auroc.toFixed(3)}</strong>・同MS別グレード未知 AUROC <strong>${os.breakdown.hard_unk_auroc.toFixed(3)}</strong> に留まりますが、<strong>Gemini Pro 2段階</strong>を噛ませると独立未知 <strong>${os.gemini_pro_pc.easy_unk_auroc.toFixed(3)}</strong>・同MS別グレード未知 <strong>${os.gemini_pro_pc.hard_unk_auroc.toFixed(3)}</strong>（Flash でも <strong>${os.gemini_flash_pc.auroc.toFixed(3)}</strong>）へ劇的に分離できます。`;
+      `<strong>分離性能の差：</strong><ul class="short-list">` +
+      `<li><strong>ベクトル単体</strong>：独立未知 <strong>${os.breakdown.easy_unk_auroc.toFixed(3)}</strong> ／ 同MS別グレード未知 <strong>${os.breakdown.hard_unk_auroc.toFixed(3)}</strong></li>` +
+      `<li><strong>Gemini 2段階</strong>：Pro で独立未知 <strong>${os.gemini_pro_pc.easy_unk_auroc.toFixed(3)}</strong>・近似未知 <strong>${os.gemini_pro_pc.hard_unk_auroc.toFixed(3)}</strong>（Flash 全体 <strong>${os.gemini_flash_pc.auroc.toFixed(3)}</strong>）</li>` +
+      `</ul>`;
   }
 
   // Interactive 3-mode threshold slider (Gemini Pro / Gemini Flash / Vector-Only)
