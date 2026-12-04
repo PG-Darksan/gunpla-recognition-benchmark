@@ -23018,6 +23018,2139 @@
           }
         ]
       }
+    },
+    "advanced_opt": {
+      "baseline_p5": {
+        "top1": 80.0,
+        "top3": 90.0,
+        "top5": 95.0,
+        "top8": 98.8,
+        "mrr": 0.86,
+        "within_kit_top1": 83.8,
+        "within_kit_top3": 100.0,
+        "same_kit_err": 6,
+        "wrong_kit_err": 10,
+        "tiers": {
+          "P-T1": 88.9,
+          "P-T2": 77.8,
+          "P-T3": 73.1
+        },
+        "categories": {
+          "armor_color": 100.0,
+          "armor_white": 60.0,
+          "frame_gray": 60.0,
+          "weapon_equip": 100.0
+        },
+        "auroc": 0.857
+      },
+      "opt1_postproc": [
+        {
+          "key": "p5_base",
+          "label": "基準：P-Step 5（SigLIP 2+1・4方向＋Lab＋DINOv2パッチ）",
+          "top1": 80.0,
+          "top3": 90.0,
+          "top5": 95.0,
+          "top8": 98.8,
+          "mrr": 0.86,
+          "within_kit_top1": 83.8,
+          "within_kit_top3": 100.0,
+          "same_kit_err": 6,
+          "wrong_kit_err": 10,
+          "tiers": {
+            "P-T1": 88.9,
+            "P-T2": 77.8,
+            "P-T3": 73.1
+          },
+          "categories": {
+            "armor_color": 100.0,
+            "armor_white": 60.0,
+            "frame_gray": 60.0,
+            "weapon_equip": 100.0
+          },
+          "auroc": 0.857
+        },
+        {
+          "key": "query_zscore_fusion",
+          "label": "① クエリ側 Z-Score 正規化融合（異モデル尺度統一）",
+          "top1": 77.5,
+          "top3": 88.8,
+          "top5": 96.2,
+          "top8": 98.8,
+          "mrr": 0.843,
+          "within_kit_top1": 82.5,
+          "within_kit_top3": 100.0,
+          "same_kit_err": 6,
+          "wrong_kit_err": 12,
+          "tiers": {
+            "P-T1": 88.9,
+            "P-T2": 70.4,
+            "P-T3": 73.1
+          },
+          "categories": {
+            "armor_color": 100.0,
+            "armor_white": 60.0,
+            "frame_gray": 50.0,
+            "weapon_equip": 100.0
+          },
+          "auroc": 0.761
+        },
+        {
+          "key": "pure_csls_no_center",
+          "label": "② 純粋カタログ側 CSLS（平均中心化なし・ハブ抑制）",
+          "top1": 80.0,
+          "top3": 90.0,
+          "top5": 95.0,
+          "top8": 100.0,
+          "mrr": 0.862,
+          "within_kit_top1": 83.8,
+          "within_kit_top3": 98.8,
+          "same_kit_err": 5,
+          "wrong_kit_err": 11,
+          "tiers": {
+            "P-T1": 88.9,
+            "P-T2": 81.5,
+            "P-T3": 69.2
+          },
+          "categories": {
+            "armor_color": 100.0,
+            "armor_white": 55.0,
+            "frame_gray": 65.0,
+            "weapon_equip": 100.0
+          },
+          "auroc": 0.838
+        },
+        {
+          "key": "catalog_col_zscore",
+          "label": "③ カタログ列標準化（対称ハブ性ペナルティ）",
+          "top1": 80.0,
+          "top3": 88.8,
+          "top5": 95.0,
+          "top8": 100.0,
+          "mrr": 0.861,
+          "within_kit_top1": 83.8,
+          "within_kit_top3": 100.0,
+          "same_kit_err": 5,
+          "wrong_kit_err": 11,
+          "tiers": {
+            "P-T1": 88.9,
+            "P-T2": 81.5,
+            "P-T3": 69.2
+          },
+          "categories": {
+            "armor_color": 100.0,
+            "armor_white": 55.0,
+            "frame_gray": 65.0,
+            "weapon_equip": 100.0
+          },
+          "auroc": 0.798
+        },
+        {
+          "key": "geo_shape_rerank",
+          "label": "④ 2D幾何形状記述子リランク（縦横比・充填率・Hu）",
+          "top1": 78.8,
+          "top3": 93.8,
+          "top5": 93.8,
+          "top8": 98.8,
+          "mrr": 0.863,
+          "within_kit_top1": 85.0,
+          "within_kit_top3": 100.0,
+          "same_kit_err": 6,
+          "wrong_kit_err": 11,
+          "tiers": {
+            "P-T1": 88.9,
+            "P-T2": 74.1,
+            "P-T3": 73.1
+          },
+          "categories": {
+            "armor_color": 100.0,
+            "armor_white": 60.0,
+            "frame_gray": 55.0,
+            "weapon_equip": 100.0
+          },
+          "auroc": null
+        },
+        {
+          "key": "rot36_silhouette_rerank",
+          "label": "⑤ 36角度シルエット IoU＋Chamfer 輪郭リランク",
+          "top1": 78.8,
+          "top3": 92.5,
+          "top5": 96.2,
+          "top8": 98.8,
+          "mrr": 0.861,
+          "within_kit_top1": 85.0,
+          "within_kit_top3": 100.0,
+          "same_kit_err": 6,
+          "wrong_kit_err": 11,
+          "tiers": {
+            "P-T1": 88.9,
+            "P-T2": 77.8,
+            "P-T3": 69.2
+          },
+          "categories": {
+            "armor_color": 100.0,
+            "armor_white": 55.0,
+            "frame_gray": 60.0,
+            "weapon_equip": 100.0
+          },
+          "auroc": null
+        },
+        {
+          "key": "sift_ransac_rerank",
+          "label": "⑥ SIFT＋RANSAC 剛体局所特徴点リランク（Top-12）",
+          "top1": 78.8,
+          "top3": 91.2,
+          "top5": 97.5,
+          "top8": 98.8,
+          "mrr": 0.856,
+          "within_kit_top1": 82.5,
+          "within_kit_top3": 100.0,
+          "same_kit_err": 7,
+          "wrong_kit_err": 10,
+          "tiers": {
+            "P-T1": 88.9,
+            "P-T2": 74.1,
+            "P-T3": 73.1
+          },
+          "categories": {
+            "armor_color": 95.0,
+            "armor_white": 60.0,
+            "frame_gray": 60.0,
+            "weapon_equip": 100.0
+          },
+          "auroc": null
+        }
+      ],
+      "opt2_rotation": [
+        {
+          "key": "s2_rot0",
+          "label": "SigLIP 2 単体：0° 単一（BBoxクロップ）",
+          "top1": 58.8,
+          "top3": 72.5,
+          "top5": 80.0,
+          "top8": 90.0,
+          "mrr": 0.691,
+          "within_kit_top1": 65.0,
+          "within_kit_top3": 90.0,
+          "same_kit_err": 14,
+          "wrong_kit_err": 19,
+          "tiers": {
+            "P-T1": 66.7,
+            "P-T2": 55.6,
+            "P-T3": 53.8
+          },
+          "categories": {
+            "armor_color": 65.0,
+            "armor_white": 45.0,
+            "frame_gray": 25.0,
+            "weapon_equip": 100.0
+          },
+          "auroc": null
+        },
+        {
+          "key": "s2_rot4",
+          "label": "SigLIP 2 単体：4方向回転（90°刻み）",
+          "top1": 71.2,
+          "top3": 83.8,
+          "top5": 91.2,
+          "top8": 93.8,
+          "mrr": 0.793,
+          "within_kit_top1": 81.2,
+          "within_kit_top3": 96.2,
+          "same_kit_err": 7,
+          "wrong_kit_err": 16,
+          "tiers": {
+            "P-T1": 81.5,
+            "P-T2": 66.7,
+            "P-T3": 65.4
+          },
+          "categories": {
+            "armor_color": 100.0,
+            "armor_white": 50.0,
+            "frame_gray": 35.0,
+            "weapon_equip": 100.0
+          },
+          "auroc": null
+        },
+        {
+          "key": "s2_rot8",
+          "label": "SigLIP 2 単体：8方向回転（45°刻み）",
+          "top1": 68.8,
+          "top3": 82.5,
+          "top5": 88.8,
+          "top8": 93.8,
+          "mrr": 0.78,
+          "within_kit_top1": 85.0,
+          "within_kit_top3": 93.8,
+          "same_kit_err": 9,
+          "wrong_kit_err": 16,
+          "tiers": {
+            "P-T1": 74.1,
+            "P-T2": 70.4,
+            "P-T3": 61.5
+          },
+          "categories": {
+            "armor_color": 95.0,
+            "armor_white": 50.0,
+            "frame_gray": 40.0,
+            "weapon_equip": 90.0
+          },
+          "auroc": null
+        },
+        {
+          "key": "p5_rot4",
+          "label": "P-Step 5（4方向・90°刻み：従来基準）",
+          "top1": 80.0,
+          "top3": 90.0,
+          "top5": 95.0,
+          "top8": 98.8,
+          "mrr": 0.86,
+          "within_kit_top1": 83.8,
+          "within_kit_top3": 100.0,
+          "same_kit_err": 6,
+          "wrong_kit_err": 10,
+          "tiers": {
+            "P-T1": 88.9,
+            "P-T2": 77.8,
+            "P-T3": 73.1
+          },
+          "categories": {
+            "armor_color": 100.0,
+            "armor_white": 60.0,
+            "frame_gray": 60.0,
+            "weapon_equip": 100.0
+          },
+          "auroc": 0.857
+        },
+        {
+          "key": "p5_rot8",
+          "label": "P-Step 5 ＋ 8方向回転（45°刻み拡張）",
+          "top1": 77.5,
+          "top3": 90.0,
+          "top5": 95.0,
+          "top8": 100.0,
+          "mrr": 0.853,
+          "within_kit_top1": 83.8,
+          "within_kit_top3": 100.0,
+          "same_kit_err": 7,
+          "wrong_kit_err": 11,
+          "tiers": {
+            "P-T1": 88.9,
+            "P-T2": 74.1,
+            "P-T3": 69.2
+          },
+          "categories": {
+            "armor_color": 100.0,
+            "armor_white": 55.0,
+            "frame_gray": 60.0,
+            "weapon_equip": 95.0
+          },
+          "auroc": 0.866
+        },
+        {
+          "key": "s2_pca_canonical",
+          "label": "SigLIP 2 単体：PCA 主軸連続回転正規化（0/180°+反転）",
+          "top1": 67.5,
+          "top3": 82.5,
+          "top5": 87.5,
+          "top8": 95.0,
+          "mrr": 0.765,
+          "within_kit_top1": 81.2,
+          "within_kit_top3": 93.8,
+          "same_kit_err": 6,
+          "wrong_kit_err": 20,
+          "tiers": {
+            "P-T1": 70.4,
+            "P-T2": 63.0,
+            "P-T3": 69.2
+          },
+          "categories": {
+            "armor_color": 90.0,
+            "armor_white": 65.0,
+            "frame_gray": 45.0,
+            "weapon_equip": 70.0
+          },
+          "auroc": 0.804
+        },
+        {
+          "key": "s2_rot4_plus_pca",
+          "label": "SigLIP 2 単体：4方向回転 ＋ PCA主軸正規化 融合",
+          "top1": 71.2,
+          "top3": 86.2,
+          "top5": 91.2,
+          "top8": 93.8,
+          "mrr": 0.801,
+          "within_kit_top1": 82.5,
+          "within_kit_top3": 95.0,
+          "same_kit_err": 7,
+          "wrong_kit_err": 16,
+          "tiers": {
+            "P-T1": 81.5,
+            "P-T2": 70.4,
+            "P-T3": 61.5
+          },
+          "categories": {
+            "armor_color": 95.0,
+            "armor_white": 55.0,
+            "frame_gray": 35.0,
+            "weapon_equip": 100.0
+          },
+          "auroc": 0.843
+        }
+      ],
+      "opt3_clahe": [
+        {
+          "key": "s2_clahe_only",
+          "label": "SigLIP 2 単体：CLAHE＋アンシャープ強調のみ（4方向）",
+          "top1": 66.2,
+          "top3": 82.5,
+          "top5": 91.2,
+          "top8": 95.0,
+          "mrr": 0.764,
+          "within_kit_top1": 77.5,
+          "within_kit_top3": 95.0,
+          "same_kit_err": 11,
+          "wrong_kit_err": 16,
+          "tiers": {
+            "P-T1": 70.4,
+            "P-T2": 70.4,
+            "P-T3": 57.7
+          },
+          "categories": {
+            "armor_color": 95.0,
+            "armor_white": 35.0,
+            "frame_gray": 50.0,
+            "weapon_equip": 85.0
+          },
+          "auroc": 0.759
+        },
+        {
+          "key": "s2_natural_plus_clahe",
+          "label": "SigLIP 2 単体：自然画像 ＋ CLAHE 2系統融合",
+          "top1": 72.5,
+          "top3": 85.0,
+          "top5": 88.8,
+          "top8": 95.0,
+          "mrr": 0.8,
+          "within_kit_top1": 82.5,
+          "within_kit_top3": 95.0,
+          "same_kit_err": 6,
+          "wrong_kit_err": 16,
+          "tiers": {
+            "P-T1": 85.2,
+            "P-T2": 66.7,
+            "P-T3": 65.4
+          },
+          "categories": {
+            "armor_color": 100.0,
+            "armor_white": 45.0,
+            "frame_gray": 45.0,
+            "weapon_equip": 100.0
+          },
+          "auroc": 0.815
+        },
+        {
+          "key": "p5_dreg_plus_clahe",
+          "label": "P-Step 5 (DINOv2-reg4) ＋ CLAHE 局所コントラスト融合",
+          "top1": 78.8,
+          "top3": 91.2,
+          "top5": 98.8,
+          "top8": 98.8,
+          "mrr": 0.86,
+          "within_kit_top1": 83.8,
+          "within_kit_top3": 100.0,
+          "same_kit_err": 7,
+          "wrong_kit_err": 10,
+          "tiers": {
+            "P-T1": 88.9,
+            "P-T2": 77.8,
+            "P-T3": 69.2
+          },
+          "categories": {
+            "armor_color": 100.0,
+            "armor_white": 50.0,
+            "frame_gray": 65.0,
+            "weapon_equip": 100.0
+          },
+          "auroc": 0.852
+        }
+      ],
+      "opt4_scaling": [
+        {
+          "key": "dinov2_reg4_large_g",
+          "label": "DINOv2-reg4 Large Global 単体（4方向回転）",
+          "top1": 55.0,
+          "top3": 73.8,
+          "top5": 81.2,
+          "top8": 85.0,
+          "mrr": 0.666,
+          "within_kit_top1": 72.5,
+          "within_kit_top3": 91.2,
+          "same_kit_err": 9,
+          "wrong_kit_err": 27,
+          "tiers": {
+            "P-T1": 59.3,
+            "P-T2": 55.6,
+            "P-T3": 50.0
+          },
+          "categories": {
+            "armor_color": 75.0,
+            "armor_white": 25.0,
+            "frame_gray": 35.0,
+            "weapon_equip": 85.0
+          },
+          "auroc": 0.704
+        },
+        {
+          "key": "p5_with_dreg_patch",
+          "label": "P-Step 5 パッチ部 → DINOv2-reg4 Large 換装（推奨）",
+          "top1": 81.2,
+          "top3": 91.2,
+          "top5": 97.5,
+          "top8": 98.8,
+          "mrr": 0.871,
+          "within_kit_top1": 86.2,
+          "within_kit_top3": 100.0,
+          "same_kit_err": 5,
+          "wrong_kit_err": 10,
+          "tiers": {
+            "P-T1": 88.9,
+            "P-T2": 81.5,
+            "P-T3": 73.1
+          },
+          "categories": {
+            "armor_color": 100.0,
+            "armor_white": 60.0,
+            "frame_gray": 65.0,
+            "weapon_equip": 100.0
+          },
+          "auroc": 0.847
+        },
+        {
+          "key": "siglip2_large_rot4",
+          "label": "SigLIP 2 Large-384 単体（4方向回転・1024d）",
+          "top1": 61.3,
+          "top3": 81.2,
+          "top5": 87.5,
+          "top8": 95.0,
+          "mrr": 0.73,
+          "within_kit_top1": 75.0,
+          "within_kit_top3": 95.0,
+          "same_kit_err": 12,
+          "wrong_kit_err": 19,
+          "tiers": {
+            "P-T1": 70.4,
+            "P-T2": 55.6,
+            "P-T3": 57.7
+          },
+          "categories": {
+            "armor_color": 80.0,
+            "armor_white": 50.0,
+            "frame_gray": 30.0,
+            "weapon_equip": 85.0
+          },
+          "auroc": 0.827
+        },
+        {
+          "key": "p_ultra_vec",
+          "label": "3系統VL融合（SigLIP 2/1 Base + Large 18%）＋ DINOv2-reg4パッチ ＋ Lab",
+          "top1": 80.0,
+          "top3": 91.2,
+          "top5": 95.0,
+          "top8": 98.8,
+          "mrr": 0.865,
+          "within_kit_top1": 83.8,
+          "within_kit_top3": 100.0,
+          "same_kit_err": 6,
+          "wrong_kit_err": 10,
+          "tiers": {
+            "P-T1": 88.9,
+            "P-T2": 77.8,
+            "P-T3": 73.1
+          },
+          "categories": {
+            "armor_color": 100.0,
+            "armor_white": 55.0,
+            "frame_gray": 65.0,
+            "weapon_equip": 100.0
+          },
+          "auroc": 0.871
+        },
+        {
+          "key": "p_ultra_csls",
+          "label": "3系統VL融合 ＋ DINOv2-reg4パッチ ＋ 純粋カタログ側CSLS",
+          "top1": 80.0,
+          "top3": 90.0,
+          "top5": 93.8,
+          "top8": 98.8,
+          "mrr": 0.864,
+          "within_kit_top1": 82.5,
+          "within_kit_top3": 100.0,
+          "same_kit_err": 6,
+          "wrong_kit_err": 10,
+          "tiers": {
+            "P-T1": 88.9,
+            "P-T2": 77.8,
+            "P-T3": 73.1
+          },
+          "categories": {
+            "armor_color": 100.0,
+            "armor_white": 55.0,
+            "frame_gray": 65.0,
+            "weapon_equip": 100.0
+          },
+          "auroc": 0.848
+        }
+      ],
+      "opt5_manual_rescue": [
+        {
+          "key": "manual_base_color",
+          "label": "基準：実写カラー画像そのまま → 説明書線画（SigLIP 2+1・4方向）",
+          "top1": 17.5,
+          "top3": 31.2,
+          "top5": 43.8,
+          "top8": 51.2,
+          "mrr": 0.294,
+          "within_kit_top1": 32.5,
+          "within_kit_top3": 55.0,
+          "same_kit_err": 22,
+          "wrong_kit_err": 44,
+          "tiers": {
+            "P-T1": 14.8,
+            "P-T2": 18.5,
+            "P-T3": 19.2
+          },
+          "categories": {
+            "armor_color": 20.0,
+            "armor_white": 5.0,
+            "frame_gray": 10.0,
+            "weapon_equip": 35.0
+          },
+          "auroc": null
+        },
+        {
+          "key": "manual_sil36",
+          "label": "① 純粋2D輪郭シルエット照合（36角度＋反転 IoU＋Chamfer）",
+          "top1": 6.2,
+          "top3": 16.2,
+          "top5": 22.5,
+          "top8": 23.8,
+          "mrr": 0.147,
+          "within_kit_top1": 15.0,
+          "within_kit_top3": 27.5,
+          "same_kit_err": 26,
+          "wrong_kit_err": 49,
+          "tiers": {
+            "P-T1": 7.4,
+            "P-T2": 0.0,
+            "P-T3": 11.5
+          },
+          "categories": {
+            "armor_color": 5.0,
+            "armor_white": 5.0,
+            "frame_gray": 5.0,
+            "weapon_equip": 10.0
+          },
+          "auroc": null
+        },
+        {
+          "key": "manual_gray_vl",
+          "label": "② クエリ無彩色モノクロ白地化 → SigLIP 2+1（4方向）",
+          "top1": 18.8,
+          "top3": 31.2,
+          "top5": 40.0,
+          "top8": 47.5,
+          "mrr": 0.298,
+          "within_kit_top1": 32.5,
+          "within_kit_top3": 51.2,
+          "same_kit_err": 19,
+          "wrong_kit_err": 46,
+          "tiers": {
+            "P-T1": 22.2,
+            "P-T2": 22.2,
+            "P-T3": 11.5
+          },
+          "categories": {
+            "armor_color": 20.0,
+            "armor_white": 10.0,
+            "frame_gray": 10.0,
+            "weapon_equip": 35.0
+          },
+          "auroc": null
+        },
+        {
+          "key": "manual_sketch_vl",
+          "label": "③ 実写→擬似線画（XDoG＋陰影変換）→ SigLIP 2+1（4方向）",
+          "top1": 20.0,
+          "top3": 30.0,
+          "top5": 40.0,
+          "top8": 48.8,
+          "mrr": 0.302,
+          "within_kit_top1": 32.5,
+          "within_kit_top3": 53.8,
+          "same_kit_err": 18,
+          "wrong_kit_err": 46,
+          "tiers": {
+            "P-T1": 33.3,
+            "P-T2": 7.4,
+            "P-T3": 19.2
+          },
+          "categories": {
+            "armor_color": 15.0,
+            "armor_white": 15.0,
+            "frame_gray": 15.0,
+            "weapon_equip": 35.0
+          },
+          "auroc": null
+        },
+        {
+          "key": "manual_domain_csls",
+          "label": "④ 擬似線画＋無彩色＋原画 融合 ＋ 純粋カタログCSLS",
+          "top1": 20.0,
+          "top3": 31.2,
+          "top5": 41.2,
+          "top8": 43.8,
+          "mrr": 0.31,
+          "within_kit_top1": 31.2,
+          "within_kit_top3": 50.0,
+          "same_kit_err": 15,
+          "wrong_kit_err": 49,
+          "tiers": {
+            "P-T1": 25.9,
+            "P-T2": 22.2,
+            "P-T3": 11.5
+          },
+          "categories": {
+            "armor_color": 15.0,
+            "armor_white": 20.0,
+            "frame_gray": 20.0,
+            "weapon_equip": 25.0
+          },
+          "auroc": null
+        },
+        {
+          "key": "manual_sketch_plus_sil36",
+          "label": "⑤ 最終統合：擬似線画VL＋CSLS ＋ 36角度シルエット輪郭融合",
+          "top1": 17.5,
+          "top3": 33.8,
+          "top5": 41.2,
+          "top8": 42.5,
+          "mrr": 0.285,
+          "within_kit_top1": 30.0,
+          "within_kit_top3": 47.5,
+          "same_kit_err": 21,
+          "wrong_kit_err": 45,
+          "tiers": {
+            "P-T1": 22.2,
+            "P-T2": 11.1,
+            "P-T3": 19.2
+          },
+          "categories": {
+            "armor_color": 5.0,
+            "armor_white": 10.0,
+            "frame_gray": 15.0,
+            "weapon_equip": 40.0
+          },
+          "auroc": null
+        }
+      ],
+      "opt6_vlm_rows": [
+        {
+          "key": "prev_flash_top5",
+          "model": "Gemini Flash",
+          "mode": "従来基準（無整列 Top-5・95.0%捕捉）",
+          "always_top1": 85.0,
+          "cond_top1": 85.0,
+          "call_rate_pct": 43.8,
+          "tiers": {
+            "P-T1": 85.2,
+            "P-T2": 85.2,
+            "P-T3": 84.6
+          },
+          "categories": {
+            "armor_color": 95.0,
+            "armor_white": 75.0,
+            "frame_gray": 75.0,
+            "weapon_equip": 95.0
+          },
+          "unk_rejected": 20,
+          "auroc": 0.961,
+          "in_tokens": 776,
+          "cost_1k_always_std": 140.0,
+          "cost_1k_cond_std": 67.0,
+          "cost_1k_cond_opt": 26.0
+        },
+        {
+          "key": "prev_pro_top5",
+          "model": "Gemini Pro",
+          "mode": "従来基準（無整列 Top-5・95.0%捕捉）",
+          "always_top1": 86.2,
+          "cond_top1": 88.8,
+          "call_rate_pct": 43.8,
+          "tiers": {
+            "P-T1": 92.6,
+            "P-T2": 85.2,
+            "P-T3": 88.5
+          },
+          "categories": {
+            "armor_color": 95.0,
+            "armor_white": 75.0,
+            "frame_gray": 85.0,
+            "weapon_equip": 100.0
+          },
+          "unk_rejected": 20,
+          "auroc": 0.961,
+          "in_tokens": 776,
+          "cost_1k_always_std": 926.0,
+          "cost_1k_cond_std": 405.0,
+          "cost_1k_cond_opt": 159.0
+        },
+        {
+          "key": "flash_aligned5",
+          "model": "Gemini Flash",
+          "mode": "P-Opt 6a（自動回転整列 Top-5・97.5%捕捉・2出力分離）",
+          "always_top1": 88.8,
+          "cond_top1": 90.0,
+          "call_rate_pct": 41.2,
+          "tiers": {
+            "P-T1": 92.6,
+            "P-T2": 81.5,
+            "P-T3": 92.3
+          },
+          "cond_tiers": {
+            "P-T1": 96.3,
+            "P-T2": 81.5,
+            "P-T3": 92.3
+          },
+          "categories": {
+            "armor_color": 95.0,
+            "armor_white": 75.0,
+            "frame_gray": 85.0,
+            "weapon_equip": 100.0
+          },
+          "cond_categories": {
+            "armor_color": 100.0,
+            "armor_white": 75.0,
+            "frame_gray": 85.0,
+            "weapon_equip": 100.0
+          },
+          "unk_rejected": 20,
+          "auroc": 0.964,
+          "hard_unk_auroc": 0.969,
+          "easy_unk_auroc": 0.958,
+          "strict_precision": 96.7,
+          "in_tokens": 776,
+          "cost_1k_always_std": 139.9,
+          "cost_1k_always_opt": 59.3,
+          "cost_1k_cond_std": 57.7,
+          "cost_1k_cond_opt": 24.5
+        },
+        {
+          "key": "pro_aligned5",
+          "model": "Gemini Pro",
+          "mode": "P-Opt 6b（自動回転整列 Top-5・97.5%捕捉・2出力分離）",
+          "always_top1": 88.8,
+          "cond_top1": 91.2,
+          "call_rate_pct": 41.2,
+          "tiers": {
+            "P-T1": 88.9,
+            "P-T2": 85.2,
+            "P-T3": 92.3
+          },
+          "cond_tiers": {
+            "P-T1": 96.3,
+            "P-T2": 85.2,
+            "P-T3": 92.3
+          },
+          "categories": {
+            "armor_color": 95.0,
+            "armor_white": 75.0,
+            "frame_gray": 90.0,
+            "weapon_equip": 95.0
+          },
+          "cond_categories": {
+            "armor_color": 100.0,
+            "armor_white": 75.0,
+            "frame_gray": 90.0,
+            "weapon_equip": 100.0
+          },
+          "unk_rejected": 20,
+          "auroc": 0.963,
+          "hard_unk_auroc": 0.956,
+          "easy_unk_auroc": 0.971,
+          "strict_precision": 96.4,
+          "in_tokens": 776,
+          "cost_1k_always_std": 925.5,
+          "cost_1k_always_opt": 385.5,
+          "cost_1k_cond_std": 381.8,
+          "cost_1k_cond_opt": 159.0
+        },
+        {
+          "key": "flash_aligned8",
+          "model": "Gemini Flash",
+          "mode": "P-Opt 6c（自動回転整列 Top-8・98.8%捕捉・閉集合特化）",
+          "always_top1": 90.0,
+          "cond_top1": 90.0,
+          "call_rate_pct": 41.2,
+          "tiers": {
+            "P-T1": 96.3,
+            "P-T2": 77.8,
+            "P-T3": 96.2
+          },
+          "cond_tiers": {
+            "P-T1": 96.3,
+            "P-T2": 77.8,
+            "P-T3": 96.2
+          },
+          "categories": {
+            "armor_color": 100.0,
+            "armor_white": 70.0,
+            "frame_gray": 90.0,
+            "weapon_equip": 100.0
+          },
+          "cond_categories": {
+            "armor_color": 100.0,
+            "armor_white": 70.0,
+            "frame_gray": 90.0,
+            "weapon_equip": 100.0
+          },
+          "unk_rejected": 17,
+          "auroc": 0.919,
+          "hard_unk_auroc": 0.903,
+          "easy_unk_auroc": 0.934,
+          "strict_precision": 94.2,
+          "in_tokens": 1292,
+          "cost_1k_always_std": 163.1,
+          "cost_1k_always_opt": 82.5,
+          "cost_1k_cond_std": 67.3,
+          "cost_1k_cond_opt": 34.0
+        }
+      ],
+      "opt6_raw": {
+        "flash_aligned5": {
+          "tag": "flash_aligned5",
+          "model_tier": "flash",
+          "n_known": 80,
+          "n_unk": 20,
+          "vec_top1": 81.2,
+          "always_top1": 88.8,
+          "always_correct": 71,
+          "strict_incat_top1": 73.8,
+          "strict_precision": 96.7,
+          "strict_accepted": 61,
+          "strict_wrong": 2,
+          "cond_margin_thr": 0.035,
+          "cond_call_count": 33,
+          "cond_call_rate_pct": 41.2,
+          "cond_top1": 90.0,
+          "cond_correct": 72,
+          "unk_rejected": 20,
+          "unk_rejected_pct": 100.0,
+          "auroc": 0.964,
+          "hard_unk_auroc": 0.969,
+          "easy_unk_auroc": 0.958,
+          "always_tiers": {
+            "P-T1": 92.6,
+            "P-T2": 81.5,
+            "P-T3": 92.3
+          },
+          "always_categories": {
+            "armor_color": 95.0,
+            "armor_white": 75.0,
+            "frame_gray": 85.0,
+            "weapon_equip": 100.0
+          },
+          "cond_tiers": {
+            "P-T1": 96.3,
+            "P-T2": 81.5,
+            "P-T3": 92.3
+          },
+          "cond_categories": {
+            "armor_color": 100.0,
+            "armor_white": 75.0,
+            "frame_gray": 85.0,
+            "weapon_equip": 100.0
+          },
+          "in_tokens": 776,
+          "out_tokens_std": 280,
+          "cost_1k_always_std": 139.9,
+          "cost_1k_always_opt": 59.3,
+          "cost_1k_cond_std": 57.7,
+          "cost_1k_cond_opt": 24.5
+        },
+        "pro_aligned5": {
+          "tag": "pro_aligned5",
+          "model_tier": "pro",
+          "n_known": 80,
+          "n_unk": 20,
+          "vec_top1": 81.2,
+          "always_top1": 88.8,
+          "always_correct": 71,
+          "strict_incat_top1": 67.5,
+          "strict_precision": 96.4,
+          "strict_accepted": 56,
+          "strict_wrong": 2,
+          "cond_margin_thr": 0.035,
+          "cond_call_count": 33,
+          "cond_call_rate_pct": 41.2,
+          "cond_top1": 91.2,
+          "cond_correct": 73,
+          "unk_rejected": 20,
+          "unk_rejected_pct": 100.0,
+          "auroc": 0.963,
+          "hard_unk_auroc": 0.956,
+          "easy_unk_auroc": 0.971,
+          "always_tiers": {
+            "P-T1": 88.9,
+            "P-T2": 85.2,
+            "P-T3": 92.3
+          },
+          "always_categories": {
+            "armor_color": 95.0,
+            "armor_white": 75.0,
+            "frame_gray": 90.0,
+            "weapon_equip": 95.0
+          },
+          "cond_tiers": {
+            "P-T1": 96.3,
+            "P-T2": 85.2,
+            "P-T3": 92.3
+          },
+          "cond_categories": {
+            "armor_color": 100.0,
+            "armor_white": 75.0,
+            "frame_gray": 90.0,
+            "weapon_equip": 100.0
+          },
+          "in_tokens": 776,
+          "out_tokens_std": 520,
+          "cost_1k_always_std": 925.5,
+          "cost_1k_always_opt": 385.5,
+          "cost_1k_cond_std": 381.8,
+          "cost_1k_cond_opt": 159.0
+        },
+        "flash_aligned8": {
+          "tag": "flash_aligned8",
+          "model_tier": "flash",
+          "n_known": 80,
+          "n_unk": 20,
+          "vec_top1": 81.2,
+          "always_top1": 90.0,
+          "always_correct": 72,
+          "strict_incat_top1": 81.2,
+          "strict_precision": 94.2,
+          "strict_accepted": 69,
+          "strict_wrong": 4,
+          "cond_margin_thr": 0.035,
+          "cond_call_count": 33,
+          "cond_call_rate_pct": 41.2,
+          "cond_top1": 90.0,
+          "cond_correct": 72,
+          "unk_rejected": 17,
+          "unk_rejected_pct": 85.0,
+          "auroc": 0.919,
+          "hard_unk_auroc": 0.903,
+          "easy_unk_auroc": 0.934,
+          "always_tiers": {
+            "P-T1": 96.3,
+            "P-T2": 77.8,
+            "P-T3": 96.2
+          },
+          "always_categories": {
+            "armor_color": 100.0,
+            "armor_white": 70.0,
+            "frame_gray": 90.0,
+            "weapon_equip": 100.0
+          },
+          "cond_tiers": {
+            "P-T1": 96.3,
+            "P-T2": 77.8,
+            "P-T3": 96.2
+          },
+          "cond_categories": {
+            "armor_color": 100.0,
+            "armor_white": 70.0,
+            "frame_gray": 90.0,
+            "weapon_equip": 100.0
+          },
+          "in_tokens": 1292,
+          "out_tokens_std": 280,
+          "cost_1k_always_std": 163.1,
+          "cost_1k_always_opt": 82.5,
+          "cost_1k_cond_std": 67.3,
+          "cost_1k_cond_opt": 34.0
+        }
+      }
+    }
+  },
+  "advanced_opt": {
+    "mopt1_scaling": [
+      {
+        "key": "siglip2_base_1v",
+        "label": "基準：SigLIP 2 Base-384（86M・16pxパッチ・768d） [1視点]",
+        "top1": 72.0,
+        "top3": 86.0,
+        "top5": 90.0,
+        "top10": 94.0,
+        "mrr": 0.799,
+        "hard_group_top1": 70.2,
+        "unique_top1": 74.4,
+        "same_ms_wrong_grade": 6,
+        "tiers": {
+          "T1_pose": 96.0,
+          "T2_closeup": 88.0,
+          "T3_wild_bg": 56.0,
+          "T4_hard_deg": 48.0
+        },
+        "auroc": 0.728
+      },
+      {
+        "key": "siglip2_base_3v",
+        "label": "基準：SigLIP 2 Base-384（86M・16pxパッチ・768d） [3視点]",
+        "top1": 76.0,
+        "top3": 89.0,
+        "top5": 90.0,
+        "top10": 94.0,
+        "mrr": 0.831,
+        "hard_group_top1": 71.9,
+        "unique_top1": 81.4,
+        "same_ms_wrong_grade": 8,
+        "tiers": {
+          "T1_pose": 96.0,
+          "T2_closeup": 88.0,
+          "T3_wild_bg": 68.0,
+          "T4_hard_deg": 52.0
+        },
+        "auroc": 0.754
+      },
+      {
+        "key": "siglip1_base_1v",
+        "label": "基準：SigLIP 1 Base-384（86M・16pxパッチ・768d） [1視点]",
+        "top1": 71.0,
+        "top3": 86.0,
+        "top5": 91.0,
+        "top10": 95.0,
+        "mrr": 0.798,
+        "hard_group_top1": 61.4,
+        "unique_top1": 83.7,
+        "same_ms_wrong_grade": 6,
+        "tiers": {
+          "T1_pose": 88.0,
+          "T2_closeup": 96.0,
+          "T3_wild_bg": 52.0,
+          "T4_hard_deg": 48.0
+        },
+        "auroc": 0.715
+      },
+      {
+        "key": "siglip1_base_3v",
+        "label": "基準：SigLIP 1 Base-384（86M・16pxパッチ・768d） [3視点]",
+        "top1": 78.0,
+        "top3": 93.0,
+        "top5": 97.0,
+        "top10": 98.0,
+        "mrr": 0.862,
+        "hard_group_top1": 70.2,
+        "unique_top1": 88.4,
+        "same_ms_wrong_grade": 5,
+        "tiers": {
+          "T1_pose": 92.0,
+          "T2_closeup": 92.0,
+          "T3_wild_bg": 68.0,
+          "T4_hard_deg": 60.0
+        },
+        "auroc": 0.722
+      },
+      {
+        "key": "siglip2_large_1v",
+        "label": "大型：SigLIP 2 Large-384（304M・16pxパッチ・1024d） [1視点]",
+        "top1": 70.0,
+        "top3": 92.0,
+        "top5": 93.0,
+        "top10": 96.0,
+        "mrr": 0.807,
+        "hard_group_top1": 63.2,
+        "unique_top1": 79.1,
+        "same_ms_wrong_grade": 13,
+        "tiers": {
+          "T1_pose": 84.0,
+          "T2_closeup": 92.0,
+          "T3_wild_bg": 64.0,
+          "T4_hard_deg": 40.0
+        },
+        "auroc": 0.775
+      },
+      {
+        "key": "siglip2_large_3v",
+        "label": "大型：SigLIP 2 Large-384（304M・16pxパッチ・1024d） [3視点]",
+        "top1": 78.0,
+        "top3": 91.0,
+        "top5": 94.0,
+        "top10": 97.0,
+        "mrr": 0.846,
+        "hard_group_top1": 75.4,
+        "unique_top1": 81.4,
+        "same_ms_wrong_grade": 10,
+        "tiers": {
+          "T1_pose": 96.0,
+          "T2_closeup": 92.0,
+          "T3_wild_bg": 72.0,
+          "T4_hard_deg": 52.0
+        },
+        "auroc": 0.769
+      },
+      {
+        "key": "siglip2_so400m_1v",
+        "label": "最大精細：SigLIP 2 SO400M-384（400M・14pxパッチ・1152d） [1視点]",
+        "top1": 72.0,
+        "top3": 90.0,
+        "top5": 92.0,
+        "top10": 94.0,
+        "mrr": 0.813,
+        "hard_group_top1": 66.7,
+        "unique_top1": 79.1,
+        "same_ms_wrong_grade": 11,
+        "tiers": {
+          "T1_pose": 88.0,
+          "T2_closeup": 96.0,
+          "T3_wild_bg": 60.0,
+          "T4_hard_deg": 44.0
+        },
+        "auroc": 0.787
+      },
+      {
+        "key": "siglip2_so400m_3v",
+        "label": "最大精細：SigLIP 2 SO400M-384（400M・14pxパッチ・1152d） [3視点]",
+        "top1": 74.0,
+        "top3": 89.0,
+        "top5": 91.0,
+        "top10": 94.0,
+        "mrr": 0.823,
+        "hard_group_top1": 70.2,
+        "unique_top1": 79.1,
+        "same_ms_wrong_grade": 10,
+        "tiers": {
+          "T1_pose": 100.0,
+          "T2_closeup": 88.0,
+          "T3_wild_bg": 68.0,
+          "T4_hard_deg": 40.0
+        },
+        "auroc": 0.776
+      },
+      {
+        "key": "dinov2_reg4_large_1v",
+        "label": "SSL大型：DINOv2-reg4 Large（304M・レジスタ付・1024d） [1視点]",
+        "top1": 27.0,
+        "top3": 37.0,
+        "top5": 44.0,
+        "top10": 57.0,
+        "mrr": 0.369,
+        "hard_group_top1": 22.8,
+        "unique_top1": 32.6,
+        "same_ms_wrong_grade": 7,
+        "tiers": {
+          "T1_pose": 44.0,
+          "T2_closeup": 44.0,
+          "T3_wild_bg": 20.0,
+          "T4_hard_deg": 0.0
+        },
+        "auroc": 0.659
+      },
+      {
+        "key": "dinov2_reg4_large_3v",
+        "label": "SSL大型：DINOv2-reg4 Large（304M・レジスタ付・1024d） [3視点]",
+        "top1": 33.0,
+        "top3": 49.0,
+        "top5": 53.0,
+        "top10": 65.0,
+        "mrr": 0.435,
+        "hard_group_top1": 29.8,
+        "unique_top1": 37.2,
+        "same_ms_wrong_grade": 4,
+        "tiers": {
+          "T1_pose": 56.0,
+          "T2_closeup": 48.0,
+          "T3_wild_bg": 16.0,
+          "T4_hard_deg": 12.0
+        },
+        "auroc": 0.673
+      }
+    ],
+    "mopt2_multiview": [
+      {
+        "key": "mv_1v",
+        "label": "1視点（正面のみ）[siglip2_base]",
+        "top1": 72.0,
+        "top3": 86.0,
+        "top5": 90.0,
+        "top10": 94.0,
+        "mrr": 0.799,
+        "hard_group_top1": 70.2,
+        "unique_top1": 74.4,
+        "same_ms_wrong_grade": 6,
+        "tiers": {
+          "T1_pose": 96.0,
+          "T2_closeup": 88.0,
+          "T3_wild_bg": 56.0,
+          "T4_hard_deg": 48.0
+        },
+        "auroc": 0.728
+      },
+      {
+        "key": "mv_3v_mean",
+        "label": "3視点（正面・背面・斜め：平均プロトタイプ）",
+        "top1": 76.0,
+        "top3": 88.0,
+        "top5": 90.0,
+        "top10": 94.0,
+        "mrr": 0.832,
+        "hard_group_top1": 71.9,
+        "unique_top1": 81.4,
+        "same_ms_wrong_grade": 9,
+        "tiers": {
+          "T1_pose": 96.0,
+          "T2_closeup": 88.0,
+          "T3_wild_bg": 68.0,
+          "T4_hard_deg": 52.0
+        },
+        "auroc": 0.754
+      },
+      {
+        "key": "mv_3v_hyb",
+        "label": "3視点（平均＋MaxSim ハイブリッド）",
+        "top1": 76.0,
+        "top3": 89.0,
+        "top5": 90.0,
+        "top10": 94.0,
+        "mrr": 0.831,
+        "hard_group_top1": 71.9,
+        "unique_top1": 81.4,
+        "same_ms_wrong_grade": 8,
+        "tiers": {
+          "T1_pose": 96.0,
+          "T2_closeup": 88.0,
+          "T3_wild_bg": 68.0,
+          "T4_hard_deg": 52.0
+        },
+        "auroc": 0.754
+      },
+      {
+        "key": "mv_5v_mean",
+        "label": "5視点拡張（5角度平均プロトタイプ）",
+        "top1": 77.0,
+        "top3": 89.0,
+        "top5": 91.0,
+        "top10": 95.0,
+        "mrr": 0.832,
+        "hard_group_top1": 73.7,
+        "unique_top1": 81.4,
+        "same_ms_wrong_grade": 8,
+        "tiers": {
+          "T1_pose": 100.0,
+          "T2_closeup": 88.0,
+          "T3_wild_bg": 64.0,
+          "T4_hard_deg": 56.0
+        },
+        "auroc": 0.736
+      },
+      {
+        "key": "mv_5v_max",
+        "label": "5視点拡張（5角度 MaxSim 最大一致）",
+        "top1": 77.0,
+        "top3": 89.0,
+        "top5": 91.0,
+        "top10": 93.0,
+        "mrr": 0.835,
+        "hard_group_top1": 75.4,
+        "unique_top1": 79.1,
+        "same_ms_wrong_grade": 8,
+        "tiers": {
+          "T1_pose": 96.0,
+          "T2_closeup": 96.0,
+          "T3_wild_bg": 64.0,
+          "T4_hard_deg": 52.0
+        },
+        "auroc": 0.77
+      },
+      {
+        "key": "mv_5v_lse",
+        "label": "5視点拡張（LogSumExp ソフトプーリング）",
+        "top1": 76.0,
+        "top3": 88.0,
+        "top5": 90.0,
+        "top10": 95.0,
+        "mrr": 0.824,
+        "hard_group_top1": 70.2,
+        "unique_top1": 83.7,
+        "same_ms_wrong_grade": 10,
+        "tiers": {
+          "T1_pose": 100.0,
+          "T2_closeup": 88.0,
+          "T3_wild_bg": 64.0,
+          "T4_hard_deg": 52.0
+        },
+        "auroc": 0.762
+      },
+      {
+        "key": "mv_5v_top2",
+        "label": "5視点拡張（上位2視点平均 Top-2 Pooling）",
+        "top1": 75.0,
+        "top3": 89.0,
+        "top5": 93.0,
+        "top10": 94.0,
+        "mrr": 0.825,
+        "hard_group_top1": 70.2,
+        "unique_top1": 81.4,
+        "same_ms_wrong_grade": 9,
+        "tiers": {
+          "T1_pose": 100.0,
+          "T2_closeup": 88.0,
+          "T3_wild_bg": 60.0,
+          "T4_hard_deg": 52.0
+        },
+        "auroc": 0.769
+      },
+      {
+        "key": "mv_5v_hyb",
+        "label": "5視点拡張（平均＋MaxSim ハイブリッド）",
+        "top1": 78.0,
+        "top3": 90.0,
+        "top5": 92.0,
+        "top10": 95.0,
+        "mrr": 0.84,
+        "hard_group_top1": 75.4,
+        "unique_top1": 81.4,
+        "same_ms_wrong_grade": 8,
+        "tiers": {
+          "T1_pose": 100.0,
+          "T2_closeup": 88.0,
+          "T3_wild_bg": 68.0,
+          "T4_hard_deg": 56.0
+        },
+        "auroc": 0.763
+      }
+    ],
+    "mopt345_advanced": [
+      {
+        "key": "ens3_upgraded",
+        "label": "大型マルチモデル融合（3視点・リランク前）",
+        "top1": 84.0,
+        "top3": 94.0,
+        "top5": 96.0,
+        "top10": 97.0,
+        "mrr": 0.893,
+        "hard_group_top1": 80.7,
+        "unique_top1": 88.4,
+        "same_ms_wrong_grade": 7,
+        "tiers": {
+          "T1_pose": 100.0,
+          "T2_closeup": 96.0,
+          "T3_wild_bg": 80.0,
+          "T4_hard_deg": 60.0
+        },
+        "auroc": 0.766
+      },
+      {
+        "key": "ens5_upgraded",
+        "label": "大型マルチモデル融合（5視点拡張・リランク前）",
+        "top1": 82.0,
+        "top3": 95.0,
+        "top5": 96.0,
+        "top10": 98.0,
+        "mrr": 0.88,
+        "hard_group_top1": 80.7,
+        "unique_top1": 83.7,
+        "same_ms_wrong_grade": 7,
+        "tiers": {
+          "T1_pose": 100.0,
+          "T2_closeup": 96.0,
+          "T3_wild_bg": 76.0,
+          "T4_hard_deg": 56.0
+        },
+        "auroc": 0.755
+      },
+      {
+        "key": "bust_only",
+        "label": "M-Opt 3：上半身・頭部ズーム単独照合（siglip2_base）",
+        "top1": 57.0,
+        "top3": 69.0,
+        "top5": 75.0,
+        "top10": 82.0,
+        "mrr": 0.656,
+        "hard_group_top1": 61.4,
+        "unique_top1": 51.2,
+        "same_ms_wrong_grade": 8,
+        "tiers": {
+          "T1_pose": 64.0,
+          "T2_closeup": 96.0,
+          "T3_wild_bg": 40.0,
+          "T4_hard_deg": 28.0
+        },
+        "auroc": 0.667
+      },
+      {
+        "key": "ens5_plus_bust",
+        "label": "M-Opt 3：5視点大型融合 ＋ 上半身ズーム局所照合（+15%）",
+        "top1": 83.0,
+        "top3": 89.0,
+        "top5": 95.0,
+        "top10": 97.0,
+        "mrr": 0.876,
+        "hard_group_top1": 80.7,
+        "unique_top1": 86.0,
+        "same_ms_wrong_grade": 6,
+        "tiers": {
+          "T1_pose": 100.0,
+          "T2_closeup": 96.0,
+          "T3_wild_bg": 84.0,
+          "T4_hard_deg": 52.0
+        },
+        "auroc": 0.734
+      },
+      {
+        "key": "pure_csls_no_center",
+        "label": "M-Opt 4：純粋カタログ側 CSLS（平均中心化なし）",
+        "top1": 83.0,
+        "top3": 92.0,
+        "top5": 97.0,
+        "top10": 98.0,
+        "mrr": 0.885,
+        "hard_group_top1": 82.5,
+        "unique_top1": 83.7,
+        "same_ms_wrong_grade": 4,
+        "tiers": {
+          "T1_pose": 100.0,
+          "T2_closeup": 96.0,
+          "T3_wild_bg": 84.0,
+          "T4_hard_deg": 52.0
+        },
+        "auroc": 0.685
+      },
+      {
+        "key": "mean_center_only",
+        "label": "M-Opt 4：カタログ平均中心化のみ（負の検証・原因切分）",
+        "top1": 73.0,
+        "top3": 89.0,
+        "top5": 93.0,
+        "top10": 97.0,
+        "mrr": 0.822,
+        "hard_group_top1": 71.9,
+        "unique_top1": 74.4,
+        "same_ms_wrong_grade": 8,
+        "tiers": {
+          "T1_pose": 96.0,
+          "T2_closeup": 96.0,
+          "T3_wild_bg": 60.0,
+          "T4_hard_deg": 40.0
+        },
+        "auroc": 0.711
+      },
+      {
+        "key": "query_zscore_ens5",
+        "label": "M-Opt 4：クエリ側 Z-Score 正規化融合（異モデル尺度統一）",
+        "top1": 81.0,
+        "top3": 95.0,
+        "top5": 96.0,
+        "top10": 97.0,
+        "mrr": 0.876,
+        "hard_group_top1": 78.9,
+        "unique_top1": 83.7,
+        "same_ms_wrong_grade": 8,
+        "tiers": {
+          "T1_pose": 100.0,
+          "T2_closeup": 96.0,
+          "T3_wild_bg": 72.0,
+          "T4_hard_deg": 56.0
+        },
+        "auroc": 0.658
+      },
+      {
+        "key": "zeroshot_text_only",
+        "label": "M-Opt 5：ゼロショット製品名テキスト照合単独（siglip2_so400m）",
+        "top1": 37.0,
+        "top3": 67.0,
+        "top5": 76.0,
+        "top10": 82.0,
+        "mrr": 0.544,
+        "hard_group_top1": 33.3,
+        "unique_top1": 41.9,
+        "same_ms_wrong_grade": 15,
+        "tiers": {
+          "T1_pose": 28.0,
+          "T2_closeup": 52.0,
+          "T3_wild_bg": 32.0,
+          "T4_hard_deg": 36.0
+        },
+        "auroc": 0.639
+      },
+      {
+        "key": "ens5_plus_grade_text",
+        "label": "M-Opt 5：5視点融合 ＋ グレード質感テキストプロンプト補正",
+        "top1": 79.0,
+        "top3": 91.0,
+        "top5": 94.0,
+        "top10": 98.0,
+        "mrr": 0.86,
+        "hard_group_top1": 77.2,
+        "unique_top1": 81.4,
+        "same_ms_wrong_grade": 9,
+        "tiers": {
+          "T1_pose": 96.0,
+          "T2_closeup": 96.0,
+          "T3_wild_bg": 68.0,
+          "T4_hard_deg": 56.0
+        },
+        "auroc": 0.734
+      },
+      {
+        "key": "ens5_plus_kit_text",
+        "label": "M-Opt 5：5視点融合 ＋ 製品名・シリーズテキストハイブリッド",
+        "top1": 82.0,
+        "top3": 94.0,
+        "top5": 95.0,
+        "top10": 98.0,
+        "mrr": 0.88,
+        "hard_group_top1": 78.9,
+        "unique_top1": 86.0,
+        "same_ms_wrong_grade": 8,
+        "tiers": {
+          "T1_pose": 100.0,
+          "T2_closeup": 96.0,
+          "T3_wild_bg": 80.0,
+          "T4_hard_deg": 52.0
+        },
+        "auroc": 0.769
+      },
+      {
+        "key": "base_ens3_pre",
+        "label": "比較基準：Base 2モデル融合（3視点・リランク前）",
+        "top1": 82.0,
+        "top3": 93.0,
+        "top5": 96.0,
+        "top10": 98.0,
+        "mrr": 0.881,
+        "hard_group_top1": 77.2,
+        "unique_top1": 88.4,
+        "same_ms_wrong_grade": 6,
+        "tiers": {
+          "T1_pose": 96.0,
+          "T2_closeup": 96.0,
+          "T3_wild_bg": 72.0,
+          "T4_hard_deg": 64.0
+        },
+        "auroc": 0.744
+      },
+      {
+        "key": "base_ens3_dreg_lab",
+        "label": "比較基準：Base 3視点 ＋ DINOv2-reg4パッチ ＋ Lab色度",
+        "top1": 85.0,
+        "top3": 93.0,
+        "top5": 96.0,
+        "top10": 98.0,
+        "mrr": 0.896,
+        "hard_group_top1": 78.9,
+        "unique_top1": 93.0,
+        "same_ms_wrong_grade": 6,
+        "tiers": {
+          "T1_pose": 96.0,
+          "T2_closeup": 96.0,
+          "T3_wild_bg": 80.0,
+          "T4_hard_deg": 68.0
+        },
+        "auroc": 0.766
+      },
+      {
+        "key": "step8_final_vec",
+        "label": "最終強化ベクトル（大型4系統＋上半身＋DINOv2-reg4パッチ＋Lab）",
+        "top1": 85.0,
+        "top3": 93.0,
+        "top5": 96.0,
+        "top10": 97.0,
+        "mrr": 0.895,
+        "hard_group_top1": 82.5,
+        "unique_top1": 88.4,
+        "same_ms_wrong_grade": 7,
+        "tiers": {
+          "T1_pose": 96.0,
+          "T2_closeup": 96.0,
+          "T3_wild_bg": 92.0,
+          "T4_hard_deg": 56.0
+        },
+        "auroc": 0.78
+      },
+      {
+        "key": "step8_nobust_vec",
+        "label": "最終強化ベクトル（大型4系統融合 ＋ DINOv2-reg4パッチ＋Lab）",
+        "top1": 85.0,
+        "top3": 94.0,
+        "top5": 96.0,
+        "top10": 98.0,
+        "mrr": 0.898,
+        "hard_group_top1": 78.9,
+        "unique_top1": 93.0,
+        "same_ms_wrong_grade": 7,
+        "tiers": {
+          "T1_pose": 96.0,
+          "T2_closeup": 96.0,
+          "T3_wild_bg": 88.0,
+          "T4_hard_deg": 60.0
+        },
+        "auroc": 0.798
+      },
+      {
+        "key": "step8_txt_vec",
+        "label": "最終強化ベクトル（大型4系統＋製品名テキスト10%＋DINOv2-reg4パッチ＋Lab）",
+        "top1": 85.0,
+        "top3": 94.0,
+        "top5": 96.0,
+        "top10": 98.0,
+        "mrr": 0.9,
+        "hard_group_top1": 78.9,
+        "unique_top1": 93.0,
+        "same_ms_wrong_grade": 7,
+        "tiers": {
+          "T1_pose": 96.0,
+          "T2_closeup": 96.0,
+          "T3_wild_bg": 88.0,
+          "T4_hard_deg": 60.0
+        },
+        "auroc": 0.807
+      },
+      {
+        "key": "step8_csls_vec",
+        "label": "最終強化ベクトル（大型4系統＋純粋CSLS＋DINOv2-reg4パッチ＋Lab）",
+        "top1": 86.0,
+        "top3": 93.0,
+        "top5": 96.0,
+        "top10": 97.0,
+        "mrr": 0.902,
+        "hard_group_top1": 82.5,
+        "unique_top1": 90.7,
+        "same_ms_wrong_grade": 4,
+        "tiers": {
+          "T1_pose": 96.0,
+          "T2_closeup": 96.0,
+          "T3_wild_bg": 92.0,
+          "T4_hard_deg": 60.0
+        },
+        "auroc": 0.741
+      }
+    ],
+    "best_vec_key": "step8_csls_vec",
+    "mopt6_vlm_rows": [
+      {
+        "key": "tab1_flash_adap_1v",
+        "model": "Gemini Flash",
+        "mode": "従来最良（1視点・適応型赤輪郭）",
+        "always_top1": 89.0,
+        "cond_top1": 91.0,
+        "call_rate_pct": 45.0,
+        "hard_group_top1": 84.2,
+        "same_ms_wrong_grade": 6,
+        "tiers": {
+          "T1_pose": 96.0,
+          "T2_closeup": 100.0,
+          "T3_wild_bg": 88.0,
+          "T4_hard_deg": 72.0
+        },
+        "unk_rejected": 19,
+        "auroc": 0.961,
+        "in_tokens": 1052,
+        "cost_1k_cond_std": 80.5,
+        "cost_1k_cond_opt": 31.3
+      },
+      {
+        "key": "tab1_pro_adap_1v",
+        "model": "Gemini Pro",
+        "mode": "従来最良（1視点・適応型赤輪郭）",
+        "always_top1": 90.0,
+        "cond_top1": 91.0,
+        "call_rate_pct": 45.0,
+        "hard_group_top1": 86.0,
+        "same_ms_wrong_grade": 7,
+        "tiers": {
+          "T1_pose": 100.0,
+          "T2_closeup": 100.0,
+          "T3_wild_bg": 88.0,
+          "T4_hard_deg": 72.0
+        },
+        "unk_rejected": 19,
+        "auroc": 0.974,
+        "in_tokens": 1052,
+        "cost_1k_cond_std": 696.2,
+        "cost_1k_cond_opt": 265.1
+      },
+      {
+        "key": "flash_mv2_top5",
+        "model": "Gemini Flash",
+        "mode": "M-Opt 6（2視点自動整列・2出力分離・Top-5 96%）",
+        "always_top1": 80.0,
+        "cond_top1": 83.0,
+        "call_rate_pct": 46.0,
+        "hard_group_top1": 73.7,
+        "cond_hard_group_top1": 78.9,
+        "same_ms_wrong_grade": 13,
+        "cond_same_ms_wrong_grade": 10,
+        "tiers": {
+          "T1_pose": 80.0,
+          "T2_closeup": 96.0,
+          "T3_wild_bg": 80.0,
+          "T4_hard_deg": 64.0
+        },
+        "cond_tiers": {
+          "T1_pose": 80.0,
+          "T2_closeup": 100.0,
+          "T3_wild_bg": 84.0,
+          "T4_hard_deg": 68.0
+        },
+        "unk_rejected": 17,
+        "auroc": 0.94,
+        "hard_unk_auroc": 0.911,
+        "easy_unk_auroc": 0.968,
+        "strict_precision": 79.6,
+        "in_tokens": 1064,
+        "cost_1k_always_std": 152.9,
+        "cost_1k_always_opt": 72.3,
+        "cost_1k_cond_std": 70.3,
+        "cost_1k_cond_opt": 33.2,
+        "cond_sweep": [
+          {
+            "target_pct": "35%",
+            "margin_thr": 0.0218,
+            "call_count": 36,
+            "call_rate_pct": 36.0,
+            "top1": 85.0,
+            "hard_group_top1": 84.2,
+            "same_ms_wrong_grade": 7,
+            "tiers": {
+              "T1_pose": 88.0,
+              "T2_closeup": 100.0,
+              "T3_wild_bg": 84.0,
+              "T4_hard_deg": 68.0
+            },
+            "cost_1k_std": 55.0,
+            "cost_1k_opt": 26.0
+          },
+          {
+            "target_pct": "45%",
+            "margin_thr": 0.0284,
+            "call_count": 46,
+            "call_rate_pct": 46.0,
+            "top1": 83.0,
+            "hard_group_top1": 78.9,
+            "same_ms_wrong_grade": 10,
+            "tiers": {
+              "T1_pose": 80.0,
+              "T2_closeup": 100.0,
+              "T3_wild_bg": 84.0,
+              "T4_hard_deg": 68.0
+            },
+            "cost_1k_std": 70.3,
+            "cost_1k_opt": 33.2
+          },
+          {
+            "target_pct": "55%",
+            "margin_thr": 0.0439,
+            "call_count": 56,
+            "call_rate_pct": 56.0,
+            "top1": 82.0,
+            "hard_group_top1": 77.2,
+            "same_ms_wrong_grade": 11,
+            "tiers": {
+              "T1_pose": 80.0,
+              "T2_closeup": 96.0,
+              "T3_wild_bg": 84.0,
+              "T4_hard_deg": 68.0
+            },
+            "cost_1k_std": 85.6,
+            "cost_1k_opt": 40.5
+          }
+        ]
+      },
+      {
+        "key": "pro_mv2_top5",
+        "model": "Gemini Pro",
+        "mode": "M-Opt 6（2視点自動整列・2出力分離・Top-5 96%）",
+        "always_top1": 82.0,
+        "cond_top1": 84.0,
+        "call_rate_pct": 46.0,
+        "hard_group_top1": 75.4,
+        "cond_hard_group_top1": 78.9,
+        "same_ms_wrong_grade": 10,
+        "cond_same_ms_wrong_grade": 8,
+        "tiers": {
+          "T1_pose": 88.0,
+          "T2_closeup": 100.0,
+          "T3_wild_bg": 76.0,
+          "T4_hard_deg": 64.0
+        },
+        "cond_tiers": {
+          "T1_pose": 88.0,
+          "T2_closeup": 100.0,
+          "T3_wild_bg": 80.0,
+          "T4_hard_deg": 68.0
+        },
+        "unk_rejected": 19,
+        "auroc": 0.975,
+        "hard_unk_auroc": 0.987,
+        "easy_unk_auroc": 0.963,
+        "strict_precision": 83.9,
+        "in_tokens": 1064,
+        "cost_1k_always_std": 979.5,
+        "cost_1k_always_opt": 439.5,
+        "cost_1k_cond_std": 450.6,
+        "cost_1k_cond_opt": 202.2,
+        "cond_sweep": [
+          {
+            "target_pct": "35%",
+            "margin_thr": 0.0218,
+            "call_count": 36,
+            "call_rate_pct": 36.0,
+            "top1": 85.0,
+            "hard_group_top1": 82.5,
+            "same_ms_wrong_grade": 6,
+            "tiers": {
+              "T1_pose": 92.0,
+              "T2_closeup": 100.0,
+              "T3_wild_bg": 80.0,
+              "T4_hard_deg": 68.0
+            },
+            "cost_1k_std": 352.6,
+            "cost_1k_opt": 158.2
+          },
+          {
+            "target_pct": "45%",
+            "margin_thr": 0.0284,
+            "call_count": 46,
+            "call_rate_pct": 46.0,
+            "top1": 84.0,
+            "hard_group_top1": 78.9,
+            "same_ms_wrong_grade": 8,
+            "tiers": {
+              "T1_pose": 88.0,
+              "T2_closeup": 100.0,
+              "T3_wild_bg": 80.0,
+              "T4_hard_deg": 68.0
+            },
+            "cost_1k_std": 450.6,
+            "cost_1k_opt": 202.2
+          },
+          {
+            "target_pct": "55%",
+            "margin_thr": 0.0439,
+            "call_count": 56,
+            "call_rate_pct": 56.0,
+            "top1": 84.0,
+            "hard_group_top1": 78.9,
+            "same_ms_wrong_grade": 8,
+            "tiers": {
+              "T1_pose": 88.0,
+              "T2_closeup": 100.0,
+              "T3_wild_bg": 80.0,
+              "T4_hard_deg": 68.0
+            },
+            "cost_1k_std": 548.5,
+            "cost_1k_opt": 246.1
+          }
+        ]
+      }
+    ],
+    "mopt6_raw": {
+      "flash_mv2_top5": {
+        "tag": "flash_mv2_top5",
+        "model_tier": "flash",
+        "n_known": 100,
+        "n_unk": 20,
+        "vec_top1": 86.0,
+        "always_top1": 80.0,
+        "strict_incat_top1": 78.0,
+        "strict_precision": 79.6,
+        "always_hard_group_top1": 73.7,
+        "always_unique_top1": 88.4,
+        "always_same_ms_wrong_grade": 13,
+        "always_tiers": {
+          "T1_pose": 80.0,
+          "T2_closeup": 96.0,
+          "T3_wild_bg": 80.0,
+          "T4_hard_deg": 64.0
+        },
+        "cond_45": {
+          "target_pct": "45%",
+          "margin_thr": 0.0284,
+          "call_count": 46,
+          "call_rate_pct": 46.0,
+          "top1": 83.0,
+          "hard_group_top1": 78.9,
+          "same_ms_wrong_grade": 10,
+          "tiers": {
+            "T1_pose": 80.0,
+            "T2_closeup": 100.0,
+            "T3_wild_bg": 84.0,
+            "T4_hard_deg": 68.0
+          },
+          "cost_1k_std": 70.3,
+          "cost_1k_opt": 33.2
+        },
+        "cond_sweep": [
+          {
+            "target_pct": "35%",
+            "margin_thr": 0.0218,
+            "call_count": 36,
+            "call_rate_pct": 36.0,
+            "top1": 85.0,
+            "hard_group_top1": 84.2,
+            "same_ms_wrong_grade": 7,
+            "tiers": {
+              "T1_pose": 88.0,
+              "T2_closeup": 100.0,
+              "T3_wild_bg": 84.0,
+              "T4_hard_deg": 68.0
+            },
+            "cost_1k_std": 55.0,
+            "cost_1k_opt": 26.0
+          },
+          {
+            "target_pct": "45%",
+            "margin_thr": 0.0284,
+            "call_count": 46,
+            "call_rate_pct": 46.0,
+            "top1": 83.0,
+            "hard_group_top1": 78.9,
+            "same_ms_wrong_grade": 10,
+            "tiers": {
+              "T1_pose": 80.0,
+              "T2_closeup": 100.0,
+              "T3_wild_bg": 84.0,
+              "T4_hard_deg": 68.0
+            },
+            "cost_1k_std": 70.3,
+            "cost_1k_opt": 33.2
+          },
+          {
+            "target_pct": "55%",
+            "margin_thr": 0.0439,
+            "call_count": 56,
+            "call_rate_pct": 56.0,
+            "top1": 82.0,
+            "hard_group_top1": 77.2,
+            "same_ms_wrong_grade": 11,
+            "tiers": {
+              "T1_pose": 80.0,
+              "T2_closeup": 96.0,
+              "T3_wild_bg": 84.0,
+              "T4_hard_deg": 68.0
+            },
+            "cost_1k_std": 85.6,
+            "cost_1k_opt": 40.5
+          }
+        ],
+        "unk_rejected": 17,
+        "unk_rejected_pct": 85.0,
+        "auroc": 0.94,
+        "hard_unk_auroc": 0.911,
+        "easy_unk_auroc": 0.968,
+        "in_tokens": 1064,
+        "out_tokens_std": 280,
+        "cost_1k_always_std": 152.9,
+        "cost_1k_always_opt": 72.3
+      },
+      "pro_mv2_top5": {
+        "tag": "pro_mv2_top5",
+        "model_tier": "pro",
+        "n_known": 100,
+        "n_unk": 20,
+        "vec_top1": 86.0,
+        "always_top1": 82.0,
+        "strict_incat_top1": 78.0,
+        "strict_precision": 83.9,
+        "always_hard_group_top1": 75.4,
+        "always_unique_top1": 90.7,
+        "always_same_ms_wrong_grade": 10,
+        "always_tiers": {
+          "T1_pose": 88.0,
+          "T2_closeup": 100.0,
+          "T3_wild_bg": 76.0,
+          "T4_hard_deg": 64.0
+        },
+        "cond_45": {
+          "target_pct": "45%",
+          "margin_thr": 0.0284,
+          "call_count": 46,
+          "call_rate_pct": 46.0,
+          "top1": 84.0,
+          "hard_group_top1": 78.9,
+          "same_ms_wrong_grade": 8,
+          "tiers": {
+            "T1_pose": 88.0,
+            "T2_closeup": 100.0,
+            "T3_wild_bg": 80.0,
+            "T4_hard_deg": 68.0
+          },
+          "cost_1k_std": 450.6,
+          "cost_1k_opt": 202.2
+        },
+        "cond_sweep": [
+          {
+            "target_pct": "35%",
+            "margin_thr": 0.0218,
+            "call_count": 36,
+            "call_rate_pct": 36.0,
+            "top1": 85.0,
+            "hard_group_top1": 82.5,
+            "same_ms_wrong_grade": 6,
+            "tiers": {
+              "T1_pose": 92.0,
+              "T2_closeup": 100.0,
+              "T3_wild_bg": 80.0,
+              "T4_hard_deg": 68.0
+            },
+            "cost_1k_std": 352.6,
+            "cost_1k_opt": 158.2
+          },
+          {
+            "target_pct": "45%",
+            "margin_thr": 0.0284,
+            "call_count": 46,
+            "call_rate_pct": 46.0,
+            "top1": 84.0,
+            "hard_group_top1": 78.9,
+            "same_ms_wrong_grade": 8,
+            "tiers": {
+              "T1_pose": 88.0,
+              "T2_closeup": 100.0,
+              "T3_wild_bg": 80.0,
+              "T4_hard_deg": 68.0
+            },
+            "cost_1k_std": 450.6,
+            "cost_1k_opt": 202.2
+          },
+          {
+            "target_pct": "55%",
+            "margin_thr": 0.0439,
+            "call_count": 56,
+            "call_rate_pct": 56.0,
+            "top1": 84.0,
+            "hard_group_top1": 78.9,
+            "same_ms_wrong_grade": 8,
+            "tiers": {
+              "T1_pose": 88.0,
+              "T2_closeup": 100.0,
+              "T3_wild_bg": 80.0,
+              "T4_hard_deg": 68.0
+            },
+            "cost_1k_std": 548.5,
+            "cost_1k_opt": 246.1
+          }
+        ],
+        "unk_rejected": 19,
+        "unk_rejected_pct": 95.0,
+        "auroc": 0.975,
+        "hard_unk_auroc": 0.987,
+        "easy_unk_auroc": 0.963,
+        "in_tokens": 1064,
+        "out_tokens_std": 520,
+        "cost_1k_always_std": 979.5,
+        "cost_1k_always_opt": 439.5
+      }
     }
   }
 }

@@ -1324,6 +1324,7 @@ function renderPartsReport() {
   renderPartsAblation(pb);
   renderPartsFormats(pb);
   renderPartsVlm(pb);
+  renderPartsAdvancedOpt(pb);
   renderPartsErrors(pb);
   renderPartsOpenSet(pb);
   renderPartsExplorer(pb);
@@ -2193,6 +2194,356 @@ function setupPartModal() {
 }
 
 // --------------------------------------------------------------------------
+// 8i. Tab 1 Section 04-B: Model-ID Advanced Optimization (M-Opt 1..6)
+// --------------------------------------------------------------------------
+function renderModelAdvancedOpt() {
+  const adv = DATA && DATA.advanced_opt;
+  if (!adv) return;
+
+  const opt1 = adv.mopt1_scaling || [];
+  const opt2 = adv.mopt2_multiview || [];
+  const opt345 = adv.mopt345_advanced || [];
+  const vlmRows = adv.mopt6_vlm_rows || [];
+
+  // KPI strip
+  const txtVec = opt345.find((r) => r.key === "step8_txt_vec");
+  const cslsVec = opt345.find((r) => r.key === "step8_csls_vec");
+  const zsTxt = opt345.find((r) => r.key === "zeroshot_text_only");
+  const moptVlmNew = vlmRows.filter((r) => r.key.includes("mv2_top5"));
+  const bestVlm = moptVlmNew.length
+    ? moptVlmNew.reduce((a, b) => (Math.max(b.always_top1, b.cond_top1) > Math.max(a.always_top1, a.cond_top1) ? b : a), moptVlmNew[0])
+    : null;
+
+  if (txtVec) {
+    const el = document.getElementById("mopt-kpi-vecauc");
+    if (el) el.innerHTML = `${txtVec.auroc.toFixed(3)} ${fmtDelta(txtVec.auroc - 0.723, 3)}`;
+    const sub = document.getElementById("mopt-kpi-vecauc-sub");
+    if (sub) sub.textContent = `Step 7 単独 0.723 → 大型4系統＋テキスト10%融合で大幅改善（Top-3 ${txtVec.top3.toFixed(1)}%）`;
+  }
+  if (cslsVec) {
+    const el = document.getElementById("mopt-kpi-vec");
+    if (el) el.textContent = `${cslsVec.top5.toFixed(1)}%`;
+    const sub = document.getElementById("mopt-kpi-vec-sub");
+    if (sub) sub.textContent = `Top-1 ${cslsVec.top1.toFixed(1)}%・近似57件 ${cslsVec.hard_group_top1.toFixed(1)}%・同MS異グレード誤認 ${cslsVec.same_ms_wrong_grade}件・T3 ${cslsVec.tiers.T3_wild_bg.toFixed(0)}%`;
+  }
+  if (zsTxt) {
+    const el = document.getElementById("mopt-kpi-txt");
+    if (el) el.textContent = `Top-5 ${zsTxt.top5.toFixed(1)}%`;
+    const sub = document.getElementById("mopt-kpi-txt-sub");
+    if (sub) sub.textContent = `SO400M-14 テキスト単体（Top-1 ${zsTxt.top1.toFixed(1)}%・Top-3 ${zsTxt.top3.toFixed(1)}%・クエリ追加推論 0ms）`;
+  }
+  if (bestVlm) {
+    const pr = vlmRows.find((r) => r.key === "pro_mv2_top5") || bestVlm;
+    const el = document.getElementById("mopt-kpi-vlm");
+    if (el) el.innerHTML = `${pr.auroc.toFixed(3)} <span class="delta-badge">近似未知 ${(pr.hard_unk_auroc || 0).toFixed(3)}</span>`;
+    const sub = document.getElementById("mopt-kpi-vlm-sub");
+    if (sub) sub.textContent = `Pro 2視点シートの未知検知は最高値（19/20棄却）だが、10小画像分割による解像度低下でTop-1は ${pr.cond_top1.toFixed(1)}%（負の知見）`;
+  }
+
+  // M-Opt 1 table
+  const tb1 = document.getElementById("mopt1-tbody");
+  if (tb1) {
+    const bestT1 = Math.max(...opt1.map((r) => r.top1));
+    const bestAuc = Math.max(...opt1.map((r) => r.auroc || 0));
+    tb1.innerHTML = opt1
+      .map((r) => `
+      <tr class="${r.top1 === bestT1 || r.auroc === bestAuc ? "highlight-row" : ""}">
+        <td><strong>${esc(r.label)}</strong></td>
+        <td class="num"><strong>${r.top1.toFixed(1)}%</strong></td>
+        <td class="num">${r.top3.toFixed(1)}%</td>
+        <td class="num">${r.top5.toFixed(1)}%</td>
+        <td class="num">${r.hard_group_top1.toFixed(1)}%</td>
+        <td class="num">${r.same_ms_wrong_grade}件</td>
+        <td class="num"><strong>${r.auroc != null ? r.auroc.toFixed(3) : "—"}</strong></td>
+      </tr>`)
+      .join("");
+  }
+
+  // M-Opt 2 table
+  const tb2 = document.getElementById("mopt2-tbody");
+  if (tb2) {
+    const bestT1 = Math.max(...opt2.map((r) => r.top1));
+    tb2.innerHTML = opt2
+      .map((r) => `
+      <tr class="${r.top1 === bestT1 ? "highlight-row" : ""}">
+        <td><strong>${esc(r.label.replace(" [siglip2_base]", ""))}</strong></td>
+        <td class="num"><strong>${r.top1.toFixed(1)}%</strong></td>
+        <td class="num">${r.top3.toFixed(1)}%</td>
+        <td class="num">${r.top5.toFixed(1)}%</td>
+        <td class="num">${r.hard_group_top1.toFixed(1)}%</td>
+        <td class="num">${r.tiers.T3_wild_bg.toFixed(0)}% / ${r.tiers.T4_hard_deg.toFixed(0)}%</td>
+        <td class="num">${r.auroc != null ? r.auroc.toFixed(3) : "—"}</td>
+      </tr>`)
+      .join("");
+  }
+
+  // M-Opt 3/4/5 table
+  const tb345 = document.getElementById("mopt345-tbody");
+  if (tb345) {
+    tb345.innerHTML = opt345
+      .map((r) => {
+        const hi = r.key === "step8_csls_vec" || r.key === "step8_txt_vec" || r.key === "pure_csls_no_center";
+        const isNeg = r.key === "mean_center_only" || r.key === "ens5_plus_grade_text";
+        return `
+        <tr class="${hi ? "highlight-row" : ""}" style="${isNeg ? "background:#fff7f7;" : ""}">
+          <td><strong>${esc(r.label)}</strong></td>
+          <td class="num"><strong>${r.top1.toFixed(1)}%</strong></td>
+          <td class="num">${r.top3.toFixed(1)}%</td>
+          <td class="num">${r.top5.toFixed(1)}%</td>
+          <td class="num">${r.hard_group_top1.toFixed(1)}%</td>
+          <td class="num">${r.same_ms_wrong_grade}件</td>
+          <td class="num"><span class="heat-cell" style="${heatStyle(r.tiers.T3_wild_bg)}">${r.tiers.T3_wild_bg.toFixed(0)}%</span></td>
+          <td class="num"><span class="heat-cell" style="${heatStyle(r.tiers.T4_hard_deg)}">${r.tiers.T4_hard_deg.toFixed(0)}%</span></td>
+          <td class="num"><strong>${r.auroc != null ? r.auroc.toFixed(3) : "—"}</strong></td>
+        </tr>`;
+      })
+      .join("");
+  }
+
+  const vecVerdict = document.getElementById("mopt-vec-verdict");
+  if (vecVerdict && cslsVec && txtVec) {
+    const mcRow = opt345.find((r) => r.key === "mean_center_only");
+    const baseRr = opt345.find((r) => r.key === "base_ens3_dreg_lab");
+    vecVerdict.innerHTML =
+      `<strong>ベクトル検索（M-Opt 1〜5）から得られた主要知見：</strong>` +
+      `<ul class="short-list">` +
+      `<li><strong>① 大型化スケール則と異スケール融合</strong>：単体では <code>SO400M-14</code> が未登録分離 <strong>AUROC 0.787</strong>（Base 0.728 比 +0.059）と最高性能を示す一方、同MS異グレード誤認は増加する（6件→11〜13件）ため、<code>Base</code> の細部感度および <code>DINOv2-reg4 Large</code> 局所パッチと融合する異スケール構成が最良と確認されました。</li>` +
+      `<li><strong>② ゼロショット製品名テキスト融合の即時効果（追加推論 0ms）</strong>：事前登録済み製品名・シリーズ・グレード文字列のテキスト埋め込みを 10% 融合することで、ベクトル単独の未登録検知 AUROC が Tab 1 Step 7（0.723）および同一条件 Base（${baseRr ? baseRr.auroc.toFixed(3) : "0.766"}）から <strong>${txtVec.auroc.toFixed(3)}（+0.084）</strong> へ大幅改善しました。一方、抽象的なグレード質感形容詞プロンプトは <code>79.0%</code> へ低下するため不採用としています。</li>` +
+      `<li><strong>③ Tab 1 における -11.0pt 低下の原因特定（平均中心化 vs 純粋 CSLS）</strong>：カタログ平均中心化単独では <strong>${mcRow ? mcRow.top1.toFixed(1) : "73.0"}%（-9.0pt）</strong> へ急落したのに対し、平均中心化を除外した<strong>純粋カタログ側 CSLS</strong> は精度崩壊を起こさず、大型4系統＋DINOv2-reg4パッチ併用で <strong>Top-1 ${cslsVec.top1.toFixed(1)}%・Top-5 ${cslsVec.top5.toFixed(1)}%・近似57件 ${cslsVec.hard_group_top1.toFixed(1)}%・異グレード誤認 ${cslsVec.same_ms_wrong_grade}件・T3実環境 ${cslsVec.tiers.T3_wild_bg.toFixed(0)}%</strong> を達成しました（未知スコアのみ CSLS 適用前のテキスト融合類似度から算出する分離設計が最適です）。</li>` +
+      `</ul>`;
+  }
+
+  // M-Opt 6 VLM comparison table
+  const tb6 = document.getElementById("mopt6-tbody");
+  if (tb6 && vlmRows.length) {
+    tb6.innerHTML = vlmRows
+      .map((r) => {
+        const isBaseBest = r.key.startsWith("tab1_");
+        const pillCls = r.model.includes("Pro") ? "vl" : "ssl";
+        const t = r.tiers || {};
+        return `
+        <tr class="${isBaseBest ? "highlight-row" : ""}">
+          <td>
+            <span class="family-pill ${pillCls}" style="margin-bottom:2px;display:inline-block;">${esc(r.model)}</span><br>
+            <strong>${esc(r.mode)}</strong>
+          </td>
+          <td class="num"><strong>${r.always_top1.toFixed(1)}%</strong></td>
+          <td class="num"><strong>${r.cond_top1.toFixed(1)}%</strong><div style="font-size:0.67rem;color:var(--ink-muted)">対象率 ${r.call_rate_pct.toFixed(0)}%</div></td>
+          <td class="num"><span class="heat-cell" style="${heatStyle(t.T1_pose || 0)}">${(t.T1_pose || 0).toFixed(0)}%</span></td>
+          <td class="num"><span class="heat-cell" style="${heatStyle(t.T2_closeup || 0)}">${(t.T2_closeup || 0).toFixed(0)}%</span></td>
+          <td class="num"><span class="heat-cell" style="${heatStyle(t.T3_wild_bg || 0)}">${(t.T3_wild_bg || 0).toFixed(0)}%</span></td>
+          <td class="num"><span class="heat-cell" style="${heatStyle(t.T4_hard_deg || 0)}">${(t.T4_hard_deg || 0).toFixed(0)}%</span></td>
+          <td class="num">${r.hard_group_top1.toFixed(1)}%</td>
+          <td class="num">${r.same_ms_wrong_grade}件</td>
+          <td class="num"><strong>${r.auroc.toFixed(3)}</strong></td>
+          <td class="num">${r.unk_rejected} / 20</td>
+          <td class="num"><strong>¥${Math.round(r.cost_1k_cond_std).toLocaleString()}</strong><div style="font-size:0.67rem;color:var(--ink-muted)">最適化: ¥${Math.round(r.cost_1k_cond_opt).toLocaleString()}</div></td>
+        </tr>`;
+      })
+      .join("");
+  }
+
+  const vlmVerdict = document.getElementById("mopt-vlm-verdict");
+  if (vlmVerdict) {
+    const fl = vlmRows.find((r) => r.key === "flash_mv2_top5");
+    const pr = vlmRows.find((r) => r.key === "pro_mv2_top5");
+    if (fl && pr) {
+      vlmVerdict.className = "callout warn";
+      vlmVerdict.innerHTML =
+        `<strong>M-Opt 6（2視点並置シート）の実測から判明した重要な設計上の制約と分離知見：</strong>` +
+        `<ul class="short-list">` +
+        `<li><strong>負の検証結果（単一シートへの10小画像圧縮による解像度低下）</strong>：同一3タイル（1540×600px）枠内に5候補×2視点（計10枚）を縦分割配置すると、1候補あたりの画素面積が約4割縮小し、RG/HG/MG 間のモールド・デカール細部が視認困難になります。この結果、近接 T2 では Pro <strong>100.0%</strong> を維持したものの、全体 Top-1 は <strong>Flash 常時 ${fl.always_top1.toFixed(1)}%（条件付 ${fl.cond_top1.toFixed(1)}%）／Pro 常時 ${pr.always_top1.toFixed(1)}%（条件付 ${pr.cond_top1.toFixed(1)}%）</strong> へ低下し、異グレード誤認が 6〜7件 → <strong>10〜13件</strong> へ増加しました。</li>` +
+        `<li><strong>正の検証結果（Pro における近似異グレード未登録検知の過去最高到達）</strong>：背面・斜め視点の併記によりバックパックやプロポーション差異が明瞭となったことで、Gemini Pro の未登録検知性能は <strong>全体 AUROC ${pr.auroc.toFixed(3)}（19/20 棄却）・特に高難度「同MS異グレード未知」で AUROC ${(pr.hard_unk_auroc || 0).toFixed(3)}</strong> の過去最高値を記録しました。</li>` +
+        `<li><strong>推奨実装指針</strong>：型番識別の標準2段階 VLM シートは、1候補あたりの高解像度を維持できる<strong>「1視点高精細シート（適応型赤輪郭線・91.0%）」</strong>を基本構成とし（1次候補生成のみ本節の大型4系統＋テキスト融合＋純粋CSLSへ強化）、多視点確認が必要な場合も単一合成シートに縮小詰め込みせず、<strong>候補ごとの個別高解像度画像添付</strong>として入力する設計が適切です。</li>` +
+        `</ul>`;
+    }
+  }
+}
+
+// --------------------------------------------------------------------------
+// 8j. Tab 2 Section 05-B: Parts-ID Advanced Optimization (P-Opt 1..6)
+// --------------------------------------------------------------------------
+function renderPartsAdvancedOpt(pb) {
+  const adv = pb && pb.advanced_opt;
+  if (!adv) return;
+
+  const opt1 = adv.opt1_postproc || [];
+  const opt2 = adv.opt2_rotation || [];
+  const opt3 = adv.opt3_clahe || [];
+  const opt4 = adv.opt4_scaling || [];
+  const opt5 = adv.opt5_manual_rescue || [];
+  const opt6 = adv.opt6_vlm_rows || [];
+
+  const dreg = opt4.find((r) => r.key === "p5_with_dreg_patch");
+  const clP5 = opt3.find((r) => r.key === "p5_dreg_plus_clahe");
+  const fl5 = opt6.find((r) => r.key === "flash_aligned5");
+  const pr5 = opt6.find((r) => r.key === "pro_aligned5");
+  const fl8 = opt6.find((r) => r.key === "flash_aligned8");
+
+  if (dreg) {
+    const el = document.getElementById("popt-kpi-dreg");
+    if (el) el.innerHTML = `${dreg.top1.toFixed(1)}% ${fmtDelta(dreg.top1 - 80.0, 1)}`;
+    const sub = document.getElementById("popt-kpi-dreg-sub");
+    if (sub) sub.textContent = `Top-5 ${dreg.top5.toFixed(1)}%（+2.5pt）／製品内 ${dreg.within_kit_top1.toFixed(1)}%（+2.4pt）／濃灰枠 ${dreg.categories.frame_gray.toFixed(0)}%`;
+  }
+  if (clP5) {
+    const el = document.getElementById("popt-kpi-clahe");
+    if (el) el.innerHTML = `${clP5.top5.toFixed(1)}% ${fmtDelta(clP5.top5 - 95.0, 1)}`;
+    const sub = document.getElementById("popt-kpi-clahe-sub");
+    if (sub) sub.textContent = `80部品中 79部品を Top-5 捕捉（SigLIP 2 単体濃灰枠 35%→50%）`;
+  }
+  if (pr5 && fl5) {
+    const el = document.getElementById("popt-kpi-vlm5");
+    if (el) el.innerHTML = `${pr5.cond_top1.toFixed(1)}% ${fmtDelta(pr5.cond_top1 - 88.8, 1)}`;
+    const sub = document.getElementById("popt-kpi-vlm5-sub");
+    if (sub) sub.textContent = `Flash 条件付 ${fl5.cond_top1.toFixed(1)}%（+5.0pt・¥${Math.round(fl5.cost_1k_cond_std)}/1k・AUC ${fl5.auroc.toFixed(3)}）／未登録20/20棄却`;
+  }
+  if (fl8) {
+    const el = document.getElementById("popt-kpi-vlm8");
+    if (el) el.textContent = `${fl8.always_top1.toFixed(1)}% / ${fl8.auroc.toFixed(3)}`;
+    const sub = document.getElementById("popt-kpi-vlm8-sub");
+    if (sub) sub.textContent = `閉集合常時 ${fl8.always_top1.toFixed(1)}%（P-T3 ${fl8.tiers["P-T3"].toFixed(1)}%）vs 未知棄却 ${fl8.unk_rejected}/20（Top-5 優位）`;
+  }
+
+  // P-Opt 1
+  const tb1 = document.getElementById("popt1-tbody");
+  if (tb1) {
+    tb1.innerHTML = opt1
+      .map((r) => `
+      <tr class="${r.key === "pure_csls_no_center" || r.key === "sift_ransac_rerank" || r.key === "geo_shape_rerank" ? "highlight-row" : ""}">
+        <td><strong>${esc(r.label)}</strong></td>
+        <td class="num"><strong>${r.top1.toFixed(1)}%</strong></td>
+        <td class="num">${r.top3.toFixed(1)}%</td>
+        <td class="num"><strong>${r.top5.toFixed(1)}%</strong></td>
+        <td class="num">${r.within_kit_top1.toFixed(1)}%</td>
+        <td class="num">${r.categories.frame_gray.toFixed(0)}%</td>
+        <td class="num">${r.auroc != null ? r.auroc.toFixed(3) : "—"}</td>
+      </tr>`)
+      .join("");
+  }
+
+  // P-Opt 4
+  const tb4 = document.getElementById("popt4-tbody");
+  if (tb4) {
+    tb4.innerHTML = opt4
+      .map((r) => {
+        const isNeg = r.key === "siglip2_large_rot4";
+        const isWin = r.key === "p5_with_dreg_patch" || r.key === "p_ultra_vec";
+        return `
+        <tr class="${isWin ? "highlight-row" : ""}" style="${isNeg ? "background:#fff7f7;" : ""}">
+          <td><strong>${esc(r.label)}</strong></td>
+          <td class="num"><strong>${r.top1.toFixed(1)}%</strong></td>
+          <td class="num">${r.top3.toFixed(1)}%</td>
+          <td class="num"><strong>${r.top5.toFixed(1)}%</strong></td>
+          <td class="num">${r.within_kit_top1.toFixed(1)}%</td>
+          <td class="num">${r.categories.frame_gray.toFixed(0)}%</td>
+          <td class="num"><strong>${r.auroc != null ? r.auroc.toFixed(3) : "—"}</strong></td>
+        </tr>`;
+      })
+      .join("");
+  }
+
+  // P-Opt 2
+  const tb2 = document.getElementById("popt2-tbody");
+  if (tb2) {
+    tb2.innerHTML = opt2
+      .map((r) => `
+      <tr class="${r.key === "p5_rot4" || r.key === "s2_rot4_plus_pca" ? "highlight-row" : ""}">
+        <td><strong>${esc(r.label)}</strong></td>
+        <td class="num"><strong>${r.top1.toFixed(1)}%</strong></td>
+        <td class="num">${r.top3.toFixed(1)}%</td>
+        <td class="num">${r.top5.toFixed(1)}%</td>
+        <td class="num">${r.within_kit_top1.toFixed(1)}%</td>
+        <td class="num">${r.categories.armor_white.toFixed(0)}%</td>
+        <td class="num">${r.categories.frame_gray.toFixed(0)}%</td>
+      </tr>`)
+      .join("");
+  }
+
+  // P-Opt 3
+  const tb3 = document.getElementById("popt3-tbody");
+  if (tb3) {
+    tb3.innerHTML = opt3
+      .map((r) => `
+      <tr class="${r.key === "p5_dreg_plus_clahe" || r.key === "s2_natural_plus_clahe" ? "highlight-row" : ""}">
+        <td><strong>${esc(r.label)}</strong></td>
+        <td class="num"><strong>${r.top1.toFixed(1)}%</strong></td>
+        <td class="num">${r.top3.toFixed(1)}%</td>
+        <td class="num"><strong>${r.top5.toFixed(1)}%</strong></td>
+        <td class="num">${r.within_kit_top1.toFixed(1)}%</td>
+        <td class="num">${r.categories.armor_white.toFixed(0)}%</td>
+        <td class="num"><strong>${r.categories.frame_gray.toFixed(0)}%</strong></td>
+      </tr>`)
+      .join("");
+  }
+
+  const pVecVerdict = document.getElementById("popt-vec-verdict");
+  if (pVecVerdict) {
+    pVecVerdict.innerHTML =
+      `<strong>微細部品ベクトル最適化（P-Opt 1〜4）の要点：</strong>` +
+      `① パッチ抽出部を <code>DINOv2-reg4 Large</code> へ換装すると全指標が単調向上（<strong>81.2% / Top-5 97.5% / 製品内 86.2%</strong>）。` +
+      `② <code>SigLIP 2 Large</code> 単体は意味抽象化過多で <code>61.3%</code> へ低下（負の知見）する一方、18% 融合によりベクトル未知検知 AUROC が <strong>0.871</strong> へ向上。` +
+      `③ 8方向(45°)は斜め余白の衝突で横断低下するため <strong>4方向(90°)</strong> が最適。PCA 主軸正規化は白装甲（+15pt）・CLAHE は濃灰フレーム（+15pt・<strong>Top-5 98.8%</strong>）へ選択的に寄与します。`;
+  }
+
+  // P-Opt 5
+  const tb5 = document.getElementById("popt5-tbody");
+  if (tb5) {
+    tb5.innerHTML = opt5
+      .map((r) => `
+      <tr class="${r.key === "manual_domain_csls" ? "highlight-row" : ""}">
+        <td><strong>${esc(r.label)}</strong></td>
+        <td class="num"><strong>${r.top1.toFixed(1)}%</strong></td>
+        <td class="num">${r.top3.toFixed(1)}%</td>
+        <td class="num">${r.top5.toFixed(1)}%</td>
+        <td class="num">${r.categories.armor_white.toFixed(0)}%</td>
+        <td class="num">${r.categories.frame_gray.toFixed(0)}%</td>
+      </tr>`)
+      .join("");
+  }
+
+  // P-Opt 6
+  const tb6 = document.getElementById("popt6-tbody");
+  if (tb6 && opt6.length) {
+    tb6.innerHTML = opt6
+      .map((r) => {
+        const isRec = r.key === "flash_aligned5" || r.key === "pro_aligned5";
+        const pillCls = r.model.includes("Pro") ? "vl" : "ssl";
+        const t = r.tiers || {};
+        const c = r.categories || {};
+        return `
+        <tr class="${isRec ? "highlight-row" : ""}">
+          <td>
+            <span class="family-pill ${pillCls}" style="margin-bottom:2px;display:inline-block;">${esc(r.model)}</span><br>
+            <strong>${esc(r.mode)}</strong>
+          </td>
+          <td class="num"><strong>${r.always_top1.toFixed(1)}%</strong></td>
+          <td class="num"><strong>${r.cond_top1.toFixed(1)}%</strong><div style="font-size:0.67rem;color:var(--ink-muted)">対象率 ${r.call_rate_pct.toFixed(1)}%</div></td>
+          <td class="num"><span class="heat-cell" style="${heatStyle(t["P-T1"] || 0)}">${(t["P-T1"] || 0).toFixed(0)}%</span></td>
+          <td class="num"><span class="heat-cell" style="${heatStyle(t["P-T2"] || 0)}">${(t["P-T2"] || 0).toFixed(0)}%</span></td>
+          <td class="num"><span class="heat-cell" style="${heatStyle(t["P-T3"] || 0)}">${(t["P-T3"] || 0).toFixed(0)}%</span></td>
+          <td class="num"><span class="heat-cell" style="${heatStyle(c.armor_white || 0)}">${(c.armor_white || 0).toFixed(0)}%</span></td>
+          <td class="num"><span class="heat-cell" style="${heatStyle(c.frame_gray || 0)}">${(c.frame_gray || 0).toFixed(0)}%</span></td>
+          <td class="num"><strong>${r.auroc.toFixed(3)}</strong></td>
+          <td class="num">${r.unk_rejected} / 20</td>
+          <td class="num"><strong>¥${Math.round(r.cost_1k_cond_std).toLocaleString()}</strong><div style="font-size:0.67rem;color:var(--ink-muted)">最適化: ¥${Math.round(r.cost_1k_cond_opt).toLocaleString()}</div></td>
+        </tr>`;
+      })
+      .join("");
+  }
+
+  const pVlmVerdict = document.getElementById("popt-vlm-verdict");
+  if (pVlmVerdict && fl5 && pr5 && fl8) {
+    pVlmVerdict.innerHTML =
+      `<strong>P-Opt 6（自動回転整列＋2出力分離 VLM）の実測結論：</strong>` +
+      `<ul class="short-list">` +
+      `<li><strong>追加 API 費用 ¥0 での大幅精度向上（Top-5 自動回転整列）</strong>：1次検索の最大一致回転角へ各候補を事前整列し、強制選択と未登録判定を構造分離することで、従来無整列比で <strong>Gemini Flash 常時 85.0% → ${fl5.always_top1.toFixed(1)}%（+3.8pt）・条件付41.2%で ${fl5.cond_top1.toFixed(1)}%（+5.0pt・約¥${Math.round(fl5.cost_1k_cond_std)}/1,000件・P-T3作業台 ${fl5.tiers["P-T3"].toFixed(1)}%）</strong>、<strong>Gemini Pro 条件付 ${pr5.cond_top1.toFixed(1)}%（濃灰枠 ${pr5.categories.frame_gray.toFixed(0)}%）</strong> に到達しつつ、未登録部品を <strong>20/20（100%）棄却（AUROC ${fl5.auroc.toFixed(3)}）</strong> しました。</li>` +
+      `<li><strong>Top-5 vs Top-8 候補拡張の明確な運用境界</strong>：Top-8（捕捉率 98.8%）は既知部品の常時精度を <strong>${fl8.always_top1.toFixed(1)}%（P-T3 ${fl8.tiers["P-T3"].toFixed(1)}%・有彩色/武装 100%）</strong> へ引き上げる一方、同時提示候補数の増加により未登録部品での誤誘引が増え、<strong>未知 AUROC が ${fl5.auroc.toFixed(3)} → ${fl8.auroc.toFixed(3)}（棄却 ${fl8.unk_rejected}/20）</strong> へ低下しました。したがって、<strong>未登録部品混入を想定する標準運用は「自動回転整列 Top-5 ＋ 条件付き照合」</strong>、<strong>Tab 1 で型番確定済みの閉集合部品特定は「自動回転整列 Top-8」</strong>と使い分ける設計が合理的です。</li>` +
+      `</ul>`;
+  }
+}
+
+// --------------------------------------------------------------------------
 // Init
 // --------------------------------------------------------------------------
 async function init() {
@@ -2216,6 +2567,7 @@ async function init() {
     renderAblation();
     renderVlmBenchmark();
     renderContourBgStudy();
+    renderModelAdvancedOpt();
     renderErrorSection();
     renderOpenSet();
     renderExplorer();
