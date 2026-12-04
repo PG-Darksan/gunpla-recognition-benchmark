@@ -26,6 +26,7 @@
       <a href="#backbones">02 モデル</a>
       <a href="#ablation">03 改善8段</a>
       <a href="#vlm">04 Gemini実測</a>
+      <a href="#m-adv-opt">04-B 追加検証</a>
       <a href="#errors">05 エラー</a>
       <a href="#openset">06 未知検知</a>
       <a href="#explorer">07 全100件</a>
@@ -38,6 +39,7 @@
       <a href="#p-ablation">03 改善6段</a>
       <a href="#p-formats">04 部品表</a>
       <a href="#p-vlm">05 Gemini実測</a>
+      <a href="#p-adv-opt">05-B 追加検証</a>
       <a href="#p-errors">06 エラー</a>
       <a href="#p-openset">07 未知検知</a>
       <a href="#p-explorer">08 全80部品</a>
@@ -803,6 +805,149 @@
         <code>OPENAI_API_KEY="sk-..." python3 run_gpt_eval.py --provider openai --model gpt-4.1 --variant raw_bg</code><br>
         <code>OPENAI_API_KEY="sk-..." python3 run_gpt_eval.py --provider openai --model gpt-4.1 --variant contour_line</code>
       </div>
+    </div>
+  </section>
+
+  <!-- =================================================================== -->
+  <!-- SECTION 04-B: MODEL-ID ADVANCED OPTIMIZATION STUDY (M-OPT 1..6)     -->
+  <!-- =================================================================== -->
+  <section class="section" id="m-adv-opt">
+    <div class="section-header">
+      <span class="section-num">SECTION 04-B</span>
+      <h2>製品型番識別の追加精度向上検証（6軸アブレーション・2視点自動整列VLM）</h2>
+      <p class="section-desc">
+        Step 7 および 1視点 VLM（91.0%）からの更なる精度・未知検知向上を目的に、大型バックボーン（Large / SO400M-14 / DINOv2-reg4 Large）、5視点拡張、上半身ズーム、平均中心化と純粋CSLSの原因切分、ゼロショット製品名テキスト融合、およびクエリ連動2視点自動整列 VLM（計240ブラインド実測）を同一ゼロリーク条件で多角検証しました。
+      </p>
+    </div>
+
+    <div class="kpi-strip" id="mopt-kpi-strip" style="margin-top:0;">
+      <div class="kpi-card">
+        <div class="kpi-label">ベクトル検索・未登録検知 AUROC（テキスト融合）</div>
+        <div class="kpi-value positive" id="mopt-kpi-vecauc">--</div>
+        <div class="kpi-sub" id="mopt-kpi-vecauc-sub">Step 7 単独 0.723 からの大幅改善（追加推論 0ms）</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">純粋カタログ側 CSLS ＋ 大型4系統（Top-5 捕捉率）</div>
+        <div class="kpi-value" id="mopt-kpi-vec">--%</div>
+        <div class="kpi-sub" id="mopt-kpi-vec-sub">同MS異グレード誤認の削減と実環境 T3 92%</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">ゼロショット製品名テキスト単独（カタログ画像 0 枚）</div>
+        <div class="kpi-value" id="mopt-kpi-txt">--%</div>
+        <div class="kpi-sub" id="mopt-kpi-txt-sub">SigLIP 2 SO400M-14 テキスト埋め込み単体の候補捕捉率</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">2視点並置 VLM・未登録検知 AUROC（M-Opt 6）</div>
+        <div class="kpi-value accent" id="mopt-kpi-vlm">--</div>
+        <div class="kpi-sub" id="mopt-kpi-vlm-sub">Pro で近似未知 0.987 到達・一方10小画像化でTop-1低下</div>
+      </div>
+    </div>
+
+    <div class="two-col">
+      <div class="figure-card">
+        <div class="figure-head">
+          <h3 class="figure-title">M-Opt 1：バックボーン大型化・精細化のスケール検証</h3>
+          <span class="figure-caption">Base (86M) → Large (304M) → SO400M-14 (400M・14px) → DINOv2-reg4 Large</span>
+        </div>
+        <div class="table-wrap" style="margin-bottom:0;">
+          <table class="matrix8-table">
+            <thead>
+              <tr>
+                <th>モデル / 視点構成</th>
+                <th class="num">Top-1</th>
+                <th class="num">Top-3</th>
+                <th class="num">Top-5</th>
+                <th class="num">近似57</th>
+                <th class="num">異G誤認</th>
+                <th class="num">未知AUC</th>
+              </tr>
+            </thead>
+            <tbody id="mopt1-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="figure-card">
+        <div class="figure-head">
+          <h3 class="figure-title">M-Opt 2：多視点カタログ拡張（1→3→5視点）と集約演算比較</h3>
+          <span class="figure-caption">SigLIP 2 Base 同一条件における視点数増加とプーリング数式の検証</span>
+        </div>
+        <div class="table-wrap" style="margin-bottom:0;">
+          <table class="matrix8-table">
+            <thead>
+              <tr>
+                <th>視点構成・集約方式</th>
+                <th class="num">Top-1</th>
+                <th class="num">Top-3</th>
+                <th class="num">Top-5</th>
+                <th class="num">近似57</th>
+                <th class="num">T3/T4</th>
+                <th class="num">未知AUC</th>
+              </tr>
+            </thead>
+            <tbody id="mopt2-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <div class="figure-card">
+      <div class="figure-head">
+        <h3 class="figure-title">M-Opt 3・4・5：上半身ズーム・CSLS/平均中心化の原因切分・ゼロショットテキスト融合・最終統合ベクトル</h3>
+        <span class="figure-caption">正の寄与を示した施策と、負の検証結果（平均中心化・抽象グレード形容詞テキスト）の対照一覧</span>
+      </div>
+      <div class="table-wrap" style="margin-bottom:14px;">
+        <table class="matrix8-table">
+          <thead>
+            <tr>
+              <th>検証軸・手法構成（同一100件評価セット）</th>
+              <th class="num">Top-1</th>
+              <th class="num">Top-3</th>
+              <th class="num">Top-5</th>
+              <th class="num">近似57</th>
+              <th class="num">異G誤認</th>
+              <th class="num">T3実環境</th>
+              <th class="num">T4高難度</th>
+              <th class="num">未知AUC</th>
+            </tr>
+          </thead>
+          <tbody id="mopt345-tbody"></tbody>
+        </table>
+      </div>
+      <div class="callout" style="margin:0;" id="mopt-vec-verdict">検証データを集計中...</div>
+    </div>
+
+    <div class="figure-card">
+      <div class="figure-head">
+        <h3 class="figure-title">M-Opt 6：クエリ連動2視点自動整列シート ＋ 2出力分離スキーマ（Gemini Flash / Pro 計240ブラインド実測）</h3>
+        <span class="figure-caption">各候補に「正面図＋クエリと最も整合する第2視点（背面・斜め）」を自動並置し、強制選択と未登録判定を構造分離</span>
+      </div>
+      <div class="table-wrap" style="margin-bottom:14px;">
+        <table class="vlm-table">
+          <thead>
+            <tr>
+              <th>モデル / VLM 照合方式</th>
+              <th class="num">全件 Top-1</th>
+              <th class="num">条件付き45% Top-1</th>
+              <th class="num">T1</th>
+              <th class="num">T2</th>
+              <th class="num">T3実環境</th>
+              <th class="num">T4高難度</th>
+              <th class="num">近似57</th>
+              <th class="num">異G誤認</th>
+              <th class="num">未知AUC</th>
+              <th class="num">未知棄却</th>
+              <th class="num">条件付費用(/1k)</th>
+            </tr>
+          </thead>
+          <tbody id="mopt6-tbody"></tbody>
+        </table>
+      </div>
+      <div style="margin-bottom:14px;">
+        <img src="assets/vlm_demo/multiview_2angle_sheet_sample.jpg" alt="M-Opt 6 クエリ連動2視点自動整列ブラインドシート見本" style="width:100%;border-radius:4px;border:1px solid var(--border);" loading="lazy">
+        <div style="font-size:0.73rem;color:var(--ink-muted);margin-top:4px;"><strong>M-Opt 6 ブラインド評価シート見本（3タイル＝774画像tok）</strong>：左=実環境クエリ（背景中央値判定に基づくスタジオ誤作動抑制型赤輪郭線）／右=各候補A〜Eの「正面図（上段）＋クエリ連動最適第2視点（下段）」</div>
+      </div>
+      <div class="callout good" style="margin:0;" id="mopt-vlm-verdict">検証データを集計中...</div>
     </div>
   </section>
 
@@ -1623,6 +1768,199 @@
     </div>
 
     <div class="callout good" id="p-vlm-verdict" style="margin-top:4px;">集計中...</div>
+  </section>
+
+  <!-- =================================================================== -->
+  <!-- SECTION P-05-B: PARTS ADVANCED OPTIMIZATION STUDY (P-OPT 1..6)      -->
+  <!-- =================================================================== -->
+  <section class="section" id="p-adv-opt">
+    <div class="section-header">
+      <span class="section-num">SECTION 05-B</span>
+      <h2>微細部品識別の追加精度向上検証（6軸アブレーション・自動回転整列VLM）</h2>
+      <p class="section-desc">
+        P-Step 5（80.0%・Top-5 95.0%）および無整列 Top-5 VLM（Flash 85.0% / Pro 88.8%）からの更なる向上を目的に、ハブ性抑制・剛体幾何リランク、8方向回転・PCA主軸正規化、CLAHE局所コントラスト、大型バックボーン、説明書モノクロ線画ドメイン変換、および自動回転整列＋2出力分離 VLM（計300ブラインド実測）をゼロリーク条件で多角検証しました。
+      </p>
+    </div>
+
+    <div class="kpi-strip" id="popt-kpi-strip" style="margin-top:0;">
+      <div class="kpi-card">
+        <div class="kpi-label">DINOv2-reg4 Large パッチ換装（ベクトル単独）</div>
+        <div class="kpi-value" id="popt-kpi-dreg">--%</div>
+        <div class="kpi-sub" id="popt-kpi-dreg-sub">横断 Top-5 97.5% ／ 製品内 Top-1 86.2% へ向上</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">CLAHE 局所コントラスト融合（Top-5 捕捉率）</div>
+        <div class="kpi-value positive" id="popt-kpi-clahe">--%</div>
+        <div class="kpi-sub" id="popt-kpi-clahe-sub">80部品中 79部品を上位5候補内に捕捉（濃灰枠 +15pt）</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">自動回転整列 Top-5 ＋ 条件付き VLM（41.2%）</div>
+        <div class="kpi-value accent" id="popt-kpi-vlm5">--%</div>
+        <div class="kpi-sub" id="popt-kpi-vlm5-sub">Flash 90.0%（¥58/1k）／ Pro 91.2%・未登録20/20棄却</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Top-8 拡張の閉集合精度 vs 開集合 AUROC</div>
+        <div class="kpi-value" id="popt-kpi-vlm8">--%</div>
+        <div class="kpi-sub" id="popt-kpi-vlm8-sub">常時90.0%・P-T3 96.2% だが未知AUROC低下（0.919）</div>
+      </div>
+    </div>
+
+    <div class="two-col">
+      <div class="figure-card">
+        <div class="figure-head">
+          <h3 class="figure-title">P-Opt 1：ハブ抑制・スコア正規化・古典剛体幾何リランク（Top-12）</h3>
+          <span class="figure-caption">平均中心化なし純粋CSLS・2D幾何形状・36角度シルエット・SIFT＋RANSAC比較</span>
+        </div>
+        <div class="table-wrap" style="margin-bottom:0;">
+          <table class="matrix8-table">
+            <thead>
+              <tr>
+                <th>後処理 / 幾何リランク手法</th>
+                <th class="num">横断T1</th>
+                <th class="num">T3</th>
+                <th class="num">T5</th>
+                <th class="num">製品内</th>
+                <th class="num">濃灰枠</th>
+                <th class="num">未知AUC</th>
+              </tr>
+            </thead>
+            <tbody id="popt1-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="figure-card">
+        <div class="figure-head">
+          <h3 class="figure-title">P-Opt 4：大型バックボーン検証（DINOv2-reg4 vs SigLIP 2 Large）</h3>
+          <span class="figure-caption">レジスタ付き自己教師あり大型パッチの明確な寄与と、VL大型単体の負の検証結果</span>
+        </div>
+        <div class="table-wrap" style="margin-bottom:0;">
+          <table class="matrix8-table">
+            <thead>
+              <tr>
+                <th>バックボーン / 構成</th>
+                <th class="num">横断T1</th>
+                <th class="num">T3</th>
+                <th class="num">T5</th>
+                <th class="num">製品内</th>
+                <th class="num">濃灰枠</th>
+                <th class="num">未知AUC</th>
+              </tr>
+            </thead>
+            <tbody id="popt4-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <div class="two-col">
+      <div class="figure-card">
+        <div class="figure-head">
+          <h3 class="figure-title">P-Opt 2：回転インデックス密度・PCA主軸正規化の比較</h3>
+          <span class="figure-caption">4方向(90°) vs 8方向(45°)のパディング衝突と、白装甲・濃灰枠でのPCA効果</span>
+        </div>
+        <div class="table-wrap" style="margin-bottom:0;">
+          <table class="matrix8-table">
+            <thead>
+              <tr>
+                <th>回転・正規化方式</th>
+                <th class="num">横断T1</th>
+                <th class="num">T3</th>
+                <th class="num">T5</th>
+                <th class="num">製品内</th>
+                <th class="num">白装甲</th>
+                <th class="num">濃灰枠</th>
+              </tr>
+            </thead>
+            <tbody id="popt2-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="figure-card">
+        <div class="figure-head">
+          <h3 class="figure-title">P-Opt 3：CLAHE＋アンシャープ局所コントラスト強調</h3>
+          <span class="figure-caption">濃灰フレームのモールド視認性向上（+15pt）と Top-5 98.8% 捕捉</span>
+        </div>
+        <div class="table-wrap" style="margin-bottom:10px;">
+          <table class="matrix8-table">
+            <thead>
+              <tr>
+                <th>局所コントラスト構成</th>
+                <th class="num">横断T1</th>
+                <th class="num">T3</th>
+                <th class="num">T5</th>
+                <th class="num">製品内</th>
+                <th class="num">白装甲</th>
+                <th class="num">濃灰枠</th>
+              </tr>
+            </thead>
+            <tbody id="popt3-tbody"></tbody>
+          </table>
+        </div>
+        <div class="callout" style="margin:0; font-size:0.8rem;" id="popt-vec-verdict">検証データを集計中...</div>
+      </div>
+    </div>
+
+    <div class="figure-card">
+      <div class="figure-head">
+        <h3 class="figure-title">P-Opt 5：説明書モノクロ線画のクロスドメイン改善検証（XDoG擬似線画変換・シルエット照合）</h3>
+        <span class="figure-caption">実写クエリをブラインドで擬似線画・無彩色化して図面カタログと照合（限界値の定量確認）</span>
+      </div>
+      <div class="two-col" style="margin-bottom:0; align-items:start;">
+        <div class="table-wrap" style="margin-bottom:0;">
+          <table class="matrix8-table">
+            <thead>
+              <tr>
+                <th>モノクロ線画ドメイン変換手法</th>
+                <th class="num">横断T1</th>
+                <th class="num">T3</th>
+                <th class="num">T5</th>
+                <th class="num">白装甲</th>
+                <th class="num">濃灰枠</th>
+              </tr>
+            </thead>
+            <tbody id="popt5-tbody"></tbody>
+          </table>
+        </div>
+        <div>
+          <img src="assets/parts/demo/manual_sketch_translation_demo.jpg" alt="実写から擬似線画（XDoG）へのブラインド変換見本" style="width:100%;border-radius:4px;border:1px solid var(--border);" loading="lazy">
+          <div style="font-size:0.72rem;color:var(--ink-muted);margin-top:4px;"><strong>P16 変換見本</strong>：左=実写カラークエリ／中=ブラインドXDoG擬似線画／右=公式説明書線画。擬似線画＋CSLSにより白・濃灰部品は改善したものの汎用埋め込みの上限は約20%に留まり、線画単体保有時は「型番特定→1ページ図面直接VLM（75.0%）」が最適と裏付けられました。</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="figure-card">
+      <div class="figure-head">
+        <h3 class="figure-title">P-Opt 6：自動回転整列シート ＋ 2出力分離スキーマ（Top-5 vs Top-8 計300ブラインド実測）</h3>
+        <span class="figure-caption">DINOv2-reg4 Large 候補生成（Top-5 97.5% / Top-8 98.8%）× クエリ向き自動整列 × 強制選択・未知判定の分離設計</span>
+      </div>
+      <div class="table-wrap" style="margin-bottom:14px;">
+        <table class="vlm-table">
+          <thead>
+            <tr>
+              <th>モデル / VLM 照合方式</th>
+              <th class="num">常時 Top-1</th>
+              <th class="num">条件付 Top-1</th>
+              <th class="num">P-T1</th>
+              <th class="num">P-T2</th>
+              <th class="num">P-T3作業台</th>
+              <th class="num">白装甲</th>
+              <th class="num">濃灰枠</th>
+              <th class="num">未知AUC</th>
+              <th class="num">未知棄却</th>
+              <th class="num">条件付費用(/1k)</th>
+            </tr>
+          </thead>
+          <tbody id="popt6-tbody"></tbody>
+        </table>
+      </div>
+      <div style="margin-bottom:14px;">
+        <img src="assets/parts/demo/blind_sheet_aligned_sample.jpg" alt="P-Opt 6 自動回転整列 Top-5 ブラインドシート見本" style="width:100%;border-radius:4px;border:1px solid var(--border);" loading="lazy">
+        <div style="font-size:0.73rem;color:var(--ink-muted);margin-top:4px;"><strong>P-Opt 6 自動回転整列 Top-5 ブラインドシート見本（2タイル＝516画像tok・従来と同一API費用）</strong>：各候補を1次検索の最大一致回転角（0°/90°/180°/270°）へ自動整列して提示することで、VLM の暗黙的回転負担を排除し精度を大幅向上。</div>
+      </div>
+      <div class="callout good" style="margin:0;" id="popt-vlm-verdict">検証データを集計中...</div>
+    </div>
   </section>
 
   <!-- =================================================================== -->

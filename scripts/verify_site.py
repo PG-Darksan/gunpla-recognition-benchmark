@@ -93,6 +93,14 @@ def main():
                 page.wait_for_timeout(400)
                 page.screenshot(path=str(OUT_DIR / "03e_vlm_contour.png"))
 
+            if page.locator("#m-adv-opt").count() > 0:
+                page.locator("#m-adv-opt").scroll_into_view_if_needed()
+                page.wait_for_timeout(400)
+                page.screenshot(path=str(OUT_DIR / "03f_model_adv_opt.png"))
+                page.locator("#mopt6-tbody").scroll_into_view_if_needed()
+                page.wait_for_timeout(350)
+                page.screenshot(path=str(OUT_DIR / "03g_model_adv_vlm.png"))
+
             # Scroll to Errors & OpenSet
             page.locator("#errors").scroll_into_view_if_needed()
             page.wait_for_timeout(400)
@@ -156,6 +164,8 @@ def main():
                 ("#p-formats", "14_parts_formats.png"),
                 ("#p-vlm", "15_parts_vlm.png"),
                 ("#p-whole-tbody", "15b_parts_whole_sheet.png"),
+                ("#p-adv-opt", "15c_parts_adv_opt.png"),
+                ("#popt6-tbody", "15d_parts_adv_vlm.png"),
                 ("#p-errors", "16_parts_errors.png"),
                 ("#p-openset", "17_parts_openset.png"),
                 ("#p-explorer", "18_parts_explorer.png"),
