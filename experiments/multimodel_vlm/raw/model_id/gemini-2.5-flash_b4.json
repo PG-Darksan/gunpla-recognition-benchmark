@@ -1,0 +1,157 @@
+{
+ "model": "gemini-2.5-flash",
+ "batch": 4,
+ "elapsed_sec": 93,
+ "answers": {
+  "M091": {
+   "best": "B",
+   "in_catalog": true,
+   "confidence": 0.98
+  },
+  "M092": {
+   "best": "C",
+   "in_catalog": true,
+   "confidence": 0.98
+  },
+  "M093": {
+   "best": "C",
+   "in_catalog": true,
+   "confidence": 0.95
+  },
+  "M094": {
+   "best": "A",
+   "in_catalog": true,
+   "confidence": 0.98
+  },
+  "M095": {
+   "best": "B",
+   "in_catalog": true,
+   "confidence": 0.95
+  },
+  "M096": {
+   "best": "A",
+   "in_catalog": false,
+   "confidence": 0.1
+  },
+  "M097": {
+   "best": "A",
+   "in_catalog": true,
+   "confidence": 0.95
+  },
+  "M098": {
+   "best": "C",
+   "in_catalog": true,
+   "confidence": 0.95
+  },
+  "M099": {
+   "best": "A",
+   "in_catalog": false,
+   "confidence": 0.2
+  },
+  "M100": {
+   "best": "B",
+   "in_catalog": true,
+   "confidence": 0.98
+  },
+  "M101": {
+   "best": "A",
+   "in_catalog": true,
+   "confidence": 0.98
+  },
+  "M102": {
+   "best": "D",
+   "in_catalog": true,
+   "confidence": 0.95
+  },
+  "M103": {
+   "best": "C",
+   "in_catalog": true,
+   "confidence": 0.95
+  },
+  "M104": {
+   "best": "A",
+   "in_catalog": true,
+   "confidence": 0.95
+  },
+  "M105": {
+   "best": "A",
+   "in_catalog": true,
+   "confidence": 0.99
+  },
+  "M106": {
+   "best": "D",
+   "in_catalog": true,
+   "confidence": 0.95
+  },
+  "M107": {
+   "best": "D",
+   "in_catalog": true,
+   "confidence": 0.98
+  },
+  "M108": {
+   "best": "C",
+   "in_catalog": true,
+   "confidence": 0.98
+  },
+  "M109": {
+   "best": "A",
+   "in_catalog": true,
+   "confidence": 0.98
+  },
+  "M110": {
+   "best": "B",
+   "in_catalog": true,
+   "confidence": 0.98
+  },
+  "M111": {
+   "best": "A",
+   "in_catalog": false,
+   "confidence": 0.15
+  },
+  "M112": {
+   "best": "C",
+   "in_catalog": true,
+   "confidence": 0.98
+  },
+  "M113": {
+   "best": "B",
+   "in_catalog": true,
+   "confidence": 0.95
+  },
+  "M114": {
+   "best": "A",
+   "in_catalog": false,
+   "confidence": 0.1
+  },
+  "M115": {
+   "best": "B",
+   "in_catalog": true,
+   "confidence": 0.98
+  },
+  "M116": {
+   "best": "E",
+   "in_catalog": true,
+   "confidence": 0.98
+  },
+  "M117": {
+   "best": "A",
+   "in_catalog": true,
+   "confidence": 0.98
+  },
+  "M118": {
+   "best": "D",
+   "in_catalog": true,
+   "confidence": 0.95
+  },
+  "M119": {
+   "best": "B",
+   "in_catalog": true,
+   "confidence": 0.98
+  },
+  "M120": {
+   "best": "A",
+   "in_catalog": true,
+   "confidence": 0.98
+  }
+ }
+}

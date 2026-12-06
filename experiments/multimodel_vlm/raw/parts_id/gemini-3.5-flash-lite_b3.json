@@ -1,0 +1,132 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "batch": 3,
+ "elapsed_sec": 55,
+ "answers": {
+  "P051": {
+   "best": "C",
+   "in_catalog": true,
+   "confidence": 0.98
+  },
+  "P052": {
+   "best": "E",
+   "in_catalog": true,
+   "confidence": 0.95
+  },
+  "P053": {
+   "best": "A",
+   "in_catalog": false,
+   "confidence": 0.05
+  },
+  "P054": {
+   "best": "D",
+   "in_catalog": true,
+   "confidence": 0.99
+  },
+  "P055": {
+   "best": "C",
+   "in_catalog": true,
+   "confidence": 0.95
+  },
+  "P056": {
+   "best": "A",
+   "in_catalog": false,
+   "confidence": 0.05
+  },
+  "P057": {
+   "best": "A",
+   "in_catalog": true,
+   "confidence": 0.95
+  },
+  "P058": {
+   "best": "B",
+   "in_catalog": true,
+   "confidence": 0.98
+  },
+  "P059": {
+   "best": "A",
+   "in_catalog": false,
+   "confidence": 0.05
+  },
+  "P060": {
+   "best": "D",
+   "in_catalog": true,
+   "confidence": 0.96
+  },
+  "P061": {
+   "best": "A",
+   "in_catalog": false,
+   "confidence": 0.1
+  },
+  "P062": {
+   "best": "A",
+   "in_catalog": false,
+   "confidence": 0.05
+  },
+  "P063": {
+   "best": "D",
+   "in_catalog": true,
+   "confidence": 0.95
+  },
+  "P064": {
+   "best": "A",
+   "in_catalog": true,
+   "confidence": 0.98
+  },
+  "P065": {
+   "best": "C",
+   "in_catalog": true,
+   "confidence": 0.98
+  },
+  "P066": {
+   "best": "C",
+   "in_catalog": true,
+   "confidence": 0.99
+  },
+  "P067": {
+   "best": "A",
+   "in_catalog": false,
+   "confidence": 0.05
+  },
+  "P068": {
+   "best": "C",
+   "in_catalog": false,
+   "confidence": 0.05
+  },
+  "P069": {
+   "best": "C",
+   "in_catalog": true,
+   "confidence": 0.97
+  },
+  "P070": {
+   "best": "B",
+   "in_catalog": true,
+   "confidence": 0.96
+  },
+  "P071": {
+   "best": "A",
+   "in_catalog": true,
+   "confidence": 0.97
+  },
+  "P072": {
+   "best": "D",
+   "in_catalog": true,
+   "confidence": 0.95
+  },
+  "P073": {
+   "best": "E",
+   "in_catalog": true,
+   "confidence": 0.98
+  },
+  "P074": {
+   "best": "D",
+   "in_catalog": true,
+   "confidence": 0.96
+  },
+  "P075": {
+   "best": "E",
+   "in_catalog": true,
+   "confidence": 0.99
+  }
+ }
+}

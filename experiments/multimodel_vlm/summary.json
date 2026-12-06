@@ -1,0 +1,5128 @@
+{
+  "date": "2026-12-06",
+  "execution_basis": "Antigravity プラン容量（Swarm モデル固定ワーカー）にて完全ブラインド実測",
+  "cost_basis": "2026年12月6日時点の Google AI Studio / Anthropic 公式 API 定価（1 USD = 150 JPY 換算）",
+  "usd_to_jpy": 150.0,
+  "model_id_protocol": {
+    "n_known": 100,
+    "n_unknown": 20,
+    "candidate_rule": "Step 7 Top-3 ∪ 同一機体グループ（候補再現率 96.0%・平均4.67候補・Claude 13構成と完全同一条件）",
+    "sheet_size": "1456×780 px（左: クエリ / 右: 候補A〜J 各3視点）",
+    "margin_thr": 0.035,
+    "baseline_top1": 86.0
+  },
+  "parts_id_protocol": {
+    "n_known": 80,
+    "n_unknown": 20,
+    "candidate_rule": "P-Step 5 Top-3（再現率 90.0%）＋ 4方向回転視覚類似2候補（計5候補 A〜E）",
+    "sheet_size": "1280×660 px（左: 単体クエリ / 右: 候補A〜E 原寸260×260ランナー切り出し）",
+    "margin_thr": 0.035,
+    "baseline_top1": 80.0
+  },
+  "model_id_rows": [
+    {
+      "key": "gemini-2.5-flash",
+      "display_name": "Gemini 2.5 Flash",
+      "api_model_id": "gemini-2.5-flash",
+      "swarm_model_id": "gemini-2.5-flash",
+      "vendor": "Google",
+      "family": "Gemini 2.5",
+      "effort": "default",
+      "in_usd": 0.3,
+      "out_usd": 2.5,
+      "cached_usd": 0.03,
+      "model_in_tok": 1300,
+      "parts_in_tok": 780,
+      "out_tok_std": 260,
+      "out_tok_opt": 65,
+      "price_note": "旧2.5定価 $0.30/$2.50（2026/12/1以降APIは3.5 Flash-Liteへ自動転送・同額）",
+      "n_known": 100,
+      "n_unknown": 20,
+      "call_rate_pct": 40.0,
+      "always": {
+        "top1": 53.0,
+        "tiers": {
+          "T1_pose": 56.0,
+          "T2_closeup": 60.0,
+          "T3_wild_bg": 52.0,
+          "T4_hard_deg": 44.0
+        },
+        "hard_group_top1": 42.1,
+        "unique_top1": 67.4,
+        "same_ms_wrong_grade": 25,
+        "total_errors": 47,
+        "fixes": 2,
+        "breaks": 35,
+        "mcnemar_p": 0.0
+      },
+      "cond_margin": {
+        "top1": 75.0,
+        "tiers": {
+          "T1_pose": 84.0,
+          "T2_closeup": 88.0,
+          "T3_wild_bg": 68.0,
+          "T4_hard_deg": 60.0
+        },
+        "hard_group_top1": 66.7,
+        "unique_top1": 86.0,
+        "same_ms_wrong_grade": 11,
+        "total_errors": 25,
+        "fixes": 2,
+        "breaks": 13,
+        "mcnemar_p": 0.0074
+      },
+      "suit_switch": {
+        "top1": 73.0,
+        "tiers": {
+          "T1_pose": 84.0,
+          "T2_closeup": 84.0,
+          "T3_wild_bg": 72.0,
+          "T4_hard_deg": 52.0
+        },
+        "hard_group_top1": 77.2,
+        "unique_top1": 67.4,
+        "same_ms_wrong_grade": 5,
+        "total_errors": 27,
+        "fixes": 2,
+        "breaks": 15,
+        "mcnemar_p": 0.0023
+      },
+      "hyb_conf90": {
+        "top1": 58.0,
+        "tiers": {
+          "T1_pose": 68.0,
+          "T2_closeup": 64.0,
+          "T3_wild_bg": 48.0,
+          "T4_hard_deg": 52.0
+        },
+        "hard_group_top1": 43.9,
+        "unique_top1": 76.7,
+        "same_ms_wrong_grade": 24,
+        "total_errors": 42,
+        "fixes": 1,
+        "breaks": 29,
+        "mcnemar_p": 0.0
+      },
+      "high_conf_ok": 50,
+      "high_conf_total": 89,
+      "strict_incat_top1": 50.0,
+      "strict_precision": 50.0,
+      "open_set": {
+        "auroc": 0.685,
+        "best_thr": 0.95,
+        "tpr_at_best": 89.0,
+        "tnr_at_best": 45.0,
+        "roc": [
+          {
+            "fpr": 0.0,
+            "tpr": 0.0
+          },
+          {
+            "fpr": 0.0,
+            "tpr": 0.02
+          },
+          {
+            "fpr": 0.25,
+            "tpr": 0.39
+          },
+          {
+            "fpr": 0.55,
+            "tpr": 0.89
+          },
+          {
+            "fpr": 0.7,
+            "tpr": 1.0
+          },
+          {
+            "fpr": 0.75,
+            "tpr": 1.0
+          },
+          {
+            "fpr": 1.0,
+            "tpr": 1.0
+          }
+        ],
+        "hard_unk_auroc": 0.6785,
+        "easy_unk_auroc": 0.6915,
+        "direct_unk_rejected": 9,
+        "direct_unk_tnr": 45.0,
+        "known_scores": [
+          0.99,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.09,
+          0.98,
+          0.98,
+          0.98,
+          0.09,
+          0.95,
+          0.09,
+          0.95,
+          0.95,
+          0.09,
+          0.95,
+          0.95,
+          0.95,
+          0.09,
+          0.95,
+          0.09,
+          0.95,
+          0.09,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.09,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.09,
+          0.09,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.98,
+          0.98,
+          0.95,
+          0.98,
+          0.95,
+          0.95,
+          0.95,
+          0.09,
+          0.98,
+          0.98,
+          0.95,
+          0.95,
+          0.95,
+          0.99,
+          0.95,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.95,
+          0.98,
+          0.98,
+          0.98,
+          0.95,
+          0.98
+        ],
+        "unk_scores": [
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.09,
+          0.09,
+          0.09,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.045,
+          0.045,
+          0.045,
+          0.045,
+          0.0675,
+          0.045,
+          0.98
+        ]
+      },
+      "api_cost": {
+        "in_tokens": 1300,
+        "out_tokens_std": 260,
+        "out_tokens_opt": 65,
+        "always_usd_1k": 1.04,
+        "always_jpy_1k": 156.0,
+        "always_opt_usd_1k": 0.55,
+        "always_opt_jpy_1k": 82.9,
+        "cond_usd_1k": 0.42,
+        "cond_jpy_1k": 62.4,
+        "cond_opt_usd_1k": 0.22,
+        "cond_opt_jpy_1k": 33.1
+      },
+      "measured_sec_per_query": 2.13
+    },
+    {
+      "key": "gemini-3.5-flash-lite",
+      "display_name": "Gemini 3.5 Flash-Lite",
+      "api_model_id": "gemini-3.5-flash-lite",
+      "swarm_model_id": "gemini-3.5-flash-lite",
+      "vendor": "Google",
+      "family": "Gemini 3.5",
+      "effort": "minimal(default)",
+      "in_usd": 0.3,
+      "out_usd": 2.5,
+      "cached_usd": 0.03,
+      "model_in_tok": 1300,
+      "parts_in_tok": 780,
+      "out_tok_std": 180,
+      "out_tok_opt": 60,
+      "price_note": "公式定価 $0.30/$2.50（最安・最速ライン）",
+      "n_known": 100,
+      "n_unknown": 20,
+      "call_rate_pct": 40.0,
+      "always": {
+        "top1": 62.0,
+        "tiers": {
+          "T1_pose": 68.0,
+          "T2_closeup": 72.0,
+          "T3_wild_bg": 52.0,
+          "T4_hard_deg": 56.0
+        },
+        "hard_group_top1": 49.1,
+        "unique_top1": 79.1,
+        "same_ms_wrong_grade": 23,
+        "total_errors": 38,
+        "fixes": 3,
+        "breaks": 27,
+        "mcnemar_p": 0.0
+      },
+      "cond_margin": {
+        "top1": 79.0,
+        "tiers": {
+          "T1_pose": 88.0,
+          "T2_closeup": 92.0,
+          "T3_wild_bg": 76.0,
+          "T4_hard_deg": 60.0
+        },
+        "hard_group_top1": 71.9,
+        "unique_top1": 88.4,
+        "same_ms_wrong_grade": 11,
+        "total_errors": 21,
+        "fixes": 3,
+        "breaks": 10,
+        "mcnemar_p": 0.0923
+      },
+      "suit_switch": {
+        "top1": 80.0,
+        "tiers": {
+          "T1_pose": 92.0,
+          "T2_closeup": 96.0,
+          "T3_wild_bg": 68.0,
+          "T4_hard_deg": 64.0
+        },
+        "hard_group_top1": 80.7,
+        "unique_top1": 79.1,
+        "same_ms_wrong_grade": 5,
+        "total_errors": 20,
+        "fixes": 2,
+        "breaks": 8,
+        "mcnemar_p": 0.1094
+      },
+      "hyb_conf90": {
+        "top1": 63.0,
+        "tiers": {
+          "T1_pose": 68.0,
+          "T2_closeup": 72.0,
+          "T3_wild_bg": 52.0,
+          "T4_hard_deg": 60.0
+        },
+        "hard_group_top1": 49.1,
+        "unique_top1": 81.4,
+        "same_ms_wrong_grade": 22,
+        "total_errors": 37,
+        "fixes": 2,
+        "breaks": 25,
+        "mcnemar_p": 0.0
+      },
+      "high_conf_ok": 54,
+      "high_conf_total": 86,
+      "strict_incat_top1": 57.0,
+      "strict_precision": 58.8,
+      "open_set": {
+        "auroc": 0.8692,
+        "best_thr": 0.75,
+        "tpr_at_best": 92.0,
+        "tnr_at_best": 75.0,
+        "roc": [
+          {
+            "fpr": 0.0,
+            "tpr": 0.0
+          },
+          {
+            "fpr": 0.0,
+            "tpr": 0.01
+          },
+          {
+            "fpr": 0.0,
+            "tpr": 0.07
+          },
+          {
+            "fpr": 0.05,
+            "tpr": 0.26
+          },
+          {
+            "fpr": 0.05,
+            "tpr": 0.28
+          },
+          {
+            "fpr": 0.05,
+            "tpr": 0.3
+          },
+          {
+            "fpr": 0.2,
+            "tpr": 0.84
+          },
+          {
+            "fpr": 0.2,
+            "tpr": 0.85
+          },
+          {
+            "fpr": 0.25,
+            "tpr": 0.85
+          },
+          {
+            "fpr": 0.25,
+            "tpr": 0.86
+          },
+          {
+            "fpr": 0.25,
+            "tpr": 0.89
+          },
+          {
+            "fpr": 0.25,
+            "tpr": 0.9
+          },
+          {
+            "fpr": 0.25,
+            "tpr": 0.91
+          },
+          {
+            "fpr": 0.25,
+            "tpr": 0.92
+          },
+          {
+            "fpr": 0.4,
+            "tpr": 0.94
+          },
+          {
+            "fpr": 0.45,
+            "tpr": 0.96
+          },
+          {
+            "fpr": 0.65,
+            "tpr": 1.0
+          },
+          {
+            "fpr": 0.75,
+            "tpr": 1.0
+          },
+          {
+            "fpr": 0.8,
+            "tpr": 1.0
+          },
+          {
+            "fpr": 1.0,
+            "tpr": 1.0
+          }
+        ],
+        "hard_unk_auroc": 0.8355,
+        "easy_unk_auroc": 0.903,
+        "direct_unk_rejected": 15,
+        "direct_unk_tnr": 75.0,
+        "known_scores": [
+          0.98,
+          0.95,
+          0.98,
+          0.98,
+          0.95,
+          0.95,
+          0.98,
+          0.95,
+          0.98,
+          0.95,
+          0.85,
+          0.95,
+          0.98,
+          0.98,
+          1.0,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.95,
+          0.98,
+          0.98,
+          0.98,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.1575,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.1575,
+          0.95,
+          0.85,
+          0.98,
+          0.98,
+          0.97,
+          0.75,
+          0.99,
+          0.99,
+          0.1125,
+          0.99,
+          0.1125,
+          0.96,
+          0.97,
+          0.95,
+          0.99,
+          0.8,
+          0.9,
+          0.78,
+          0.85,
+          0.99,
+          0.94,
+          0.96,
+          0.99,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.09,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.09,
+          0.09,
+          0.95,
+          0.09
+        ],
+        "unk_scores": [
+          0.92,
+          0.98,
+          0.95,
+          0.95,
+          0.1575,
+          0.1575,
+          0.1575,
+          0.95,
+          0.0675,
+          0.0225,
+          0.045,
+          0.0675,
+          0.0225,
+          0.0225,
+          0.0225,
+          0.1125,
+          0.09,
+          0.09,
+          0.09,
+          0.09
+        ]
+      },
+      "api_cost": {
+        "in_tokens": 1300,
+        "out_tokens_std": 180,
+        "out_tokens_opt": 60,
+        "always_usd_1k": 0.84,
+        "always_jpy_1k": 126.0,
+        "always_opt_usd_1k": 0.54,
+        "always_opt_jpy_1k": 81.0,
+        "cond_usd_1k": 0.34,
+        "cond_jpy_1k": 50.4,
+        "cond_opt_usd_1k": 0.22,
+        "cond_opt_jpy_1k": 32.4
+      },
+      "measured_sec_per_query": 1.82
+    },
+    {
+      "key": "gemini-3-flash",
+      "display_name": "Gemini 3 Flash",
+      "api_model_id": "gemini-3-flash-preview",
+      "swarm_model_id": "gemini-3-flash",
+      "vendor": "Google",
+      "family": "Gemini 3",
+      "effort": "default",
+      "in_usd": 0.5,
+      "out_usd": 3.0,
+      "cached_usd": 0.05,
+      "model_in_tok": 1300,
+      "parts_in_tok": 780,
+      "out_tok_std": 320,
+      "out_tok_opt": 80,
+      "price_note": "公式定価 $0.50/$3.00（Gemini 3 世代基準）",
+      "n_known": 100,
+      "n_unknown": 20,
+      "call_rate_pct": 40.0,
+      "always": {
+        "top1": 67.0,
+        "tiers": {
+          "T1_pose": 76.0,
+          "T2_closeup": 80.0,
+          "T3_wild_bg": 56.0,
+          "T4_hard_deg": 56.0
+        },
+        "hard_group_top1": 59.6,
+        "unique_top1": 76.7,
+        "same_ms_wrong_grade": 18,
+        "total_errors": 33,
+        "fixes": 4,
+        "breaks": 23,
+        "mcnemar_p": 0.0003
+      },
+      "cond_margin": {
+        "top1": 82.0,
+        "tiers": {
+          "T1_pose": 92.0,
+          "T2_closeup": 92.0,
+          "T3_wild_bg": 80.0,
+          "T4_hard_deg": 64.0
+        },
+        "hard_group_top1": 77.2,
+        "unique_top1": 88.4,
+        "same_ms_wrong_grade": 10,
+        "total_errors": 18,
+        "fixes": 4,
+        "breaks": 8,
+        "mcnemar_p": 0.3877
+      },
+      "suit_switch": {
+        "top1": 79.0,
+        "tiers": {
+          "T1_pose": 88.0,
+          "T2_closeup": 92.0,
+          "T3_wild_bg": 68.0,
+          "T4_hard_deg": 68.0
+        },
+        "hard_group_top1": 80.7,
+        "unique_top1": 76.7,
+        "same_ms_wrong_grade": 6,
+        "total_errors": 21,
+        "fixes": 2,
+        "breaks": 9,
+        "mcnemar_p": 0.0654
+      },
+      "hyb_conf90": {
+        "top1": 67.0,
+        "tiers": {
+          "T1_pose": 76.0,
+          "T2_closeup": 80.0,
+          "T3_wild_bg": 56.0,
+          "T4_hard_deg": 56.0
+        },
+        "hard_group_top1": 59.6,
+        "unique_top1": 76.7,
+        "same_ms_wrong_grade": 18,
+        "total_errors": 33,
+        "fixes": 4,
+        "breaks": 23,
+        "mcnemar_p": 0.0003
+      },
+      "high_conf_ok": 64,
+      "high_conf_total": 95,
+      "strict_incat_top1": 65.0,
+      "strict_precision": 61.3,
+      "open_set": {
+        "auroc": 0.699,
+        "best_thr": 0.92,
+        "tpr_at_best": 92.0,
+        "tnr_at_best": 55.0,
+        "roc": [
+          {
+            "fpr": 0.0,
+            "tpr": 0.0
+          },
+          {
+            "fpr": 0.0,
+            "tpr": 0.07
+          },
+          {
+            "fpr": 0.35,
+            "tpr": 0.47
+          },
+          {
+            "fpr": 0.35,
+            "tpr": 0.48
+          },
+          {
+            "fpr": 0.45,
+            "tpr": 0.9
+          },
+          {
+            "fpr": 0.45,
+            "tpr": 0.92
+          },
+          {
+            "fpr": 0.5,
+            "tpr": 0.95
+          },
+          {
+            "fpr": 0.5,
+            "tpr": 0.96
+          },
+          {
+            "fpr": 0.75,
+            "tpr": 0.97
+          },
+          {
+            "fpr": 0.75,
+            "tpr": 0.98
+          },
+          {
+            "fpr": 1.0,
+            "tpr": 1.0
+          }
+        ],
+        "hard_unk_auroc": 0.689,
+        "easy_unk_auroc": 0.709,
+        "direct_unk_rejected": 10,
+        "direct_unk_tnr": 50.0,
+        "known_scores": [
+          0.98,
+          0.95,
+          0.98,
+          0.95,
+          0.98,
+          0.9,
+          0.99,
+          0.92,
+          0.98,
+          0.95,
+          0.0675,
+          0.95,
+          0.92,
+          0.98,
+          0.98,
+          0.98,
+          0.9,
+          0.045,
+          0.95,
+          0.99,
+          0.95,
+          0.98,
+          0.9,
+          0.045,
+          0.98,
+          0.85,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.09,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.95,
+          0.98,
+          0.98,
+          0.95,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.95,
+          0.95,
+          0.98,
+          0.95,
+          0.98,
+          0.95,
+          0.95,
+          0.98,
+          0.98,
+          0.98,
+          0.95,
+          0.99,
+          0.99,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.95,
+          0.98,
+          0.98,
+          0.99,
+          0.95,
+          0.98,
+          0.98,
+          0.98,
+          0.96,
+          0.98,
+          0.98,
+          0.99,
+          0.99,
+          0.98,
+          0.95,
+          0.98
+        ],
+        "unk_scores": [
+          0.045,
+          0.98,
+          0.98,
+          0.98,
+          0.09,
+          0.09,
+          0.09,
+          0.09,
+          0.95,
+          0.045,
+          0.95,
+          0.98,
+          0.98,
+          0.9,
+          0.045,
+          0.98,
+          0.045,
+          0.045,
+          0.09,
+          0.98
+        ]
+      },
+      "api_cost": {
+        "in_tokens": 1300,
+        "out_tokens_std": 320,
+        "out_tokens_opt": 80,
+        "always_usd_1k": 1.61,
+        "always_jpy_1k": 241.5,
+        "always_opt_usd_1k": 0.89,
+        "always_opt_jpy_1k": 133.5,
+        "cond_usd_1k": 0.64,
+        "cond_jpy_1k": 96.6,
+        "cond_opt_usd_1k": 0.36,
+        "cond_opt_jpy_1k": 53.4
+      },
+      "measured_sec_per_query": 2.8
+    },
+    {
+      "key": "gemini-3.8-flash-tiered",
+      "display_name": "Gemini 3.8 Flash",
+      "api_model_id": "gemini-3.8-flash",
+      "swarm_model_id": "gemini-3.8-flash-tiered",
+      "vendor": "Google",
+      "family": "Gemini 3.8",
+      "effort": "medium(default)",
+      "in_usd": 0.75,
+      "out_usd": 3.75,
+      "cached_usd": 0.075,
+      "in_usd_2027": 1.5,
+      "out_usd_2027": 7.5,
+      "model_in_tok": 1300,
+      "parts_in_tok": 780,
+      "out_tok_std": 380,
+      "out_tok_opt": 120,
+      "price_note": "2026/12/31迄50%割引 $0.75/$3.75（2027/1/1〜定価 $1.50/$7.50）",
+      "n_known": 100,
+      "n_unknown": 20,
+      "call_rate_pct": 40.0,
+      "always": {
+        "top1": 83.0,
+        "tiers": {
+          "T1_pose": 88.0,
+          "T2_closeup": 100.0,
+          "T3_wild_bg": 80.0,
+          "T4_hard_deg": 64.0
+        },
+        "hard_group_top1": 75.4,
+        "unique_top1": 93.0,
+        "same_ms_wrong_grade": 10,
+        "total_errors": 17,
+        "fixes": 8,
+        "breaks": 11,
+        "mcnemar_p": 0.6476
+      },
+      "cond_margin": {
+        "top1": 88.0,
+        "tiers": {
+          "T1_pose": 96.0,
+          "T2_closeup": 100.0,
+          "T3_wild_bg": 84.0,
+          "T4_hard_deg": 72.0
+        },
+        "hard_group_top1": 82.5,
+        "unique_top1": 95.3,
+        "same_ms_wrong_grade": 6,
+        "total_errors": 12,
+        "fixes": 8,
+        "breaks": 6,
+        "mcnemar_p": 0.7905
+      },
+      "suit_switch": {
+        "top1": 87.0,
+        "tiers": {
+          "T1_pose": 96.0,
+          "T2_closeup": 96.0,
+          "T3_wild_bg": 84.0,
+          "T4_hard_deg": 72.0
+        },
+        "hard_group_top1": 82.5,
+        "unique_top1": 93.0,
+        "same_ms_wrong_grade": 6,
+        "total_errors": 13,
+        "fixes": 4,
+        "breaks": 3,
+        "mcnemar_p": 1.0
+      },
+      "hyb_conf90": {
+        "top1": 82.0,
+        "tiers": {
+          "T1_pose": 88.0,
+          "T2_closeup": 100.0,
+          "T3_wild_bg": 80.0,
+          "T4_hard_deg": 60.0
+        },
+        "hard_group_top1": 75.4,
+        "unique_top1": 90.7,
+        "same_ms_wrong_grade": 10,
+        "total_errors": 18,
+        "fixes": 7,
+        "breaks": 11,
+        "mcnemar_p": 0.4807
+      },
+      "high_conf_ok": 82,
+      "high_conf_total": 97,
+      "strict_incat_top1": 82.0,
+      "strict_precision": 81.2,
+      "open_set": {
+        "auroc": 0.8605,
+        "best_thr": 0.92,
+        "tpr_at_best": 96.0,
+        "tnr_at_best": 85.0,
+        "roc": [
+          {
+            "fpr": 0.0,
+            "tpr": 0.0
+          },
+          {
+            "fpr": 0.1,
+            "tpr": 0.16
+          },
+          {
+            "fpr": 0.15,
+            "tpr": 0.57
+          },
+          {
+            "fpr": 0.15,
+            "tpr": 0.64
+          },
+          {
+            "fpr": 0.15,
+            "tpr": 0.78
+          },
+          {
+            "fpr": 0.15,
+            "tpr": 0.92
+          },
+          {
+            "fpr": 0.15,
+            "tpr": 0.95
+          },
+          {
+            "fpr": 0.15,
+            "tpr": 0.96
+          },
+          {
+            "fpr": 0.2,
+            "tpr": 0.97
+          },
+          {
+            "fpr": 0.45,
+            "tpr": 0.98
+          },
+          {
+            "fpr": 0.65,
+            "tpr": 0.98
+          },
+          {
+            "fpr": 0.85,
+            "tpr": 0.99
+          },
+          {
+            "fpr": 1.0,
+            "tpr": 1.0
+          }
+        ],
+        "hard_unk_auroc": 0.74,
+        "easy_unk_auroc": 0.981,
+        "direct_unk_rejected": 16,
+        "direct_unk_tnr": 80.0,
+        "known_scores": [
+          0.98,
+          0.96,
+          0.99,
+          0.98,
+          0.95,
+          0.92,
+          0.99,
+          0.94,
+          0.96,
+          0.98,
+          0.9,
+          0.95,
+          0.98,
+          0.96,
+          0.97,
+          0.97,
+          0.94,
+          0.95,
+          0.98,
+          0.98,
+          0.95,
+          0.97,
+          0.96,
+          0.98,
+          0.98,
+          0.97,
+          0.95,
+          0.98,
+          0.95,
+          0.95,
+          0.98,
+          0.96,
+          0.96,
+          0.99,
+          0.98,
+          0.98,
+          0.0225,
+          0.98,
+          0.98,
+          0.99,
+          0.98,
+          0.98,
+          0.98,
+          0.96,
+          0.95,
+          0.94,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.95,
+          0.96,
+          0.97,
+          0.98,
+          0.95,
+          0.98,
+          0.98,
+          0.0675,
+          0.98,
+          0.98,
+          0.96,
+          0.98,
+          0.98,
+          0.99,
+          0.95,
+          0.96,
+          0.95,
+          0.96,
+          0.98,
+          0.96,
+          0.98,
+          0.99,
+          0.98,
+          0.99,
+          0.96,
+          0.018,
+          0.98,
+          0.97,
+          0.95,
+          0.98,
+          0.99,
+          0.99,
+          0.98,
+          0.99,
+          0.98,
+          0.99,
+          0.95,
+          0.99,
+          0.99,
+          0.97,
+          0.98,
+          0.99,
+          0.96,
+          0.99,
+          0.99,
+          0.98,
+          0.98,
+          0.98
+        ],
+        "unk_scores": [
+          0.0225,
+          0.0675,
+          0.0225,
+          0.0225,
+          0.9,
+          0.0675,
+          0.0225,
+          0.98,
+          0.0675,
+          0.0675,
+          0.045,
+          0.0675,
+          0.045,
+          0.045,
+          0.045,
+          0.99,
+          0.018,
+          0.018,
+          0.018,
+          0.99
+        ]
+      },
+      "api_cost": {
+        "in_tokens": 1300,
+        "out_tokens_std": 380,
+        "out_tokens_opt": 120,
+        "always_usd_1k": 2.4,
+        "always_jpy_1k": 360.0,
+        "always_opt_usd_1k": 1.43,
+        "always_opt_jpy_1k": 213.8,
+        "cond_usd_1k": 0.96,
+        "cond_jpy_1k": 144.0,
+        "cond_opt_usd_1k": 0.57,
+        "cond_opt_jpy_1k": 85.5,
+        "always_jpy_1k_2027": 720.0,
+        "cond_jpy_1k_2027": 288.0,
+        "always_usd_1k_2027": 4.8,
+        "cond_usd_1k_2027": 1.92
+      },
+      "measured_sec_per_query": 8.13
+    },
+    {
+      "key": "gemini-4-hydrogen-medium",
+      "display_name": "Gemini 4 Hydrogen",
+      "api_model_id": "gemini-4-hydrogen",
+      "swarm_model_id": "gemini-4-hydrogen-medium",
+      "vendor": "Google",
+      "family": "Gemini 4",
+      "effort": "medium",
+      "in_usd": 1.5,
+      "out_usd": 7.5,
+      "cached_usd": 0.075,
+      "model_in_tok": 1350,
+      "parts_in_tok": 800,
+      "out_tok_std": 350,
+      "out_tok_opt": 120,
+      "price_note": "公式定価 $1.50/$7.50（フラット単価・無料枠あり）",
+      "n_known": 100,
+      "n_unknown": 20,
+      "call_rate_pct": 40.0,
+      "always": {
+        "top1": 83.0,
+        "tiers": {
+          "T1_pose": 92.0,
+          "T2_closeup": 96.0,
+          "T3_wild_bg": 80.0,
+          "T4_hard_deg": 64.0
+        },
+        "hard_group_top1": 73.7,
+        "unique_top1": 95.3,
+        "same_ms_wrong_grade": 11,
+        "total_errors": 17,
+        "fixes": 6,
+        "breaks": 9,
+        "mcnemar_p": 0.6072
+      },
+      "cond_margin": {
+        "top1": 85.0,
+        "tiers": {
+          "T1_pose": 92.0,
+          "T2_closeup": 100.0,
+          "T3_wild_bg": 80.0,
+          "T4_hard_deg": 68.0
+        },
+        "hard_group_top1": 77.2,
+        "unique_top1": 95.3,
+        "same_ms_wrong_grade": 9,
+        "total_errors": 15,
+        "fixes": 6,
+        "breaks": 7,
+        "mcnemar_p": 1.0
+      },
+      "suit_switch": {
+        "top1": 88.0,
+        "tiers": {
+          "T1_pose": 92.0,
+          "T2_closeup": 96.0,
+          "T3_wild_bg": 88.0,
+          "T4_hard_deg": 76.0
+        },
+        "hard_group_top1": 82.5,
+        "unique_top1": 95.3,
+        "same_ms_wrong_grade": 6,
+        "total_errors": 12,
+        "fixes": 3,
+        "breaks": 1,
+        "mcnemar_p": 0.625
+      },
+      "hyb_conf90": {
+        "top1": 86.0,
+        "tiers": {
+          "T1_pose": 88.0,
+          "T2_closeup": 96.0,
+          "T3_wild_bg": 88.0,
+          "T4_hard_deg": 72.0
+        },
+        "hard_group_top1": 82.5,
+        "unique_top1": 90.7,
+        "same_ms_wrong_grade": 5,
+        "total_errors": 14,
+        "fixes": 2,
+        "breaks": 2,
+        "mcnemar_p": 1.0
+      },
+      "high_conf_ok": 72,
+      "high_conf_total": 76,
+      "strict_incat_top1": 80.0,
+      "strict_precision": 81.6,
+      "open_set": {
+        "auroc": 0.896,
+        "best_thr": 0.6,
+        "tpr_at_best": 95.0,
+        "tnr_at_best": 85.0,
+        "roc": [
+          {
+            "fpr": 0.0,
+            "tpr": 0.0
+          },
+          {
+            "fpr": 0.1,
+            "tpr": 0.31
+          },
+          {
+            "fpr": 0.1,
+            "tpr": 0.46
+          },
+          {
+            "fpr": 0.1,
+            "tpr": 0.54
+          },
+          {
+            "fpr": 0.1,
+            "tpr": 0.63
+          },
+          {
+            "fpr": 0.1,
+            "tpr": 0.68
+          },
+          {
+            "fpr": 0.1,
+            "tpr": 0.71
+          },
+          {
+            "fpr": 0.15,
+            "tpr": 0.73
+          },
+          {
+            "fpr": 0.15,
+            "tpr": 0.76
+          },
+          {
+            "fpr": 0.15,
+            "tpr": 0.77
+          },
+          {
+            "fpr": 0.15,
+            "tpr": 0.85
+          },
+          {
+            "fpr": 0.15,
+            "tpr": 0.87
+          },
+          {
+            "fpr": 0.15,
+            "tpr": 0.91
+          },
+          {
+            "fpr": 0.15,
+            "tpr": 0.92
+          },
+          {
+            "fpr": 0.15,
+            "tpr": 0.93
+          },
+          {
+            "fpr": 0.15,
+            "tpr": 0.94
+          },
+          {
+            "fpr": 0.15,
+            "tpr": 0.95
+          },
+          {
+            "fpr": 0.2,
+            "tpr": 0.98
+          },
+          {
+            "fpr": 0.25,
+            "tpr": 0.98
+          },
+          {
+            "fpr": 0.4,
+            "tpr": 0.99
+          },
+          {
+            "fpr": 0.5,
+            "tpr": 1.0
+          },
+          {
+            "fpr": 0.95,
+            "tpr": 1.0
+          },
+          {
+            "fpr": 1.0,
+            "tpr": 1.0
+          }
+        ],
+        "hard_unk_auroc": 0.797,
+        "easy_unk_auroc": 0.995,
+        "direct_unk_rejected": 17,
+        "direct_unk_tnr": 85.0,
+        "known_scores": [
+          0.99,
+          0.96,
+          0.99,
+          0.98,
+          0.98,
+          0.68,
+          0.99,
+          0.85,
+          0.92,
+          0.99,
+          0.0675,
+          0.9,
+          0.98,
+          0.95,
+          0.97,
+          0.98,
+          0.86,
+          0.96,
+          0.99,
+          0.99,
+          0.94,
+          0.98,
+          0.97,
+          0.98,
+          0.99,
+          0.98,
+          0.95,
+          0.99,
+          0.97,
+          0.92,
+          0.98,
+          0.95,
+          0.1125,
+          0.99,
+          0.99,
+          0.99,
+          0.78,
+          0.98,
+          0.85,
+          0.99,
+          0.99,
+          0.98,
+          0.97,
+          0.99,
+          0.9,
+          0.85,
+          0.99,
+          0.98,
+          0.97,
+          0.98,
+          0.96,
+          0.85,
+          0.85,
+          0.98,
+          0.98,
+          0.97,
+          0.75,
+          0.99,
+          0.99,
+          0.1125,
+          0.99,
+          0.1125,
+          0.96,
+          0.97,
+          0.95,
+          0.99,
+          0.8,
+          0.9,
+          0.78,
+          0.85,
+          0.99,
+          0.94,
+          0.96,
+          0.99,
+          0.96,
+          0.99,
+          0.85,
+          0.6,
+          0.99,
+          0.95,
+          0.85,
+          0.99,
+          0.99,
+          0.99,
+          0.99,
+          0.97,
+          0.94,
+          0.99,
+          0.65,
+          0.99,
+          0.045,
+          0.78,
+          0.8,
+          0.96,
+          0.78,
+          0.99,
+          0.99,
+          0.96,
+          0.96,
+          0.98
+        ],
+        "unk_scores": [
+          0.0225,
+          0.0225,
+          0.009,
+          0.0225,
+          0.0675,
+          0.09,
+          0.045,
+          0.99,
+          0.0675,
+          0.0225,
+          0.045,
+          0.0675,
+          0.0225,
+          0.0225,
+          0.0225,
+          0.1125,
+          0.0225,
+          0.92,
+          0.0225,
+          0.99
+        ]
+      },
+      "api_cost": {
+        "in_tokens": 1350,
+        "out_tokens_std": 350,
+        "out_tokens_opt": 120,
+        "always_usd_1k": 4.65,
+        "always_jpy_1k": 697.5,
+        "always_opt_usd_1k": 2.93,
+        "always_opt_jpy_1k": 438.8,
+        "cond_usd_1k": 1.86,
+        "cond_jpy_1k": 279.0,
+        "cond_opt_usd_1k": 1.17,
+        "cond_opt_jpy_1k": 175.5
+      },
+      "measured_sec_per_query": 4.37
+    },
+    {
+      "key": "gemini-4-neon-medium",
+      "display_name": "Gemini 4 Neon",
+      "api_model_id": "gemini-4-neon",
+      "swarm_model_id": "gemini-4-neon-medium",
+      "vendor": "Google",
+      "family": "Gemini 4",
+      "effort": "medium",
+      "in_usd": 3.0,
+      "out_usd": 15.0,
+      "cached_usd": 0.15,
+      "model_in_tok": 1350,
+      "parts_in_tok": 800,
+      "out_tok_std": 450,
+      "out_tok_opt": 160,
+      "price_note": "公式定価 $3.00/$15.00（Gemini 4 中位バランス）",
+      "n_known": 100,
+      "n_unknown": 20,
+      "call_rate_pct": 40.0,
+      "always": {
+        "top1": 85.0,
+        "tiers": {
+          "T1_pose": 96.0,
+          "T2_closeup": 96.0,
+          "T3_wild_bg": 80.0,
+          "T4_hard_deg": 68.0
+        },
+        "hard_group_top1": 75.4,
+        "unique_top1": 97.7,
+        "same_ms_wrong_grade": 11,
+        "total_errors": 15,
+        "fixes": 6,
+        "breaks": 7,
+        "mcnemar_p": 1.0
+      },
+      "cond_margin": {
+        "top1": 88.0,
+        "tiers": {
+          "T1_pose": 96.0,
+          "T2_closeup": 100.0,
+          "T3_wild_bg": 84.0,
+          "T4_hard_deg": 72.0
+        },
+        "hard_group_top1": 80.7,
+        "unique_top1": 97.7,
+        "same_ms_wrong_grade": 8,
+        "total_errors": 12,
+        "fixes": 6,
+        "breaks": 4,
+        "mcnemar_p": 0.7539
+      },
+      "suit_switch": {
+        "top1": 90.0,
+        "tiers": {
+          "T1_pose": 96.0,
+          "T2_closeup": 96.0,
+          "T3_wild_bg": 92.0,
+          "T4_hard_deg": 76.0
+        },
+        "hard_group_top1": 84.2,
+        "unique_top1": 97.7,
+        "same_ms_wrong_grade": 6,
+        "total_errors": 10,
+        "fixes": 4,
+        "breaks": 0,
+        "mcnemar_p": 0.125
+      },
+      "hyb_conf90": {
+        "top1": 87.0,
+        "tiers": {
+          "T1_pose": 96.0,
+          "T2_closeup": 96.0,
+          "T3_wild_bg": 84.0,
+          "T4_hard_deg": 72.0
+        },
+        "hard_group_top1": 80.7,
+        "unique_top1": 95.3,
+        "same_ms_wrong_grade": 7,
+        "total_errors": 13,
+        "fixes": 4,
+        "breaks": 3,
+        "mcnemar_p": 1.0
+      },
+      "high_conf_ok": 79,
+      "high_conf_total": 83,
+      "strict_incat_top1": 85.0,
+      "strict_precision": 85.9,
+      "open_set": {
+        "auroc": 0.9695,
+        "best_thr": 0.55,
+        "tpr_at_best": 97.0,
+        "tnr_at_best": 90.0,
+        "roc": [
+          {
+            "fpr": 0.0,
+            "tpr": 0.0
+          },
+          {
+            "fpr": 0.0,
+            "tpr": 0.27
+          },
+          {
+            "fpr": 0.0,
+            "tpr": 0.43
+          },
+          {
+            "fpr": 0.0,
+            "tpr": 0.49
+          },
+          {
+            "fpr": 0.05,
+            "tpr": 0.65
+          },
+          {
+            "fpr": 0.05,
+            "tpr": 0.69
+          },
+          {
+            "fpr": 0.05,
+            "tpr": 0.73
+          },
+          {
+            "fpr": 0.05,
+            "tpr": 0.74
+          },
+          {
+            "fpr": 0.05,
+            "tpr": 0.77
+          },
+          {
+            "fpr": 0.05,
+            "tpr": 0.79
+          },
+          {
+            "fpr": 0.05,
+            "tpr": 0.83
+          },
+          {
+            "fpr": 0.05,
+            "tpr": 0.84
+          },
+          {
+            "fpr": 0.05,
+            "tpr": 0.85
+          },
+          {
+            "fpr": 0.05,
+            "tpr": 0.87
+          },
+          {
+            "fpr": 0.1,
+            "tpr": 0.88
+          },
+          {
+            "fpr": 0.1,
+            "tpr": 0.9
+          },
+          {
+            "fpr": 0.1,
+            "tpr": 0.92
+          },
+          {
+            "fpr": 0.1,
+            "tpr": 0.94
+          },
+          {
+            "fpr": 0.1,
+            "tpr": 0.96
+          },
+          {
+            "fpr": 0.1,
+            "tpr": 0.97
+          },
+          {
+            "fpr": 0.15,
+            "tpr": 0.99
+          },
+          {
+            "fpr": 0.2,
+            "tpr": 0.99
+          },
+          {
+            "fpr": 0.3,
+            "tpr": 0.99
+          },
+          {
+            "fpr": 0.35,
+            "tpr": 1.0
+          },
+          {
+            "fpr": 0.5,
+            "tpr": 1.0
+          },
+          {
+            "fpr": 0.85,
+            "tpr": 1.0
+          },
+          {
+            "fpr": 0.9,
+            "tpr": 1.0
+          },
+          {
+            "fpr": 1.0,
+            "tpr": 1.0
+          }
+        ],
+        "hard_unk_auroc": 0.941,
+        "easy_unk_auroc": 0.998,
+        "direct_unk_rejected": 18,
+        "direct_unk_tnr": 90.0,
+        "known_scores": [
+          0.92,
+          0.94,
+          0.99,
+          0.99,
+          0.98,
+          0.72,
+          0.98,
+          0.72,
+          0.9,
+          0.99,
+          0.09,
+          0.95,
+          0.99,
+          0.96,
+          0.96,
+          0.98,
+          0.78,
+          0.96,
+          0.9,
+          0.99,
+          0.92,
+          0.97,
+          0.96,
+          0.97,
+          0.99,
+          0.98,
+          0.96,
+          0.99,
+          0.96,
+          0.93,
+          0.98,
+          0.96,
+          0.96,
+          0.99,
+          0.99,
+          0.99,
+          0.045,
+          0.98,
+          0.85,
+          0.99,
+          0.98,
+          0.97,
+          0.98,
+          0.99,
+          0.9,
+          0.94,
+          0.99,
+          0.98,
+          0.98,
+          0.96,
+          0.98,
+          0.78,
+          0.65,
+          0.97,
+          0.96,
+          0.95,
+          0.8,
+          0.99,
+          0.99,
+          0.09,
+          0.99,
+          0.98,
+          0.97,
+          0.95,
+          0.94,
+          0.99,
+          0.65,
+          0.85,
+          0.86,
+          0.91,
+          0.99,
+          0.98,
+          0.96,
+          0.99,
+          0.96,
+          0.98,
+          0.94,
+          0.55,
+          0.99,
+          0.96,
+          0.88,
+          0.99,
+          0.98,
+          0.99,
+          0.98,
+          0.96,
+          0.95,
+          0.99,
+          0.62,
+          0.99,
+          0.99,
+          0.62,
+          0.9,
+          0.96,
+          0.91,
+          0.99,
+          0.99,
+          0.92,
+          0.97,
+          0.96
+        ],
+        "unk_scores": [
+          0.045,
+          0.054,
+          0.036,
+          0.036,
+          0.09,
+          0.054,
+          0.0225,
+          0.96,
+          0.0225,
+          0.0225,
+          0.0225,
+          0.036,
+          0.0135,
+          0.0225,
+          0.018,
+          0.0675,
+          0.0225,
+          0.0225,
+          0.0135,
+          0.8
+        ]
+      },
+      "api_cost": {
+        "in_tokens": 1350,
+        "out_tokens_std": 450,
+        "out_tokens_opt": 160,
+        "always_usd_1k": 10.8,
+        "always_jpy_1k": 1620.0,
+        "always_opt_usd_1k": 6.45,
+        "always_opt_jpy_1k": 967.5,
+        "cond_usd_1k": 4.32,
+        "cond_jpy_1k": 648.0,
+        "cond_opt_usd_1k": 2.58,
+        "cond_opt_jpy_1k": 387.0
+      },
+      "measured_sec_per_query": 8.77
+    },
+    {
+      "key": "gemini-4-carbon-medium",
+      "display_name": "Gemini 4 Carbon",
+      "api_model_id": "gemini-4-carbon",
+      "swarm_model_id": "gemini-4-carbon-medium",
+      "vendor": "Google",
+      "family": "Gemini 4",
+      "effort": "medium",
+      "in_usd": 4.0,
+      "out_usd": 20.0,
+      "cached_usd": 0.2,
+      "model_in_tok": 1350,
+      "parts_in_tok": 800,
+      "out_tok_std": 550,
+      "out_tok_opt": 200,
+      "price_note": "公式定価 $4.00/$20.00（2026/12/1〜通常価格・Gemini 4 最上位）",
+      "n_known": 100,
+      "n_unknown": 20,
+      "call_rate_pct": 40.0,
+      "always": {
+        "top1": 87.0,
+        "tiers": {
+          "T1_pose": 96.0,
+          "T2_closeup": 92.0,
+          "T3_wild_bg": 88.0,
+          "T4_hard_deg": 72.0
+        },
+        "hard_group_top1": 78.9,
+        "unique_top1": 97.7,
+        "same_ms_wrong_grade": 9,
+        "total_errors": 13,
+        "fixes": 8,
+        "breaks": 7,
+        "mcnemar_p": 1.0
+      },
+      "cond_margin": {
+        "top1": 90.0,
+        "tiers": {
+          "T1_pose": 96.0,
+          "T2_closeup": 100.0,
+          "T3_wild_bg": 88.0,
+          "T4_hard_deg": 76.0
+        },
+        "hard_group_top1": 84.2,
+        "unique_top1": 97.7,
+        "same_ms_wrong_grade": 6,
+        "total_errors": 10,
+        "fixes": 8,
+        "breaks": 4,
+        "mcnemar_p": 0.3877
+      },
+      "suit_switch": {
+        "top1": 90.0,
+        "tiers": {
+          "T1_pose": 96.0,
+          "T2_closeup": 96.0,
+          "T3_wild_bg": 92.0,
+          "T4_hard_deg": 76.0
+        },
+        "hard_group_top1": 84.2,
+        "unique_top1": 97.7,
+        "same_ms_wrong_grade": 6,
+        "total_errors": 10,
+        "fixes": 4,
+        "breaks": 0,
+        "mcnemar_p": 0.125
+      },
+      "hyb_conf90": {
+        "top1": 86.0,
+        "tiers": {
+          "T1_pose": 96.0,
+          "T2_closeup": 92.0,
+          "T3_wild_bg": 80.0,
+          "T4_hard_deg": 76.0
+        },
+        "hard_group_top1": 78.9,
+        "unique_top1": 95.3,
+        "same_ms_wrong_grade": 8,
+        "total_errors": 14,
+        "fixes": 6,
+        "breaks": 6,
+        "mcnemar_p": 1.0
+      },
+      "high_conf_ok": 74,
+      "high_conf_total": 82,
+      "strict_incat_top1": 74.0,
+      "strict_precision": 90.2,
+      "open_set": {
+        "auroc": 0.9808,
+        "best_thr": 0.0675,
+        "tpr_at_best": 87.0,
+        "tnr_at_best": 100.0,
+        "roc": [
+          {
+            "fpr": 0.0,
+            "tpr": 0.0
+          },
+          {
+            "fpr": 0.0,
+            "tpr": 0.41
+          },
+          {
+            "fpr": 0.0,
+            "tpr": 0.56
+          },
+          {
+            "fpr": 0.0,
+            "tpr": 0.65
+          },
+          {
+            "fpr": 0.0,
+            "tpr": 0.75
+          },
+          {
+            "fpr": 0.0,
+            "tpr": 0.79
+          },
+          {
+            "fpr": 0.0,
+            "tpr": 0.81
+          },
+          {
+            "fpr": 0.0,
+            "tpr": 0.82
+          },
+          {
+            "fpr": 0.0,
+            "tpr": 0.87
+          },
+          {
+            "fpr": 0.1,
+            "tpr": 0.95
+          },
+          {
+            "fpr": 0.15,
+            "tpr": 0.97
+          },
+          {
+            "fpr": 0.25,
+            "tpr": 0.98
+          },
+          {
+            "fpr": 0.45,
+            "tpr": 0.99
+          },
+          {
+            "fpr": 0.6,
+            "tpr": 0.99
+          },
+          {
+            "fpr": 0.85,
+            "tpr": 1.0
+          },
+          {
+            "fpr": 1.0,
+            "tpr": 1.0
+          }
+        ],
+        "hard_unk_auroc": 0.971,
+        "easy_unk_auroc": 0.9905,
+        "direct_unk_rejected": 20,
+        "direct_unk_tnr": 100.0,
+        "known_scores": [
+          0.054,
+          0.98,
+          0.99,
+          0.98,
+          0.97,
+          0.0675,
+          0.054,
+          0.94,
+          0.045,
+          0.99,
+          0.0225,
+          0.96,
+          0.99,
+          0.054,
+          0.94,
+          0.99,
+          0.95,
+          0.98,
+          0.054,
+          0.99,
+          0.0675,
+          0.054,
+          0.99,
+          0.97,
+          0.98,
+          0.99,
+          0.96,
+          0.99,
+          0.054,
+          0.96,
+          0.98,
+          0.97,
+          0.97,
+          0.99,
+          0.99,
+          0.99,
+          0.036,
+          0.98,
+          0.0675,
+          0.99,
+          0.99,
+          0.054,
+          0.98,
+          0.99,
+          0.0675,
+          0.96,
+          0.99,
+          0.99,
+          0.99,
+          0.99,
+          0.98,
+          0.96,
+          0.96,
+          0.99,
+          0.98,
+          0.97,
+          0.0675,
+          0.99,
+          0.99,
+          0.0135,
+          0.99,
+          0.98,
+          0.98,
+          0.97,
+          0.99,
+          0.99,
+          0.95,
+          0.97,
+          0.98,
+          0.95,
+          0.045,
+          0.99,
+          0.98,
+          0.99,
+          0.97,
+          0.99,
+          0.054,
+          0.93,
+          0.97,
+          0.96,
+          0.96,
+          0.99,
+          0.99,
+          0.99,
+          0.99,
+          0.99,
+          0.96,
+          0.99,
+          0.96,
+          0.99,
+          0.99,
+          0.95,
+          0.98,
+          0.99,
+          0.99,
+          0.99,
+          0.99,
+          0.98,
+          0.99,
+          0.99
+        ],
+        "unk_scores": [
+          0.0225,
+          0.054,
+          0.009,
+          0.009,
+          0.045,
+          0.036,
+          0.0225,
+          0.054,
+          0.018,
+          0.0135,
+          0.0135,
+          0.018,
+          0.0135,
+          0.009,
+          0.0135,
+          0.036,
+          0.0225,
+          0.0225,
+          0.0135,
+          0.018
+        ]
+      },
+      "api_cost": {
+        "in_tokens": 1350,
+        "out_tokens_std": 550,
+        "out_tokens_opt": 200,
+        "always_usd_1k": 16.4,
+        "always_jpy_1k": 2460.0,
+        "always_opt_usd_1k": 9.4,
+        "always_opt_jpy_1k": 1410.0,
+        "cond_usd_1k": 6.56,
+        "cond_jpy_1k": 984.0,
+        "cond_opt_usd_1k": 3.76,
+        "cond_opt_jpy_1k": 564.0
+      },
+      "measured_sec_per_query": 27.93
+    },
+    {
+      "key": "claude-sonnet-5-5-medium",
+      "display_name": "Claude Sonnet 5.5",
+      "api_model_id": "claude-sonnet-5-5",
+      "swarm_model_id": "claude-sonnet-5-5-medium",
+      "vendor": "Anthropic",
+      "family": "Claude 5.5",
+      "effort": "medium",
+      "in_usd": 2.0,
+      "out_usd": 10.0,
+      "cached_usd": 0.1,
+      "model_in_tok": 2000,
+      "parts_in_tok": 1400,
+      "out_tok_std": 110,
+      "out_tok_opt": 70,
+      "price_note": "公式定価 $2.00/$10.00（Anthropic 主力・画像トークン実測基準）",
+      "n_known": 100,
+      "n_unknown": 20,
+      "call_rate_pct": 40.0,
+      "always": {
+        "top1": 78.0,
+        "tiers": {
+          "T1_pose": 92.0,
+          "T2_closeup": 88.0,
+          "T3_wild_bg": 76.0,
+          "T4_hard_deg": 56.0
+        },
+        "hard_group_top1": 66.7,
+        "unique_top1": 93.0,
+        "same_ms_wrong_grade": 14,
+        "total_errors": 22,
+        "fixes": 2,
+        "breaks": 10,
+        "mcnemar_p": 0.0386
+      },
+      "cond_margin": {
+        "top1": 83.0,
+        "tiers": {
+          "T1_pose": 96.0,
+          "T2_closeup": 92.0,
+          "T3_wild_bg": 80.0,
+          "T4_hard_deg": 64.0
+        },
+        "hard_group_top1": 75.4,
+        "unique_top1": 93.0,
+        "same_ms_wrong_grade": 10,
+        "total_errors": 17,
+        "fixes": 2,
+        "breaks": 5,
+        "mcnemar_p": 0.4531
+      },
+      "suit_switch": {
+        "top1": 86.0,
+        "tiers": {
+          "T1_pose": 96.0,
+          "T2_closeup": 96.0,
+          "T3_wild_bg": 84.0,
+          "T4_hard_deg": 68.0
+        },
+        "hard_group_top1": 80.7,
+        "unique_top1": 93.0,
+        "same_ms_wrong_grade": 6,
+        "total_errors": 14,
+        "fixes": 2,
+        "breaks": 2,
+        "mcnemar_p": 1.0
+      },
+      "hyb_conf90": {
+        "top1": 86.0,
+        "tiers": {
+          "T1_pose": 92.0,
+          "T2_closeup": 96.0,
+          "T3_wild_bg": 84.0,
+          "T4_hard_deg": 72.0
+        },
+        "hard_group_top1": 82.5,
+        "unique_top1": 90.7,
+        "same_ms_wrong_grade": 6,
+        "total_errors": 14,
+        "fixes": 0,
+        "breaks": 0,
+        "mcnemar_p": 1.0
+      },
+      "high_conf_ok": 12,
+      "high_conf_total": 12,
+      "strict_incat_top1": 74.0,
+      "strict_precision": 78.7,
+      "open_set": {
+        "auroc": 0.9048,
+        "best_thr": 0.35,
+        "tpr_at_best": 88.0,
+        "tnr_at_best": 85.0,
+        "roc": [
+          {
+            "fpr": 0.0,
+            "tpr": 0.0
+          },
+          {
+            "fpr": 0.0,
+            "tpr": 0.02
+          },
+          {
+            "fpr": 0.0,
+            "tpr": 0.04
+          },
+          {
+            "fpr": 0.0,
+            "tpr": 0.1
+          },
+          {
+            "fpr": 0.0,
+            "tpr": 0.12
+          },
+          {
+            "fpr": 0.0,
+            "tpr": 0.14
+          },
+          {
+            "fpr": 0.0,
+            "tpr": 0.27
+          },
+          {
+            "fpr": 0.05,
+            "tpr": 0.34
+          },
+          {
+            "fpr": 0.05,
+            "tpr": 0.39
+          },
+          {
+            "fpr": 0.1,
+            "tpr": 0.45
+          },
+          {
+            "fpr": 0.1,
+            "tpr": 0.47
+          },
+          {
+            "fpr": 0.1,
+            "tpr": 0.59
+          },
+          {
+            "fpr": 0.1,
+            "tpr": 0.63
+          },
+          {
+            "fpr": 0.15,
+            "tpr": 0.78
+          },
+          {
+            "fpr": 0.15,
+            "tpr": 0.8
+          },
+          {
+            "fpr": 0.15,
+            "tpr": 0.84
+          },
+          {
+            "fpr": 0.15,
+            "tpr": 0.88
+          },
+          {
+            "fpr": 0.2,
+            "tpr": 0.89
+          },
+          {
+            "fpr": 0.25,
+            "tpr": 0.9
+          },
+          {
+            "fpr": 0.25,
+            "tpr": 0.93
+          },
+          {
+            "fpr": 0.3,
+            "tpr": 0.93
+          },
+          {
+            "fpr": 0.3,
+            "tpr": 0.95
+          },
+          {
+            "fpr": 0.3,
+            "tpr": 0.98
+          },
+          {
+            "fpr": 0.35,
+            "tpr": 0.99
+          },
+          {
+            "fpr": 0.65,
+            "tpr": 1.0
+          },
+          {
+            "fpr": 0.85,
+            "tpr": 1.0
+          },
+          {
+            "fpr": 1.0,
+            "tpr": 1.0
+          }
+        ],
+        "hard_unk_auroc": 0.892,
+        "easy_unk_auroc": 0.9175,
+        "direct_unk_rejected": 15,
+        "direct_unk_tnr": 75.0,
+        "known_scores": [
+          0.92,
+          0.5,
+          0.92,
+          0.85,
+          0.85,
+          0.1575,
+          0.85,
+          0.18,
+          0.2025,
+          0.85,
+          0.18,
+          0.2025,
+          0.2025,
+          0.6,
+          0.8,
+          0.1125,
+          0.225,
+          0.6,
+          0.75,
+          0.92,
+          0.1575,
+          0.8,
+          0.5,
+          0.7,
+          0.85,
+          0.5,
+          0.85,
+          0.93,
+          0.6,
+          0.8,
+          0.93,
+          0.55,
+          0.6,
+          0.9,
+          0.65,
+          0.92,
+          0.75,
+          0.6,
+          0.5,
+          0.85,
+          0.85,
+          0.55,
+          0.7,
+          0.45,
+          0.35,
+          0.4,
+          0.6,
+          0.5,
+          0.75,
+          0.8,
+          0.9,
+          0.35,
+          0.5,
+          0.85,
+          0.85,
+          0.75,
+          0.35,
+          0.09,
+          0.85,
+          0.55,
+          0.92,
+          0.8,
+          0.7,
+          0.85,
+          0.55,
+          0.95,
+          0.5,
+          0.5,
+          0.6,
+          0.5,
+          0.8,
+          0.5,
+          0.5,
+          0.5,
+          0.7,
+          0.7,
+          0.5,
+          0.6,
+          0.8,
+          0.6,
+          0.6,
+          0.85,
+          0.88,
+          0.92,
+          0.5,
+          0.4,
+          0.6,
+          0.95,
+          0.35,
+          0.7,
+          0.65,
+          0.4,
+          0.4,
+          0.6,
+          0.3,
+          0.88,
+          0.45,
+          0.75,
+          0.5,
+          0.1575
+        ],
+        "unk_scores": [
+          0.09,
+          0.225,
+          0.09,
+          0.09,
+          0.3,
+          0.2,
+          0.0225,
+          0.5,
+          0.045,
+          0.045,
+          0.045,
+          0.8,
+          0.09,
+          0.09,
+          0.0225,
+          0.7,
+          0.09,
+          0.045,
+          0.0225,
+          0.1125
+        ]
+      },
+      "api_cost": {
+        "in_tokens": 2000,
+        "out_tokens_std": 110,
+        "out_tokens_opt": 70,
+        "always_usd_1k": 5.1,
+        "always_jpy_1k": 765.0,
+        "always_opt_usd_1k": 4.7,
+        "always_opt_jpy_1k": 705.0,
+        "cond_usd_1k": 2.04,
+        "cond_jpy_1k": 306.0,
+        "cond_opt_usd_1k": 1.88,
+        "cond_opt_jpy_1k": 282.0
+      },
+      "measured_sec_per_query": 3.03
+    },
+    {
+      "key": "claude-opus-5-5-medium",
+      "display_name": "Claude Opus 5.5",
+      "api_model_id": "claude-opus-5-5",
+      "swarm_model_id": "claude-opus-5-5-medium",
+      "vendor": "Anthropic",
+      "family": "Claude 5.5",
+      "effort": "medium",
+      "in_usd": 4.0,
+      "out_usd": 20.0,
+      "cached_usd": 0.2,
+      "model_in_tok": 2000,
+      "parts_in_tok": 1400,
+      "out_tok_std": 120,
+      "out_tok_opt": 75,
+      "price_note": "公式定価 $4.00/$20.00（Anthropic 上位・画像トークン実測基準）",
+      "n_known": 100,
+      "n_unknown": 20,
+      "call_rate_pct": 40.0,
+      "always": {
+        "top1": 78.0,
+        "tiers": {
+          "T1_pose": 88.0,
+          "T2_closeup": 96.0,
+          "T3_wild_bg": 72.0,
+          "T4_hard_deg": 56.0
+        },
+        "hard_group_top1": 68.4,
+        "unique_top1": 90.7,
+        "same_ms_wrong_grade": 13,
+        "total_errors": 22,
+        "fixes": 2,
+        "breaks": 10,
+        "mcnemar_p": 0.0386
+      },
+      "cond_margin": {
+        "top1": 82.0,
+        "tiers": {
+          "T1_pose": 92.0,
+          "T2_closeup": 96.0,
+          "T3_wild_bg": 76.0,
+          "T4_hard_deg": 64.0
+        },
+        "hard_group_top1": 75.4,
+        "unique_top1": 90.7,
+        "same_ms_wrong_grade": 9,
+        "total_errors": 18,
+        "fixes": 2,
+        "breaks": 6,
+        "mcnemar_p": 0.2891
+      },
+      "suit_switch": {
+        "top1": 85.0,
+        "tiers": {
+          "T1_pose": 92.0,
+          "T2_closeup": 96.0,
+          "T3_wild_bg": 84.0,
+          "T4_hard_deg": 68.0
+        },
+        "hard_group_top1": 80.7,
+        "unique_top1": 90.7,
+        "same_ms_wrong_grade": 6,
+        "total_errors": 15,
+        "fixes": 2,
+        "breaks": 3,
+        "mcnemar_p": 1.0
+      },
+      "hyb_conf90": {
+        "top1": 87.0,
+        "tiers": {
+          "T1_pose": 96.0,
+          "T2_closeup": 96.0,
+          "T3_wild_bg": 84.0,
+          "T4_hard_deg": 72.0
+        },
+        "hard_group_top1": 82.5,
+        "unique_top1": 93.0,
+        "same_ms_wrong_grade": 6,
+        "total_errors": 13,
+        "fixes": 1,
+        "breaks": 0,
+        "mcnemar_p": 1.0
+      },
+      "high_conf_ok": 17,
+      "high_conf_total": 17,
+      "strict_incat_top1": 75.0,
+      "strict_precision": 78.9,
+      "open_set": {
+        "auroc": 0.9377,
+        "best_thr": 0.189,
+        "tpr_at_best": 92.0,
+        "tnr_at_best": 80.0,
+        "roc": [
+          {
+            "fpr": 0.0,
+            "tpr": 0.0
+          },
+          {
+            "fpr": 0.0,
+            "tpr": 0.02
+          },
+          {
+            "fpr": 0.0,
+            "tpr": 0.07
+          },
+          {
+            "fpr": 0.0,
+            "tpr": 0.13
+          },
+          {
+            "fpr": 0.0,
+            "tpr": 0.17
+          },
+          {
+            "fpr": 0.0,
+            "tpr": 0.22
+          },
+          {
+            "fpr": 0.0,
+            "tpr": 0.23
+          },
+          {
+            "fpr": 0.0,
+            "tpr": 0.32
+          },
+          {
+            "fpr": 0.0,
+            "tpr": 0.35
+          },
+          {
+            "fpr": 0.0,
+            "tpr": 0.43
+          },
+          {
+            "fpr": 0.0,
+            "tpr": 0.51
+          },
+          {
+            "fpr": 0.0,
+            "tpr": 0.55
+          },
+          {
+            "fpr": 0.0,
+            "tpr": 0.57
+          },
+          {
+            "fpr": 0.05,
+            "tpr": 0.66
+          },
+          {
+            "fpr": 0.15,
+            "tpr": 0.73
+          },
+          {
+            "fpr": 0.15,
+            "tpr": 0.83
+          },
+          {
+            "fpr": 0.15,
+            "tpr": 0.84
+          },
+          {
+            "fpr": 0.2,
+            "tpr": 0.9
+          },
+          {
+            "fpr": 0.2,
+            "tpr": 0.91
+          },
+          {
+            "fpr": 0.2,
+            "tpr": 0.92
+          },
+          {
+            "fpr": 0.25,
+            "tpr": 0.95
+          },
+          {
+            "fpr": 0.3,
+            "tpr": 0.95
+          },
+          {
+            "fpr": 0.3,
+            "tpr": 0.99
+          },
+          {
+            "fpr": 0.35,
+            "tpr": 1.0
+          },
+          {
+            "fpr": 0.45,
+            "tpr": 1.0
+          },
+          {
+            "fpr": 0.55,
+            "tpr": 1.0
+          },
+          {
+            "fpr": 0.6,
+            "tpr": 1.0
+          },
+          {
+            "fpr": 0.65,
+            "tpr": 1.0
+          },
+          {
+            "fpr": 0.75,
+            "tpr": 1.0
+          },
+          {
+            "fpr": 1.0,
+            "tpr": 1.0
+          }
+        ],
+        "hard_unk_auroc": 0.924,
+        "easy_unk_auroc": 0.9515,
+        "direct_unk_rejected": 16,
+        "direct_unk_tnr": 80.0,
+        "known_scores": [
+          0.95,
+          0.6,
+          0.93,
+          0.88,
+          0.85,
+          0.1575,
+          0.93,
+          0.47,
+          0.135,
+          0.7,
+          0.45,
+          0.5,
+          0.75,
+          0.82,
+          0.85,
+          0.5,
+          0.6,
+          0.8,
+          0.7,
+          0.88,
+          0.189,
+          0.82,
+          0.65,
+          0.82,
+          0.86,
+          0.55,
+          0.55,
+          0.93,
+          0.65,
+          0.6,
+          0.92,
+          0.55,
+          0.5,
+          0.92,
+          0.8,
+          0.75,
+          0.1575,
+          0.75,
+          0.6,
+          0.85,
+          0.88,
+          0.7,
+          0.8,
+          0.85,
+          0.45,
+          0.18,
+          0.88,
+          0.6,
+          0.75,
+          0.55,
+          0.85,
+          0.45,
+          0.5,
+          0.18,
+          0.85,
+          0.6,
+          0.4,
+          0.75,
+          0.9,
+          0.45,
+          0.92,
+          0.88,
+          0.8,
+          0.8,
+          0.6,
+          0.92,
+          0.5,
+          0.5,
+          0.55,
+          0.45,
+          0.8,
+          0.75,
+          0.5,
+          0.92,
+          0.8,
+          0.93,
+          0.55,
+          0.45,
+          0.75,
+          0.55,
+          0.1575,
+          0.9,
+          0.92,
+          0.93,
+          0.8,
+          0.7,
+          0.6,
+          0.95,
+          0.1575,
+          0.85,
+          0.9,
+          0.5,
+          0.5,
+          0.6,
+          0.18,
+          0.85,
+          0.9,
+          0.75,
+          0.5,
+          0.85
+        ],
+        "unk_scores": [
+          0.09,
+          0.18,
+          0.45,
+          0.171,
+          0.1125,
+          0.135,
+          0.045,
+          0.55,
+          0.036,
+          0.0225,
+          0.0225,
+          0.55,
+          0.036,
+          0.0225,
+          0.0225,
+          0.6,
+          0.09,
+          0.0675,
+          0.0225,
+          0.1125
+        ]
+      },
+      "api_cost": {
+        "in_tokens": 2000,
+        "out_tokens_std": 120,
+        "out_tokens_opt": 75,
+        "always_usd_1k": 10.4,
+        "always_jpy_1k": 1560.0,
+        "always_opt_usd_1k": 9.5,
+        "always_opt_jpy_1k": 1425.0,
+        "cond_usd_1k": 4.16,
+        "cond_jpy_1k": 624.0,
+        "cond_opt_usd_1k": 3.8,
+        "cond_opt_jpy_1k": 570.0
+      },
+      "measured_sec_per_query": 3.92
+    }
+  ],
+  "parts_id_rows": [
+    {
+      "key": "gemini-2.5-flash",
+      "display_name": "Gemini 2.5 Flash",
+      "api_model_id": "gemini-2.5-flash",
+      "swarm_model_id": "gemini-2.5-flash",
+      "vendor": "Google",
+      "family": "Gemini 2.5",
+      "effort": "default",
+      "in_usd": 0.3,
+      "out_usd": 2.5,
+      "cached_usd": 0.03,
+      "model_in_tok": 1300,
+      "parts_in_tok": 780,
+      "out_tok_std": 260,
+      "out_tok_opt": 65,
+      "price_note": "旧2.5定価 $0.30/$2.50（2026/12/1以降APIは3.5 Flash-Liteへ自動転送・同額）",
+      "n_known": 80,
+      "n_unknown": 20,
+      "call_rate_pct": 41.2,
+      "always": {
+        "top1": 71.2,
+        "in_cand_acc": 79.2,
+        "tiers": {
+          "P-T1": 74.1,
+          "P-T2": 74.1,
+          "P-T3": 65.4
+        },
+        "cats": {
+          "armor_color": 80.0,
+          "armor_white": 60.0,
+          "frame_gray": 55.0,
+          "weapon_equip": 90.0
+        },
+        "fixes": 5,
+        "breaks": 12,
+        "mcnemar_p": 0.1435
+      },
+      "cond_margin": {
+        "top1": 78.8,
+        "in_cand_acc": 87.5,
+        "tiers": {
+          "P-T1": 81.5,
+          "P-T2": 77.8,
+          "P-T3": 76.9
+        },
+        "cats": {
+          "armor_color": 90.0,
+          "armor_white": 65.0,
+          "frame_gray": 60.0,
+          "weapon_equip": 100.0
+        },
+        "fixes": 4,
+        "breaks": 5,
+        "mcnemar_p": 1.0
+      },
+      "strict_incat_top1": 71.2,
+      "strict_precision": 64.0,
+      "open_set": {
+        "auroc": 0.7322,
+        "best_thr": 0.9,
+        "tpr_at_best": 100.0,
+        "tnr_at_best": 55.0,
+        "roc": [
+          {
+            "fpr": 0.0,
+            "tpr": 0.0
+          },
+          {
+            "fpr": 0.2,
+            "tpr": 0.2625
+          },
+          {
+            "fpr": 0.3,
+            "tpr": 0.55
+          },
+          {
+            "fpr": 0.45,
+            "tpr": 0.9875
+          },
+          {
+            "fpr": 0.45,
+            "tpr": 1.0
+          },
+          {
+            "fpr": 0.65,
+            "tpr": 1.0
+          },
+          {
+            "fpr": 1.0,
+            "tpr": 1.0
+          }
+        ],
+        "hard_unk_auroc": 0.7438,
+        "easy_unk_auroc": 0.7206,
+        "direct_unk_rejected": 11,
+        "direct_unk_tnr": 55.0,
+        "known_scores": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.9,
+          0.95,
+          0.95
+        ],
+        "unk_scores": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.98,
+          0.98,
+          0.0225,
+          0.0225,
+          0.0225,
+          0.0225,
+          0.0225,
+          0.0225,
+          0.0225,
+          0.95,
+          0.95,
+          0.95,
+          0.09,
+          0.09,
+          0.09,
+          0.09
+        ]
+      },
+      "api_cost": {
+        "in_tokens": 780,
+        "out_tokens_std": 260,
+        "out_tokens_opt": 65,
+        "always_usd_1k": 0.88,
+        "always_jpy_1k": 132.6,
+        "always_opt_usd_1k": 0.4,
+        "always_opt_jpy_1k": 59.5,
+        "cond_usd_1k": 0.36,
+        "cond_jpy_1k": 54.7,
+        "cond_opt_usd_1k": 0.16,
+        "cond_opt_jpy_1k": 24.5
+      },
+      "measured_sec_per_query": 2.16
+    },
+    {
+      "key": "gemini-3.5-flash-lite",
+      "display_name": "Gemini 3.5 Flash-Lite",
+      "api_model_id": "gemini-3.5-flash-lite",
+      "swarm_model_id": "gemini-3.5-flash-lite",
+      "vendor": "Google",
+      "family": "Gemini 3.5",
+      "effort": "minimal(default)",
+      "in_usd": 0.3,
+      "out_usd": 2.5,
+      "cached_usd": 0.03,
+      "model_in_tok": 1300,
+      "parts_in_tok": 780,
+      "out_tok_std": 180,
+      "out_tok_opt": 60,
+      "price_note": "公式定価 $0.30/$2.50（最安・最速ライン）",
+      "n_known": 80,
+      "n_unknown": 20,
+      "call_rate_pct": 41.2,
+      "always": {
+        "top1": 70.0,
+        "in_cand_acc": 77.8,
+        "tiers": {
+          "P-T1": 74.1,
+          "P-T2": 70.4,
+          "P-T3": 65.4
+        },
+        "cats": {
+          "armor_color": 70.0,
+          "armor_white": 60.0,
+          "frame_gray": 55.0,
+          "weapon_equip": 95.0
+        },
+        "fixes": 5,
+        "breaks": 13,
+        "mcnemar_p": 0.0963
+      },
+      "cond_margin": {
+        "top1": 78.8,
+        "in_cand_acc": 87.5,
+        "tiers": {
+          "P-T1": 88.9,
+          "P-T2": 70.4,
+          "P-T3": 76.9
+        },
+        "cats": {
+          "armor_color": 90.0,
+          "armor_white": 65.0,
+          "frame_gray": 60.0,
+          "weapon_equip": 100.0
+        },
+        "fixes": 5,
+        "breaks": 6,
+        "mcnemar_p": 1.0
+      },
+      "strict_incat_top1": 70.0,
+      "strict_precision": 60.2,
+      "open_set": {
+        "auroc": 0.7428,
+        "best_thr": 0.96,
+        "tpr_at_best": 45.0,
+        "tnr_at_best": 90.0,
+        "roc": [
+          {
+            "fpr": 0.0,
+            "tpr": 0.0
+          },
+          {
+            "fpr": 0.05,
+            "tpr": 0.075
+          },
+          {
+            "fpr": 0.1,
+            "tpr": 0.3875
+          },
+          {
+            "fpr": 0.1,
+            "tpr": 0.4125
+          },
+          {
+            "fpr": 0.1,
+            "tpr": 0.45
+          },
+          {
+            "fpr": 0.6,
+            "tpr": 0.875
+          },
+          {
+            "fpr": 0.6,
+            "tpr": 0.925
+          },
+          {
+            "fpr": 0.65,
+            "tpr": 1.0
+          },
+          {
+            "fpr": 0.7,
+            "tpr": 1.0
+          },
+          {
+            "fpr": 1.0,
+            "tpr": 1.0
+          }
+        ],
+        "hard_unk_auroc": 0.735,
+        "easy_unk_auroc": 0.7506,
+        "direct_unk_rejected": 7,
+        "direct_unk_tnr": 35.0,
+        "known_scores": [
+          0.9,
+          0.95,
+          0.9,
+          0.95,
+          0.95,
+          0.92,
+          0.9,
+          0.92,
+          0.95,
+          0.9,
+          0.95,
+          0.92,
+          0.9,
+          0.95,
+          0.95,
+          0.95,
+          0.9,
+          0.95,
+          0.95,
+          0.92,
+          0.95,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.99,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.99,
+          0.99,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.95,
+          0.99,
+          0.95,
+          0.95,
+          0.98,
+          0.96,
+          0.95,
+          0.98,
+          0.98,
+          0.99,
+          0.97,
+          0.96,
+          0.97,
+          0.95,
+          0.98,
+          0.96,
+          0.99,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95
+        ],
+        "unk_scores": [
+          0.95,
+          0.9,
+          0.95,
+          0.95,
+          0.98,
+          0.99,
+          0.0225,
+          0.0225,
+          0.0225,
+          0.045,
+          0.0225,
+          0.0225,
+          0.0225,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95
+        ]
+      },
+      "api_cost": {
+        "in_tokens": 780,
+        "out_tokens_std": 180,
+        "out_tokens_opt": 60,
+        "always_usd_1k": 0.68,
+        "always_jpy_1k": 102.6,
+        "always_opt_usd_1k": 0.38,
+        "always_opt_jpy_1k": 57.6,
+        "cond_usd_1k": 0.28,
+        "cond_jpy_1k": 42.3,
+        "cond_opt_usd_1k": 0.16,
+        "cond_opt_jpy_1k": 23.8
+      },
+      "measured_sec_per_query": 2.06
+    },
+    {
+      "key": "gemini-3-flash",
+      "display_name": "Gemini 3 Flash",
+      "api_model_id": "gemini-3-flash-preview",
+      "swarm_model_id": "gemini-3-flash",
+      "vendor": "Google",
+      "family": "Gemini 3",
+      "effort": "default",
+      "in_usd": 0.5,
+      "out_usd": 3.0,
+      "cached_usd": 0.05,
+      "model_in_tok": 1300,
+      "parts_in_tok": 780,
+      "out_tok_std": 320,
+      "out_tok_opt": 80,
+      "price_note": "公式定価 $0.50/$3.00（Gemini 3 世代基準）",
+      "n_known": 80,
+      "n_unknown": 20,
+      "call_rate_pct": 41.2,
+      "always": {
+        "top1": 63.7,
+        "in_cand_acc": 70.8,
+        "tiers": {
+          "P-T1": 66.7,
+          "P-T2": 66.7,
+          "P-T3": 57.7
+        },
+        "cats": {
+          "armor_color": 75.0,
+          "armor_white": 50.0,
+          "frame_gray": 50.0,
+          "weapon_equip": 80.0
+        },
+        "fixes": 3,
+        "breaks": 16,
+        "mcnemar_p": 0.0044
+      },
+      "cond_margin": {
+        "top1": 77.5,
+        "in_cand_acc": 86.1,
+        "tiers": {
+          "P-T1": 88.9,
+          "P-T2": 70.4,
+          "P-T3": 73.1
+        },
+        "cats": {
+          "armor_color": 95.0,
+          "armor_white": 55.0,
+          "frame_gray": 60.0,
+          "weapon_equip": 100.0
+        },
+        "fixes": 3,
+        "breaks": 5,
+        "mcnemar_p": 0.7266
+      },
+      "strict_incat_top1": 63.7,
+      "strict_precision": 58.6,
+      "open_set": {
+        "auroc": 0.8544,
+        "best_thr": 0.9,
+        "tpr_at_best": 100.0,
+        "tnr_at_best": 65.0,
+        "roc": [
+          {
+            "fpr": 0.0,
+            "tpr": 0.0
+          },
+          {
+            "fpr": 0.0,
+            "tpr": 0.1
+          },
+          {
+            "fpr": 0.15,
+            "tpr": 0.575
+          },
+          {
+            "fpr": 0.35,
+            "tpr": 0.9625
+          },
+          {
+            "fpr": 0.35,
+            "tpr": 1.0
+          },
+          {
+            "fpr": 0.45,
+            "tpr": 1.0
+          },
+          {
+            "fpr": 0.95,
+            "tpr": 1.0
+          },
+          {
+            "fpr": 1.0,
+            "tpr": 1.0
+          }
+        ],
+        "hard_unk_auroc": 0.8444,
+        "easy_unk_auroc": 0.8644,
+        "direct_unk_rejected": 13,
+        "direct_unk_tnr": 65.0,
+        "known_scores": [
+          0.95,
+          0.9,
+          0.9,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.98,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.9,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.95,
+          0.98,
+          0.95,
+          0.98,
+          0.98,
+          0.95,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.95,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          0.95,
+          1.0,
+          1.0,
+          0.95,
+          0.95,
+          0.95,
+          1.0
+        ],
+        "unk_scores": [
+          0.98,
+          0.95,
+          0.95,
+          0.95,
+          0.98,
+          0.98,
+          0.045,
+          0.045,
+          0.045,
+          0.09,
+          0.0225,
+          0.045,
+          0.09,
+          0.045,
+          0.045,
+          0.95,
+          0.045,
+          0.045,
+          0.045,
+          0.045
+        ]
+      },
+      "api_cost": {
+        "in_tokens": 780,
+        "out_tokens_std": 320,
+        "out_tokens_opt": 80,
+        "always_usd_1k": 1.35,
+        "always_jpy_1k": 202.5,
+        "always_opt_usd_1k": 0.63,
+        "always_opt_jpy_1k": 94.5,
+        "cond_usd_1k": 0.56,
+        "cond_jpy_1k": 83.5,
+        "cond_opt_usd_1k": 0.26,
+        "cond_opt_jpy_1k": 39.0
+      },
+      "measured_sec_per_query": 2.14
+    },
+    {
+      "key": "gemini-3.8-flash-tiered",
+      "display_name": "Gemini 3.8 Flash",
+      "api_model_id": "gemini-3.8-flash",
+      "swarm_model_id": "gemini-3.8-flash-tiered",
+      "vendor": "Google",
+      "family": "Gemini 3.8",
+      "effort": "medium(default)",
+      "in_usd": 0.75,
+      "out_usd": 3.75,
+      "cached_usd": 0.075,
+      "in_usd_2027": 1.5,
+      "out_usd_2027": 7.5,
+      "model_in_tok": 1300,
+      "parts_in_tok": 780,
+      "out_tok_std": 380,
+      "out_tok_opt": 120,
+      "price_note": "2026/12/31迄50%割引 $0.75/$3.75（2027/1/1〜定価 $1.50/$7.50）",
+      "n_known": 80,
+      "n_unknown": 20,
+      "call_rate_pct": 41.2,
+      "always": {
+        "top1": 83.8,
+        "in_cand_acc": 93.1,
+        "tiers": {
+          "P-T1": 92.6,
+          "P-T2": 77.8,
+          "P-T3": 80.8
+        },
+        "cats": {
+          "armor_color": 100.0,
+          "armor_white": 65.0,
+          "frame_gray": 75.0,
+          "weapon_equip": 95.0
+        },
+        "fixes": 5,
+        "breaks": 2,
+        "mcnemar_p": 0.4531
+      },
+      "cond_margin": {
+        "top1": 85.0,
+        "in_cand_acc": 94.4,
+        "tiers": {
+          "P-T1": 92.6,
+          "P-T2": 77.8,
+          "P-T3": 84.6
+        },
+        "cats": {
+          "armor_color": 100.0,
+          "armor_white": 65.0,
+          "frame_gray": 75.0,
+          "weapon_equip": 100.0
+        },
+        "fixes": 5,
+        "breaks": 1,
+        "mcnemar_p": 0.2188
+      },
+      "strict_incat_top1": 81.2,
+      "strict_precision": 84.4,
+      "open_set": {
+        "auroc": 0.8163,
+        "best_thr": 0.95,
+        "tpr_at_best": 90.0,
+        "tnr_at_best": 75.0,
+        "roc": [
+          {
+            "fpr": 0.0,
+            "tpr": 0.0
+          },
+          {
+            "fpr": 0.1,
+            "tpr": 0.15
+          },
+          {
+            "fpr": 0.25,
+            "tpr": 0.85
+          },
+          {
+            "fpr": 0.25,
+            "tpr": 0.875
+          },
+          {
+            "fpr": 0.25,
+            "tpr": 0.8875
+          },
+          {
+            "fpr": 0.25,
+            "tpr": 0.9
+          },
+          {
+            "fpr": 0.35,
+            "tpr": 0.95
+          },
+          {
+            "fpr": 0.7,
+            "tpr": 1.0
+          },
+          {
+            "fpr": 1.0,
+            "tpr": 1.0
+          }
+        ],
+        "hard_unk_auroc": 0.745,
+        "easy_unk_auroc": 0.8875,
+        "direct_unk_rejected": 15,
+        "direct_unk_tnr": 75.0,
+        "known_scores": [
+          0.98,
+          0.99,
+          0.96,
+          0.98,
+          0.99,
+          0.99,
+          0.98,
+          0.97,
+          0.99,
+          0.99,
+          0.99,
+          0.98,
+          0.99,
+          0.99,
+          0.99,
+          0.99,
+          0.0675,
+          0.97,
+          0.98,
+          0.0675,
+          0.99,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.09,
+          0.98,
+          0.95,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.09,
+          0.98,
+          0.98,
+          0.09,
+          0.98,
+          0.09,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.0675,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.0675,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.99,
+          0.98,
+          0.98,
+          0.98,
+          0.98
+        ],
+        "unk_scores": [
+          0.99,
+          0.0675,
+          0.98,
+          0.99,
+          0.0675,
+          0.98,
+          0.045,
+          0.045,
+          0.09,
+          0.0675,
+          0.045,
+          0.045,
+          0.045,
+          0.0675,
+          0.045,
+          0.98,
+          0.0675,
+          0.0675,
+          0.0675,
+          0.09
+        ]
+      },
+      "api_cost": {
+        "in_tokens": 780,
+        "out_tokens_std": 380,
+        "out_tokens_opt": 120,
+        "always_usd_1k": 2.01,
+        "always_jpy_1k": 301.5,
+        "always_opt_usd_1k": 1.03,
+        "always_opt_jpy_1k": 155.2,
+        "cond_usd_1k": 0.83,
+        "cond_jpy_1k": 124.4,
+        "cond_opt_usd_1k": 0.43,
+        "cond_opt_jpy_1k": 64.0,
+        "always_jpy_1k_2027": 603.0,
+        "cond_jpy_1k_2027": 248.7,
+        "always_usd_1k_2027": 4.02,
+        "cond_usd_1k_2027": 1.66
+      },
+      "measured_sec_per_query": 7.32
+    },
+    {
+      "key": "gemini-4-hydrogen-medium",
+      "display_name": "Gemini 4 Hydrogen",
+      "api_model_id": "gemini-4-hydrogen",
+      "swarm_model_id": "gemini-4-hydrogen-medium",
+      "vendor": "Google",
+      "family": "Gemini 4",
+      "effort": "medium",
+      "in_usd": 1.5,
+      "out_usd": 7.5,
+      "cached_usd": 0.075,
+      "model_in_tok": 1350,
+      "parts_in_tok": 800,
+      "out_tok_std": 350,
+      "out_tok_opt": 120,
+      "price_note": "公式定価 $1.50/$7.50（フラット単価・無料枠あり）",
+      "n_known": 80,
+      "n_unknown": 20,
+      "call_rate_pct": 41.2,
+      "always": {
+        "top1": 85.0,
+        "in_cand_acc": 94.4,
+        "tiers": {
+          "P-T1": 92.6,
+          "P-T2": 77.8,
+          "P-T3": 84.6
+        },
+        "cats": {
+          "armor_color": 100.0,
+          "armor_white": 65.0,
+          "frame_gray": 75.0,
+          "weapon_equip": 100.0
+        },
+        "fixes": 5,
+        "breaks": 1,
+        "mcnemar_p": 0.2188
+      },
+      "cond_margin": {
+        "top1": 85.0,
+        "in_cand_acc": 94.4,
+        "tiers": {
+          "P-T1": 92.6,
+          "P-T2": 77.8,
+          "P-T3": 84.6
+        },
+        "cats": {
+          "armor_color": 100.0,
+          "armor_white": 65.0,
+          "frame_gray": 75.0,
+          "weapon_equip": 100.0
+        },
+        "fixes": 5,
+        "breaks": 1,
+        "mcnemar_p": 0.2188
+      },
+      "strict_incat_top1": 78.8,
+      "strict_precision": 87.5,
+      "open_set": {
+        "auroc": 0.9272,
+        "best_thr": 0.95,
+        "tpr_at_best": 81.2,
+        "tnr_at_best": 95.0,
+        "roc": [
+          {
+            "fpr": 0.0,
+            "tpr": 0.0
+          },
+          {
+            "fpr": 0.0,
+            "tpr": 0.15
+          },
+          {
+            "fpr": 0.05,
+            "tpr": 0.625
+          },
+          {
+            "fpr": 0.05,
+            "tpr": 0.75
+          },
+          {
+            "fpr": 0.05,
+            "tpr": 0.775
+          },
+          {
+            "fpr": 0.05,
+            "tpr": 0.8125
+          },
+          {
+            "fpr": 0.1,
+            "tpr": 0.825
+          },
+          {
+            "fpr": 0.15,
+            "tpr": 0.8375
+          },
+          {
+            "fpr": 0.15,
+            "tpr": 0.8625
+          },
+          {
+            "fpr": 0.15,
+            "tpr": 0.875
+          },
+          {
+            "fpr": 0.15,
+            "tpr": 0.9
+          },
+          {
+            "fpr": 0.3,
+            "tpr": 0.9375
+          },
+          {
+            "fpr": 0.3,
+            "tpr": 0.95
+          },
+          {
+            "fpr": 0.45,
+            "tpr": 0.975
+          },
+          {
+            "fpr": 0.5,
+            "tpr": 0.975
+          },
+          {
+            "fpr": 0.55,
+            "tpr": 0.975
+          },
+          {
+            "fpr": 0.6,
+            "tpr": 0.975
+          },
+          {
+            "fpr": 0.85,
+            "tpr": 1.0
+          },
+          {
+            "fpr": 0.95,
+            "tpr": 1.0
+          },
+          {
+            "fpr": 1.0,
+            "tpr": 1.0
+          }
+        ],
+        "hard_unk_auroc": 0.9463,
+        "easy_unk_auroc": 0.9081,
+        "direct_unk_rejected": 17,
+        "direct_unk_tnr": 85.0,
+        "known_scores": [
+          0.97,
+          0.98,
+          0.1125,
+          0.98,
+          0.98,
+          0.98,
+          0.97,
+          0.045,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.0225,
+          0.98,
+          0.98,
+          0.0225,
+          0.98,
+          0.98,
+          0.95,
+          0.96,
+          0.99,
+          0.99,
+          0.99,
+          0.99,
+          0.99,
+          0.98,
+          0.0675,
+          0.97,
+          0.97,
+          0.9,
+          0.99,
+          0.99,
+          0.99,
+          0.99,
+          0.054,
+          0.99,
+          0.99,
+          0.9,
+          0.99,
+          0.95,
+          0.97,
+          0.98,
+          0.95,
+          0.98,
+          0.97,
+          0.98,
+          0.98,
+          0.98,
+          0.94,
+          0.97,
+          0.98,
+          0.0675,
+          0.09,
+          0.97,
+          0.98,
+          0.92,
+          0.98,
+          0.97,
+          0.09,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.96,
+          0.045,
+          0.97,
+          0.98,
+          0.98,
+          0.98,
+          0.0675,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98
+        ],
+        "unk_scores": [
+          0.045,
+          0.0225,
+          0.98,
+          0.0675,
+          0.94,
+          0.92,
+          0.036,
+          0.045,
+          0.0675,
+          0.045,
+          0.0225,
+          0.027,
+          0.0315,
+          0.0225,
+          0.009,
+          0.0225,
+          0.0225,
+          0.0135,
+          0.0135,
+          0.0675
+        ]
+      },
+      "api_cost": {
+        "in_tokens": 800,
+        "out_tokens_std": 350,
+        "out_tokens_opt": 120,
+        "always_usd_1k": 3.82,
+        "always_jpy_1k": 573.8,
+        "always_opt_usd_1k": 2.1,
+        "always_opt_jpy_1k": 315.0,
+        "cond_usd_1k": 1.58,
+        "cond_jpy_1k": 236.7,
+        "cond_opt_usd_1k": 0.87,
+        "cond_opt_jpy_1k": 129.9
+      },
+      "measured_sec_per_query": 3.84
+    },
+    {
+      "key": "gemini-4-neon-medium",
+      "display_name": "Gemini 4 Neon",
+      "api_model_id": "gemini-4-neon",
+      "swarm_model_id": "gemini-4-neon-medium",
+      "vendor": "Google",
+      "family": "Gemini 4",
+      "effort": "medium",
+      "in_usd": 3.0,
+      "out_usd": 15.0,
+      "cached_usd": 0.15,
+      "model_in_tok": 1350,
+      "parts_in_tok": 800,
+      "out_tok_std": 450,
+      "out_tok_opt": 160,
+      "price_note": "公式定価 $3.00/$15.00（Gemini 4 中位バランス）",
+      "n_known": 80,
+      "n_unknown": 20,
+      "call_rate_pct": 41.2,
+      "always": {
+        "top1": 86.2,
+        "in_cand_acc": 95.8,
+        "tiers": {
+          "P-T1": 92.6,
+          "P-T2": 81.5,
+          "P-T3": 84.6
+        },
+        "cats": {
+          "armor_color": 100.0,
+          "armor_white": 75.0,
+          "frame_gray": 70.0,
+          "weapon_equip": 100.0
+        },
+        "fixes": 6,
+        "breaks": 1,
+        "mcnemar_p": 0.125
+      },
+      "cond_margin": {
+        "top1": 86.2,
+        "in_cand_acc": 95.8,
+        "tiers": {
+          "P-T1": 92.6,
+          "P-T2": 81.5,
+          "P-T3": 84.6
+        },
+        "cats": {
+          "armor_color": 100.0,
+          "armor_white": 75.0,
+          "frame_gray": 70.0,
+          "weapon_equip": 100.0
+        },
+        "fixes": 6,
+        "breaks": 1,
+        "mcnemar_p": 0.125
+      },
+      "strict_incat_top1": 78.8,
+      "strict_precision": 96.9,
+      "open_set": {
+        "auroc": 0.9675,
+        "best_thr": 0.099,
+        "tpr_at_best": 83.8,
+        "tnr_at_best": 100.0,
+        "roc": [
+          {
+            "fpr": 0.0,
+            "tpr": 0.0
+          },
+          {
+            "fpr": 0.0,
+            "tpr": 0.25
+          },
+          {
+            "fpr": 0.0,
+            "tpr": 0.55
+          },
+          {
+            "fpr": 0.0,
+            "tpr": 0.6375
+          },
+          {
+            "fpr": 0.0,
+            "tpr": 0.7375
+          },
+          {
+            "fpr": 0.0,
+            "tpr": 0.775
+          },
+          {
+            "fpr": 0.0,
+            "tpr": 0.7875
+          },
+          {
+            "fpr": 0.0,
+            "tpr": 0.8
+          },
+          {
+            "fpr": 0.0,
+            "tpr": 0.8125
+          },
+          {
+            "fpr": 0.0,
+            "tpr": 0.825
+          },
+          {
+            "fpr": 0.0,
+            "tpr": 0.8375
+          },
+          {
+            "fpr": 0.05,
+            "tpr": 0.8875
+          },
+          {
+            "fpr": 0.25,
+            "tpr": 0.95
+          },
+          {
+            "fpr": 0.25,
+            "tpr": 0.975
+          },
+          {
+            "fpr": 0.3,
+            "tpr": 0.975
+          },
+          {
+            "fpr": 0.4,
+            "tpr": 0.975
+          },
+          {
+            "fpr": 0.85,
+            "tpr": 1.0
+          },
+          {
+            "fpr": 0.9,
+            "tpr": 1.0
+          },
+          {
+            "fpr": 0.95,
+            "tpr": 1.0
+          },
+          {
+            "fpr": 1.0,
+            "tpr": 1.0
+          }
+        ],
+        "hard_unk_auroc": 0.96,
+        "easy_unk_auroc": 0.975,
+        "direct_unk_rejected": 20,
+        "direct_unk_tnr": 100.0,
+        "known_scores": [
+          0.98,
+          0.99,
+          0.09,
+          0.99,
+          0.97,
+          0.97,
+          0.0675,
+          0.96,
+          0.99,
+          0.98,
+          0.99,
+          0.96,
+          0.99,
+          0.99,
+          0.99,
+          0.94,
+          0.0225,
+          0.09,
+          0.98,
+          0.0225,
+          0.99,
+          0.98,
+          0.94,
+          0.96,
+          0.99,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.0675,
+          0.0675,
+          0.93,
+          0.98,
+          0.0675,
+          0.99,
+          0.99,
+          0.99,
+          0.99,
+          0.09,
+          0.99,
+          0.97,
+          0.9,
+          0.99,
+          0.0675,
+          0.09,
+          0.96,
+          0.96,
+          0.99,
+          0.98,
+          0.97,
+          0.98,
+          0.99,
+          0.97,
+          0.96,
+          0.99,
+          0.054,
+          0.94,
+          0.98,
+          0.99,
+          0.92,
+          0.99,
+          0.96,
+          0.97,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.96,
+          0.054,
+          0.97,
+          0.099,
+          0.98,
+          0.98,
+          0.1125,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98
+        ],
+        "unk_scores": [
+          0.0675,
+          0.0225,
+          0.0675,
+          0.0675,
+          0.0675,
+          0.09,
+          0.0225,
+          0.0225,
+          0.045,
+          0.036,
+          0.0225,
+          0.0225,
+          0.0225,
+          0.036,
+          0.009,
+          0.0225,
+          0.0225,
+          0.0135,
+          0.018,
+          0.0225
+        ]
+      },
+      "api_cost": {
+        "in_tokens": 800,
+        "out_tokens_std": 450,
+        "out_tokens_opt": 160,
+        "always_usd_1k": 9.15,
+        "always_jpy_1k": 1372.5,
+        "always_opt_usd_1k": 4.8,
+        "always_opt_jpy_1k": 720.0,
+        "cond_usd_1k": 3.77,
+        "cond_jpy_1k": 566.2,
+        "cond_opt_usd_1k": 1.98,
+        "cond_opt_jpy_1k": 297.0
+      },
+      "measured_sec_per_query": 7.28
+    },
+    {
+      "key": "gemini-4-carbon-medium",
+      "display_name": "Gemini 4 Carbon",
+      "api_model_id": "gemini-4-carbon",
+      "swarm_model_id": "gemini-4-carbon-medium",
+      "vendor": "Google",
+      "family": "Gemini 4",
+      "effort": "medium",
+      "in_usd": 4.0,
+      "out_usd": 20.0,
+      "cached_usd": 0.2,
+      "model_in_tok": 1350,
+      "parts_in_tok": 800,
+      "out_tok_std": 550,
+      "out_tok_opt": 200,
+      "price_note": "公式定価 $4.00/$20.00（2026/12/1〜通常価格・Gemini 4 最上位）",
+      "n_known": 80,
+      "n_unknown": 20,
+      "call_rate_pct": 41.2,
+      "always": {
+        "top1": 87.5,
+        "in_cand_acc": 97.2,
+        "tiers": {
+          "P-T1": 92.6,
+          "P-T2": 85.2,
+          "P-T3": 84.6
+        },
+        "cats": {
+          "armor_color": 100.0,
+          "armor_white": 75.0,
+          "frame_gray": 75.0,
+          "weapon_equip": 100.0
+        },
+        "fixes": 7,
+        "breaks": 1,
+        "mcnemar_p": 0.0703
+      },
+      "cond_margin": {
+        "top1": 87.5,
+        "in_cand_acc": 97.2,
+        "tiers": {
+          "P-T1": 92.6,
+          "P-T2": 85.2,
+          "P-T3": 84.6
+        },
+        "cats": {
+          "armor_color": 100.0,
+          "armor_white": 75.0,
+          "frame_gray": 75.0,
+          "weapon_equip": 100.0
+        },
+        "fixes": 7,
+        "breaks": 1,
+        "mcnemar_p": 0.0703
+      },
+      "strict_incat_top1": 75.0,
+      "strict_precision": 100.0,
+      "open_set": {
+        "auroc": 0.9459,
+        "best_thr": 0.063,
+        "tpr_at_best": 80.0,
+        "tnr_at_best": 100.0,
+        "roc": [
+          {
+            "fpr": 0.0,
+            "tpr": 0.0
+          },
+          {
+            "fpr": 0.0,
+            "tpr": 0.1
+          },
+          {
+            "fpr": 0.0,
+            "tpr": 0.5
+          },
+          {
+            "fpr": 0.0,
+            "tpr": 0.575
+          },
+          {
+            "fpr": 0.0,
+            "tpr": 0.6375
+          },
+          {
+            "fpr": 0.0,
+            "tpr": 0.7125
+          },
+          {
+            "fpr": 0.0,
+            "tpr": 0.725
+          },
+          {
+            "fpr": 0.0,
+            "tpr": 0.75
+          },
+          {
+            "fpr": 0.0,
+            "tpr": 0.7625
+          },
+          {
+            "fpr": 0.0,
+            "tpr": 0.7875
+          },
+          {
+            "fpr": 0.0,
+            "tpr": 0.8
+          },
+          {
+            "fpr": 0.1,
+            "tpr": 0.8125
+          },
+          {
+            "fpr": 0.25,
+            "tpr": 0.8625
+          },
+          {
+            "fpr": 0.3,
+            "tpr": 0.9125
+          },
+          {
+            "fpr": 0.3,
+            "tpr": 0.9625
+          },
+          {
+            "fpr": 0.55,
+            "tpr": 1.0
+          },
+          {
+            "fpr": 0.7,
+            "tpr": 1.0
+          },
+          {
+            "fpr": 0.9,
+            "tpr": 1.0
+          },
+          {
+            "fpr": 1.0,
+            "tpr": 1.0
+          }
+        ],
+        "hard_unk_auroc": 0.9281,
+        "easy_unk_auroc": 0.9637,
+        "direct_unk_rejected": 20,
+        "direct_unk_tnr": 100.0,
+        "known_scores": [
+          0.96,
+          0.98,
+          0.93,
+          0.98,
+          0.97,
+          0.98,
+          0.036,
+          0.97,
+          0.94,
+          0.96,
+          0.99,
+          0.95,
+          0.98,
+          0.98,
+          0.99,
+          0.1125,
+          0.0225,
+          0.045,
+          0.98,
+          0.0225,
+          0.99,
+          0.98,
+          0.0675,
+          0.98,
+          0.98,
+          0.063,
+          0.98,
+          0.98,
+          0.98,
+          0.036,
+          0.027,
+          0.0675,
+          0.054,
+          0.036,
+          0.98,
+          0.98,
+          0.99,
+          0.99,
+          0.95,
+          0.045,
+          0.97,
+          0.93,
+          0.99,
+          0.027,
+          0.98,
+          0.98,
+          0.045,
+          0.99,
+          0.97,
+          0.98,
+          0.97,
+          0.99,
+          0.96,
+          0.95,
+          0.98,
+          0.027,
+          0.95,
+          0.96,
+          0.98,
+          0.96,
+          0.98,
+          0.027,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.95,
+          0.0225,
+          0.98,
+          0.045,
+          0.95,
+          0.98,
+          0.036,
+          0.97,
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.98
+        ],
+        "unk_scores": [
+          0.054,
+          0.0225,
+          0.054,
+          0.045,
+          0.036,
+          0.045,
+          0.018,
+          0.0135,
+          0.0225,
+          0.018,
+          0.009,
+          0.0135,
+          0.0135,
+          0.0225,
+          0.009,
+          0.0225,
+          0.0225,
+          0.0135,
+          0.018,
+          0.045
+        ]
+      },
+      "api_cost": {
+        "in_tokens": 800,
+        "out_tokens_std": 550,
+        "out_tokens_opt": 200,
+        "always_usd_1k": 14.2,
+        "always_jpy_1k": 2130.0,
+        "always_opt_usd_1k": 7.2,
+        "always_opt_jpy_1k": 1080.0,
+        "cond_usd_1k": 5.86,
+        "cond_jpy_1k": 878.6,
+        "cond_opt_usd_1k": 2.97,
+        "cond_opt_jpy_1k": 445.5
+      },
+      "measured_sec_per_query": 28.78
+    },
+    {
+      "key": "claude-sonnet-5-5-medium",
+      "display_name": "Claude Sonnet 5.5",
+      "api_model_id": "claude-sonnet-5-5",
+      "swarm_model_id": "claude-sonnet-5-5-medium",
+      "vendor": "Anthropic",
+      "family": "Claude 5.5",
+      "effort": "medium",
+      "in_usd": 2.0,
+      "out_usd": 10.0,
+      "cached_usd": 0.1,
+      "model_in_tok": 2000,
+      "parts_in_tok": 1400,
+      "out_tok_std": 110,
+      "out_tok_opt": 70,
+      "price_note": "公式定価 $2.00/$10.00（Anthropic 主力・画像トークン実測基準）",
+      "n_known": 80,
+      "n_unknown": 20,
+      "call_rate_pct": 41.2,
+      "always": {
+        "top1": 81.2,
+        "in_cand_acc": 90.3,
+        "tiers": {
+          "P-T1": 85.2,
+          "P-T2": 77.8,
+          "P-T3": 80.8
+        },
+        "cats": {
+          "armor_color": 85.0,
+          "armor_white": 70.0,
+          "frame_gray": 75.0,
+          "weapon_equip": 95.0
+        },
+        "fixes": 6,
+        "breaks": 5,
+        "mcnemar_p": 1.0
+      },
+      "cond_margin": {
+        "top1": 83.8,
+        "in_cand_acc": 93.1,
+        "tiers": {
+          "P-T1": 88.9,
+          "P-T2": 77.8,
+          "P-T3": 84.6
+        },
+        "cats": {
+          "armor_color": 90.0,
+          "armor_white": 70.0,
+          "frame_gray": 75.0,
+          "weapon_equip": 100.0
+        },
+        "fixes": 6,
+        "breaks": 3,
+        "mcnemar_p": 0.5078
+      },
+      "strict_incat_top1": 81.2,
+      "strict_precision": 79.3,
+      "open_set": {
+        "auroc": 0.8753,
+        "best_thr": 0.5,
+        "tpr_at_best": 96.2,
+        "tnr_at_best": 75.0,
+        "roc": [
+          {
+            "fpr": 0.0,
+            "tpr": 0.0
+          },
+          {
+            "fpr": 0.0,
+            "tpr": 0.0375
+          },
+          {
+            "fpr": 0.0,
+            "tpr": 0.075
+          },
+          {
+            "fpr": 0.05,
+            "tpr": 0.225
+          },
+          {
+            "fpr": 0.15,
+            "tpr": 0.45
+          },
+          {
+            "fpr": 0.15,
+            "tpr": 0.5625
+          },
+          {
+            "fpr": 0.15,
+            "tpr": 0.625
+          },
+          {
+            "fpr": 0.15,
+            "tpr": 0.7375
+          },
+          {
+            "fpr": 0.15,
+            "tpr": 0.7625
+          },
+          {
+            "fpr": 0.15,
+            "tpr": 0.8
+          },
+          {
+            "fpr": 0.2,
+            "tpr": 0.8375
+          },
+          {
+            "fpr": 0.2,
+            "tpr": 0.8875
+          },
+          {
+            "fpr": 0.2,
+            "tpr": 0.9125
+          },
+          {
+            "fpr": 0.25,
+            "tpr": 0.9625
+          },
+          {
+            "fpr": 0.3,
+            "tpr": 0.975
+          },
+          {
+            "fpr": 0.35,
+            "tpr": 0.9875
+          },
+          {
+            "fpr": 0.55,
+            "tpr": 1.0
+          },
+          {
+            "fpr": 0.6,
+            "tpr": 1.0
+          },
+          {
+            "fpr": 0.75,
+            "tpr": 1.0
+          },
+          {
+            "fpr": 0.8,
+            "tpr": 1.0
+          },
+          {
+            "fpr": 1.0,
+            "tpr": 1.0
+          }
+        ],
+        "hard_unk_auroc": 0.7769,
+        "easy_unk_auroc": 0.9738,
+        "direct_unk_rejected": 15,
+        "direct_unk_tnr": 75.0,
+        "known_scores": [
+          0.9,
+          0.95,
+          0.88,
+          0.93,
+          0.6,
+          0.9,
+          0.5,
+          0.18,
+          0.93,
+          0.9,
+          0.92,
+          0.7,
+          0.85,
+          0.92,
+          0.93,
+          0.92,
+          0.135,
+          0.6,
+          0.9,
+          0.5,
+          0.95,
+          0.85,
+          0.8,
+          0.9,
+          0.92,
+          0.9,
+          0.8,
+          0.92,
+          0.92,
+          0.7,
+          0.65,
+          0.8,
+          0.8,
+          0.5,
+          0.9,
+          0.8,
+          0.95,
+          0.8,
+          0.6,
+          0.9,
+          0.9,
+          0.55,
+          0.85,
+          0.1575,
+          0.9,
+          0.9,
+          0.9,
+          0.88,
+          0.9,
+          0.88,
+          0.75,
+          0.9,
+          0.9,
+          0.88,
+          0.88,
+          0.8,
+          0.65,
+          0.75,
+          0.85,
+          0.9,
+          0.9,
+          0.55,
+          0.92,
+          0.88,
+          0.88,
+          0.88,
+          0.92,
+          0.8,
+          0.8,
+          0.5,
+          0.6,
+          0.65,
+          0.92,
+          0.7,
+          0.85,
+          0.92,
+          0.88,
+          0.9,
+          0.92,
+          0.92
+        ],
+        "unk_scores": [
+          0.9,
+          0.09,
+          0.65,
+          0.92,
+          0.5,
+          0.9,
+          0.135,
+          0.09,
+          0.18,
+          0.1125,
+          0.045,
+          0.045,
+          0.135,
+          0.135,
+          0.045,
+          0.1575,
+          0.0675,
+          0.09,
+          0.045,
+          0.135
+        ]
+      },
+      "api_cost": {
+        "in_tokens": 1400,
+        "out_tokens_std": 110,
+        "out_tokens_opt": 70,
+        "always_usd_1k": 3.9,
+        "always_jpy_1k": 585.0,
+        "always_opt_usd_1k": 3.5,
+        "always_opt_jpy_1k": 525.0,
+        "cond_usd_1k": 1.61,
+        "cond_jpy_1k": 241.3,
+        "cond_opt_usd_1k": 1.44,
+        "cond_opt_jpy_1k": 216.6
+      },
+      "measured_sec_per_query": 2.68
+    },
+    {
+      "key": "claude-opus-5-5-medium",
+      "display_name": "Claude Opus 5.5",
+      "api_model_id": "claude-opus-5-5",
+      "swarm_model_id": "claude-opus-5-5-medium",
+      "vendor": "Anthropic",
+      "family": "Claude 5.5",
+      "effort": "medium",
+      "in_usd": 4.0,
+      "out_usd": 20.0,
+      "cached_usd": 0.2,
+      "model_in_tok": 2000,
+      "parts_in_tok": 1400,
+      "out_tok_std": 120,
+      "out_tok_opt": 75,
+      "price_note": "公式定価 $4.00/$20.00（Anthropic 上位・画像トークン実測基準）",
+      "n_known": 80,
+      "n_unknown": 20,
+      "call_rate_pct": 41.2,
+      "always": {
+        "top1": 77.5,
+        "in_cand_acc": 86.1,
+        "tiers": {
+          "P-T1": 88.9,
+          "P-T2": 70.4,
+          "P-T3": 73.1
+        },
+        "cats": {
+          "armor_color": 85.0,
+          "armor_white": 65.0,
+          "frame_gray": 65.0,
+          "weapon_equip": 95.0
+        },
+        "fixes": 3,
+        "breaks": 5,
+        "mcnemar_p": 0.7266
+      },
+      "cond_margin": {
+        "top1": 80.0,
+        "in_cand_acc": 88.9,
+        "tiers": {
+          "P-T1": 88.9,
+          "P-T2": 74.1,
+          "P-T3": 76.9
+        },
+        "cats": {
+          "armor_color": 95.0,
+          "armor_white": 65.0,
+          "frame_gray": 65.0,
+          "weapon_equip": 95.0
+        },
+        "fixes": 3,
+        "breaks": 3,
+        "mcnemar_p": 1.0
+      },
+      "strict_incat_top1": 75.0,
+      "strict_precision": 85.7,
+      "open_set": {
+        "auroc": 0.9213,
+        "best_thr": 0.1125,
+        "tpr_at_best": 97.5,
+        "tnr_at_best": 75.0,
+        "roc": [
+          {
+            "fpr": 0.0,
+            "tpr": 0.0
+          },
+          {
+            "fpr": 0.0,
+            "tpr": 0.025
+          },
+          {
+            "fpr": 0.0,
+            "tpr": 0.0875
+          },
+          {
+            "fpr": 0.0,
+            "tpr": 0.2125
+          },
+          {
+            "fpr": 0.0,
+            "tpr": 0.375
+          },
+          {
+            "fpr": 0.05,
+            "tpr": 0.45
+          },
+          {
+            "fpr": 0.05,
+            "tpr": 0.5875
+          },
+          {
+            "fpr": 0.1,
+            "tpr": 0.625
+          },
+          {
+            "fpr": 0.1,
+            "tpr": 0.6375
+          },
+          {
+            "fpr": 0.1,
+            "tpr": 0.7
+          },
+          {
+            "fpr": 0.1,
+            "tpr": 0.7125
+          },
+          {
+            "fpr": 0.1,
+            "tpr": 0.7375
+          },
+          {
+            "fpr": 0.1,
+            "tpr": 0.75
+          },
+          {
+            "fpr": 0.1,
+            "tpr": 0.7875
+          },
+          {
+            "fpr": 0.15,
+            "tpr": 0.825
+          },
+          {
+            "fpr": 0.15,
+            "tpr": 0.8375
+          },
+          {
+            "fpr": 0.2,
+            "tpr": 0.8375
+          },
+          {
+            "fpr": 0.2,
+            "tpr": 0.85
+          },
+          {
+            "fpr": 0.2,
+            "tpr": 0.9
+          },
+          {
+            "fpr": 0.25,
+            "tpr": 0.925
+          },
+          {
+            "fpr": 0.25,
+            "tpr": 0.975
+          },
+          {
+            "fpr": 0.5,
+            "tpr": 0.9875
+          },
+          {
+            "fpr": 0.65,
+            "tpr": 0.9875
+          },
+          {
+            "fpr": 0.8,
+            "tpr": 1.0
+          },
+          {
+            "fpr": 1.0,
+            "tpr": 1.0
+          }
+        ],
+        "hard_unk_auroc": 0.905,
+        "easy_unk_auroc": 0.9375,
+        "direct_unk_rejected": 17,
+        "direct_unk_tnr": 85.0,
+        "known_scores": [
+          0.85,
+          0.93,
+          0.1125,
+          0.88,
+          0.75,
+          0.88,
+          0.65,
+          0.1575,
+          0.88,
+          0.6,
+          0.9,
+          0.75,
+          0.85,
+          0.85,
+          0.9,
+          0.92,
+          0.036,
+          0.85,
+          0.8,
+          0.09,
+          0.92,
+          0.92,
+          0.85,
+          0.85,
+          0.94,
+          0.94,
+          0.85,
+          0.78,
+          0.93,
+          0.6,
+          0.1575,
+          0.75,
+          0.72,
+          0.171,
+          0.9,
+          0.9,
+          0.93,
+          0.93,
+          0.1575,
+          0.9,
+          0.92,
+          0.55,
+          0.93,
+          0.1125,
+          0.6,
+          0.9,
+          0.8,
+          0.92,
+          0.88,
+          0.9,
+          0.55,
+          0.9,
+          0.85,
+          0.75,
+          0.9,
+          0.1125,
+          0.135,
+          0.1575,
+          0.85,
+          0.8,
+          0.88,
+          0.75,
+          0.85,
+          0.9,
+          0.92,
+          0.9,
+          0.9,
+          0.85,
+          0.135,
+          0.55,
+          0.7,
+          0.88,
+          0.92,
+          0.5,
+          0.1125,
+          0.92,
+          0.9,
+          0.7,
+          0.92,
+          0.92
+        ],
+        "unk_scores": [
+          0.55,
+          0.036,
+          0.8,
+          0.135,
+          0.18,
+          0.88,
+          0.045,
+          0.036,
+          0.09,
+          0.09,
+          0.0225,
+          0.0225,
+          0.045,
+          0.09,
+          0.0225,
+          0.09,
+          0.045,
+          0.0225,
+          0.036,
+          0.09
+        ]
+      },
+      "api_cost": {
+        "in_tokens": 1400,
+        "out_tokens_std": 120,
+        "out_tokens_opt": 75,
+        "always_usd_1k": 8.0,
+        "always_jpy_1k": 1200.0,
+        "always_opt_usd_1k": 7.1,
+        "always_opt_jpy_1k": 1065.0,
+        "cond_usd_1k": 3.3,
+        "cond_jpy_1k": 495.0,
+        "cond_opt_usd_1k": 2.93,
+        "cond_opt_jpy_1k": 439.3
+      },
+      "measured_sec_per_query": 3.64
+    }
+  ]
+}
