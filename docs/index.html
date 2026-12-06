@@ -47,7 +47,9 @@
   <div class="subtab-bar-wrap">
     <div class="subtab-bar" id="subtab-bar-overview" role="tablist" aria-label="総合比較サブタブ">
       <button type="button" class="subtab-btn active" role="tab" data-subtab-group="overview" data-subtab="ov-summary">① 9モデル横断比較・推奨構成</button>
-      <button type="button" class="subtab-btn" role="tab" data-subtab-group="overview" data-subtab="ov-pricing">② 公式API単価・算出根拠・モデル監査</button>
+      <button type="button" class="subtab-btn" role="tab" data-subtab-group="overview" data-subtab="ov-adaptive">② 適応型ハイブリッド（Step 7×LLM）</button>
+      <button type="button" class="subtab-btn" role="tab" data-subtab-group="overview" data-subtab="ov-pricing">③ 公式API単価・算出根拠・モデル監査</button>
+      <button type="button" class="subtab-btn" role="tab" data-subtab-group="overview" data-subtab="ov-downloads">④ 文面・画像DL（Codex連携）</button>
     </div>
     <div class="subtab-bar hidden" id="subtab-bar-model" role="tablist" aria-label="型番識別サブタブ" style="display:none;">
       <button type="button" class="subtab-btn active" role="tab" data-subtab-group="model" data-subtab="m-overview">① 概要・データ</button>
@@ -155,7 +157,132 @@
     </div>
   </div>
 
-  <!-- OV SUBTAB 2: API PRICING TABLE & AUDIT PROVENANCE -->
+  <!-- OV SUBTAB 2: ADAPTIVE HYBRID VERIFICATION (STEP 7 / P-STEP 5 x LLM) -->
+  <div id="subpane-ov-adaptive" class="subtab-pane hidden" data-subpane-group="overview">
+    <div class="kpi-strip" id="ov-adap-kpi-strip">
+      <div class="kpi-card">
+        <div class="kpi-label">型番 適応型 最高到達精度（生画像）</div>
+        <div class="kpi-value accent">92.0% <span class="delta-badge">+6.0 pt</span></div>
+        <div class="kpi-sub">Gemini 4 Carbon 僅差25%のみ呼出（¥615/1k・5-Fold OOF 91.0%）</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">型番 破壊ゼロ・標準適応型</div>
+        <div class="kpi-value positive">90.0% <span class="delta-badge">+4/-0</span></div>
+        <div class="kpi-sub">Gemini 4 Neon 僅差26%×グレード保護（¥421/1k・期待2.4s）</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">型番 オープンセット2D適応型</div>
+        <div class="kpi-value" style="font-size:1.55rem;white-space:nowrap;">90.0% / 0.985</div>
+        <div class="kpi-sub">m&lt;0.025 OR s&lt;0.91（56%呼出・未知20/20全捕捉・既知誤棄却激減）</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">部品 僅差32.5% 最適到達</div>
+        <div class="kpi-value positive">87.5% <span class="delta-badge">-68%費</span></div>
+        <div class="kpi-sub">m&lt;0.020 で全件100%と同率最高（Carbon ¥692 / Neon ¥446 / 3.8F ¥98）</div>
+      </div>
+    </div>
+
+    <div class="callout" style="margin-bottom:16px;">
+      <strong>なぜ「僅差だけ再検証」で精度が伸び、かつ旧実験（91.0% / 91.2%）と数値が異なって見えたのか？</strong>
+      <ul class="compact-bullets" style="margin-top:6px;">
+        <li><strong>Step 7 エラーの極端な偏り</strong>：Step 7（86.0%）の候補内修正可能エラー <strong>10件中8件が <code>margin &lt; 0.015</code>（26%）、9件が <code>margin &lt; 0.020</code>（30%）、全10件が <code>margin &le; 0.0252</code></strong> に集中。従来の <code>m &lt; 0.035</code>（40%）は広すぎて高確信正解までVLMへ送り破壊と余計な課金を招いていた。</li>
+        <li><strong>旧91.0%（型番）との条件差</strong>：旧検証の 91.0% は<strong>雑多背景のみ赤輪郭線を自動付与（<code>bg_std &gt; 30</code>）</strong>して T3実環境を +16pt 押し上げた結果。今回の9モデル再計測は<strong>赤輪郭線なしの生画像3視点</strong>だが、僅差ゲート最適化だけで <strong>Carbon 91.0〜92.0%・Neon 90.0%（破壊0件）</strong>に到達。</li>
+        <li><strong>旧91.2%（部品）との条件差</strong>：旧 P-Opt 6 は <strong>Top-5 再現率 95.0%＋自動回転整列</strong>だったのに対し、今回9モデル再計測は <strong>Top-3 再現率 90.0%（72/80）上限・回転整列なし</strong>。候補内正答率は Carbon <strong>97.2%（70/72）</strong>・Neon <strong>95.8%（69/72）</strong>と極めて高く、P-Step 5 Top-5（95%）や P-Opt 1（98.8%）と組めば 91〜94% 台が見込める。</li>
+      </ul>
+    </div>
+
+    <!-- Interactive Margin Threshold Simulator -->
+    <div class="figure-card">
+      <div class="figure-head">
+        <h3 class="figure-title">インタラクティブ適応型シミュレータ（マージン閾値 × ルール別 全9モデル実測）</h3>
+        <div class="tab-bar" style="margin:0;" id="ov-adap-mode-tabs">
+          <button type="button" class="tab-btn active" data-adap-mode="m_dir">型番：僅差→VLM直接採用</button>
+          <button type="button" class="tab-btn" data-adap-mode="m_suit">型番：僅差＋グレード保護</button>
+          <button type="button" class="tab-btn" data-adap-mode="p_dir">部品：僅差→VLM採用</button>
+        </div>
+      </div>
+      <div style="display:flex; flex-wrap:wrap; align-items:center; gap:14px; padding:10px 12px; background:var(--surface-alt); border:1px solid var(--border); border-radius:var(--radius-sm); margin-bottom:12px;">
+        <label for="ov-adap-slider" style="font-size:0.82rem; font-weight:700; color:var(--ink);">マージン閾値（僅差判定）：</label>
+        <input id="ov-adap-slider" type="range" min="0" max="9" step="1" value="3" style="flex:1; min-width:180px; accent-color:var(--cobalt);">
+        <span id="ov-adap-slider-readout" class="num" style="font-size:0.83rem; font-weight:700; color:var(--cobalt); white-space:nowrap;">m &lt; 0.015（呼出率 26.0%）</span>
+        <label style="font-size:0.78rem; color:var(--ink-secondary); display:inline-flex; align-items:center; gap:5px; cursor:pointer;">
+          <input type="checkbox" id="ov-adap-2027-chk"> 2027/1定価表示（3.8 Flash半額終了後）
+        </label>
+      </div>
+      <div class="table-wrap" style="margin-bottom:0;">
+        <table class="vlm-table">
+          <thead>
+            <tr>
+              <th>モデル名</th>
+              <th class="num">Top-1 精度</th>
+              <th class="num">修正 / 破壊<br>(McNemar p)</th>
+              <th class="num">未知 AUC<br>(棄却/20 · 誤棄却)</th>
+              <th class="num">API費用 / 1,000件<br>(標準 / 低思考)</th>
+              <th class="num">期待応答時間<br>(GPU併設時)</th>
+            </tr>
+          </thead>
+          <tbody id="ov-adap-sim-tbody"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Strategy Comparison Matrix (Model-ID) -->
+    <div class="figure-card">
+      <div class="figure-head">
+        <h3 class="figure-title">型番識別：LLM単体 vs 適応型ハイブリッド 戦略別比較（全9モデル・5-Fold CV付）</h3>
+        <span class="figure-caption">ベースライン Step 7 単独 = 86.0%（¥0）。2Dゲート = m&lt;0.025 OR Top1スコア&lt;0.91（既知56%呼出・未登録20/20全捕捉）</span>
+      </div>
+      <div class="table-wrap" style="margin-bottom:0;">
+        <table class="vlm-table">
+          <thead>
+            <tr>
+              <th>モデル名</th>
+              <th class="num">VLM単体 100%<br>(費用/1k)</th>
+              <th class="num">僅差25% m&lt;.0125<br>(直接 / 費用)</th>
+              <th class="num">僅差26% m&lt;.015<br>(保護 / 費用)</th>
+              <th class="num">5-Fold OOF CV<br>(直接 / 保護)</th>
+              <th class="num">2Dオープン56%+保護<br>(Top1 / AUC / 棄却)</th>
+              <th class="num">2D費用 / 1k<br>(標準 / 低思考)</th>
+            </tr>
+          </thead>
+          <tbody id="ov-adap-matrix-tbody"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- 2-Stage VLM Cascades (Model-ID & Parts-ID) -->
+    <div class="figure-card">
+      <div class="figure-head">
+        <h3 class="figure-title">2段VLMカスケード検証（Step 7 → 高速安価VLM → 不一致/低確信時のみ上位VLM）</h3>
+        <span class="figure-caption">1次VLMが Step 7 と合意＆高確信（&ge;0.85）なら即確定し、意見不一致・非カタログ・低確信のみ2次上位VLMへエスカレーション</span>
+      </div>
+      <div class="table-wrap" style="margin-bottom:10px;">
+        <table class="vlm-table">
+          <thead>
+            <tr>
+              <th>タスク / 入口ゲート</th>
+              <th>カスケード経路（ルール）</th>
+              <th class="num">1次 / 2次<br>呼出率</th>
+              <th class="num">Top-1 精度<br>(修正/破壊)</th>
+              <th class="num">未知 AUC<br>(棄却/20)</th>
+              <th class="num">合算API費用 / 1k<br>(標準 / 低思考)</th>
+              <th class="num">2027/1定価<br>(標準)</th>
+            </tr>
+          </thead>
+          <tbody id="ov-adap-cascade-tbody"></tbody>
+        </table>
+      </div>
+      <div class="callout" style="margin:0; font-size:0.81rem;">
+        <strong>用途別の最適構成サマリー：</strong>
+        ① <strong>最安・高速（月10万件超）</strong>：<code>Step 7 ＋ 3.8 Flash（2026年内 ¥90〜94）</code> または <code>Gemini 4 Hydrogen 僅差26%+保護（88.0% / ¥181・低思考¥114）</code>。
+        ② <strong>標準バランス（破壊ゼロ）</strong>：<code>Gemini 4 Neon 僅差26%+保護（90.0% / +4/-0 / ¥421・低思考¥252・期待2.4s）</code>。
+        ③ <strong>閉集合 最高精度</strong>：<code>Gemini 4 Carbon 僅差25〜26%（91.0〜92.0% / ¥615〜640・低思考¥353〜367）</code>。
+        ④ <strong>未登録検知も最優先</strong>：<code>2Dオープンセット56% ＋ Neon（90.0% / AUC 0.973 / 誤棄却3件 / ¥907）</code> または <code>Carbon（90.0% / AUC 0.985 / 20/20完全棄却 / ¥1,378）</code>、費用重視なら <code>3.8 Flash → Neon カスケード（90.0% / 18/20棄却 / ¥542）</code>。
+      </div>
+    </div>
+  </div>
+
+  <!-- OV SUBTAB 3: API PRICING TABLE & AUDIT PROVENANCE -->
   <div id="subpane-ov-pricing" class="subtab-pane hidden" data-subpane-group="overview">
     <div class="figure-card">
       <div class="figure-head">
@@ -185,7 +312,7 @@
           <ul class="compact-bullets" style="margin-top:6px;">
             <li><strong>型番識別シート（1456×780px）</strong>：Gemini <code>1,300〜1,350 tok</code>（768pxタイル/高解像度＋候補名＋指示文）、Claude <code>2,000 tok</code>（実測基準）。</li>
             <li><strong>部品識別シート（1280×660px）</strong>：Gemini <code>780〜800 tok</code>（2タイル＋指示文）、Claude <code>1,400 tok</code>。</li>
-            <li><strong>条件発動率</strong>：ベクトル1-2位差 <code>margin &lt; 0.035</code> のみ呼出（型番 <strong>40.0%</strong>・部品 <strong>41.2%</strong>）。</li>
+            <li><strong>条件発動率</strong>：既存基準 <code>margin &lt; 0.035</code>（型番 <strong>40.0%</strong>・部品 <strong>41.2%</strong>）。さらに ② 適応型タブの最適化ゲート（型番 <code>m &lt; 0.015</code> = <strong>26.0%</strong>・部品 <code>m &lt; 0.020</code> = <strong>32.5%</strong>）ではここから追加 <strong>20〜35% 削減</strong>可能。</li>
             <li><strong><code>gemini-3.8-flash</code> の価格改定注意</strong>：2026/12/31 まで半額プロモ（<code>$0.75/$3.75</code>）、2027/1/1 から通常定価（<code>$1.50/$7.50</code>＝Hydrogen同額）。</li>
           </ul>
         </div>
@@ -196,6 +323,110 @@
             <li><strong>Claude 5.5 既存13構成の検証</strong>：12/3 生ログはファミリー名記録だが、同日定価（<code>$4/$20, $2/$10, $0.10/$0.50</code>）に加え、今回固定実行した <code>claude-sonnet-5-5-medium</code> / <code>claude-opus-5-5-medium</code> が共に <strong>78.0% で完全一致</strong>しバージョンを裏付け。</li>
           </ul>
         </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- OV SUBTAB 4: REPORT TEXT, IMAGES & CODEX EVALUATION DOWNLOADS -->
+  <div id="subpane-ov-downloads" class="subtab-pane hidden" data-subpane-group="overview">
+    <div class="figure-card" style="border-color:var(--cobalt); border-width:1.5px;">
+      <div class="figure-head">
+        <h3 class="figure-title">公開レポート文面・使用画像・Codex 検証用データセット 復号ダウンロード</h3>
+        <span class="figure-caption">AES-256-GCM 暗号化保管・ブラウザ内で自動復号して ZIP 保存（GitHub ログイン不要）</span>
+      </div>
+      <p style="font-size:0.84rem; color:var(--ink-secondary); margin:0 0 14px;">
+        別PCで契約している <strong>Codex（OpenAI GPT / Codex CLI 等）</strong> に本検証と完全同一のブラインドシートを処理させ、レポート文面・データへそのまま反映するための配布キットです。すべてのアーカイブはログイン済みパスワードでブラウザ内復号されます。
+      </p>
+
+      <!-- Instant In-Memory Export of Current Report Text & All 552 Images -->
+      <div style="background:var(--cobalt-soft); border:1px solid var(--cobalt); border-radius:var(--radius-sm); padding:14px 16px; margin-bottom:14px; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px;">
+        <div style="flex:1; min-width:240px;">
+          <div style="font-size:0.72rem; font-family:var(--font-mono); color:var(--cobalt); font-weight:700;">INSTANT EXPORT · 追加通信なし・即時生成</div>
+          <div style="font-weight:700; font-size:0.94rem; margin:2px 0;">現在閲覧中のレポート文面（HTML/CSS/JS/JSON）＋ 搭載全552枚画像を一括ZIP保存</div>
+          <div style="font-size:0.78rem; color:var(--ink-secondary);">すでにブラウザ内へ復号済みのページ本文・全計測JSON・<code>docs/assets/</code> 全画像をその場でZIP化して保存します。</div>
+        </div>
+        <div style="display:flex; flex-direction:column; align-items:flex-end; gap:4px;">
+          <button type="button" id="btn-export-live-zip" style="padding:10px 16px; font-size:0.84rem; font-weight:700; color:#fff; background:var(--cobalt); border:none; border-radius:5px; cursor:pointer; font-family:inherit; white-space:nowrap;">
+            文面＋全552画像を即時ZIP保存
+          </button>
+          <div id="live-export-status" style="font-size:0.72rem; font-family:var(--font-mono); color:var(--ink-muted); min-height:1.1em;"></div>
+        </div>
+      </div>
+
+      <!-- Primary Codex Packs (Pack A & Pack B) -->
+      <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:12px; margin-bottom:14px;">
+        <div style="background:var(--bg); border:1.5px solid var(--cobalt); border-radius:var(--radius-sm); padding:14px; display:flex; flex-direction:column; gap:8px;">
+          <div style="font-size:0.72rem; font-family:var(--font-mono); color:var(--cobalt); font-weight:700;">PACK A · レポート文面・全画像・スクリプト完全一式</div>
+          <div style="font-weight:700; font-size:0.92rem;">公開サイト全ソース ＋ 全552画像 ＋ 9モデル生ログ ＋ Codex手順書</div>
+          <div style="font-size:0.78rem; color:var(--ink-muted); line-height:1.55; flex:1;">
+            ・公開文面ソース：<code>docs/index.html</code> / <code>style.css</code> / <code>app.js</code> / <code>benchmark_data.json</code> / <code>README.md</code><br>
+            ・レポート使用全画像：<code>docs/assets/</code>（型番220＋部品260＋デモ72＝全552枚）<br>
+            ・全9モデル＆Claude生結果 ＋ 全スクリプト ＋ <code>CODEX_EVAL_GUIDE.md</code>
+          </div>
+          <button type="button" class="dl-pack-btn" data-enc-url="downloads/pack_codex_report_bundle.zip.enc" data-save-name="gunpla_codex_report_and_assets.zip" style="padding:9px 12px; font-size:0.82rem; font-weight:700; color:#fff; background:var(--cobalt); border:none; border-radius:5px; cursor:pointer; font-family:inherit;">
+            Pack A を復号ダウンロード（約8 MB・文面・全画像・スクリプト）
+          </button>
+          <div class="dl-status" style="font-size:0.72rem; font-family:var(--font-mono); color:var(--ink-muted); min-height:1.1em;"></div>
+        </div>
+
+        <div style="background:var(--bg); border:1.5px solid var(--emerald); border-radius:var(--radius-sm); padding:14px; display:flex; flex-direction:column; gap:8px;">
+          <div style="font-size:0.72rem; font-family:var(--font-mono); color:var(--emerald); font-weight:700;">PACK B · 最新9モデル完全同一ブラインドシート＋採点キット</div>
+          <div style="font-weight:700; font-size:0.92rem;">型番120枚（3視点）＋ 部品100枚（原寸ランナー）＋ 自動採点スクリプト</div>
+          <div style="font-size:0.78rem; color:var(--ink-muted); line-height:1.55; flex:1;">
+            ・<code>blind_input/model_id/</code>：3視点シート120枚＋バッチJSON 4件（答えなし）<br>
+            ・<code>blind_input/parts_id/</code>：原寸シート100枚＋バッチJSON 4件（答えなし）<br>
+            ・隔離済み <code>secret_keys/</code> ＋ ゼロ依存 <code>score_codex_results.py</code>（そのままレポート反映可）
+          </div>
+          <button type="button" class="dl-pack-btn" data-enc-url="downloads/pack_codex_multimodel_sheets.zip.enc" data-save-name="gunpla_codex_multimodel_sheets.zip" style="padding:9px 12px; font-size:0.82rem; font-weight:700; color:#fff; background:var(--emerald); border:none; border-radius:5px; cursor:pointer; font-family:inherit;">
+            Pack B を復号ダウンロード（約24 MB・最新シート220枚）
+          </button>
+          <div class="dl-status" style="font-size:0.72rem; font-family:var(--font-mono); color:var(--ink-muted); min-height:1.1em;"></div>
+        </div>
+      </div>
+
+      <!-- Legacy / Original Raw Image & Preprocessed Packs (Pack 1, 2, 3) -->
+      <div style="font-size:0.78rem; font-weight:700; color:var(--ink-muted); margin:10px 0 8px; letter-spacing:0.03em;">オリジナル高解像度画像・前処理済みデータ・旧 Pattern C 比較用アーカイブ</div>
+      <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(240px, 1fr)); gap:12px;">
+        <div style="background:var(--bg); border:1px solid var(--border); border-radius:var(--radius-sm); padding:13px; display:flex; flex-direction:column; gap:7px;">
+          <div style="font-size:0.71rem; font-family:var(--font-mono); color:var(--ink-muted); font-weight:700;">PACK 1 · 旧Pattern C 3種（約41 MB）</div>
+          <div style="font-weight:700; font-size:0.86rem;">生画像 / 赤輪郭線 / 減光背景 シート各120枚</div>
+          <div style="font-size:0.75rem; color:var(--ink-muted); line-height:1.5; flex:1;">Step 7 Top-5 1視点シート3種×120枚 ＋ Direct-100一覧4枚 ＋ <code>run_gpt_eval.py</code></div>
+          <button type="button" class="dl-pack-btn" data-enc-url="downloads/pack_sheets.zip.enc" data-save-name="gunpla_pattern_c_sheets_ready.zip" style="padding:8px 10px; font-size:0.79rem; font-weight:700; color:#fff; background:#334155; border:none; border-radius:5px; cursor:pointer; font-family:inherit;">
+            Pack 1 を復号ダウンロード
+          </button>
+          <div class="dl-status" style="font-size:0.71rem; font-family:var(--font-mono); color:var(--ink-muted); min-height:1.1em;"></div>
+        </div>
+
+        <div style="background:var(--bg); border:1px solid var(--border); border-radius:var(--radius-sm); padding:13px; display:flex; flex-direction:column; gap:7px;">
+          <div style="font-size:0.71rem; font-family:var(--font-mono); color:var(--ink-muted); font-weight:700;">PACK 2 · 元画像・マスク一式（約33 MB）</div>
+          <div style="font-weight:700; font-size:0.86rem;">カタログ3視点300枚＋評価100＋未知20＋マスク</div>
+          <div style="font-size:0.75rem; color:var(--ink-muted); line-height:1.5; flex:1;">型番カタログ正面/背面/斜め各100枚、評価クエリ100枚、未登録20枚、被写体マスクPNG 120枚</div>
+          <button type="button" class="dl-pack-btn" data-enc-url="downloads/pack_base.zip.enc" data-save-name="gunpla_base_images_and_masks.zip" style="padding:8px 10px; font-size:0.79rem; font-weight:700; color:#fff; background:#334155; border:none; border-radius:5px; cursor:pointer; font-family:inherit;">
+            Pack 2 を復号ダウンロード
+          </button>
+          <div class="dl-status" style="font-size:0.71rem; font-family:var(--font-mono); color:var(--ink-muted); min-height:1.1em;"></div>
+        </div>
+
+        <div style="background:var(--bg); border:1px solid var(--border); border-radius:var(--radius-sm); padding:13px; display:flex; flex-direction:column; gap:7px;">
+          <div style="font-size:0.71rem; font-family:var(--font-mono); color:var(--ink-muted); font-weight:700;">PACK 3 · 前処理済み画像640枚（約45 MB）</div>
+          <div style="font-weight:700; font-size:0.86rem;">BBoxクロップ＋輪郭強調5パターン全画像</div>
+          <div style="font-size:0.75rem; color:var(--ink-muted); line-height:1.5; flex:1;">BBoxクロップ・赤輪郭・減光背景・赤枠・減光線なし・光学ハローの全640枚</div>
+          <button type="button" class="dl-pack-btn" data-enc-url="downloads/pack_preproc.zip.enc" data-save-name="gunpla_preprocessed_contour_crop.zip" style="padding:8px 10px; font-size:0.79rem; font-weight:700; color:#fff; background:#334155; border:none; border-radius:5px; cursor:pointer; font-family:inherit;">
+            Pack 3 を復号ダウンロード
+          </button>
+          <div class="dl-status" style="font-size:0.71rem; font-family:var(--font-mono); color:var(--ink-muted); min-height:1.1em;"></div>
+        </div>
+      </div>
+
+      <div class="callout" style="margin:14px 0 0; font-size:0.8rem;">
+        <strong>別PCの Codex で処理 → レポートへ反映する 3 ステップ：</strong>
+        <ol style="margin:6px 0 0 18px; padding:0; line-height:1.7;">
+          <li><strong>Pack A</strong> と <strong>Pack B</strong> を展開し、Pack B 同梱の <code>CODEX_EVAL_GUIDE.md</code> の手順に従い <code>blind_input/</code> のみを見せて Codex にバッチ判定を実行させる（<code>secret_keys/</code> は参照禁止）。</li>
+          <li>出力した <code>codex_results/</code> を自動採点＆ Pack A のワークスペースへ統合：<br>
+            <code>python3 score_codex_results.py --model-key gpt-5.3-codex-medium --display-name "GPT-5.3 Codex" --api-id gpt-5.3-codex --in-usd 1.75 --out-usd 14.0 --model-preds ./codex_results/model_id --parts-preds ./codex_results/parts_id --merge-repo ./gunpla_codex_report_and_assets</code></li>
+          <li>マージ・適応型解析・暗号化ビルドを再実行して GitHub Pages へ反映：<br>
+            <code>python3 scripts/merge_multimodel_vlm.py &amp;&amp; python3 scripts/compute_adaptive_analysis.py &amp;&amp; REPORT_PASSWORD='...' python3 scripts/build_encrypted_site.py ./encrypted_out</code></li>
+        </ol>
       </div>
     </div>
   </div>

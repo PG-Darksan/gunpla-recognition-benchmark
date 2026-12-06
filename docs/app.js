@@ -444,6 +444,196 @@ function renderOverview() {
   setHtml("ov-pricing-tbody", priceRows);
 }
 
+// ==========================================================================
+// 2-B. ADAPTIVE HYBRID VERIFICATION & CODEX DOWNLOAD HANDLERS
+// ==========================================================================
+let activeAdapMode = "m_dir";
+
+function renderAdaptiveHybrid() {
+  const ah = DATA && DATA.adaptive_hybrid;
+  if (!ah) return;
+
+  const slider = $("ov-adap-slider");
+  const readout = $("ov-adap-slider-readout");
+  const chk2027 = $("ov-adap-2027-chk");
+
+  function renderSim() {
+    const isParts = activeAdapMode === "p_dir";
+    const thrs = isParts ? ah.parts_thrs : ah.model_thrs;
+    const rows = isParts ? ah.parts_rows : ah.model_rows;
+    if (!slider || !rows || !rows.length) return;
+
+    const maxIdx = thrs.length - 1;
+    if (Number(slider.max) !== maxIdx) {
+      slider.max = String(maxIdx);
+      slider.value = String(isParts ? 2 : 3); // default: Parts m<0.020 (32.5%), Model m<0.015 (26%)
+    }
+    const idx = Math.min(maxIdx, Math.max(0, Number(slider.value)));
+    const thr = thrs[idx];
+    const use2027 = Boolean(chk2027 && chk2027.checked);
+
+    const samplePt = isParts
+      ? rows[0].sweep[idx]
+      : (activeAdapMode === "m_suit" ? rows[0].sweep_suit[idx] : rows[0].sweep_dir[idx]);
+    const thrLabel = thr <= 0 ? "呼出なし（埋込単独 0%）" : (thr >= 1 ? "全件呼出（VLM単独 100%）" : `margin < ${thr}（呼出率 ${samplePt.call_pct.toFixed(1)}%）`);
+    if (readout) readout.textContent = thrLabel;
+
+    const baseTop1 = isParts ? 80.0 : 86.0;
+    const baseAuc = isParts ? 0.855 : 0.723;
+    const baseRow = `
+      <tr style="background:var(--surface-alt);">
+        <td>${vendorPill("vec")} <strong>${isParts ? "P-Step 5" : "Step 7"} 埋め込み単独ベースライン</strong></td>
+        <td class="num"><strong>${baseTop1.toFixed(1)}%</strong></td>
+        <td class="num">—</td>
+        <td class="num">${baseAuc.toFixed(3)}<div class="price-sub">ベクトル単独</div></td>
+        <td class="num"><strong>¥0</strong><div class="price-sub">API呼出なし</div></td>
+        <td class="num">${isParts ? "0.08s" : "0.09s"}</td>
+      </tr>`;
+
+    const bodyRows = rows.map((r) => {
+      const pt = isParts ? r.sweep[idx] : (activeAdapMode === "m_suit" ? r.sweep_suit[idx] : r.sweep_dir[idx]);
+      const jStd = use2027 ? pt.jpy_2027 : pt.jpy_std;
+      const jOpt = use2027 ? pt.jpy_opt_2027 : pt.jpy_opt;
+      const delta = pt.top1 - baseTop1;
+      const deltaColor = delta > 0 ? "var(--emerald)" : (delta < 0 ? "var(--vermilion)" : "var(--ink-muted)");
+      const isHi = r.key === "gemini-4-carbon-medium" || r.key === "gemini-4-neon-medium" || r.key === "gemini-4-hydrogen-medium";
+      return `
+        <tr class="${isHi ? "highlight-row" : ""}">
+          <td>${vendorPill(r.vendor)} <strong>${esc(r.display_name)}</strong> <span class="model-id-code">${esc(r.api_model_id)}</span></td>
+          <td class="num"><span class="heat-cell" style="${heatStyle(pt.top1)}">${pt.top1.toFixed(1)}%</span> <span style="font-size:0.74rem;font-weight:700;color:${deltaColor};">${fmtDelta(delta)}</span></td>
+          <td class="num">+${pt.fix} / −${pt.brk}<div class="price-sub">p=${pt.mcnemar_p.toFixed(3)}</div></td>
+          <td class="num"><strong>${pt.auroc.toFixed(3)}</strong><div class="price-sub">棄却 ${pt.unk_rej}/20 · 誤棄却 ${pt.k_fp}</div></td>
+          <td class="num"><strong>${fmtYen(jStd)}</strong> / ${fmtYen(jOpt)}</td>
+          <td class="num">${pt.sec_gpu.toFixed(2)}s</td>
+        </tr>`;
+    }).join("");
+    setHtml("ov-adap-sim-tbody", baseRow + bodyRows);
+  }
+
+  document.querySelectorAll("[data-adap-mode]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      document.querySelectorAll("[data-adap-mode]").forEach((b) => b.classList.remove("active"));
+      btn.classList.add("active");
+      activeAdapMode = btn.dataset.adapMode;
+      if (slider) slider.value = activeAdapMode === "p_dir" ? "2" : "3";
+      renderSim();
+    });
+  });
+  slider?.addEventListener("input", renderSim);
+  chk2027?.addEventListener("change", renderSim);
+  renderSim();
+
+  // Model-ID Strategy Comparison Matrix
+  const matRows = (ah.model_rows || []).map((r) => {
+    const isHi = r.key === "gemini-4-carbon-medium" || r.key === "gemini-4-neon-medium" || r.key === "gemini-4-hydrogen-medium" || r.key === "gemini-3.8-flash-tiered";
+    return `
+      <tr class="${isHi ? "highlight-row" : ""}">
+        <td>${vendorPill(r.vendor)} <strong>${esc(r.display_name)}</strong><div class="price-sub">${esc(r.api_model_id)}</div></td>
+        <td class="num">${r.always.top1.toFixed(1)}%<div class="price-sub">${fmtYen(r.always.jpy_std)}</div></td>
+        <td class="num"><strong>${r.m125_dir.top1.toFixed(1)}%</strong><div class="price-sub">+${r.m125_dir.fix}/−${r.m125_dir.brk} · ${fmtYen(r.m125_dir.jpy_std)}</div></td>
+        <td class="num"><strong>${r.m15_suit.top1.toFixed(1)}%</strong><div class="price-sub">+${r.m15_suit.fix}/−${r.m15_suit.brk} · ${fmtYen(r.m15_suit.jpy_std)}</div></td>
+        <td class="num">${r.oof_dir.toFixed(1)}% / <strong>${r.oof_suit.toFixed(1)}%</strong></td>
+        <td class="num"><strong>${r.open2d_suit.top1.toFixed(1)}%</strong> · ${r.open2d_suit.auroc.toFixed(3)}<div class="price-sub">棄却 ${r.open2d_suit.unk_rej}/20 · 誤棄却 ${r.open2d_suit.k_fp}</div></td>
+        <td class="num"><strong>${fmtYen(r.open2d_suit.jpy_std)}</strong> / ${fmtYen(r.open2d_suit.jpy_opt)}</td>
+      </tr>`;
+  }).join("");
+  setHtml("ov-adap-matrix-tbody", matRows);
+
+  // 2-Stage VLM Cascades Table (Model-ID + Parts-ID)
+  const cModel = (ah.cascades_model || []).map((c) => `
+    <tr class="${c.top1 >= 90 ? "highlight-row" : ""}">
+      <td><strong>型番</strong><div class="price-sub">${esc(c.gate)}</div></td>
+      <td>${esc(c.route)}<div class="price-sub">${esc(c.rule)} · 期待 ${c.sec_gpu.toFixed(1)}s</div></td>
+      <td class="num">${c.s1_pct.toFixed(0)}% / ${c.s2_pct.toFixed(0)}%</td>
+      <td class="num"><strong>${c.top1.toFixed(1)}%</strong><div class="price-sub">+${c.fix}/−${c.brk} (p=${c.mcnemar_p.toFixed(3)})</div></td>
+      <td class="num">${c.auroc.toFixed(3)}<div class="price-sub">棄却 ${c.unk_rej}/20</div></td>
+      <td class="num"><strong>${fmtYen(c.jpy_std)}</strong> / ${fmtYen(c.jpy_opt)}</td>
+      <td class="num">${fmtYen(c.jpy_2027)}</td>
+    </tr>`).join("");
+  const cParts = (ah.cascades_parts || []).map((c) => `
+    <tr class="${c.top1 >= 87 ? "highlight-row" : ""}">
+      <td><strong>部品</strong><div class="price-sub">${esc(c.gate)}</div></td>
+      <td>${esc(c.route)}<div class="price-sub">直接採用 · 期待 ${c.sec_gpu.toFixed(1)}s</div></td>
+      <td class="num">${c.s1_pct.toFixed(1)}% / ${c.s2_pct.toFixed(1)}%</td>
+      <td class="num"><strong>${c.top1.toFixed(1)}%</strong><div class="price-sub">+${c.fix}/−${c.brk} (p=${c.mcnemar_p.toFixed(3)})</div></td>
+      <td class="num">${c.auroc.toFixed(3)}<div class="price-sub">棄却 ${c.unk_rej}/20</div></td>
+      <td class="num"><strong>${fmtYen(c.jpy_std)}</strong> / ${fmtYen(c.jpy_opt)}</td>
+      <td class="num">${fmtYen(c.jpy_2027)}</td>
+    </tr>`).join("");
+  setHtml("ov-adap-cascade-tbody", cModel + cParts);
+}
+
+function setupDownloadButtons() {
+  const liveBtn = $("btn-export-live-zip");
+  const liveStatus = $("live-export-status");
+  if (liveBtn) {
+    liveBtn.addEventListener("click", async () => {
+      if (typeof window.__EXPORT_DECRYPTED_REPORT_ZIP__ !== "function") {
+        if (liveStatus) {
+          liveStatus.style.color = "var(--amber)";
+          liveStatus.textContent = "※暗号化公開ページ（GitHub Pages）上でログイン後に即時ZIP保存できます。";
+        }
+        return;
+      }
+      liveBtn.disabled = true;
+      const orig = liveBtn.textContent;
+      liveBtn.textContent = "ZIP生成中...";
+      try {
+        await window.__EXPORT_DECRYPTED_REPORT_ZIP__((msg) => {
+          if (liveStatus) {
+            liveStatus.style.color = "var(--cobalt)";
+            liveStatus.textContent = msg;
+          }
+        });
+        if (liveStatus) liveStatus.style.color = "var(--emerald)";
+      } catch (err) {
+        if (liveStatus) {
+          liveStatus.style.color = "var(--vermilion)";
+          liveStatus.textContent = `エラー: ${err.message}`;
+        }
+      } finally {
+        liveBtn.disabled = false;
+        liveBtn.textContent = orig;
+      }
+    });
+  }
+
+  document.querySelectorAll(".dl-pack-btn").forEach((btn) => {
+    btn.addEventListener("click", async () => {
+      const encUrl = btn.dataset.encUrl;
+      const saveName = btn.dataset.saveName;
+      const statusEl = btn.parentElement.querySelector(".dl-status");
+      if (typeof window.__DOWNLOAD_ENCRYPTED_FILE__ !== "function") {
+        if (statusEl) {
+          statusEl.style.color = "var(--amber)";
+          statusEl.textContent = "※暗号化公開ページ（GitHub Pages）上でログイン後に復号ダウンロードできます。";
+        }
+        return;
+      }
+      btn.disabled = true;
+      const origText = btn.textContent;
+      btn.textContent = "処理中...";
+      try {
+        await window.__DOWNLOAD_ENCRYPTED_FILE__(encUrl, saveName, (msg) => {
+          if (statusEl) {
+            statusEl.style.color = "var(--cobalt)";
+            statusEl.textContent = msg;
+          }
+        });
+        if (statusEl) statusEl.style.color = "var(--emerald)";
+      } catch (err) {
+        if (statusEl) {
+          statusEl.style.color = "var(--vermilion)";
+          statusEl.textContent = `エラー: ${err.message}`;
+        }
+      } finally {
+        btn.disabled = false;
+        btn.textContent = origText;
+      }
+    });
+  });
+}
+
 function buildCostParetoSVG(rows, opts) {
   const {
     W = 820, H = 310, yMin = 65, yMax = 96,
@@ -1913,6 +2103,7 @@ async function init() {
   setupModal();
   setupPartModal();
   setupTableSort();
+  setupDownloadButtons();
 
   try {
     if (window.__PRELOADED_DATA__) {
@@ -1923,6 +2114,7 @@ async function init() {
       DATA = await res.json();
     }
     renderOverview();
+    renderAdaptiveHybrid();
     renderSummaryKPIs();
     renderBackbones();
     renderAblation();
