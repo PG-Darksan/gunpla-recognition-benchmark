@@ -101,6 +101,15 @@ def main():
                 page.wait_for_timeout(350)
                 page.screenshot(path=str(OUT_DIR / "03g_model_adv_vlm.png"))
 
+            if page.locator("#claude-rerank").count() > 0:
+                page.locator("#claude-rerank").scroll_into_view_if_needed()
+                page.wait_for_timeout(400)
+                print("Claude Rerank KPIs:\n", page.locator("#claude-kpi-strip").inner_text())
+                claude_rows = page.locator("#claude-rerank-tbody tr").count()
+                print("Claude Rerank table rows:", claude_rows)
+                assert claude_rows == 14, f"Expected 14 rows (Step 7 + 13 Claude configs), got {claude_rows}"
+                page.screenshot(path=str(OUT_DIR / "03h_claude_rerank.png"))
+
             # Scroll to Errors & OpenSet
             page.locator("#errors").scroll_into_view_if_needed()
             page.wait_for_timeout(400)

@@ -1,0 +1,13 @@
+Task: identify Gunpla kits (Bandai Gundam plastic model kits) in photos by choosing among candidate catalog products.
+
+Files (read only these):
+- Candidate names: {WORK}/batches/batch_{B}.json — maps each query id to letter → product name (Japanese product names; HG/HGUC/HGCE = High Grade, RG = Real Grade, MG = Master Grade, PG = Perfect Grade).
+- Contact sheets: {WORK}/sheets/<query id>.png for each query id in that JSON (25 queries).
+
+Each sheet: left = QUERY, a user photo of one built kit (it may be an action pose, a close-up of part of the kit, on a cluttered real-world background, tilted, dim, noisy or low-resolution). Right = candidate products labeled A, B, C, …, each shown by three catalog photos (front, back, angled) of that exact product. Catalog photos occasionally contain unrelated items (e.g. a cigarette box for size comparison) or are partial shots.
+
+For every query choose the single candidate that is the same product as the query. The same mobile suit can appear in several grades/versions (HG vs RG vs MG, REVIVE vs older release, Ver.2.0, Ver.Ka) or colour variants, so compare proportions, detail and panel-line density, part shapes, colours and accessories. The correct product is among the candidates for almost every query; always pick one.
+
+Procedure: first Read the JSON, then Read all the sheet images (issue the Read calls in parallel, in as few turns as possible). Do not open any other file, do not list or search directories, and do not run shell commands.
+
+Final answer: reply with ONLY a JSON object (no markdown fences, no prose) of the form {"q001": {"answer": "C", "confidence": "high"}, ...} with one entry per query id; confidence is high, medium or low.
