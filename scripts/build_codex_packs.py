@@ -185,6 +185,39 @@ def build_pack_b(out_zip: Path, pub_dir: Path, key_dir: Path, jpg_quality: int =
     return {"zip": out_zip.name, "files": n_files, "size_mb": round(mb, 2)}
 
 
+def build_pack_c(out_zip: Path) -> dict:
+    """Pack C: Full high-res 3-view catalog (300) + eval (100) + unknown (20) + parts (260) raw images."""
+    n_files = 0
+    with zipfile.ZipFile(out_zip, "w") as zf:
+        zf.write(REPO_ROOT / "CODEX_EVAL_GUIDE.md", "CODEX_EVAL_GUIDE.md", compress_type=zipfile.ZIP_DEFLATED)
+        n_files += 1
+        # High-res 3-view Model-ID catalog (300 images)
+        for v in ("v1", "v2", "v3"):
+            vdir = CACHE_DIR / f"catalog_{v}"
+            if vdir.exists():
+                n_files += add_tree(zf, vdir, f"model_id/catalog_{v}")
+        # Model-ID eval (T1/T2 high-res when available, T3/T4 composited) + unknown (20)
+        for p in sorted((ASSETS / "eval").glob("*.jpg")):
+            hi = CACHE_DIR / "eval_hi" / p.name
+            src = hi if hi.exists() else p
+            zf.write(src, f"model_id/eval/{p.name}", compress_type=zipfile.ZIP_STORED)
+            n_files += 1
+        for p in sorted((ASSETS / "unknown").glob("*.jpg")):
+            hi = CACHE_DIR / "unk_hi" / p.name
+            src = hi if hi.exists() else p
+            zf.write(src, f"model_id/unknown/{p.name}", compress_type=zipfile.ZIP_STORED)
+            n_files += 1
+        # Parts-ID all 3 sources + unknown (runner 80 + query 80 + manual 80 + unknown 20 = 260)
+        for sub in ("runner", "query", "manual", "unknown"):
+            sdir = ASSETS / "parts" / sub
+            if sdir.exists():
+                n_files += add_tree(zf, sdir, f"parts_id/{sub}")
+
+    mb = out_zip.stat().st_size / (1024 * 1024)
+    print(f"[Pack C] {out_zip.name}: {n_files} files, {mb:.2f} MB", flush=True)
+    return {"zip": out_zip.name, "files": n_files, "size_mb": round(mb, 2)}
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("enc_out_dir", nargs="?", type=Path, help="Output directory for *.zip.enc files")
@@ -197,9 +230,11 @@ def main():
 
     pack_a_zip = TMP_OUT / "gunpla_codex_report_and_assets.zip"
     pack_b_zip = TMP_OUT / "gunpla_codex_multimodel_sheets.zip"
+    pack_c_zip = TMP_OUT / "gunpla_codex_raw_3view_images.zip"
 
-    info_a = build_pack_a(pack_a_zip)
-    info_b = build_pack_b(pack_b_zip, pub_dir, key_dir, jpg_quality=80)
+    build_pack_a(pack_a_zip)
+    build_pack_b(pack_b_zip, pub_dir, key_dir, jpg_quality=80)
+    build_pack_c(pack_c_zip)
 
     if args.plain_only:
         print("Built plaintext Codex packs cleanly in", TMP_OUT)
@@ -215,6 +250,7 @@ def main():
     for zpath, enc_name in [
         (pack_a_zip, "pack_codex_report_bundle.zip.enc"),
         (pack_b_zip, "pack_codex_multimodel_sheets.zip.enc"),
+        (pack_c_zip, "pack_codex_raw_3view_images.zip.enc"),
     ]:
         enc_bytes = encrypt_bytes(zpath.read_bytes(), pw)
         dst = args.enc_out_dir / enc_name

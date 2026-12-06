@@ -353,68 +353,48 @@
         </div>
       </div>
 
-      <!-- Primary Codex Packs (Pack A & Pack B) -->
-      <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:12px; margin-bottom:14px;">
+      <!-- Primary Codex Packs (Pack A, Pack B, Pack C — all encrypted with current passphrase) -->
+      <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:12px; margin-bottom:14px;">
         <div style="background:var(--bg); border:1.5px solid var(--cobalt); border-radius:var(--radius-sm); padding:14px; display:flex; flex-direction:column; gap:8px;">
-          <div style="font-size:0.72rem; font-family:var(--font-mono); color:var(--cobalt); font-weight:700;">PACK A · レポート文面・全画像・スクリプト完全一式</div>
-          <div style="font-weight:700; font-size:0.92rem;">公開サイト全ソース ＋ 全552画像 ＋ 9モデル生ログ ＋ Codex手順書</div>
-          <div style="font-size:0.78rem; color:var(--ink-muted); line-height:1.55; flex:1;">
-            ・公開文面ソース：<code>docs/index.html</code> / <code>style.css</code> / <code>app.js</code> / <code>benchmark_data.json</code> / <code>README.md</code><br>
+          <div style="font-size:0.72rem; font-family:var(--font-mono); color:var(--cobalt); font-weight:700;">PACK A · 文面・全画像・スクリプト一式</div>
+          <div style="font-weight:700; font-size:0.9rem;">公開サイト全ソース ＋ 552画像 ＋ 9モデル生ログ</div>
+          <div style="font-size:0.77rem; color:var(--ink-muted); line-height:1.55; flex:1;">
+            ・公開文面：<code>docs/index.html</code> / <code>style.css</code> / <code>app.js</code> / <code>benchmark_data.json</code> / <code>README.md</code><br>
             ・レポート使用全画像：<code>docs/assets/</code>（型番220＋部品260＋デモ72＝全552枚）<br>
-            ・全9モデル＆Claude生結果 ＋ 全スクリプト ＋ <code>CODEX_EVAL_GUIDE.md</code>
+            ・9モデル＆Claude生結果 ＋ 全スクリプト ＋ <code>CODEX_EVAL_GUIDE.md</code>
           </div>
-          <button type="button" class="dl-pack-btn" data-enc-url="downloads/pack_codex_report_bundle.zip.enc" data-save-name="gunpla_codex_report_and_assets.zip" style="padding:9px 12px; font-size:0.82rem; font-weight:700; color:#fff; background:var(--cobalt); border:none; border-radius:5px; cursor:pointer; font-family:inherit;">
-            Pack A を復号ダウンロード（約8 MB・文面・全画像・スクリプト）
+          <button type="button" class="dl-pack-btn" data-enc-url="downloads/pack_codex_report_bundle.zip.enc" data-save-name="gunpla_codex_report_and_assets.zip" style="padding:9px 12px; font-size:0.81rem; font-weight:700; color:#fff; background:var(--cobalt); border:none; border-radius:5px; cursor:pointer; font-family:inherit;">
+            Pack A を復号ダウンロード（約8 MB）
           </button>
           <div class="dl-status" style="font-size:0.72rem; font-family:var(--font-mono); color:var(--ink-muted); min-height:1.1em;"></div>
         </div>
 
         <div style="background:var(--bg); border:1.5px solid var(--emerald); border-radius:var(--radius-sm); padding:14px; display:flex; flex-direction:column; gap:8px;">
-          <div style="font-size:0.72rem; font-family:var(--font-mono); color:var(--emerald); font-weight:700;">PACK B · 最新9モデル完全同一ブラインドシート＋採点キット</div>
-          <div style="font-weight:700; font-size:0.92rem;">型番120枚（3視点）＋ 部品100枚（原寸ランナー）＋ 自動採点スクリプト</div>
-          <div style="font-size:0.78rem; color:var(--ink-muted); line-height:1.55; flex:1;">
+          <div style="font-size:0.72rem; font-family:var(--font-mono); color:var(--emerald); font-weight:700;">PACK B · 最新9モデル同一シート＋採点キット</div>
+          <div style="font-weight:700; font-size:0.9rem;">型番120枚（3視点）＋ 部品100枚（原寸ランナー）</div>
+          <div style="font-size:0.77rem; color:var(--ink-muted); line-height:1.55; flex:1;">
             ・<code>blind_input/model_id/</code>：3視点シート120枚＋バッチJSON 4件（答えなし）<br>
             ・<code>blind_input/parts_id/</code>：原寸シート100枚＋バッチJSON 4件（答えなし）<br>
-            ・隔離済み <code>secret_keys/</code> ＋ ゼロ依存 <code>score_codex_results.py</code>（そのままレポート反映可）
+            ・隔離済み <code>secret_keys/</code> ＋ ゼロ依存 <code>score_codex_results.py</code>（そのまま反映可）
           </div>
-          <button type="button" class="dl-pack-btn" data-enc-url="downloads/pack_codex_multimodel_sheets.zip.enc" data-save-name="gunpla_codex_multimodel_sheets.zip" style="padding:9px 12px; font-size:0.82rem; font-weight:700; color:#fff; background:var(--emerald); border:none; border-radius:5px; cursor:pointer; font-family:inherit;">
-            Pack B を復号ダウンロード（約24 MB・最新シート220枚）
+          <button type="button" class="dl-pack-btn" data-enc-url="downloads/pack_codex_multimodel_sheets.zip.enc" data-save-name="gunpla_codex_multimodel_sheets.zip" style="padding:9px 12px; font-size:0.81rem; font-weight:700; color:#fff; background:var(--emerald); border:none; border-radius:5px; cursor:pointer; font-family:inherit;">
+            Pack B を復号ダウンロード（約24 MB）
           </button>
           <div class="dl-status" style="font-size:0.72rem; font-family:var(--font-mono); color:var(--ink-muted); min-height:1.1em;"></div>
         </div>
-      </div>
 
-      <!-- Legacy / Original Raw Image & Preprocessed Packs (Pack 1, 2, 3) -->
-      <div style="font-size:0.78rem; font-weight:700; color:var(--ink-muted); margin:10px 0 8px; letter-spacing:0.03em;">オリジナル高解像度画像・前処理済みデータ・旧 Pattern C 比較用アーカイブ</div>
-      <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(240px, 1fr)); gap:12px;">
-        <div style="background:var(--bg); border:1px solid var(--border); border-radius:var(--radius-sm); padding:13px; display:flex; flex-direction:column; gap:7px;">
-          <div style="font-size:0.71rem; font-family:var(--font-mono); color:var(--ink-muted); font-weight:700;">PACK 1 · 旧Pattern C 3種（約41 MB）</div>
-          <div style="font-weight:700; font-size:0.86rem;">生画像 / 赤輪郭線 / 減光背景 シート各120枚</div>
-          <div style="font-size:0.75rem; color:var(--ink-muted); line-height:1.5; flex:1;">Step 7 Top-5 1視点シート3種×120枚 ＋ Direct-100一覧4枚 ＋ <code>run_gpt_eval.py</code></div>
-          <button type="button" class="dl-pack-btn" data-enc-url="downloads/pack_sheets.zip.enc" data-save-name="gunpla_pattern_c_sheets_ready.zip" style="padding:8px 10px; font-size:0.79rem; font-weight:700; color:#fff; background:#334155; border:none; border-radius:5px; cursor:pointer; font-family:inherit;">
-            Pack 1 を復号ダウンロード
+        <div style="background:var(--bg); border:1.5px solid #334155; border-radius:var(--radius-sm); padding:14px; display:flex; flex-direction:column; gap:8px;">
+          <div style="font-size:0.72rem; font-family:var(--font-mono); color:#334155; font-weight:700;">PACK C · 高解像度 元画像フルセット（全680枚）</div>
+          <div style="font-weight:700; font-size:0.9rem;">型番3視点300枚＋評価100＋未知20＋部品260枚</div>
+          <div style="font-size:0.77rem; color:var(--ink-muted); line-height:1.55; flex:1;">
+            ・型番高解像度カタログ（正面/背面/斜め 各100枚＝300枚）＋評価100＋未知20<br>
+            ・部品実写ランナー80＋単体クエリ80＋説明書線画80＋未知部品20（260枚）<br>
+            ・独自シート生成や前処理実験を別PCで自由に行いたい方向け
+          </div>
+          <button type="button" class="dl-pack-btn" data-enc-url="downloads/pack_codex_raw_3view_images.zip.enc" data-save-name="gunpla_codex_raw_3view_images.zip" style="padding:9px 12px; font-size:0.81rem; font-weight:700; color:#fff; background:#334155; border:none; border-radius:5px; cursor:pointer; font-family:inherit;">
+            Pack C を復号ダウンロード（約35 MB）
           </button>
-          <div class="dl-status" style="font-size:0.71rem; font-family:var(--font-mono); color:var(--ink-muted); min-height:1.1em;"></div>
-        </div>
-
-        <div style="background:var(--bg); border:1px solid var(--border); border-radius:var(--radius-sm); padding:13px; display:flex; flex-direction:column; gap:7px;">
-          <div style="font-size:0.71rem; font-family:var(--font-mono); color:var(--ink-muted); font-weight:700;">PACK 2 · 元画像・マスク一式（約33 MB）</div>
-          <div style="font-weight:700; font-size:0.86rem;">カタログ3視点300枚＋評価100＋未知20＋マスク</div>
-          <div style="font-size:0.75rem; color:var(--ink-muted); line-height:1.5; flex:1;">型番カタログ正面/背面/斜め各100枚、評価クエリ100枚、未登録20枚、被写体マスクPNG 120枚</div>
-          <button type="button" class="dl-pack-btn" data-enc-url="downloads/pack_base.zip.enc" data-save-name="gunpla_base_images_and_masks.zip" style="padding:8px 10px; font-size:0.79rem; font-weight:700; color:#fff; background:#334155; border:none; border-radius:5px; cursor:pointer; font-family:inherit;">
-            Pack 2 を復号ダウンロード
-          </button>
-          <div class="dl-status" style="font-size:0.71rem; font-family:var(--font-mono); color:var(--ink-muted); min-height:1.1em;"></div>
-        </div>
-
-        <div style="background:var(--bg); border:1px solid var(--border); border-radius:var(--radius-sm); padding:13px; display:flex; flex-direction:column; gap:7px;">
-          <div style="font-size:0.71rem; font-family:var(--font-mono); color:var(--ink-muted); font-weight:700;">PACK 3 · 前処理済み画像640枚（約45 MB）</div>
-          <div style="font-weight:700; font-size:0.86rem;">BBoxクロップ＋輪郭強調5パターン全画像</div>
-          <div style="font-size:0.75rem; color:var(--ink-muted); line-height:1.5; flex:1;">BBoxクロップ・赤輪郭・減光背景・赤枠・減光線なし・光学ハローの全640枚</div>
-          <button type="button" class="dl-pack-btn" data-enc-url="downloads/pack_preproc.zip.enc" data-save-name="gunpla_preprocessed_contour_crop.zip" style="padding:8px 10px; font-size:0.79rem; font-weight:700; color:#fff; background:#334155; border:none; border-radius:5px; cursor:pointer; font-family:inherit;">
-            Pack 3 を復号ダウンロード
-          </button>
-          <div class="dl-status" style="font-size:0.71rem; font-family:var(--font-mono); color:var(--ink-muted); min-height:1.1em;"></div>
+          <div class="dl-status" style="font-size:0.72rem; font-family:var(--font-mono); color:var(--ink-muted); min-height:1.1em;"></div>
         </div>
       </div>
 

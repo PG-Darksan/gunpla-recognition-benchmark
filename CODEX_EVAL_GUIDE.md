@@ -8,11 +8,10 @@
 
 | パック | 保存ZIP名 | 主な収録内容 |
 |---|---|---|
-| **Pack A（文面・全画像・スクリプト一式）** | `gunpla_codex_report_and_assets.zip` | 公開レポート全ソース（`docs/index.html`, `style.css`, `app.js`, `data/benchmark_data.json`）、`README.md`、`CODEX_EVAL_GUIDE.md`、レポート搭載**全552枚の画像アセット（`docs/assets/`）**、全9モデル生出力（`experiments/multimodel_vlm/`）、Claude 13構成生結果、ビルド・採点スクリプト一式（`scripts/`） |
-| **Pack B（最新9モデル同一シート＋採点キット）** | `gunpla_codex_multimodel_sheets.zip` | **型番識別 3視点シート120枚（`blind_input/model_id/`）**、**部品識別 原寸ランナーシート100枚（`blind_input/parts_id/`）**、バッチJSON（各4分割・答えなし）、分離済み正解キー（`secret_keys/`）、ゼロ依存採点＆マージスクリプト（`score_codex_results.py`） |
-| **既存 Pack 1（旧Pattern C 3種）** | `gunpla_pattern_c_sheets_ready.zip` | Step 7 Top-5 1視点シート 120枚×3種（生画像 / 赤輪郭線 / 減光背景）＋ Direct-100 一覧4枚 ＋ `run_gpt_eval.py` |
-| **既存 Pack 2（元画像・マスク一式）** | `gunpla_base_images_and_masks.zip` | カタログ3視点 300枚 ＋ 評価100枚 ＋ 未登録20枚 ＋ 被写体マスクPNG 120枚 |
-| **既存 Pack 3（前処理済み画像一式）** | `gunpla_preprocessed_contour_crop.zip` | BBoxクロップ ＋ 輪郭強調5パターン 全640枚 |
+| **即時メモリZIP保存** | `gunpla_report_text_and_images.zip` | 公開レポート全ソース（`docs/index.html`, `style.css`, `app.js`, `data/benchmark_data.json`, `README.md`, `CODEX_EVAL_GUIDE.md`）＋ 搭載全552枚画像（追加通信なしでブラウザメモリから即生成） |
+| **Pack A（文面・全画像・スクリプト一式・約8 MB）** | `gunpla_codex_report_and_assets.zip` | 公開レポート全ソース、`docs/assets/` 全552枚、全9モデル生出力（`experiments/multimodel_vlm/`）、Claude 13構成生結果、ビルド・採点スクリプト一式（`scripts/`） |
+| **Pack B（最新9モデル同一シート＋採点キット・約24 MB）** | `gunpla_codex_multimodel_sheets.zip` | **型番識別 3視点シート120枚（`blind_input/model_id/`）**、**部品識別 原寸ランナーシート100枚（`blind_input/parts_id/`）**、バッチJSON（各4分割・答えなし）、分離済み正解キー（`secret_keys/`）、ゼロ依存採点＆マージスクリプト（`score_codex_results.py`） |
+| **Pack C（高解像度 元画像フルセット・約35 MB）** | `gunpla_codex_raw_3view_images.zip` | 型番高解像度3視点カタログ 300枚（正面/背面/斜め）＋ 評価100枚 ＋ 未登録20枚 ＋ 部品3ソース＆未登録 260枚（計680枚のオリジナル＆高解像度画像） |
 
 ---
 
