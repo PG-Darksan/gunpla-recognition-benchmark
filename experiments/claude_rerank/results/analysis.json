@@ -1,0 +1,1835 @@
+{
+ "published": {
+  "top1": 86,
+  "tiers": {
+   "T1_pose": 92.0,
+   "T2_closeup": 96.0,
+   "T3_wild_bg": 84.0,
+   "T4_hard_deg": 72.0
+  }
+ },
+ "configs": {
+  "opus-low": {
+   "oracle_published_or_claude": 90,
+   "hybrid_high_or_medium": 83,
+   "hybrid_high_or_small_margin": 82,
+   "suit_switch_rule": 86,
+   "suit_switch_rule_not_low_conf": 88,
+   "suit_switch_overrides": 9,
+   "hybrid_overrides": [
+    {
+     "q": "q083",
+     "kit": "K095",
+     "name": "RG ダブルオークアンタ",
+     "published": "RG ガンダムエクシア",
+     "claude": "RG ダブルオークアンタ",
+     "claude_correct": true
+    }
+   ],
+   "breaks": [
+    {
+     "q": "q006",
+     "kit": "HGUC シナンジュ",
+     "claude": "RG シナンジュ",
+     "same_group": true
+    },
+    {
+     "q": "q009",
+     "kit": "RG シナンジュ",
+     "claude": "HGUC シナンジュ",
+     "same_group": true
+    },
+    {
+     "q": "q012",
+     "kit": "RG MS-06S シャア専用ザク",
+     "claude": "MG MS-06S シャア専用ザク Ver.2.0",
+     "same_group": true
+    },
+    {
+     "q": "q017",
+     "kit": "RG MS-06F 量産型ザク",
+     "claude": "HGUC 量産型ザクII (REVIVE)",
+     "same_group": true
+    },
+    {
+     "q": "q021",
+     "kit": "MG ウイングガンダムゼロ EW Ver.Ka",
+     "claude": "RG ウイングガンダムゼロ EW",
+     "same_group": true
+    },
+    {
+     "q": "q024",
+     "kit": "HG ライジングフリーダムガンダム",
+     "claude": "HGCE ストライクフリーダムガンダム",
+     "same_group": true
+    },
+    {
+     "q": "q026",
+     "kit": "MG RX-0 ユニコーンガンダム",
+     "claude": "HGUC ユニコーンガンダム (ユニコーン)",
+     "same_group": true
+    },
+    {
+     "q": "q029",
+     "kit": "HG ガンダムエアリアル(改修型)",
+     "claude": "HGUC V2アサルトバスターガンダム",
+     "same_group": true
+    },
+    {
+     "q": "q031",
+     "kit": "RG フォースインパルスガンダム",
+     "claude": "HGCE フォースインパルスガンダム",
+     "same_group": true
+    },
+    {
+     "q": "q044",
+     "kit": "MG νガンダム Ver.Ka",
+     "claude": "RG νガンダム",
+     "same_group": true
+    },
+    {
+     "q": "q066",
+     "kit": "RG サザビー",
+     "claude": "RG シナンジュ",
+     "same_group": true
+    },
+    {
+     "q": "q074",
+     "kit": "MG RX-78-2 ガンダム Ver.3.0",
+     "claude": "RG RX-78-2 ガンダム Ver.2.0",
+     "same_group": true
+    },
+    {
+     "q": "q099",
+     "kit": "PG UNLEASHED RX-78-2 ガンダム",
+     "claude": "RG RX-78-2 ガンダム Ver.2.0",
+     "same_group": true
+    }
+   ]
+  },
+  "opus-medium": {
+   "oracle_published_or_claude": 90,
+   "hybrid_high_or_medium": 84,
+   "hybrid_high_or_small_margin": 81,
+   "suit_switch_rule": 87,
+   "suit_switch_rule_not_low_conf": 87,
+   "suit_switch_overrides": 9,
+   "hybrid_overrides": [
+    {
+     "q": "q083",
+     "kit": "K095",
+     "name": "RG ダブルオークアンタ",
+     "published": "RG ガンダムエクシア",
+     "claude": "RG ダブルオークアンタ",
+     "claude_correct": true
+    }
+   ],
+   "breaks": [
+    {
+     "q": "q006",
+     "kit": "HGUC シナンジュ",
+     "claude": "RG シナンジュ",
+     "same_group": true
+    },
+    {
+     "q": "q010",
+     "kit": "HGCE フォースインパルスガンダム",
+     "claude": "RG フォースインパルスガンダム",
+     "same_group": true
+    },
+    {
+     "q": "q012",
+     "kit": "RG MS-06S シャア専用ザク",
+     "claude": "MG MS-06S シャア専用ザク Ver.2.0",
+     "same_group": true
+    },
+    {
+     "q": "q013",
+     "kit": "RG Zガンダム",
+     "claude": "HGUC ゼータガンダム (REVIVE)",
+     "same_group": true
+    },
+    {
+     "q": "q017",
+     "kit": "RG MS-06F 量産型ザク",
+     "claude": "HGUC 量産型ザクII (REVIVE)",
+     "same_group": true
+    },
+    {
+     "q": "q021",
+     "kit": "MG ウイングガンダムゼロ EW Ver.Ka",
+     "claude": "RG ウイングガンダムゼロ EW",
+     "same_group": true
+    },
+    {
+     "q": "q029",
+     "kit": "HG ガンダムエアリアル(改修型)",
+     "claude": "HGUC V2アサルトバスターガンダム",
+     "same_group": true
+    },
+    {
+     "q": "q031",
+     "kit": "RG フォースインパルスガンダム",
+     "claude": "HGCE フォースインパルスガンダム",
+     "same_group": true
+    },
+    {
+     "q": "q044",
+     "kit": "MG νガンダム Ver.Ka",
+     "claude": "RG νガンダム",
+     "same_group": true
+    },
+    {
+     "q": "q066",
+     "kit": "RG サザビー",
+     "claude": "RG シナンジュ",
+     "same_group": true
+    },
+    {
+     "q": "q074",
+     "kit": "MG RX-78-2 ガンダム Ver.3.0",
+     "claude": "RG RX-78-2 ガンダム Ver.2.0",
+     "same_group": true
+    },
+    {
+     "q": "q099",
+     "kit": "PG UNLEASHED RX-78-2 ガンダム",
+     "claude": "RG RX-78-2 ガンダム Ver.2.0",
+     "same_group": true
+    }
+   ]
+  },
+  "opus-high": {
+   "oracle_published_or_claude": 89,
+   "hybrid_high_or_medium": 85,
+   "hybrid_high_or_small_margin": 78,
+   "suit_switch_rule": 86,
+   "suit_switch_rule_not_low_conf": 87,
+   "suit_switch_overrides": 11,
+   "hybrid_overrides": [
+    {
+     "q": "q083",
+     "kit": "K095",
+     "name": "RG ダブルオークアンタ",
+     "published": "RG ガンダムエクシア",
+     "claude": "RG ダブルオークアンタ",
+     "claude_correct": true
+    }
+   ],
+   "breaks": [
+    {
+     "q": "q006",
+     "kit": "HGUC シナンジュ",
+     "claude": "RG シナンジュ",
+     "same_group": true
+    },
+    {
+     "q": "q010",
+     "kit": "HGCE フォースインパルスガンダム",
+     "claude": "RG フォースインパルスガンダム",
+     "same_group": true
+    },
+    {
+     "q": "q012",
+     "kit": "RG MS-06S シャア専用ザク",
+     "claude": "HGUC シャア専用ザクII (REVIVE)",
+     "same_group": true
+    },
+    {
+     "q": "q013",
+     "kit": "RG Zガンダム",
+     "claude": "HGUC ゼータガンダム (REVIVE)",
+     "same_group": true
+    },
+    {
+     "q": "q017",
+     "kit": "RG MS-06F 量産型ザク",
+     "claude": "HGUC 量産型ザクII (REVIVE)",
+     "same_group": true
+    },
+    {
+     "q": "q024",
+     "kit": "HG ライジングフリーダムガンダム",
+     "claude": "HGCE ストライクフリーダムガンダム",
+     "same_group": true
+    },
+    {
+     "q": "q026",
+     "kit": "MG RX-0 ユニコーンガンダム",
+     "claude": "RG ユニコーンガンダム",
+     "same_group": true
+    },
+    {
+     "q": "q029",
+     "kit": "HG ガンダムエアリアル(改修型)",
+     "claude": "HGUC V2アサルトバスターガンダム",
+     "same_group": true
+    },
+    {
+     "q": "q031",
+     "kit": "RG フォースインパルスガンダム",
+     "claude": "HGCE フォースインパルスガンダム",
+     "same_group": true
+    },
+    {
+     "q": "q044",
+     "kit": "MG νガンダム Ver.Ka",
+     "claude": "RG νガンダム",
+     "same_group": true
+    },
+    {
+     "q": "q066",
+     "kit": "RG サザビー",
+     "claude": "RG シナンジュ",
+     "same_group": true
+    },
+    {
+     "q": "q068",
+     "kit": "HGUC RX-78-2 ガンダム (REVIVE)",
+     "claude": "RG RX-78-2 ガンダム Ver.2.0",
+     "same_group": true
+    },
+    {
+     "q": "q074",
+     "kit": "MG RX-78-2 ガンダム Ver.3.0",
+     "claude": "RG RX-78-2 ガンダム",
+     "same_group": true
+    },
+    {
+     "q": "q079",
+     "kit": "HGCE インフィニットジャスティス",
+     "claude": "HG インフィニットジャスティス弐式",
+     "same_group": false
+    },
+    {
+     "q": "q099",
+     "kit": "PG UNLEASHED RX-78-2 ガンダム",
+     "claude": "RG RX-78-2 ガンダム",
+     "same_group": true
+    }
+   ]
+  },
+  "opus-xhigh": {
+   "oracle_published_or_claude": 91,
+   "hybrid_high_or_medium": 87,
+   "hybrid_high_or_small_margin": 82,
+   "suit_switch_rule": 87,
+   "suit_switch_rule_not_low_conf": 87,
+   "suit_switch_overrides": 7,
+   "hybrid_overrides": [
+    {
+     "q": "q083",
+     "kit": "K095",
+     "name": "RG ダブルオークアンタ",
+     "published": "RG ガンダムエクシア",
+     "claude": "RG ダブルオークアンタ",
+     "claude_correct": true
+    }
+   ],
+   "breaks": [
+    {
+     "q": "q010",
+     "kit": "HGCE フォースインパルスガンダム",
+     "claude": "RG フォースインパルスガンダム",
+     "same_group": true
+    },
+    {
+     "q": "q012",
+     "kit": "RG MS-06S シャア専用ザク",
+     "claude": "MG MS-06S シャア専用ザク Ver.2.0",
+     "same_group": true
+    },
+    {
+     "q": "q013",
+     "kit": "RG Zガンダム",
+     "claude": "HGUC ゼータガンダム (REVIVE)",
+     "same_group": true
+    },
+    {
+     "q": "q017",
+     "kit": "RG MS-06F 量産型ザク",
+     "claude": "HGUC 量産型ザクII (REVIVE)",
+     "same_group": true
+    },
+    {
+     "q": "q021",
+     "kit": "MG ウイングガンダムゼロ EW Ver.Ka",
+     "claude": "RG ウイングガンダムゼロ EW",
+     "same_group": true
+    },
+    {
+     "q": "q024",
+     "kit": "HG ライジングフリーダムガンダム",
+     "claude": "HGCE ストライクフリーダムガンダム",
+     "same_group": true
+    },
+    {
+     "q": "q026",
+     "kit": "MG RX-0 ユニコーンガンダム",
+     "claude": "HGUC ユニコーンガンダム (ユニコーン)",
+     "same_group": true
+    },
+    {
+     "q": "q029",
+     "kit": "HG ガンダムエアリアル(改修型)",
+     "claude": "HGUC V2アサルトバスターガンダム",
+     "same_group": true
+    },
+    {
+     "q": "q031",
+     "kit": "RG フォースインパルスガンダム",
+     "claude": "HGCE フォースインパルスガンダム",
+     "same_group": true
+    },
+    {
+     "q": "q044",
+     "kit": "MG νガンダム Ver.Ka",
+     "claude": "RG νガンダム",
+     "same_group": true
+    },
+    {
+     "q": "q066",
+     "kit": "RG サザビー",
+     "claude": "HGUC シナンジュ",
+     "same_group": true
+    },
+    {
+     "q": "q068",
+     "kit": "HGUC RX-78-2 ガンダム (REVIVE)",
+     "claude": "MG RX-78-2 ガンダム Ver.3.0",
+     "same_group": true
+    },
+    {
+     "q": "q099",
+     "kit": "PG UNLEASHED RX-78-2 ガンダム",
+     "claude": "MG RX-78-2 ガンダム Ver.3.0",
+     "same_group": true
+    }
+   ]
+  },
+  "opus-max": {
+   "oracle_published_or_claude": 92,
+   "hybrid_high_or_medium": 88,
+   "hybrid_high_or_small_margin": 86,
+   "suit_switch_rule": 88,
+   "suit_switch_rule_not_low_conf": 89,
+   "suit_switch_overrides": 7,
+   "hybrid_overrides": [
+    {
+     "q": "q083",
+     "kit": "K095",
+     "name": "RG ダブルオークアンタ",
+     "published": "RG ガンダムエクシア",
+     "claude": "RG ダブルオークアンタ",
+     "claude_correct": true
+    }
+   ],
+   "breaks": [
+    {
+     "q": "q009",
+     "kit": "RG シナンジュ",
+     "claude": "HGUC シナンジュ",
+     "same_group": true
+    },
+    {
+     "q": "q010",
+     "kit": "HGCE フォースインパルスガンダム",
+     "claude": "RG フォースインパルスガンダム",
+     "same_group": true
+    },
+    {
+     "q": "q012",
+     "kit": "RG MS-06S シャア専用ザク",
+     "claude": "MG MS-06S シャア専用ザク Ver.2.0",
+     "same_group": true
+    },
+    {
+     "q": "q013",
+     "kit": "RG Zガンダム",
+     "claude": "HGUC ゼータガンダム (REVIVE)",
+     "same_group": true
+    },
+    {
+     "q": "q017",
+     "kit": "RG MS-06F 量産型ザク",
+     "claude": "HGUC 量産型ザクII (REVIVE)",
+     "same_group": true
+    },
+    {
+     "q": "q031",
+     "kit": "RG フォースインパルスガンダム",
+     "claude": "HGCE フォースインパルスガンダム",
+     "same_group": true
+    },
+    {
+     "q": "q044",
+     "kit": "MG νガンダム Ver.Ka",
+     "claude": "HGUC RX-93 νガンダム",
+     "same_group": true
+    },
+    {
+     "q": "q066",
+     "kit": "RG サザビー",
+     "claude": "HGUC シナンジュ",
+     "same_group": true
+    },
+    {
+     "q": "q099",
+     "kit": "PG UNLEASHED RX-78-2 ガンダム",
+     "claude": "RG RX-78-2 ガンダム Ver.2.0",
+     "same_group": true
+    }
+   ]
+  },
+  "sonnet-low": {
+   "oracle_published_or_claude": 88,
+   "hybrid_high_or_medium": 85,
+   "hybrid_high_or_small_margin": 81,
+   "suit_switch_rule": 88,
+   "suit_switch_rule_not_low_conf": 87,
+   "suit_switch_overrides": 6,
+   "hybrid_overrides": [
+    {
+     "q": "q083",
+     "kit": "K095",
+     "name": "RG ダブルオークアンタ",
+     "published": "RG ガンダムエクシア",
+     "claude": "RG ダブルオークアンタ",
+     "claude_correct": true
+    }
+   ],
+   "breaks": [
+    {
+     "q": "q006",
+     "kit": "HGUC シナンジュ",
+     "claude": "RG シナンジュ",
+     "same_group": true
+    },
+    {
+     "q": "q012",
+     "kit": "RG MS-06S シャア専用ザク",
+     "claude": "HGUC シャア専用ザクII (REVIVE)",
+     "same_group": true
+    },
+    {
+     "q": "q017",
+     "kit": "RG MS-06F 量産型ザク",
+     "claude": "HGUC 量産型ザクII (REVIVE)",
+     "same_group": true
+    },
+    {
+     "q": "q021",
+     "kit": "MG ウイングガンダムゼロ EW Ver.Ka",
+     "claude": "RG ウイングガンダムゼロ EW",
+     "same_group": true
+    },
+    {
+     "q": "q031",
+     "kit": "RG フォースインパルスガンダム",
+     "claude": "HGCE フォースインパルスガンダム",
+     "same_group": true
+    },
+    {
+     "q": "q036",
+     "kit": "HGUC RX-78-2 ガンダム (旧版)",
+     "claude": "MG RX-78-2 ガンダム Ver.3.0",
+     "same_group": true
+    },
+    {
+     "q": "q044",
+     "kit": "MG νガンダム Ver.Ka",
+     "claude": "RG νガンダム",
+     "same_group": true
+    },
+    {
+     "q": "q054",
+     "kit": "HGUC 量産型ザクII (REVIVE)",
+     "claude": "RG MS-06F 量産型ザク",
+     "same_group": true
+    },
+    {
+     "q": "q066",
+     "kit": "RG サザビー",
+     "claude": "HGUC サザビー",
+     "same_group": true
+    },
+    {
+     "q": "q074",
+     "kit": "MG RX-78-2 ガンダム Ver.3.0",
+     "claude": "RG RX-78-2 ガンダム",
+     "same_group": true
+    },
+    {
+     "q": "q099",
+     "kit": "PG UNLEASHED RX-78-2 ガンダム",
+     "claude": "HGUC RX-78-2 ガンダム (REVIVE)",
+     "same_group": true
+    }
+   ]
+  },
+  "sonnet-medium": {
+   "oracle_published_or_claude": 90,
+   "hybrid_high_or_medium": 85,
+   "hybrid_high_or_small_margin": 82,
+   "suit_switch_rule": 87,
+   "suit_switch_rule_not_low_conf": 87,
+   "suit_switch_overrides": 8,
+   "hybrid_overrides": [
+    {
+     "q": "q083",
+     "kit": "K095",
+     "name": "RG ダブルオークアンタ",
+     "published": "RG ガンダムエクシア",
+     "claude": "RG ダブルオークアンタ",
+     "claude_correct": true
+    }
+   ],
+   "breaks": [
+    {
+     "q": "q004",
+     "kit": "HGCE フリーダムガンダム",
+     "claude": "HG ライジングフリーダムガンダム",
+     "same_group": true
+    },
+    {
+     "q": "q006",
+     "kit": "HGUC シナンジュ",
+     "claude": "RG シナンジュ",
+     "same_group": true
+    },
+    {
+     "q": "q012",
+     "kit": "RG MS-06S シャア専用ザク",
+     "claude": "HGUC シャア専用ザクII (REVIVE)",
+     "same_group": true
+    },
+    {
+     "q": "q017",
+     "kit": "RG MS-06F 量産型ザク",
+     "claude": "HGUC 量産型ザクII (REVIVE)",
+     "same_group": true
+    },
+    {
+     "q": "q026",
+     "kit": "MG RX-0 ユニコーンガンダム",
+     "claude": "HGUC ユニコーンガンダム (ユニコーン)",
+     "same_group": true
+    },
+    {
+     "q": "q031",
+     "kit": "RG フォースインパルスガンダム",
+     "claude": "HGCE フォースインパルスガンダム",
+     "same_group": true
+    },
+    {
+     "q": "q036",
+     "kit": "HGUC RX-78-2 ガンダム (旧版)",
+     "claude": "MG RX-78-2 ガンダム Ver.3.0",
+     "same_group": true
+    },
+    {
+     "q": "q044",
+     "kit": "MG νガンダム Ver.Ka",
+     "claude": "RG νガンダム",
+     "same_group": true
+    },
+    {
+     "q": "q066",
+     "kit": "RG サザビー",
+     "claude": "HGUC シナンジュ",
+     "same_group": true
+    },
+    {
+     "q": "q074",
+     "kit": "MG RX-78-2 ガンダム Ver.3.0",
+     "claude": "RG RX-78-2 ガンダム",
+     "same_group": true
+    },
+    {
+     "q": "q079",
+     "kit": "HGCE インフィニットジャスティス",
+     "claude": "HG インフィニットジャスティス弐式",
+     "same_group": false
+    },
+    {
+     "q": "q099",
+     "kit": "PG UNLEASHED RX-78-2 ガンダム",
+     "claude": "RG RX-78-2 ガンダム",
+     "same_group": true
+    }
+   ]
+  },
+  "sonnet-high": {
+   "oracle_published_or_claude": 92,
+   "hybrid_high_or_medium": 87,
+   "hybrid_high_or_small_margin": 85,
+   "suit_switch_rule": 89,
+   "suit_switch_rule_not_low_conf": 88,
+   "suit_switch_overrides": 9,
+   "hybrid_overrides": [
+    {
+     "q": "q083",
+     "kit": "K095",
+     "name": "RG ダブルオークアンタ",
+     "published": "RG ガンダムエクシア",
+     "claude": "RG ダブルオークアンタ",
+     "claude_correct": true
+    }
+   ],
+   "breaks": [
+    {
+     "q": "q006",
+     "kit": "HGUC シナンジュ",
+     "claude": "RG シナンジュ",
+     "same_group": true
+    },
+    {
+     "q": "q013",
+     "kit": "RG Zガンダム",
+     "claude": "HGUC ゼータガンダム (REVIVE)",
+     "same_group": true
+    },
+    {
+     "q": "q016",
+     "kit": "HGUC シャア専用ザクII (REVIVE)",
+     "claude": "RG MS-06S シャア専用ザク",
+     "same_group": true
+    },
+    {
+     "q": "q017",
+     "kit": "RG MS-06F 量産型ザク",
+     "claude": "HGUC 量産型ザクII (REVIVE)",
+     "same_group": true
+    },
+    {
+     "q": "q021",
+     "kit": "MG ウイングガンダムゼロ EW Ver.Ka",
+     "claude": "RG ウイングガンダムゼロ EW",
+     "same_group": true
+    },
+    {
+     "q": "q026",
+     "kit": "MG RX-0 ユニコーンガンダム",
+     "claude": "HGUC ユニコーンガンダム (ユニコーン)",
+     "same_group": true
+    },
+    {
+     "q": "q031",
+     "kit": "RG フォースインパルスガンダム",
+     "claude": "HGCE フォースインパルスガンダム",
+     "same_group": true
+    },
+    {
+     "q": "q036",
+     "kit": "HGUC RX-78-2 ガンダム (旧版)",
+     "claude": "MG RX-78-2 ガンダム Ver.3.0",
+     "same_group": true
+    },
+    {
+     "q": "q044",
+     "kit": "MG νガンダム Ver.Ka",
+     "claude": "RG νガンダム",
+     "same_group": true
+    },
+    {
+     "q": "q066",
+     "kit": "RG サザビー",
+     "claude": "RG シナンジュ",
+     "same_group": true
+    },
+    {
+     "q": "q074",
+     "kit": "MG RX-78-2 ガンダム Ver.3.0",
+     "claude": "RG RX-78-2 ガンダム",
+     "same_group": true
+    },
+    {
+     "q": "q099",
+     "kit": "PG UNLEASHED RX-78-2 ガンダム",
+     "claude": "RG RX-78-2 ガンダム",
+     "same_group": true
+    }
+   ]
+  },
+  "sonnet-xhigh": {
+   "oracle_published_or_claude": 92,
+   "hybrid_high_or_medium": 87,
+   "hybrid_high_or_small_margin": 85,
+   "suit_switch_rule": 89,
+   "suit_switch_rule_not_low_conf": 89,
+   "suit_switch_overrides": 8,
+   "hybrid_overrides": [
+    {
+     "q": "q083",
+     "kit": "K095",
+     "name": "RG ダブルオークアンタ",
+     "published": "RG ガンダムエクシア",
+     "claude": "RG ダブルオークアンタ",
+     "claude_correct": true
+    }
+   ],
+   "breaks": [
+    {
+     "q": "q004",
+     "kit": "HGCE フリーダムガンダム",
+     "claude": "HGCE ストライクフリーダムガンダム",
+     "same_group": true
+    },
+    {
+     "q": "q006",
+     "kit": "HGUC シナンジュ",
+     "claude": "RG シナンジュ",
+     "same_group": true
+    },
+    {
+     "q": "q012",
+     "kit": "RG MS-06S シャア専用ザク",
+     "claude": "HGUC シャア専用ザクII (REVIVE)",
+     "same_group": true
+    },
+    {
+     "q": "q017",
+     "kit": "RG MS-06F 量産型ザク",
+     "claude": "HGUC 量産型ザクII (REVIVE)",
+     "same_group": true
+    },
+    {
+     "q": "q026",
+     "kit": "MG RX-0 ユニコーンガンダム",
+     "claude": "RG ユニコーンガンダム",
+     "same_group": true
+    },
+    {
+     "q": "q031",
+     "kit": "RG フォースインパルスガンダム",
+     "claude": "HGCE フォースインパルスガンダム",
+     "same_group": true
+    },
+    {
+     "q": "q036",
+     "kit": "HGUC RX-78-2 ガンダム (旧版)",
+     "claude": "MG RX-78-2 ガンダム Ver.3.0",
+     "same_group": true
+    },
+    {
+     "q": "q044",
+     "kit": "MG νガンダム Ver.Ka",
+     "claude": "RG νガンダム",
+     "same_group": true
+    },
+    {
+     "q": "q066",
+     "kit": "RG サザビー",
+     "claude": "RG シナンジュ",
+     "same_group": true
+    },
+    {
+     "q": "q074",
+     "kit": "MG RX-78-2 ガンダム Ver.3.0",
+     "claude": "RG RX-78-2 ガンダム",
+     "same_group": true
+    },
+    {
+     "q": "q099",
+     "kit": "PG UNLEASHED RX-78-2 ガンダム",
+     "claude": "HGUC RX-78-2 ガンダム (REVIVE)",
+     "same_group": true
+    }
+   ]
+  },
+  "sonnet-max": {
+   "oracle_published_or_claude": 91,
+   "hybrid_high_or_medium": 87,
+   "hybrid_high_or_small_margin": 83,
+   "suit_switch_rule": 85,
+   "suit_switch_rule_not_low_conf": 88,
+   "suit_switch_overrides": 10,
+   "hybrid_overrides": [
+    {
+     "q": "q083",
+     "kit": "K095",
+     "name": "RG ダブルオークアンタ",
+     "published": "RG ガンダムエクシア",
+     "claude": "RG ダブルオークアンタ",
+     "claude_correct": true
+    }
+   ],
+   "breaks": [
+    {
+     "q": "q006",
+     "kit": "HGUC シナンジュ",
+     "claude": "RG シナンジュ",
+     "same_group": true
+    },
+    {
+     "q": "q010",
+     "kit": "HGCE フォースインパルスガンダム",
+     "claude": "RG フォースインパルスガンダム",
+     "same_group": true
+    },
+    {
+     "q": "q017",
+     "kit": "RG MS-06F 量産型ザク",
+     "claude": "HGUC 量産型ザクII (REVIVE)",
+     "same_group": true
+    },
+    {
+     "q": "q024",
+     "kit": "HG ライジングフリーダムガンダム",
+     "claude": "RG Hi-νガンダム",
+     "same_group": true
+    },
+    {
+     "q": "q026",
+     "kit": "MG RX-0 ユニコーンガンダム",
+     "claude": "HGUC ユニコーンガンダム (ユニコーン)",
+     "same_group": true
+    },
+    {
+     "q": "q028",
+     "kit": "HGCE デスティニーガンダム",
+     "claude": "RG デスティニーガンダム",
+     "same_group": true
+    },
+    {
+     "q": "q029",
+     "kit": "HG ガンダムエアリアル(改修型)",
+     "claude": "HGAC ウイングガンダム",
+     "same_group": true
+    },
+    {
+     "q": "q031",
+     "kit": "RG フォースインパルスガンダム",
+     "claude": "HGCE フォースインパルスガンダム",
+     "same_group": true
+    },
+    {
+     "q": "q036",
+     "kit": "HGUC RX-78-2 ガンダム (旧版)",
+     "claude": "MG RX-78-2 ガンダム Ver.3.0",
+     "same_group": true
+    },
+    {
+     "q": "q044",
+     "kit": "MG νガンダム Ver.Ka",
+     "claude": "RG νガンダム",
+     "same_group": true
+    },
+    {
+     "q": "q066",
+     "kit": "RG サザビー",
+     "claude": "HGUC シナンジュ",
+     "same_group": true
+    },
+    {
+     "q": "q068",
+     "kit": "HGUC RX-78-2 ガンダム (REVIVE)",
+     "claude": "RG RX-78-2 ガンダム Ver.2.0",
+     "same_group": true
+    },
+    {
+     "q": "q074",
+     "kit": "MG RX-78-2 ガンダム Ver.3.0",
+     "claude": "RG RX-78-2 ガンダム",
+     "same_group": true
+    },
+    {
+     "q": "q090",
+     "kit": "HGUC ユニコーンガンダム (デストロイ)",
+     "claude": "HGUC ナラティブガンダム C装備",
+     "same_group": true
+    },
+    {
+     "q": "q099",
+     "kit": "PG UNLEASHED RX-78-2 ガンダム",
+     "claude": "RG RX-78-2 ガンダム Ver.2.0",
+     "same_group": true
+    }
+   ]
+  },
+  "haiku-low": {
+   "oracle_published_or_claude": 90,
+   "hybrid_high_or_medium": 65,
+   "hybrid_high_or_small_margin": 69,
+   "suit_switch_rule": 71,
+   "suit_switch_rule_not_low_conf": 78,
+   "suit_switch_overrides": 20,
+   "hybrid_overrides": [
+    {
+     "q": "q008",
+     "kit": "K004",
+     "name": "RG RX-78-2 ガンダム Ver.2.0",
+     "published": "MG フルアーマー・ガンダム Ver.Ka (TB版)",
+     "claude": "RG エールストライクガンダム",
+     "claude_correct": false
+    }
+   ],
+   "breaks": [
+    {
+     "q": "q004",
+     "kit": "HGCE フリーダムガンダム",
+     "claude": "HGCE ストライクフリーダムガンダム",
+     "same_group": true
+    },
+    {
+     "q": "q006",
+     "kit": "HGUC シナンジュ",
+     "claude": "RG シナンジュ",
+     "same_group": true
+    },
+    {
+     "q": "q010",
+     "kit": "HGCE フォースインパルスガンダム",
+     "claude": "RG フォースインパルスガンダム",
+     "same_group": true
+    },
+    {
+     "q": "q011",
+     "kit": "HGAC ガンダムヘビーアームズ",
+     "claude": "RG サザビー",
+     "same_group": false
+    },
+    {
+     "q": "q012",
+     "kit": "RG MS-06S シャア専用ザク",
+     "claude": "MG MS-06S シャア専用ザク Ver.2.0",
+     "same_group": true
+    },
+    {
+     "q": "q013",
+     "kit": "RG Zガンダム",
+     "claude": "MG ゼータガンダム Ver.Ka",
+     "same_group": true
+    },
+    {
+     "q": "q015",
+     "kit": "HGUC ガンダムMk-II (エゥーゴ仕様)",
+     "claude": "HGUC ガンダムMk-II (ティターンズ仕様)",
+     "same_group": true
+    },
+    {
+     "q": "q016",
+     "kit": "HGUC シャア専用ザクII (REVIVE)",
+     "claude": "MG MS-06S シャア専用ザク Ver.2.0",
+     "same_group": true
+    },
+    {
+     "q": "q017",
+     "kit": "RG MS-06F 量産型ザク",
+     "claude": "HGUC 量産型ザクII (REVIVE)",
+     "same_group": true
+    },
+    {
+     "q": "q020",
+     "kit": "HG ガンダムルブリス",
+     "claude": "HG ガンダムシュバルゼッテ",
+     "same_group": true
+    },
+    {
+     "q": "q021",
+     "kit": "MG ウイングガンダムゼロ EW Ver.Ka",
+     "claude": "RG ウイングガンダムゼロ EW",
+     "same_group": true
+    },
+    {
+     "q": "q024",
+     "kit": "HG ライジングフリーダムガンダム",
+     "claude": "MG ガンダムヴィダール",
+     "same_group": true
+    },
+    {
+     "q": "q026",
+     "kit": "MG RX-0 ユニコーンガンダム",
+     "claude": "HGUC ユニコーンガンダム (ユニコーン)",
+     "same_group": true
+    },
+    {
+     "q": "q027",
+     "kit": "HGUC ユニコーンガンダム (ユニコーン)",
+     "claude": "RG ユニコーンガンダム",
+     "same_group": true
+    },
+    {
+     "q": "q028",
+     "kit": "HGCE デスティニーガンダム",
+     "claude": "RG デスティニーガンダム",
+     "same_group": true
+    },
+    {
+     "q": "q036",
+     "kit": "HGUC RX-78-2 ガンダム (旧版)",
+     "claude": "RG RX-78-2 ガンダム",
+     "same_group": true
+    },
+    {
+     "q": "q040",
+     "kit": "HG インフィニットジャスティス弐式",
+     "claude": "HGCE インフィニットジャスティス",
+     "same_group": false
+    },
+    {
+     "q": "q047",
+     "kit": "HGUC バーザム",
+     "claude": "HGUC ガンダムMk-II (ティターンズ仕様)",
+     "same_group": false
+    },
+    {
+     "q": "q048",
+     "kit": "HG ダリルバルデ",
+     "claude": "HG インフィニットジャスティス弐式",
+     "same_group": false
+    },
+    {
+     "q": "q051",
+     "kit": "HGUC 百式 (REVIVE)",
+     "claude": "MG 百式 Ver.2.0",
+     "same_group": true
+    },
+    {
+     "q": "q052",
+     "kit": "RG トールギス EW",
+     "claude": "MG ガンダムバルバトス",
+     "same_group": false
+    },
+    {
+     "q": "q054",
+     "kit": "HGUC 量産型ザクII (REVIVE)",
+     "claude": "RG MS-06F 量産型ザク",
+     "same_group": true
+    },
+    {
+     "q": "q055",
+     "kit": "RG シャイニングガンダム",
+     "claude": "RG ダブルオーライザー",
+     "same_group": false
+    },
+    {
+     "q": "q060",
+     "kit": "RG νガンダム",
+     "claude": "MG νガンダム Ver.Ka",
+     "same_group": true
+    },
+    {
+     "q": "q061",
+     "kit": "HGUC V2アサルトバスターガンダム",
+     "claude": "HG ガンダムエアリアル(改修型)",
+     "same_group": false
+    },
+    {
+     "q": "q064",
+     "kit": "HGUC MSM-07 ズゴック (量産型)",
+     "claude": "HGUC ガンダムMk-II (エゥーゴ仕様)",
+     "same_group": true
+    },
+    {
+     "q": "q066",
+     "kit": "RG サザビー",
+     "claude": "RG シナンジュ",
+     "same_group": true
+    },
+    {
+     "q": "q067",
+     "kit": "MG ジム・スナイパーII",
+     "claude": "HGUC ギャン (REVIVE)",
+     "same_group": false
+    },
+    {
+     "q": "q068",
+     "kit": "HGUC RX-78-2 ガンダム (REVIVE)",
+     "claude": "RG RX-78-2 ガンダム",
+     "same_group": true
+    },
+    {
+     "q": "q069",
+     "kit": "HGUC ガンキャノン (REVIVE)",
+     "claude": "HGUC シャア専用ザクII (REVIVE)",
+     "same_group": false
+    },
+    {
+     "q": "q072",
+     "kit": "HGUC クシャトリヤ",
+     "claude": "HGUC シナンジュ",
+     "same_group": false
+    },
+    {
+     "q": "q074",
+     "kit": "MG RX-78-2 ガンダム Ver.3.0",
+     "claude": "RG RX-78-2 ガンダム",
+     "same_group": true
+    },
+    {
+     "q": "q078",
+     "kit": "MG プロヴィデンスガンダム",
+     "claude": "HG ガンダムキャリバーン",
+     "same_group": false
+    },
+    {
+     "q": "q081",
+     "kit": "HGUC メッサーF01型",
+     "claude": "RG サザビー",
+     "same_group": false
+    },
+    {
+     "q": "q088",
+     "kit": "HGUC ナイチンゲール",
+     "claude": "RG サザビー",
+     "same_group": false
+    },
+    {
+     "q": "q090",
+     "kit": "HGUC ユニコーンガンダム (デストロイ)",
+     "claude": "HGUC ユニコーンガンダム (ユニコーン)",
+     "same_group": true
+    },
+    {
+     "q": "q092",
+     "kit": "HGAC ウイングガンダムゼロ",
+     "claude": "RG ウイングガンダムゼロ EW",
+     "same_group": true
+    },
+    {
+     "q": "q095",
+     "kit": "MG ガンダムヴィダール",
+     "claude": "HG ガンダムファラクト",
+     "same_group": false
+    },
+    {
+     "q": "q096",
+     "kit": "HG ガンダムキャリバーン",
+     "claude": "HG ガンダムルブリス",
+     "same_group": true
+    },
+    {
+     "q": "q097",
+     "kit": "HGUC ゼータガンダム (REVIVE)",
+     "claude": "MG ゼータガンダム Ver.Ka",
+     "same_group": true
+    },
+    {
+     "q": "q099",
+     "kit": "PG UNLEASHED RX-78-2 ガンダム",
+     "claude": "RG RX-78-2 ガンダム",
+     "same_group": true
+    },
+    {
+     "q": "q100",
+     "kit": "HGUC RX-93 νガンダム",
+     "claude": "RG νガンダム",
+     "same_group": true
+    }
+   ]
+  },
+  "haiku-medium": {
+   "oracle_published_or_claude": 89,
+   "hybrid_high_or_medium": 64,
+   "hybrid_high_or_small_margin": 66,
+   "suit_switch_rule": 67,
+   "suit_switch_rule_not_low_conf": 75,
+   "suit_switch_overrides": 25,
+   "hybrid_overrides": [
+    {
+     "q": "q008",
+     "kit": "K004",
+     "name": "RG RX-78-2 ガンダム Ver.2.0",
+     "published": "MG フルアーマー・ガンダム Ver.Ka (TB版)",
+     "claude": "RG エールストライクガンダム",
+     "claude_correct": false
+    }
+   ],
+   "breaks": [
+    {
+     "q": "q004",
+     "kit": "HGCE フリーダムガンダム",
+     "claude": "RG ストライクフリーダムガンダム",
+     "same_group": true
+    },
+    {
+     "q": "q006",
+     "kit": "HGUC シナンジュ",
+     "claude": "RG シナンジュ",
+     "same_group": true
+    },
+    {
+     "q": "q009",
+     "kit": "RG シナンジュ",
+     "claude": "HGUC シナンジュ",
+     "same_group": true
+    },
+    {
+     "q": "q010",
+     "kit": "HGCE フォースインパルスガンダム",
+     "claude": "RG フォースインパルスガンダム",
+     "same_group": true
+    },
+    {
+     "q": "q011",
+     "kit": "HGAC ガンダムヘビーアームズ",
+     "claude": "HGUC メッサーF01型",
+     "same_group": false
+    },
+    {
+     "q": "q012",
+     "kit": "RG MS-06S シャア専用ザク",
+     "claude": "MG MS-06S シャア専用ザク Ver.2.0",
+     "same_group": true
+    },
+    {
+     "q": "q013",
+     "kit": "RG Zガンダム",
+     "claude": "MG ゼータガンダム Ver.Ka",
+     "same_group": true
+    },
+    {
+     "q": "q016",
+     "kit": "HGUC シャア専用ザクII (REVIVE)",
+     "claude": "MG MS-06S シャア専用ザク Ver.2.0",
+     "same_group": true
+    },
+    {
+     "q": "q017",
+     "kit": "RG MS-06F 量産型ザク",
+     "claude": "HGUC 量産型ザクII (REVIVE)",
+     "same_group": true
+    },
+    {
+     "q": "q021",
+     "kit": "MG ウイングガンダムゼロ EW Ver.Ka",
+     "claude": "RG ウイングガンダムゼロ EW",
+     "same_group": true
+    },
+    {
+     "q": "q024",
+     "kit": "HG ライジングフリーダムガンダム",
+     "claude": "MG ガンダムヴィダール",
+     "same_group": true
+    },
+    {
+     "q": "q026",
+     "kit": "MG RX-0 ユニコーンガンダム",
+     "claude": "RG ユニコーンガンダム",
+     "same_group": true
+    },
+    {
+     "q": "q027",
+     "kit": "HGUC ユニコーンガンダム (ユニコーン)",
+     "claude": "RG ユニコーンガンダム",
+     "same_group": true
+    },
+    {
+     "q": "q028",
+     "kit": "HGCE デスティニーガンダム",
+     "claude": "RG デスティニーガンダム",
+     "same_group": true
+    },
+    {
+     "q": "q029",
+     "kit": "HG ガンダムエアリアル(改修型)",
+     "claude": "HG ガンダムエアリアル",
+     "same_group": true
+    },
+    {
+     "q": "q030",
+     "kit": "RG クロスボーン・ガンダムX1",
+     "claude": "RG ウイングガンダムゼロ EW",
+     "same_group": false
+    },
+    {
+     "q": "q031",
+     "kit": "RG フォースインパルスガンダム",
+     "claude": "HGCE フォースインパルスガンダム",
+     "same_group": true
+    },
+    {
+     "q": "q036",
+     "kit": "HGUC RX-78-2 ガンダム (旧版)",
+     "claude": "MG RX-78-2 ガンダム Ver.3.0",
+     "same_group": true
+    },
+    {
+     "q": "q040",
+     "kit": "HG インフィニットジャスティス弐式",
+     "claude": "HGCE インフィニットジャスティス",
+     "same_group": false
+    },
+    {
+     "q": "q047",
+     "kit": "HGUC バーザム",
+     "claude": "HGUC ガンダムMk-II (ティターンズ仕様)",
+     "same_group": false
+    },
+    {
+     "q": "q048",
+     "kit": "HG ダリルバルデ",
+     "claude": "HG インフィニットジャスティス弐式",
+     "same_group": false
+    },
+    {
+     "q": "q049",
+     "kit": "RG アカツキガンダム (オオワシ装備)",
+     "claude": "RG シナンジュ",
+     "same_group": false
+    },
+    {
+     "q": "q051",
+     "kit": "HGUC 百式 (REVIVE)",
+     "claude": "MG 百式 Ver.2.0",
+     "same_group": true
+    },
+    {
+     "q": "q052",
+     "kit": "RG トールギス EW",
+     "claude": "RG クロスボーン・ガンダムX1",
+     "same_group": false
+    },
+    {
+     "q": "q054",
+     "kit": "HGUC 量産型ザクII (REVIVE)",
+     "claude": "RG MS-06F 量産型ザク",
+     "same_group": true
+    },
+    {
+     "q": "q055",
+     "kit": "RG シャイニングガンダム",
+     "claude": "RG ダブルオーライザー",
+     "same_group": false
+    },
+    {
+     "q": "q056",
+     "kit": "HGCE ストライクフリーダムガンダム",
+     "claude": "RG ストライクフリーダムガンダム",
+     "same_group": true
+    },
+    {
+     "q": "q066",
+     "kit": "RG サザビー",
+     "claude": "RG シナンジュ",
+     "same_group": true
+    },
+    {
+     "q": "q068",
+     "kit": "HGUC RX-78-2 ガンダム (REVIVE)",
+     "claude": "RG RX-78-2 ガンダム",
+     "same_group": true
+    },
+    {
+     "q": "q069",
+     "kit": "HGUC ガンキャノン (REVIVE)",
+     "claude": "HGUC シャア専用ザクII (REVIVE)",
+     "same_group": false
+    },
+    {
+     "q": "q070",
+     "kit": "HGUC 陸戦型ジム",
+     "claude": "MG フルアーマー・ガンダム Ver.Ka (TB版)",
+     "same_group": false
+    },
+    {
+     "q": "q072",
+     "kit": "HGUC クシャトリヤ",
+     "claude": "HGUC シナンジュ",
+     "same_group": false
+    },
+    {
+     "q": "q074",
+     "kit": "MG RX-78-2 ガンダム Ver.3.0",
+     "claude": "RG RX-78-2 ガンダム",
+     "same_group": true
+    },
+    {
+     "q": "q077",
+     "kit": "HGUC ムーンガンダム",
+     "claude": "RG シャイニングガンダム",
+     "same_group": false
+    },
+    {
+     "q": "q081",
+     "kit": "HGUC メッサーF01型",
+     "claude": "HG ダリルバルデ",
+     "same_group": false
+    },
+    {
+     "q": "q082",
+     "kit": "HG ガンダムファラクト",
+     "claude": "MG ガンダムヴィダール",
+     "same_group": false
+    },
+    {
+     "q": "q088",
+     "kit": "HGUC ナイチンゲール",
+     "claude": "RG サザビー",
+     "same_group": false
+    },
+    {
+     "q": "q089",
+     "kit": "HG イモータルジャスティスガンダム",
+     "claude": "RG フォースインパルスガンダム",
+     "same_group": false
+    },
+    {
+     "q": "q090",
+     "kit": "HGUC ユニコーンガンダム (デストロイ)",
+     "claude": "MG RX-0 ユニコーンガンダム",
+     "same_group": true
+    },
+    {
+     "q": "q091",
+     "kit": "HG ディランザ (グエル専用機)",
+     "claude": "HGUC メッサーF01型",
+     "same_group": false
+    },
+    {
+     "q": "q092",
+     "kit": "HGAC ウイングガンダムゼロ",
+     "claude": "RG ウイングガンダムゼロ EW",
+     "same_group": true
+    },
+    {
+     "q": "q095",
+     "kit": "MG ガンダムヴィダール",
+     "claude": "MG プロヴィデンスガンダム",
+     "same_group": false
+    },
+    {
+     "q": "q096",
+     "kit": "HG ガンダムキャリバーン",
+     "claude": "HG ガンダムエアリアル",
+     "same_group": true
+    },
+    {
+     "q": "q097",
+     "kit": "HGUC ゼータガンダム (REVIVE)",
+     "claude": "MG ゼータガンダム Ver.Ka",
+     "same_group": true
+    },
+    {
+     "q": "q098",
+     "kit": "HGCE エールストライクガンダム",
+     "claude": "RG エールストライクガンダム",
+     "same_group": true
+    },
+    {
+     "q": "q099",
+     "kit": "PG UNLEASHED RX-78-2 ガンダム",
+     "claude": "RG RX-78-2 ガンダム",
+     "same_group": true
+    },
+    {
+     "q": "q100",
+     "kit": "HGUC RX-93 νガンダム",
+     "claude": "RG νガンダム",
+     "same_group": true
+    }
+   ]
+  },
+  "haiku-high": {
+   "oracle_published_or_claude": 88,
+   "hybrid_high_or_medium": 69,
+   "hybrid_high_or_small_margin": 71,
+   "suit_switch_rule": 71,
+   "suit_switch_rule_not_low_conf": 76,
+   "suit_switch_overrides": 21,
+   "hybrid_overrides": [],
+   "breaks": [
+    {
+     "q": "q004",
+     "kit": "HGCE フリーダムガンダム",
+     "claude": "RG ストライクフリーダムガンダム",
+     "same_group": true
+    },
+    {
+     "q": "q006",
+     "kit": "HGUC シナンジュ",
+     "claude": "RG シナンジュ",
+     "same_group": true
+    },
+    {
+     "q": "q010",
+     "kit": "HGCE フォースインパルスガンダム",
+     "claude": "RG フォースインパルスガンダム",
+     "same_group": true
+    },
+    {
+     "q": "q011",
+     "kit": "HGAC ガンダムヘビーアームズ",
+     "claude": "HGUC メッサーF01型",
+     "same_group": false
+    },
+    {
+     "q": "q012",
+     "kit": "RG MS-06S シャア専用ザク",
+     "claude": "MG MS-06S シャア専用ザク Ver.2.0",
+     "same_group": true
+    },
+    {
+     "q": "q013",
+     "kit": "RG Zガンダム",
+     "claude": "MG ゼータガンダム Ver.Ka",
+     "same_group": true
+    },
+    {
+     "q": "q015",
+     "kit": "HGUC ガンダムMk-II (エゥーゴ仕様)",
+     "claude": "HGUC ガンダムMk-II (ティターンズ仕様)",
+     "same_group": true
+    },
+    {
+     "q": "q016",
+     "kit": "HGUC シャア専用ザクII (REVIVE)",
+     "claude": "MG MS-06S シャア専用ザク Ver.2.0",
+     "same_group": true
+    },
+    {
+     "q": "q017",
+     "kit": "RG MS-06F 量産型ザク",
+     "claude": "HGUC 量産型ザクII (REVIVE)",
+     "same_group": true
+    },
+    {
+     "q": "q024",
+     "kit": "HG ライジングフリーダムガンダム",
+     "claude": "MG ガンダムヴィダール",
+     "same_group": true
+    },
+    {
+     "q": "q027",
+     "kit": "HGUC ユニコーンガンダム (ユニコーン)",
+     "claude": "HGUC バンシィ (デストロイモード)",
+     "same_group": true
+    },
+    {
+     "q": "q028",
+     "kit": "HGCE デスティニーガンダム",
+     "claude": "RG デスティニーガンダム",
+     "same_group": true
+    },
+    {
+     "q": "q029",
+     "kit": "HG ガンダムエアリアル(改修型)",
+     "claude": "HG ガンダムエアリアル",
+     "same_group": true
+    },
+    {
+     "q": "q031",
+     "kit": "RG フォースインパルスガンダム",
+     "claude": "HGCE フォースインパルスガンダム",
+     "same_group": true
+    },
+    {
+     "q": "q032",
+     "kit": "RG ガンダムエクシア",
+     "claude": "RG ダブルオーライザー",
+     "same_group": true
+    },
+    {
+     "q": "q036",
+     "kit": "HGUC RX-78-2 ガンダム (旧版)",
+     "claude": "HGUC RX-78-2 ガンダム (REVIVE)",
+     "same_group": true
+    },
+    {
+     "q": "q044",
+     "kit": "MG νガンダム Ver.Ka",
+     "claude": "RG サザビー",
+     "same_group": true
+    },
+    {
+     "q": "q049",
+     "kit": "RG アカツキガンダム (オオワシ装備)",
+     "claude": "HGUC ナイチンゲール",
+     "same_group": false
+    },
+    {
+     "q": "q051",
+     "kit": "HGUC 百式 (REVIVE)",
+     "claude": "MG 百式 Ver.2.0",
+     "same_group": true
+    },
+    {
+     "q": "q056",
+     "kit": "HGCE ストライクフリーダムガンダム",
+     "claude": "MG フリーダムガンダム Ver.2.0",
+     "same_group": true
+    },
+    {
+     "q": "q059",
+     "kit": "HGUC ジオング",
+     "claude": "HGUC ギャン (REVIVE)",
+     "same_group": true
+    },
+    {
+     "q": "q067",
+     "kit": "MG ジム・スナイパーII",
+     "claude": "MG RX-0 ユニコーンガンダム",
+     "same_group": false
+    },
+    {
+     "q": "q068",
+     "kit": "HGUC RX-78-2 ガンダム (REVIVE)",
+     "claude": "PG UNLEASHED RX-78-2 ガンダム",
+     "same_group": true
+    },
+    {
+     "q": "q069",
+     "kit": "HGUC ガンキャノン (REVIVE)",
+     "claude": "HGUC シャア専用ザクII (REVIVE)",
+     "same_group": false
+    },
+    {
+     "q": "q072",
+     "kit": "HGUC クシャトリヤ",
+     "claude": "RG サザビー",
+     "same_group": false
+    },
+    {
+     "q": "q081",
+     "kit": "HGUC メッサーF01型",
+     "claude": "RG サザビー",
+     "same_group": false
+    },
+    {
+     "q": "q082",
+     "kit": "HG ガンダムファラクト",
+     "claude": "MG ガンダムヴィダール",
+     "same_group": false
+    },
+    {
+     "q": "q088",
+     "kit": "HGUC ナイチンゲール",
+     "claude": "RG サザビー",
+     "same_group": false
+    },
+    {
+     "q": "q090",
+     "kit": "HGUC ユニコーンガンダム (デストロイ)",
+     "claude": "HGUC ナラティブガンダム C装備",
+     "same_group": true
+    },
+    {
+     "q": "q091",
+     "kit": "HG ディランザ (グエル専用機)",
+     "claude": "HG ダリルバルデ",
+     "same_group": false
+    },
+    {
+     "q": "q092",
+     "kit": "HGAC ウイングガンダムゼロ",
+     "claude": "RG ウイングガンダムゼロ EW",
+     "same_group": true
+    },
+    {
+     "q": "q093",
+     "kit": "HGUC ペーネロペー",
+     "claude": "HGUC Ξガンダム",
+     "same_group": false
+    },
+    {
+     "q": "q095",
+     "kit": "MG ガンダムヴィダール",
+     "claude": "HG ガンダムファラクト",
+     "same_group": false
+    },
+    {
+     "q": "q096",
+     "kit": "HG ガンダムキャリバーン",
+     "claude": "HG ガンダムエアリアル",
+     "same_group": true
+    },
+    {
+     "q": "q097",
+     "kit": "HGUC ゼータガンダム (REVIVE)",
+     "claude": "MG ゼータガンダム Ver.Ka",
+     "same_group": true
+    },
+    {
+     "q": "q098",
+     "kit": "HGCE エールストライクガンダム",
+     "claude": "RG エールストライクガンダム",
+     "same_group": true
+    },
+    {
+     "q": "q099",
+     "kit": "PG UNLEASHED RX-78-2 ガンダム",
+     "claude": "RG RX-78-2 ガンダム",
+     "same_group": true
+    },
+    {
+     "q": "q100",
+     "kit": "HGUC RX-93 νガンダム",
+     "claude": "MG νガンダム Ver.Ka",
+     "same_group": true
+    }
+   ]
+  }
+ },
+ "ensembles": {
+  "opus": {
+   "configs": [
+    "opus-low",
+    "opus-medium",
+    "opus-high",
+    "opus-xhigh",
+    "opus-max"
+   ],
+   "all_efforts_agree": 77,
+   "majority_vote_top1": 77,
+   "unanimous_high_hybrid_top1": 87
+  },
+  "sonnet": {
+   "configs": [
+    "sonnet-low",
+    "sonnet-medium",
+    "sonnet-high",
+    "sonnet-xhigh",
+    "sonnet-max"
+   ],
+   "all_efforts_agree": 74,
+   "majority_vote_top1": 81,
+   "unanimous_high_hybrid_top1": 87
+  },
+  "haiku": {
+   "configs": [
+    "haiku-low",
+    "haiku-medium",
+    "haiku-high"
+   ],
+   "all_efforts_agree": 48,
+   "majority_vote_top1": 51,
+   "unanimous_high_hybrid_top1": 86
+  },
+  "opus+sonnet": {
+   "configs": [
+    "opus-low",
+    "opus-medium",
+    "opus-high",
+    "opus-xhigh",
+    "opus-max",
+    "sonnet-low",
+    "sonnet-medium",
+    "sonnet-high",
+    "sonnet-xhigh",
+    "sonnet-max"
+   ],
+   "majority_vote_top1": 82,
+   "unanimous_high_hybrid_top1": 87
+  },
+  "all": {
+   "configs": [
+    "opus-low",
+    "opus-medium",
+    "opus-high",
+    "opus-xhigh",
+    "opus-max",
+    "sonnet-low",
+    "sonnet-medium",
+    "sonnet-high",
+    "sonnet-xhigh",
+    "sonnet-max",
+    "haiku-low",
+    "haiku-medium",
+    "haiku-high"
+   ],
+   "majority_vote_top1": 78,
+   "unanimous_high_hybrid_top1": 86
+  }
+ }
+}

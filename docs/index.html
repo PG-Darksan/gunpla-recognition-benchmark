@@ -25,13 +25,13 @@
       <a href="#dataset">01 データ</a>
       <a href="#backbones">02 モデル</a>
       <a href="#ablation">03 改善8段</a>
-      <a href="#vlm">04 Gemini実測</a>
-      <a href="#m-adv-opt">04-B 追加検証</a>
+      <a href="#vlm">04 Gemini</a>
+      <a href="#m-adv-opt">04-B 追加</a>
+      <a href="#claude-rerank">04-C Claude</a>
       <a href="#errors">05 エラー</a>
       <a href="#openset">06 未知検知</a>
       <a href="#explorer">07 全100件</a>
       <a href="#architecture">08 設計</a>
-      <a href="#gpt-download" style="color:var(--cobalt);font-weight:700;">データ配布</a>
     </nav>
     <nav class="nav-links" id="nav-parts" aria-label="部品識別セクション移動" style="display:none;">
       <a href="#p-dataset">01 データ</a>
@@ -73,16 +73,16 @@
 
   <!-- Hero -->
   <section class="hero">
-    <div class="hero-kicker">Technical Benchmark Report · Visual Product Retrieval + Gemini VLM</div>
-    <h1>カタログ画像に基づく製品型番特定Webアプリの精度検証レポート</h1>
+    <div class="hero-kicker">Unified Technical Benchmark Report · Visual Product Retrieval + Gemini &amp; Claude VLM</div>
+    <h1>カタログ画像に基づく製品型番特定Webアプリの統合技術検証レポート</h1>
     <p class="hero-lead">
-      実在ガンプラ<strong>100製品・評価100件（および未登録20件）</strong>を対象に、埋め込みモデル11手法・8段階累積改善・輪郭強調前処理・<strong>Gemini ブラインド実測（計920判定）</strong>の識別精度、応答時間、運用コストを定量検証いたしました。
+      実在ガンプラ<strong>100製品・評価100件（および未登録20件）</strong>を対象に、埋め込みモデル11手法・8段階累積改善・輪郭強調前処理・<strong>Gemini ブラインド実測（計1,160判定）</strong>・<strong>Claude Opus/Sonnet/Haiku 推論レベル別リランク実測（13構成・計1,300判定）</strong>および6軸追加最適化の精度・速度・コストを1つの資料に統合しました。
     </p>
     <div class="hero-meta">
-      <span><strong>カタログ:</strong> 100製品（HG 58 / RG 26 / MG 15 / PG 1）＋ 3視点300枚</span>
+      <span><strong>カタログ:</strong> 100製品（HG 58 / RG 26 / MG 15 / PG 1）＋ 3〜5視点</span>
       <span><strong>評価対象:</strong> 100件（4難易度×25件）＋ 未登録20件</span>
       <span><strong>近似クラスタ:</strong> 同一機体の異グレード・配色差分 57製品</span>
-      <span><strong>検証範囲:</strong> 埋め込み11モデル ＋ Gemini Flash / Pro ブラインド実測</span>
+      <span><strong>検証範囲:</strong> 埋め込み11モデル ＋ M-Opt 1〜6 ＋ Gemini Flash/Pro ＋ Claude 13構成</span>
     </div>
   </section>
 
@@ -949,6 +949,98 @@
       </div>
       <div class="callout good" style="margin:0;" id="mopt-vlm-verdict">検証データを集計中...</div>
     </div>
+  </section>
+
+  <!-- =================================================================== -->
+  <!-- SECTION 04-C: CLAUDE MULTIMODAL LLM RE-RANKING BENCHMARK (PR #1)    -->
+  <!-- =================================================================== -->
+  <section class="section" id="claude-rerank">
+    <div class="section-header">
+      <span class="section-num">SECTION 04-C</span>
+      <h2>Claude マルチモーダルLLM 候補リランク実測検証（13構成・1,300判定）</h2>
+      <p class="section-desc">
+        Step 7（Top-1 86.0% / Top-3 94.0%）の候補＋同一機体グループ候補（平均4.67候補・正解含有率 96.0%）を、Claude 3モデル（<strong>Opus / Sonnet / Haiku</strong>）× 推論レベル（<strong>effort: low / medium / high / xhigh / max</strong>）の計13構成・各100問でブラインド再判定し、精度・応答時間・思考トークン・API費用・誤りの相補性を検証しました。
+      </p>
+    </div>
+
+    <div class="kpi-strip" id="claude-kpi-strip" style="margin-top:0;">
+      <div class="kpi-card">
+        <div class="kpi-label">Claude 単体最高 Top-1（Opus / max）</div>
+        <div class="kpi-value" id="claude-kpi-best">--%</div>
+        <div class="kpi-sub" id="claude-kpi-best-sub">公開 Step 7 (86%) に対し有意差なし (McNemar p=0.607)</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">事後ハイブリッド最高 Top-1（別機体変更のみ採用）</div>
+        <div class="kpi-value positive" id="claude-kpi-hybrid">--%</div>
+        <div class="kpi-sub" id="claude-kpi-hybrid-sub">Sonnet high / xhigh・Oracle上限 92.0%（要・新データ追試）</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Opus / Sonnet「high」確信度の較正正答率</div>
+        <div class="kpi-value accent" id="claude-kpi-conf">--%</div>
+        <div class="kpi-sub" id="claude-kpi-conf-sub">10構成合計 474 / 475 件正解（非常に高い確信度較正）</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Claude 新規誤りの同MS異グレード比率</div>
+        <div class="kpi-value" id="claude-kpi-samegrp">--%</div>
+        <div class="kpi-sub" id="claude-kpi-samegrp-sub">埋め込みはグレード判別、Claudeは別機体修正に強い正反対の相補性</div>
+      </div>
+    </div>
+
+    <div class="figure-card">
+      <div class="figure-head">
+        <h3 class="figure-title">モデル × 推論レベル（effort）別 精度・ハイブリッド・時間・トークン・API費用（13構成）</h3>
+        <span class="figure-caption">25問バッチ×4＝各100問（候補再現率 96.0%・T3/T4は公開サムネイル340px入力の制約あり）</span>
+      </div>
+      <div class="table-wrap" style="margin-bottom:14px;">
+        <table class="vlm-table">
+          <thead>
+            <tr>
+              <th>構成（Model / Effort）</th>
+              <th class="num">単体 Top-1</th>
+              <th class="num">T1</th>
+              <th class="num">T2</th>
+              <th class="num">T3</th>
+              <th class="num">T4</th>
+              <th class="num">近似57</th>
+              <th class="num">修正/破壊</th>
+              <th class="num">highのみ</th>
+              <th class="num">別機体のみ<br>(Oracle)</th>
+              <th class="num">時間/問</th>
+              <th class="num">思考tok</th>
+              <th class="num">API費用<br>(/1,000問)</th>
+            </tr>
+          </thead>
+          <tbody id="claude-rerank-tbody"></tbody>
+        </table>
+      </div>
+      <div id="claude-effort-svg-wrap" style="margin-bottom:12px;"></div>
+      <p style="font-size:0.74rem;color:var(--ink-muted);margin:0;">
+        ※ 応答時間は 25問バッチ実測の1問あたり償却値。API費用は定価換算（$1 = ¥150 参考併記）。13構成・計1,300判定の総実測消費（ハーネス込み）は約 $36。T3/T4 は元背景未収録のため 340px サムネイル入力となり、Gemini 検証（元解像度＋適応型赤輪郭線）と入力条件が異なります。
+      </p>
+    </div>
+
+    <div class="two-col">
+      <div class="figure-card">
+        <div class="figure-head">
+          <h3 class="figure-title">ブラインド・コンタクトシート見本（q083：10/10構成が救済）</h3>
+          <span class="figure-caption">1456×780px・左=クエリ／右=候補A〜J（各3視点・順不同シャッフル）</span>
+        </div>
+        <img src="assets/vlm_demo/claude_rerank_sheet_q083.jpg" alt="Claude リランク用コンタクトシート見本 q083（RG ダブルオークアンタ）" style="width:100%;border-radius:4px;border:1px solid var(--border);margin-bottom:8px;" loading="lazy">
+        <p style="font-size:0.78rem;color:var(--ink-secondary);margin:0;line-height:1.55;">
+          <strong>q083（RG ダブルオークアンタ）</strong>：公開 Step 7 は <strong>B: RG ガンダムエクシア</strong> を1位誤認しましたが、Opus / Sonnet 全10構成が <strong>D: RG ダブルオークアンタ</strong> を正解特定しました。一方で同一機体の HG/RG/MG/PG 取り違えは Opus 53/62件（85.5%）・Sonnet 54/61件（88.5%）を占めました。
+        </p>
+      </div>
+
+      <div class="figure-card">
+        <div class="figure-head">
+          <h3 class="figure-title">誤りの相補性・アンサンブル分析 ＆ 副次的データ品質知見</h3>
+          <span class="figure-caption">機体同定（Claude）× グレード判別（埋め込み）の役割分担</span>
+        </div>
+        <div id="claude-complement-wrap" style="font-size:0.82rem;line-height:1.6;">集計中...</div>
+      </div>
+    </div>
+
+    <div class="callout" style="margin-top:0;" id="claude-rerank-verdict">Claude リランク検証結果を集計中...</div>
   </section>
 
   <!-- =================================================================== -->
