@@ -2544,6 +2544,188 @@ function renderPartsAdvancedOpt(pb) {
 }
 
 // --------------------------------------------------------------------------
+// 9. SECTION 04-C: CLAUDE MULTIMODAL LLM RE-RANKING BENCHMARK (13 CONFIGS)
+// --------------------------------------------------------------------------
+function renderClaudeRerank() {
+  const cr = DATA && DATA.claude_rerank;
+  if (!cr || !cr.rows || !cr.rows.length) return;
+
+  const rows = cr.rows;
+  const bestSingle = rows.reduce((a, b) => (b.top1 > a.top1 ? b : a), rows[0]);
+  const bestHybrid = rows.reduce((a, b) => (b.suit_switch > a.suit_switch ? b : a), rows[0]);
+  const confPct = (cr.opus_sonnet_high_conf_ok / Math.max(1, cr.opus_sonnet_high_conf_total)) * 100;
+  const opusPct = (cr.opus_same_group_breaks.same_group / cr.opus_same_group_breaks.total) * 100;
+  const sonnetPct = (cr.sonnet_same_group_breaks.same_group / cr.sonnet_same_group_breaks.total) * 100;
+
+  const setText = (id, v) => { const el = document.getElementById(id); if (el) el.textContent = v; };
+  setText("claude-kpi-best", `${bestSingle.top1.toFixed(1)}%`);
+  setText("claude-kpi-best-sub", `${bestSingle.model_label} / ${bestSingle.effort}（Step 7 ${cr.published_step7_top1}% 比 -${(cr.published_step7_top1 - bestSingle.top1).toFixed(0)}pt, McNemar p=${bestSingle.mcnemar_p.toFixed(3)}）`);
+  setText("claude-kpi-hybrid", `${bestHybrid.suit_switch.toFixed(1)}%`);
+  setText("claude-kpi-hybrid-sub", `${bestHybrid.model_label} high / xhigh（+3.0pt・Oracle上限 ${bestHybrid.oracle}%・要追試）`);
+  setText("claude-kpi-conf", `${confPct.toFixed(1)}%`);
+  setText("claude-kpi-conf-sub", `Opus+Sonnet 10構成合計 ${cr.opus_sonnet_high_conf_ok} / ${cr.opus_sonnet_high_conf_total} 件正解`);
+  setText("claude-kpi-samegrp", `${opusPct.toFixed(0)}–${sonnetPct.toFixed(0)}%`);
+  setText("claude-kpi-samegrp-sub", `Opus ${cr.opus_same_group_breaks.same_group}/${cr.opus_same_group_breaks.total}・Sonnet ${cr.sonnet_same_group_breaks.same_group}/${cr.sonnet_same_group_breaks.total} が同MS異グレード誤認`);
+
+  const tbody = document.getElementById("claude-rerank-tbody");
+  if (tbody) {
+    const pt = cr.published_step7_tiers || {};
+    const baselineRow = `
+      <tr class="highlight-row">
+        <td>
+          <span class="family-pill ssl" style="margin-bottom:2px;display:inline-block;">基準・埋め込み</span><br>
+          <strong>公開 Step 7（候補元・Top-3 94% / 候補再現率 ${cr.candidate_recall}%）</strong>
+        </td>
+        <td class="num"><strong>${cr.published_step7_top1.toFixed(1)}%</strong></td>
+        <td class="num"><span class="heat-cell" style="${heatStyle(pt.T1_pose || 92)}">${(pt.T1_pose || 92).toFixed(0)}%</span></td>
+        <td class="num"><span class="heat-cell" style="${heatStyle(pt.T2_closeup || 96)}">${(pt.T2_closeup || 96).toFixed(0)}%</span></td>
+        <td class="num"><span class="heat-cell" style="${heatStyle(pt.T3_wild_bg || 84)}">${(pt.T3_wild_bg || 84).toFixed(0)}%</span></td>
+        <td class="num"><span class="heat-cell" style="${heatStyle(pt.T4_hard_deg || 72)}">${(pt.T4_hard_deg || 72).toFixed(0)}%</span></td>
+        <td class="num"><strong>82.5%</strong></td>
+        <td class="num">—</td>
+        <td class="num">—</td>
+        <td class="num">—</td>
+        <td class="num">7.15 s</td>
+        <td class="num">—</td>
+        <td class="num"><strong>$0.00</strong><div style="font-size:0.67rem;color:var(--ink-muted)">API費 ¥0</div></td>
+      </tr>`;
+
+    const modelPill = { opus: "vl", sonnet: "ssl", haiku: "cnn" };
+    const cfgRows = rows
+      .map((r) => {
+        const isBest = r.key === "opus-max" || r.key === "sonnet-high" || r.key === "sonnet-xhigh";
+        const t = r.tiers || {};
+        const pStr = r.mcnemar_p < 0.001 ? "<0.001" : r.mcnemar_p.toFixed(3);
+        const capWarn = r.max_output_single_call >= 120000 ? '<div style="font-size:0.65rem;color:var(--vermilion)">128K上限到達</div>' : "";
+        return `
+        <tr class="${isBest ? "highlight-row" : ""}">
+          <td>
+            <span class="family-pill ${modelPill[r.model] || ""}" style="margin-bottom:2px;display:inline-block;">${esc(r.model_label)}</span>
+            <strong style="margin-left:4px;font-family:var(--font-mono);">${esc(r.effort)}</strong>
+            ${capWarn}
+          </td>
+          <td class="num"><strong>${r.top1.toFixed(1)}%</strong></td>
+          <td class="num"><span class="heat-cell" style="${heatStyle(t.T1_pose || 0)}">${(t.T1_pose || 0).toFixed(0)}%</span></td>
+          <td class="num"><span class="heat-cell" style="${heatStyle(t.T2_closeup || 0)}">${(t.T2_closeup || 0).toFixed(0)}%</span></td>
+          <td class="num"><span class="heat-cell" style="${heatStyle(t.T3_wild_bg || 0)}">${(t.T3_wild_bg || 0).toFixed(0)}%</span></td>
+          <td class="num"><span class="heat-cell" style="${heatStyle(t.T4_hard_deg || 0)}">${(t.T4_hard_deg || 0).toFixed(0)}%</span></td>
+          <td class="num">${r.hard_group_top1.toFixed(1)}%</td>
+          <td class="num">+${r.fixes} / -${r.breaks}<div style="font-size:0.66rem;color:var(--ink-muted)">p=${pStr}</div></td>
+          <td class="num">${r.hybrid_high_conf}%<div style="font-size:0.66rem;color:var(--ink-muted)">hi ${r.high_conf_ok}/${r.high_conf_total}</div></td>
+          <td class="num"><strong>${r.suit_switch}%</strong><div style="font-size:0.66rem;color:var(--ink-muted)">Oracle ${r.oracle}%</div></td>
+          <td class="num">${r.wall_s_per_q.toFixed(2)} s</td>
+          <td class="num">${r.thinking_tokens.toLocaleString()}</td>
+          <td class="num"><strong>$${r.cost_usd_1k.toFixed(2)}</strong><div style="font-size:0.66rem;color:var(--ink-muted)">約¥${r.cost_jpy_1k.toLocaleString()}</div></td>
+        </tr>`;
+      })
+      .join("");
+
+    tbody.innerHTML = baselineRow + cfgRows;
+  }
+
+  // Effort vs Top-1 SVG Chart (Opus / Sonnet / Haiku + Step 7 reference)
+  const svgWrap = document.getElementById("claude-effort-svg-wrap");
+  if (svgWrap) {
+    const W = 760, H = 220, padL = 52, padR = 135, padT = 22, padB = 34;
+    const efforts = ["low", "medium", "high", "xhigh", "max"];
+    const xOf = (idx) => padL + (idx / (efforts.length - 1)) * (W - padL - padR);
+    const yMin = 35, yMax = 95;
+    const yOf = (val) => padT + ((yMax - val) / (yMax - yMin)) * (H - padT - padB);
+
+    const series = [
+      { id: "opus", label: "Opus 単体", color: "#1d4ed8", dash: "", pts: rows.filter((r) => r.model === "opus") },
+      { id: "sonnet", label: "Sonnet 単体", color: "#059669", dash: "", pts: rows.filter((r) => r.model === "sonnet") },
+      { id: "sonnet-hyb", label: "Sonnet 別機体のみ", color: "#059669", dash: "5,4", field: "suit_switch", pts: rows.filter((r) => r.model === "sonnet") },
+      { id: "haiku", label: "Haiku 単体", color: "#d97706", dash: "", pts: rows.filter((r) => r.model === "haiku") },
+    ];
+
+    const yTicks = [40, 50, 60, 70, 80, 86, 90];
+    const gridSvg = yTicks
+      .map((yv) => {
+        const y = yOf(yv);
+        const isBase = yv === 86;
+        return `<line x1="${padL}" y1="${y}" x2="${W - padR}" y2="${y}" stroke="${isBase ? "#c81e1e" : "#e5e3dc"}" stroke-width="${isBase ? 1.4 : 1}" ${isBase ? 'stroke-dasharray="6,4"' : ""}/>
+                <text x="${padL - 8}" y="${y + 4}" text-anchor="end" font-size="10" fill="${isBase ? "#c81e1e" : "#5b6673"}" font-family="IBM Plex Mono, monospace">${yv}%</text>`;
+      })
+      .join("");
+
+    const xSvg = efforts
+      .map((ef, i) => `<text x="${xOf(i)}" y="${H - 12}" text-anchor="middle" font-size="11" font-weight="600" fill="#374151" font-family="IBM Plex Mono, monospace">${ef}</text>`)
+      .join("");
+
+    const linesSvg = series
+      .map((s) => {
+        const coords = s.pts.map((r) => {
+          const xi = efforts.indexOf(r.effort);
+          const val = s.field ? r[s.field] : r.top1;
+          return { x: xOf(xi), y: yOf(val), val };
+        });
+        const d = coords.map((c, i) => `${i === 0 ? "M" : "L"}${c.x.toFixed(1)},${c.y.toFixed(1)}`).join(" ");
+        const dots = coords
+          .map((c) => `<circle cx="${c.x.toFixed(1)}" cy="${c.y.toFixed(1)}" r="3.6" fill="${s.color}" stroke="#fff" stroke-width="1.2"/>`)
+          .join("");
+        return `<path d="${d}" fill="none" stroke="${s.color}" stroke-width="2.2" ${s.dash ? `stroke-dasharray="${s.dash}"` : ""}/>${dots}`;
+      })
+      .join("");
+
+    const legendItems = [
+      { label: "公開 Step 7 (86%)", color: "#c81e1e", dash: "6,4" },
+      ...series.map((s) => ({ label: s.label, color: s.color, dash: s.dash })),
+    ];
+    const legendSvg = legendItems
+      .map((item, idx) => {
+        const y = padT + 10 + idx * 20;
+        const x = W - padR + 12;
+        return `<line x1="${x}" y1="${y}" x2="${x + 18}" y2="${y}" stroke="${item.color}" stroke-width="2.2" ${item.dash ? `stroke-dasharray="${item.dash}"` : ""}/>
+                <text x="${x + 24}" y="${y + 3.5}" font-size="10.5" fill="#374151">${esc(item.label)}</text>`;
+      })
+      .join("");
+
+    svgWrap.innerHTML = `<svg viewBox="0 0 ${W} ${H}" style="width:100%;max-width:780px;height:auto;display:block;margin:0 auto;background:var(--bg);border:1px solid var(--border);border-radius:6px;">
+      ${gridSvg}${xSvg}${linesSvg}${legendSvg}
+    </svg>`;
+  }
+
+  // Complementarity + Ensemble + Catalog Defects
+  const compWrap = document.getElementById("claude-complement-wrap");
+  if (compWrap) {
+    const ens = cr.ensembles || {};
+    const fixesHtml = (cr.fix_highlights || [])
+      .map((f) => `<li><strong>${esc(f.label)}</strong>（${esc(f.tier)}）— Opus/Sonnet <strong>${f.fixed_of_10} / 10</strong> 構成が修正</li>`)
+      .join("");
+    const defectsHtml = (cr.catalog_defects || [])
+      .map((d) => `<li>${esc(d)}</li>`)
+      .join("");
+    compWrap.innerHTML = `
+      <div style="margin-bottom:10px;">
+        <strong>① Claude が再現性高く救済した「公開 Step 7 の別機体誤認」</strong>
+        <ul class="short-list" style="margin-top:4px;">${fixesHtml}</ul>
+      </div>
+      <div style="margin-bottom:10px;">
+        <strong>② 多数決アンサンブル（単体でも Step 7 に届かず）</strong>
+        <p style="margin:4px 0 0;color:var(--ink-secondary);">
+          Opus 5構成多数決 <strong>${ens.opus?.majority_vote_top1 ?? 77}%</strong> ／ Sonnet 5構成多数決 <strong>${ens.sonnet?.majority_vote_top1 ?? 81}%</strong> ／ Opus+Sonnet 10構成多数決 <strong>${ens["opus+sonnet"]?.majority_vote_top1 ?? 82}%</strong>。写真1枚ではスケール手がかりが乏しいため、グレード判別は埋め込み（DINOv2パッチMaxSim）が優位です。
+        </p>
+      </div>
+      <div>
+        <strong>③ 副次的に発見されたデータ品質・再現性課題（今後の埋め込み改善余地）</strong>
+        <ul class="short-list" style="margin-top:4px;">${defectsHtml}</ul>
+      </div>`;
+  }
+
+  const verdictEl = document.getElementById("claude-rerank-verdict");
+  if (verdictEl) {
+    verdictEl.innerHTML =
+      `<strong>Claude 13構成リランク検証の設計結論（Gemini 2段階照合との比較整理）：</strong>` +
+      `<ul class="short-list">` +
+      `<li><strong>単体では Step 7（86.0%）を超えず・推論レベル増強の費用対効果は低い</strong>：最高は Opus / max の <strong>83.0%</strong>（1問28秒・$65.05/1,000問）、Sonnet / max では 128K トークン上限到達により <strong>76.0%</strong> へ低下、Haiku は 42〜50% で不向きでした。</li>` +
+      `<li><strong>Gemini 91.0%（Section 04）との差の要因</strong>：Section 04 の Gemini 検証は「元解像度＋雑多背景時の適応型赤輪郭線＋1視点高解像度シート＋低マージン45%条件付き発動」であるのに対し、本 Claude 検証は「T3/T4 340px サムネイル制約＋各候補3視点縮小シート＋全100件置換」というより厳しい条件差があります（M-Opt 6 でも多視点縮小シートで Gemini Top-1 が 83–84% へ低下した現象と整合）。</li>` +
+      `<li><strong>運用推奨</strong>：標準本番は <strong>Step 7 ＋ Gemini Flash 適応型赤輪郭線（91.0%・約¥80/1,000件）</strong> を第一推奨とし、Claude を併用する場合は <strong>Sonnet low〜high（1.2〜2.0秒・$5.27〜6.22/1,000問）</strong> で「別機体への変更のみ採用し、同一機体内のグレード判別は埋め込みに委ねる」構成を新規評価データで追試の上で適用する方針が合理的です。</li>` +
+      `</ul>`;
+  }
+}
+
+// --------------------------------------------------------------------------
 // Init
 // --------------------------------------------------------------------------
 async function init() {
@@ -2568,6 +2750,7 @@ async function init() {
     renderVlmBenchmark();
     renderContourBgStudy();
     renderModelAdvancedOpt();
+    renderClaudeRerank();
     renderErrorSection();
     renderOpenSet();
     renderExplorer();

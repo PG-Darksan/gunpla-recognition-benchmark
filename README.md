@@ -1,26 +1,33 @@
-# ガンプラ画像特定Webアプリ 技術検証レポート（型番識別：100製品 ／ 部品識別：分解部品表80部品）
+# ガンプラ画像特定Webアプリ 統合技術検証レポート（型番識別：100製品 ／ 部品識別：分解部品表80部品）
 
-ガンプラ等の製品カタログおよび分解部品表を登録し、撮影画像から製品型番および微細単体部品を特定する Web アプリケーション（Visual Product & Parts Retrieval）について、実測データに基づき設計指針をまとめた技術検証リポジトリです。同一ページ内に **「型番識別（完成品100製品）」** と **「部品識別（分解部品表80部品）」** の2つの切替タブを備えています。
+ガンプラ等の製品カタログおよび分解部品表を登録し、撮影画像から製品型番および微細単体部品を特定する Web アプリケーション（Visual Product & Parts Retrieval）について、実測データに基づき設計指針を1つのリポジトリ・1つの資料に統合した技術検証リポジトリです。
 
-## 公開・アクセス制御構成（共通パスワード暗号化 ＋ GitHub Pages）
-
-本リポジトリ（`gunpla-recognition-benchmark`）はソース・検証スクリプト管理用の **Private リポジトリ** として運用し、公開レポートは **クライアントサイド AES-256-GCM 暗号化バンドル** として別リポジトリ（`gunpla-recognition-report`）の GitHub Pages にデプロイする構成です。
-
-- **公開ページURL**: `https://pg-darksan.github.io/gunpla-recognition-report/`
-- **暗号化方式**: Web Crypto API（`PBKDF2-HMAC-SHA256` 600,000回反復 ＋ `AES-256-GCM`）により、HTML / CSS / JS / `benchmark_data.json` / 全画像を単一の暗号化バイナリ（`payload.enc`）にパッキングします。公開リポジトリには平文テキスト・画像を一切含めず、正しいパスワード入力時のみブラウザメモリ上で復号・描画します。
-- **暗号化ビルドコマンド**:
-  ```bash
-  REPORT_PASSWORD='<共有パスワード>' python3 scripts/build_encrypted_site.py ../gunpla-recognition-report
-  ```
-- *(参考)* Cloudflare Pages ＋ Cloudflare Access（Zero Trust）構成のガイドも [`CLOUDFLARE_ACCESS_SETUP.md`](./CLOUDFLARE_ACCESS_SETUP.md) に同梱しています。
+同一レポート内に **「型番識別（完成品100製品：埋め込み11手法＋M-Opt 1〜6＋Gemini VLM＋Claude 13構成）」** と **「部品識別（分解部品表80部品：上位3モデル＋P-Opt 1〜6＋Gemini VLM）」** の2つの切替タブを備えています。
 
 ---
 
-## タブ1：型番識別（完成品100製品 × 11手法・8段階アブレーション ＋ Gemini VLM実測）
+## 統合資料の閲覧・暗号化ビルド構成（1リポジトリ完結）
+
+本リポジトリ（`gunpla-recognition-benchmark` / Private）に、全検証コード・生結果・平文Web資料・1ファイル完結HTML・AES-256-GCM暗号化バンドルを一元管理しています。
+
+- **① 平文インタラクティブWeb資料（ソース）**: [`docs/index.html`](./docs/index.html)（ローカルHTTPサーバーまたは Cloudflare Pages + Access 等で閲覧）
+- **② 1ファイル完結スタンドアロンHTML**: [`dist/gunpla-recognition-unified-report.html`](./dist/gunpla-recognition-unified-report.html)（全画像・データ埋め込み済み。ローカルでそのままブラウザに開くだけで全タブ・全チャートを閲覧可能）
+  ```bash
+  python3 scripts/build_standalone_html.py dist/gunpla-recognition-unified-report.html
+  ```
+- **③ AES-256-GCM 暗号化公開バンドル**: [`dist/encrypted-report/`](./dist/encrypted-report/)（Web Crypto API `PBKDF2-HMAC-SHA256` 600,000回反復 ＋ `AES-256-GCM` により HTML / CSS / JS / JSON / 全画像を単一バイナリ `payload.enc` に暗号化。GitHub Pages 等へそのまま配置可能。*※閲覧パスワード自体はリポジトリに保存しません*）
+  ```bash
+  REPORT_PASSWORD='<共有パスワード>' python3 scripts/build_encrypted_site.py dist/encrypted-report
+  ```
+- *(参考)* Cloudflare Pages ＋ Cloudflare Access（Zero Trust）構成ガイドも [`CLOUDFLARE_ACCESS_SETUP.md`](./CLOUDFLARE_ACCESS_SETUP.md) に同梱しています。
+
+---
+
+## タブ1：型番識別（完成品100製品 × 11手法・8段階アブレーション ＋ Gemini / Claude 実測）
 
 ### 1. データセット構成
 - **カタログ製品**: 実在ガンプラ **100製品**（HG 58 / RG 26 / MG 15 / PG 1、うち同一機体異グレード・色違いの近似クラスタ 57製品）
-- **マルチビュー拡張カタログ**: 正面・背面・斜めの **3視点 × 100製品 = 300枚**
+- **マルチビュー拡張カタログ**: 正面・背面・斜めの **3視点 × 100製品 = 300枚**（M-Opt 2 では 5視点 500枚も検証）
 - **評価画像**: **100件**（4難易度ティア × 各25件：T1 ポーズ変化 / T2 近接・部分 / T3 実環境背景 / T4 高難度・強角度劣化）
 - **カタログ外（未登録製品）テスト**: **20件**（近似高難度10件＋独立機体10件）
 
@@ -45,7 +52,16 @@
 - **M-Opt 3（上半身ズーム）**: 同MS異グレード誤認の低減に寄与する一方、強傾き・アクション姿勢で武装・下半身が欠落し AUROC が低下するため一律混合は不採用。
 - **M-Opt 4（平均中心化と純粋CSLSの原因切分）**: カタログ平均中心化単独で 82.0% → **73.0%（-9.0pt）** へ急落したのに対し、平均中心化を除外した**純粋カタログ側 CSLS** は崩壊せず、大型4系統＋`DINOv2-reg4 Large` パッチ＋Lab 併用で **Top-1 86.0% / Top-5 96.0% / 近似57件 82.5% / 異グレード誤認 4件 / T3実環境 92.0%** を達成。
 - **M-Opt 5（ゼロショット製品名テキスト融合・クエリ追加推論 0ms）**: `SO400M-14` の製品名テキスト単体（カタログ画像 0 枚）が **Top-1 37.0% / Top-5 76.0%** を記録し、画像融合へ 10% 加えるのみでベクトル単独の未登録検知 AUROC が 0.723 → **0.807（+0.084）** へ大幅向上（一方、抽象的なグレード形容詞テキストは 79.0% へ低下）。
-- **M-Opt 6（2視点並置 VLM シート・計240ブラインド実測）**: 同一3タイル枠に5候補×2視点（計10小画像）を圧縮配置すると1候補あたりの解像度低下により Top-1 は Flash 83.0% / Pro 84.0%（異グレード誤認 8〜10件）へ低下する負の知見を得た一方、Pro の未登録検知は **AUROC 0.975（高難度近似未知 0.987・19/20棄却）** の最高値を記録。標準2段階照合は1視点高解像度シート（91.0%）を基本とし、多視点比較時は個別画像添付とする設計指針を得ました。
+- **M-Opt 6（2視点並置 VLM シート・計240ブラインド実測）**: 同一3タイル枠に5候補×2視点（計10小画像）を圧縮配置すると1候補あたりの解像度低下により Top-1 は Flash 83.0% / Pro 84.0%（異グレード誤認 8〜10件）へ低下する負の知見を得た一方、Pro の未登録検知は **AUROC 0.975（高難度近似未知 0.987・19/20棄却）** の最高値を記録。
+
+### 4. Claude マルチモーダルLLM リランク検証（13構成・1,300判定：[`experiments/claude_rerank/`](./experiments/claude_rerank/README.md)）
+- **検証条件**: Step 7 候補＋同一機体グループ候補（平均4.67候補・候補再現率 96.0%）を、Claude 3モデル（Opus / Sonnet / Haiku）× 推論レベル（`low / medium / high / xhigh / max`）の **13構成 × 100問** でブラインド再判定（T3/T4は公開サムネイル340px入力の制約あり）。
+- **単体精度・推論レベル**: 単体で公開 Step 7（86.0%）を上回る構成はなく、最高は **Opus / max 83.0%**（McNemar p=0.607・28秒/問・\$65.05/1k問）、次いで **Sonnet / xhigh 81.0%**、**Sonnet / high 80.0%**。`Sonnet / max` は思考が128K上限に到達し 76.0% へ低下、Haiku は 42〜50% で不向き。
+- **正反対の誤り相補性**:
+  - Claude 新規誤りの **85〜89%**（Opus 53/62件・Sonnet 54/61件）は「同一機体の別グレード取り違え」で、局所テクスチャ照合（DINOv2パッチ）に劣る。
+  - 一方、埋め込みの「別機体誤認」は Claude が高再現性で修正（ダブルオークアンタ 10/10、Mk-IIティターンズ 9/10、陸戦型ガンダム 6/10）。
+- **ハイブリッド＆運用指針**: 事前の「high確信度のみ採用」（較正正答率 **474/475 = 99.8%**）は全10構成で **87.0%**、事後分析の「別機体変更のみ採用」は **Sonnet high/xhigh で 89.0%（Oracle 92.0%）**。標準本番は **Step 7 ＋ Gemini Flash 適応型赤輪郭線（91.0%）** を第一推奨とし、Claude 併用時は Sonnet low〜high での別機体変更限定ルールを新規評価データで追試する方針が合理的。
+- **副次的なデータ品質発見**: K019（全身写真欠落）・K004/K015（比較用タバコ箱写り込み）・評価写真6件の選択再現性課題を特定。
 
 ---
 
@@ -59,18 +75,14 @@
   - **形式A（実写ランナー部品表）**: 切り離し前の実写ランナー全体写真から各部品領域を切り出し登録。
   - **形式B（公式取扱説明書パーツリスト）**: 同梱マニュアルのモノクロ線画パーツリストから各部品領域を登録。
 - **評価クエリ**: ランナーとは別撮影の切り離し済み単体部品写真から抽出。3段階の環境難易度（P-T1 スタジオ基準 27件 / P-T2 任意回転±25〜165°＋照明変化 27件 / P-T3 カッティングマット・木目机・ESDマット作業台 26件）に加え、同一全80部品×3環境（計240照合）も計測。
-- **未登録（カタログ外）部品**: **20部品**（高難度近似10件：`RG RX-78-2 Ver.2.0` 5件・`HGUC 量産型ザクII` 緑色同金型 5件 ＋ 独立機体10件：`HGUC グフ`・`HG ガンダムキャリバーン`）。
+- **未登録（カタログ外）部品**: **20部品**（高難度近似10件＋独立機体10件）。
 
 ### 2. 主要な実測結果（分解部品照合）
 - **4方向回転不変性（0°/90°/180°/270°）と6段階累積アブレーション（P-Step 0 → P-Step 5）**:
   - P-Step 0（SigLIP 2・生画像・0°単一）: 横断 Top-1 **55.0%** / Top-5 87.5% / 製品内20部品 65.0%
-  - P-Step 1（＋BBoxクロップ・Letterbox）: 横断 Top-1 **58.8%**（+3.8pt）
-  - P-Step 2（＋4方向回転不変インデックス）: 横断 Top-1 **71.2%**（+12.4pt） / 製品内 **81.2%**（+16.2pt）
-  - P-Step 3（＋SigLIP 2 + SigLIP 1 融合）: 横断 Top-1 **77.5%**（+6.3pt） / Top-5 93.8%
-  - P-Step 4（＋前景Lab色度リランク）: 横断 Top-1 **81.2%**（+3.7pt） / 製品内 **85.0%** / MRR 0.864
+  - P-Step 4（＋BBox・4方向回転・SigLIP 2+1融合・前景Lab色度）: 横断 Top-1 **81.2%** / 製品内 **85.0%** / MRR 0.864
   - **P-Step 5（＋DINOv2 4方向パッチMaxSim統合）**: 横断 Top-1 **80.0%** / **Top-3 90.0%** / **Top-5 95.0%** / 製品内 **83.8%** / 未知検知 AUROC **0.855**
-  - *(モデル特性)* 剛体である単体部品では DINOv2 単体も完成品時（22.0%）から **52.5%**（前景パッチMaxSim **53.8%**）へ2.4倍向上した一方、1次検索では **SigLIP 1（75.0%）**・**SigLIP 2（71.2%）** が依然優位です。
-- **Gemini Flash / Pro 2段階照合（従来基準464件 ＋ P-Opt 6 追加300件＝計764件ブラインド実測）**:
+- **Gemini Flash / Pro 2段階照合（計764件ブラインド実測）**:
 
 | 方式 | 構成（カタログ形式） | 横断 Top-1 | P-T1 / P-T2 / P-T3 | 未知検知 AUROC | 未知直接棄却 | 費用 / 1,000件（標準 / 最適化） |
 |---|---|---:|---|---:|---:|---:|
@@ -83,22 +95,23 @@
 | 2段階（線画カタログ） | 説明書線画 Top-5 ＋ Gemini Pro | 35.0% | 44.4 / 33.3 / 26.9 | — | — | ¥1,271 |
 
 ### 3. 追加精度向上検証（P-Opt 1〜6：微細部品の6軸アブレーション）
-- **P-Opt 1（後処理・古典剛体幾何）**: 純粋カタログ側 CSLS は濃灰フレームを 60% → 65% へ改善。2D幾何形状記述子は Top-3 を 90.0% → **93.8%**、SIFT＋RANSAC は Top-5 を 95.0% → **97.5%** へ引き上げました。
-- **P-Opt 2（回転密度・PCA主軸正規化）**: 8方向（45°刻み）は斜め余白の衝突により横断精度が低下（80.0% → 77.5%）したため **4方向（90°刻み）** が最適。PCA 主軸正規化は白装甲（50% → **65%**）および濃灰フレーム（35% → **45%**）に有効でした。
-- **P-Opt 3（CLAHE 局所コントラスト強調）**: SigLIP 2 単体の濃灰フレーム精度を 35% → **50%（+15.0pt）** へ改善し、`DINOv2-reg4` 構成への融合で **Top-5 候補捕捉率 98.8%（79/80部品）** を達成しました。
-- **P-Opt 4（大型バックボーン）**: パッチ抽出部を `DINOv2-reg4 Large` へ換装すると全指標が向上（**横断 81.2% / Top-5 97.5% / 製品内 86.2%**）。一方、`SigLIP 2 Large` 単体は意味抽象化過多により **61.3%** へ低下する負の知見を得たものの、18% 融合によりベクトル未知検知 AUROC を 0.857 → **0.871** へ改善しました。
-- **P-Opt 5（説明書モノクロ線画のドメイン変換）**: XDoG 擬似線画＋無彩色＋純粋 CSLS により白装甲（5% → 20%）・濃灰フレーム（10% → 20%）を改善したものの全体上限は **20.0%** に留まり、図面単体保有時は「Tab 1 型番特定 → 説明書1ページ図面直接VLM（75.0%）」が最適と裏付けられました。
-- **P-Opt 6（自動回転整列＋2出力分離スキーマ・計300ブラインド実測）**: 1次検索の最大一致回転角へ各候補を事前整列し、強制選択と未知判定を分離することで、**追加API費用 ¥0** のまま **Flash 条件付 90.0%（+5.0pt・¥58/1k件・未登録 20/20・AUROC 0.964）／ Pro 条件付 91.2%** へ到達。また Top-8 拡張は閉集合（型番確定済み）で P-T3 96.2% と優秀な一方、開集合 AUROC が 0.919 へ低下するため、標準運用は Top-5・閉集合特化時は Top-8 を使い分ける設計指針を確立しました。
+- **P-Opt 1〜4**: `DINOv2-reg4 Large` パッチ換装で **横断 81.2% / Top-5 97.5% / 製品内 86.2%**、CLAHE融合で **Top-5 98.8%（79/80部品）**、4方向回転が最適（8方向は斜め余白で低下）、`SigLIP 2 Large` 18%融合でベクトル未知AUROC **0.871**。
+- **P-Opt 5**: 説明書モノクロ線画のXDoG変換上限は 20.0% に留まり、図面単体保有時は「Tab 1 型番特定 → 説明書1ページ図面直接VLM（75.0%）」が最適。
+- **P-Opt 6（計300ブラインド実測）**: 自動回転整列＋2出力分離スキーマにより追加API費用 ¥0 のまま **Flash 条件付 90.0%（AUROC 0.964・未登録 20/20棄却）／ Pro 条件付 91.2%** 到達。
 
 ---
 
 ## ディレクトリ構成
 
-- `docs/`: デュアルタブ統合レポート本体（`index.html`, `style.css`, `app.js`, `_headers`, `data/benchmark_data.json`, `assets/`）
+- `docs/`: デュアルタブ統合レポート本体（`index.html`, `style.css`, `app.js`, `data/benchmark_data.json`, `assets/`）
+- `dist/`:
+  - `dist/gunpla-recognition-unified-report.html`: 全画像・データ埋め込み済みの1ファイル完結スタンドアロン統合資料
+  - `dist/encrypted-report/`: AES-256-GCM 暗号化済み公開用バンドル（`index.html`, `payload.enc`, `favicon.svg`, `robots.txt`, `.nojekyll`）
+- `experiments/claude_rerank/`: Claude Opus / Sonnet / Haiku × 推論レベル別リランク検証（13構成・全52バッチ生データ・集計スクリプト・詳細レポート）
 - `scripts/`:
-  - 型番識別系: `run_benchmarks.py`, `run_contour_bg_benchmark.py`, `prepare_vlm_blind_eval.py`, `prepare_vlm_contour_eval.py`, `merge_vlm_results.py`, `merge_contour_bg_results.py`, `prepare_model_multiview5.py`, `run_model_advanced_opt.py`, `run_gpt_eval.py`
-  - 部品識別系: `build_parts_dataset.py`（3ソース独立データセット生成）, `run_parts_benchmarks.py`（上位3モデル・4方向回転・6段階アブレーション・形式比較・ブラインドシート生成）, `run_parts_advanced_opt.py`（P-Opt 1〜6 多角検証）, `merge_parts_vlm_results.py`
-  - 統合・公開・検証系: `score_advanced_vlm.py`, `merge_advanced_opt_results.py`, `build_gpt_download_packs.py`, `build_encrypted_site.py`, `verify_site.py`（Playwright による両タブ自動検証）
+  - 型番識別系: `run_benchmarks.py`, `run_contour_bg_benchmark.py`, `prepare_vlm_blind_eval.py`, `prepare_vlm_contour_eval.py`, `merge_vlm_results.py`, `merge_contour_bg_results.py`, `prepare_model_multiview5.py`, `run_model_advanced_opt.py`, `run_gpt_eval.py`, `merge_claude_rerank_results.py`
+  - 部品識別系: `build_parts_dataset.py`, `run_parts_benchmarks.py`, `run_parts_advanced_opt.py`, `merge_parts_vlm_results.py`
+  - 統合・ビルド・検証系: `score_advanced_vlm.py`, `merge_advanced_opt_results.py`, `build_gpt_download_packs.py`, `build_standalone_html.py`, `build_encrypted_site.py`, `verify_site.py`
 - `CLOUDFLARE_ACCESS_SETUP.md`: Cloudflare Pages / Access 限定公開構成の参考手順
 
 ## 画像出典・ライセンス

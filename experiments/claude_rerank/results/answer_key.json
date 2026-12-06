@@ -1,0 +1,1569 @@
+{
+ "q001": {
+  "kit": "K024",
+  "tier": "T2_closeup",
+  "group": "SEED-MAIN",
+  "letters": {
+   "A": "K029",
+   "B": "K026",
+   "C": "K023",
+   "D": "K025",
+   "E": "K027",
+   "F": "K093",
+   "G": "K028",
+   "H": "K030",
+   "I": "K024",
+   "J": "K041"
+  },
+  "gt_letter": "I",
+  "published_top1": "K024",
+  "published_rank": 1,
+  "published_margin": 0.0023
+ },
+ "q002": {
+  "kit": "K088",
+  "tier": "T2_closeup",
+  "group": "UNIQUE",
+  "letters": {
+   "A": "K088",
+   "B": "K065",
+   "C": "K032"
+  },
+  "gt_letter": "A",
+  "published_top1": "K088",
+  "published_rank": 1,
+  "published_margin": 0.0824
+ },
+ "q003": {
+  "kit": "K071",
+  "tier": "T1_pose",
+  "group": "UNIQUE",
+  "letters": {
+   "A": "K071",
+   "B": "K029",
+   "C": "K070"
+  },
+  "gt_letter": "A",
+  "published_top1": "K071",
+  "published_rank": 1,
+  "published_margin": 0.0406
+ },
+ "q004": {
+  "kit": "K025",
+  "tier": "T3_wild_bg",
+  "group": "SEED-MAIN",
+  "letters": {
+   "A": "K023",
+   "B": "K025",
+   "C": "K024",
+   "D": "K027",
+   "E": "K026",
+   "F": "K030",
+   "G": "K028",
+   "H": "K029"
+  },
+  "gt_letter": "B",
+  "published_top1": "K025",
+  "published_rank": 1,
+  "published_margin": 0.0012
+ },
+ "q005": {
+  "kit": "K015",
+  "tier": "T4_hard_deg",
+  "group": "UNICORN",
+  "letters": {
+   "A": "K015",
+   "B": "K016",
+   "C": "K014",
+   "D": "K013",
+   "E": "K012"
+  },
+  "gt_letter": "A",
+  "published_top1": "K012",
+  "published_rank": 2,
+  "published_margin": 0.0081
+ },
+ "q006": {
+  "kit": "K052",
+  "tier": "T2_closeup",
+  "group": "SINANJU",
+  "letters": {
+   "A": "K022",
+   "B": "K053",
+   "C": "K052"
+  },
+  "gt_letter": "C",
+  "published_top1": "K052",
+  "published_rank": 1,
+  "published_margin": 0.0267
+ },
+ "q007": {
+  "kit": "K079",
+  "tier": "T1_pose",
+  "group": "UNIQUE",
+  "letters": {
+   "A": "K077",
+   "B": "K066",
+   "C": "K079"
+  },
+  "gt_letter": "C",
+  "published_top1": "K079",
+  "published_rank": 1,
+  "published_margin": 0.1026
+ },
+ "q008": {
+  "kit": "K004",
+  "tier": "T4_hard_deg",
+  "group": "RX-78-2",
+  "letters": {
+   "A": "K013",
+   "B": "K079",
+   "C": "K024"
+  },
+  "gt_letter": null,
+  "published_top1": "K079",
+  "published_rank": 51,
+  "published_margin": 0.0039
+ },
+ "q009": {
+  "kit": "K053",
+  "tier": "T3_wild_bg",
+  "group": "SINANJU",
+  "letters": {
+   "A": "K052",
+   "B": "K022",
+   "C": "K053"
+  },
+  "gt_letter": "C",
+  "published_top1": "K053",
+  "published_rank": 1,
+  "published_margin": 0.0397
+ },
+ "q010": {
+  "kit": "K045",
+  "tier": "T3_wild_bg",
+  "group": "IMPULSE",
+  "letters": {
+   "A": "K045",
+   "B": "K046",
+   "C": "K024"
+  },
+  "gt_letter": "A",
+  "published_top1": "K045",
+  "published_rank": 1,
+  "published_margin": 0.0192
+ },
+ "q011": {
+  "kit": "K089",
+  "tier": "T3_wild_bg",
+  "group": "UNIQUE",
+  "letters": {
+   "A": "K089",
+   "B": "K022",
+   "C": "K072"
+  },
+  "gt_letter": "A",
+  "published_top1": "K089",
+  "published_rank": 1,
+  "published_margin": 0.0433
+ },
+ "q012": {
+  "kit": "K009",
+  "tier": "T3_wild_bg",
+  "group": "ZAKU-II",
+  "letters": {
+   "A": "K007",
+   "B": "K009",
+   "C": "K008",
+   "D": "K010",
+   "E": "K011"
+  },
+  "gt_letter": "B",
+  "published_top1": "K009",
+  "published_rank": 1,
+  "published_margin": 0.0352
+ },
+ "q013": {
+  "kit": "K041",
+  "tier": "T3_wild_bg",
+  "group": "ZETA",
+  "letters": {
+   "A": "K040",
+   "B": "K041",
+   "C": "K066",
+   "D": "K042"
+  },
+  "gt_letter": "B",
+  "published_top1": "K041",
+  "published_rank": 1,
+  "published_margin": 0.0352
+ },
+ "q014": {
+  "kit": "K042",
+  "tier": "T4_hard_deg",
+  "group": "ZETA",
+  "letters": {
+   "A": "K021",
+   "B": "K018",
+   "C": "K020",
+   "D": "K017",
+   "E": "K019",
+   "F": "K022",
+   "G": "K044",
+   "H": "K024"
+  },
+  "gt_letter": null,
+  "published_top1": "K019",
+  "published_rank": 41,
+  "published_margin": 0.0034
+ },
+ "q015": {
+  "kit": "K036",
+  "tier": "T2_closeup",
+  "group": "COLOR-VAR",
+  "letters": {
+   "A": "K073",
+   "B": "K039",
+   "C": "K037",
+   "D": "K036",
+   "E": "K001",
+   "F": "K038"
+  },
+  "gt_letter": "D",
+  "published_top1": "K036",
+  "published_rank": 1,
+  "published_margin": 0.0441
+ },
+ "q016": {
+  "kit": "K007",
+  "tier": "T1_pose",
+  "group": "ZAKU-II",
+  "letters": {
+   "A": "K011",
+   "B": "K008",
+   "C": "K009",
+   "D": "K010",
+   "E": "K007"
+  },
+  "gt_letter": "E",
+  "published_top1": "K007",
+  "published_rank": 1,
+  "published_margin": 0.0614
+ },
+ "q017": {
+  "kit": "K010",
+  "tier": "T4_hard_deg",
+  "group": "ZAKU-II",
+  "letters": {
+   "A": "K008",
+   "B": "K011",
+   "C": "K007",
+   "D": "K009",
+   "E": "K010"
+  },
+  "gt_letter": "E",
+  "published_top1": "K010",
+  "published_rank": 1,
+  "published_margin": 0.0422
+ },
+ "q018": {
+  "kit": "K026",
+  "tier": "T4_hard_deg",
+  "group": "SEED-MAIN",
+  "letters": {
+   "A": "K024",
+   "B": "K025",
+   "C": "K028",
+   "D": "K029",
+   "E": "K027",
+   "F": "K064",
+   "G": "K023",
+   "H": "K026",
+   "I": "K030"
+  },
+  "gt_letter": "H",
+  "published_top1": "K027",
+  "published_rank": 16,
+  "published_margin": 0.0058
+ },
+ "q019": {
+  "kit": "K080",
+  "tier": "T2_closeup",
+  "group": "UNIQUE",
+  "letters": {
+   "A": "K092",
+   "B": "K093",
+   "C": "K080"
+  },
+  "gt_letter": "C",
+  "published_top1": "K080",
+  "published_rank": 1,
+  "published_margin": 0.0623
+ },
+ "q020": {
+  "kit": "K031",
+  "tier": "T1_pose",
+  "group": "WFM-GUNDAM",
+  "letters": {
+   "A": "K033",
+   "B": "K034",
+   "C": "K035",
+   "D": "K031",
+   "E": "K032"
+  },
+  "gt_letter": "D",
+  "published_top1": "K031",
+  "published_rank": 1,
+  "published_margin": 0.0795
+ },
+ "q021": {
+  "kit": "K049",
+  "tier": "T3_wild_bg",
+  "group": "WING",
+  "letters": {
+   "A": "K047",
+   "B": "K049",
+   "C": "K048",
+   "D": "K025"
+  },
+  "gt_letter": "B",
+  "published_top1": "K049",
+  "published_rank": 1,
+  "published_margin": 0.007
+ },
+ "q022": {
+  "kit": "K034",
+  "tier": "T4_hard_deg",
+  "group": "WFM-GUNDAM",
+  "letters": {
+   "A": "K019",
+   "B": "K017",
+   "C": "K020",
+   "D": "K021",
+   "E": "K079",
+   "F": "K018",
+   "G": "K097",
+   "H": "K022"
+  },
+  "gt_letter": null,
+  "published_top1": "K019",
+  "published_rank": 11,
+  "published_margin": 0.0414
+ },
+ "q023": {
+  "kit": "K014",
+  "tier": "T3_wild_bg",
+  "group": "UNICORN",
+  "letters": {
+   "A": "K097",
+   "B": "K016",
+   "C": "K037",
+   "D": "K013",
+   "E": "K015",
+   "F": "K014",
+   "G": "K012"
+  },
+  "gt_letter": "F",
+  "published_top1": "K014",
+  "published_rank": 1,
+  "published_margin": 0.0801
+ },
+ "q024": {
+  "kit": "K029",
+  "tier": "T3_wild_bg",
+  "group": "SEED-MAIN",
+  "letters": {
+   "A": "K027",
+   "B": "K028",
+   "C": "K030",
+   "D": "K029",
+   "E": "K023",
+   "F": "K097",
+   "G": "K026",
+   "H": "K025",
+   "I": "K020",
+   "J": "K024"
+  },
+  "gt_letter": "D",
+  "published_top1": "K029",
+  "published_rank": 1,
+  "published_margin": 0.0277
+ },
+ "q025": {
+  "kit": "K064",
+  "tier": "T2_closeup",
+  "group": "UNIQUE",
+  "letters": {
+   "A": "K064",
+   "B": "K034",
+   "C": "K100"
+  },
+  "gt_letter": "A",
+  "published_top1": "K064",
+  "published_rank": 1,
+  "published_margin": 0.1249
+ },
+ "q026": {
+  "kit": "K016",
+  "tier": "T1_pose",
+  "group": "UNICORN",
+  "letters": {
+   "A": "K012",
+   "B": "K015",
+   "C": "K035",
+   "D": "K016",
+   "E": "K014",
+   "F": "K013"
+  },
+  "gt_letter": "D",
+  "published_top1": "K016",
+  "published_rank": 1,
+  "published_margin": 0.0398
+ },
+ "q027": {
+  "kit": "K013",
+  "tier": "T2_closeup",
+  "group": "UNICORN",
+  "letters": {
+   "A": "K016",
+   "B": "K013",
+   "C": "K015",
+   "D": "K014",
+   "E": "K012"
+  },
+  "gt_letter": "B",
+  "published_top1": "K013",
+  "published_rank": 1,
+  "published_margin": 0.043
+ },
+ "q028": {
+  "kit": "K043",
+  "tier": "T1_pose",
+  "group": "DESTINY",
+  "letters": {
+   "A": "K044",
+   "B": "K029",
+   "C": "K045",
+   "D": "K043"
+  },
+  "gt_letter": "D",
+  "published_top1": "K043",
+  "published_rank": 1,
+  "published_margin": 0.0541
+ },
+ "q029": {
+  "kit": "K033",
+  "tier": "T3_wild_bg",
+  "group": "WFM-GUNDAM",
+  "letters": {
+   "A": "K087",
+   "B": "K032",
+   "C": "K031",
+   "D": "K076",
+   "E": "K033",
+   "F": "K034",
+   "G": "K035"
+  },
+  "gt_letter": "E",
+  "published_top1": "K033",
+  "published_rank": 1,
+  "published_margin": 0.0416
+ },
+ "q030": {
+  "kit": "K077",
+  "tier": "T3_wild_bg",
+  "group": "UNIQUE",
+  "letters": {
+   "A": "K069",
+   "B": "K048",
+   "C": "K077"
+  },
+  "gt_letter": "C",
+  "published_top1": "K077",
+  "published_rank": 1,
+  "published_margin": 0.0061
+ },
+ "q031": {
+  "kit": "K046",
+  "tier": "T4_hard_deg",
+  "group": "IMPULSE",
+  "letters": {
+   "A": "K045",
+   "B": "K046",
+   "C": "K023"
+  },
+  "gt_letter": "B",
+  "published_top1": "K046",
+  "published_rank": 1,
+  "published_margin": 0.0062
+ },
+ "q032": {
+  "kit": "K050",
+  "tier": "T4_hard_deg",
+  "group": "EXIA",
+  "letters": {
+   "A": "K094",
+   "B": "K050",
+   "C": "K051"
+  },
+  "gt_letter": "B",
+  "published_top1": "K050",
+  "published_rank": 1,
+  "published_margin": 0.0235
+ },
+ "q033": {
+  "kit": "K063",
+  "tier": "T1_pose",
+  "group": "UNIQUE",
+  "letters": {
+   "A": "K002",
+   "B": "K063",
+   "C": "K001"
+  },
+  "gt_letter": "B",
+  "published_top1": "K063",
+  "published_rank": 1,
+  "published_margin": 0.0678
+ },
+ "q034": {
+  "kit": "K059",
+  "tier": "T1_pose",
+  "group": "UNIQUE",
+  "letters": {
+   "A": "K059",
+   "B": "K056",
+   "C": "K002"
+  },
+  "gt_letter": "A",
+  "published_top1": "K059",
+  "published_rank": 1,
+  "published_margin": 0.2281
+ },
+ "q035": {
+  "kit": "K032",
+  "tier": "T2_closeup",
+  "group": "WFM-GUNDAM",
+  "letters": {
+   "A": "K034",
+   "B": "K035",
+   "C": "K093",
+   "D": "K033",
+   "E": "K031",
+   "F": "K032"
+  },
+  "gt_letter": "F",
+  "published_top1": "K032",
+  "published_rank": 1,
+  "published_margin": 0.0464
+ },
+ "q036": {
+  "kit": "K002",
+  "tier": "T2_closeup",
+  "group": "RX-78-2",
+  "letters": {
+   "A": "K005",
+   "B": "K002",
+   "C": "K003",
+   "D": "K004",
+   "E": "K001",
+   "F": "K006"
+  },
+  "gt_letter": "B",
+  "published_top1": "K002",
+  "published_rank": 1,
+  "published_margin": 0.0425
+ },
+ "q037": {
+  "kit": "K062",
+  "tier": "T4_hard_deg",
+  "group": "UNIQUE",
+  "letters": {
+   "A": "K062",
+   "B": "K078",
+   "C": "K010"
+  },
+  "gt_letter": "A",
+  "published_top1": "K062",
+  "published_rank": 1,
+  "published_margin": 0.0504
+ },
+ "q038": {
+  "kit": "K084",
+  "tier": "T2_closeup",
+  "group": "UNIQUE",
+  "letters": {
+   "A": "K080",
+   "B": "K012",
+   "C": "K084"
+  },
+  "gt_letter": "C",
+  "published_top1": "K084",
+  "published_rank": 1,
+  "published_margin": 0.0438
+ },
+ "q039": {
+  "kit": "K003",
+  "tier": "T3_wild_bg",
+  "group": "RX-78-2",
+  "letters": {
+   "A": "K075",
+   "B": "K005",
+   "C": "K004",
+   "D": "K002",
+   "E": "K003",
+   "F": "K006",
+   "G": "K001"
+  },
+  "gt_letter": "E",
+  "published_top1": "K005",
+  "published_rank": 2,
+  "published_margin": 0.0093
+ },
+ "q040": {
+  "kit": "K083",
+  "tier": "T1_pose",
+  "group": "UNIQUE",
+  "letters": {
+   "A": "K083",
+   "B": "K081",
+   "C": "K082"
+  },
+  "gt_letter": "A",
+  "published_top1": "K083",
+  "published_rank": 1,
+  "published_margin": 0.0487
+ },
+ "q041": {
+  "kit": "K030",
+  "tier": "T4_hard_deg",
+  "group": "SEED-MAIN",
+  "letters": {
+   "A": "K028",
+   "B": "K030",
+   "C": "K024",
+   "D": "K025",
+   "E": "K070",
+   "F": "K023",
+   "G": "K026",
+   "H": "K027",
+   "I": "K029"
+  },
+  "gt_letter": "B",
+  "published_top1": "K030",
+  "published_rank": 1,
+  "published_margin": 0.0393
+ },
+ "q042": {
+  "kit": "K092",
+  "tier": "T2_closeup",
+  "group": "UNIQUE",
+  "letters": {
+   "A": "K092",
+   "B": "K093",
+   "C": "K094"
+  },
+  "gt_letter": "A",
+  "published_top1": "K092",
+  "published_rank": 1,
+  "published_margin": 0.0457
+ },
+ "q043": {
+  "kit": "K044",
+  "tier": "T2_closeup",
+  "group": "DESTINY",
+  "letters": {
+   "A": "K041",
+   "B": "K043",
+   "C": "K044",
+   "D": "K024"
+  },
+  "gt_letter": "C",
+  "published_top1": "K044",
+  "published_rank": 1,
+  "published_margin": 0.0223
+ },
+ "q044": {
+  "kit": "K019",
+  "tier": "T4_hard_deg",
+  "group": "NU-SAZABI",
+  "letters": {
+   "A": "K024",
+   "B": "K017",
+   "C": "K021",
+   "D": "K022",
+   "E": "K079",
+   "F": "K020",
+   "G": "K018",
+   "H": "K019"
+  },
+  "gt_letter": "H",
+  "published_top1": "K019",
+  "published_rank": 1,
+  "published_margin": 0.0402
+ },
+ "q045": {
+  "kit": "K094",
+  "tier": "T4_hard_deg",
+  "group": "UNIQUE",
+  "letters": {
+   "A": "K068",
+   "B": "K094",
+   "C": "K095"
+  },
+  "gt_letter": "B",
+  "published_top1": "K095",
+  "published_rank": 3,
+  "published_margin": 0.0056
+ },
+ "q046": {
+  "kit": "K021",
+  "tier": "T3_wild_bg",
+  "group": "NU-SAZABI",
+  "letters": {
+   "A": "K019",
+   "B": "K018",
+   "C": "K020",
+   "D": "K053",
+   "E": "K017",
+   "F": "K022",
+   "G": "K021"
+  },
+  "gt_letter": "G",
+  "published_top1": "K022",
+  "published_rank": 2,
+  "published_margin": 0.0252
+ },
+ "q047": {
+  "kit": "K065",
+  "tier": "T3_wild_bg",
+  "group": "UNIQUE",
+  "letters": {
+   "A": "K037",
+   "B": "K065",
+   "C": "K014"
+  },
+  "gt_letter": "B",
+  "published_top1": "K065",
+  "published_rank": 1,
+  "published_margin": 0.0604
+ },
+ "q048": {
+  "kit": "K099",
+  "tier": "T2_closeup",
+  "group": "UNIQUE",
+  "letters": {
+   "A": "K083",
+   "B": "K072",
+   "C": "K099"
+  },
+  "gt_letter": "C",
+  "published_top1": "K099",
+  "published_rank": 1,
+  "published_margin": 0.0904
+ },
+ "q049": {
+  "kit": "K085",
+  "tier": "T3_wild_bg",
+  "group": "UNIQUE",
+  "letters": {
+   "A": "K085",
+   "B": "K053",
+   "C": "K069"
+  },
+  "gt_letter": "A",
+  "published_top1": "K085",
+  "published_rank": 1,
+  "published_margin": 0.0628
+ },
+ "q050": {
+  "kit": "K048",
+  "tier": "T2_closeup",
+  "group": "WING",
+  "letters": {
+   "A": "K047",
+   "B": "K048",
+   "C": "K049",
+   "D": "K050",
+   "E": "K087"
+  },
+  "gt_letter": "B",
+  "published_top1": "K047",
+  "published_rank": 4,
+  "published_margin": 0.0099
+ },
+ "q051": {
+  "kit": "K054",
+  "tier": "T4_hard_deg",
+  "group": "HYAKUSHIKI",
+  "letters": {
+   "A": "K055",
+   "B": "K054",
+   "C": "K014"
+  },
+  "gt_letter": "B",
+  "published_top1": "K054",
+  "published_rank": 1,
+  "published_margin": 0.0151
+ },
+ "q052": {
+  "kit": "K090",
+  "tier": "T4_hard_deg",
+  "group": "UNIQUE",
+  "letters": {
+   "A": "K090",
+   "B": "K077",
+   "C": "K096"
+  },
+  "gt_letter": "A",
+  "published_top1": "K090",
+  "published_rank": 1,
+  "published_margin": 0.0241
+ },
+ "q053": {
+  "kit": "K028",
+  "tier": "T2_closeup",
+  "group": "SEED-MAIN",
+  "letters": {
+   "A": "K028",
+   "B": "K023",
+   "C": "K029",
+   "D": "K047",
+   "E": "K027",
+   "F": "K026",
+   "G": "K030",
+   "H": "K025",
+   "I": "K024"
+  },
+  "gt_letter": "A",
+  "published_top1": "K028",
+  "published_rank": 1,
+  "published_margin": 0.0368
+ },
+ "q054": {
+  "kit": "K008",
+  "tier": "T2_closeup",
+  "group": "ZAKU-II",
+  "letters": {
+   "A": "K007",
+   "B": "K011",
+   "C": "K009",
+   "D": "K008",
+   "E": "K010"
+  },
+  "gt_letter": "D",
+  "published_top1": "K008",
+  "published_rank": 1,
+  "published_margin": 0.0838
+ },
+ "q055": {
+  "kit": "K093",
+  "tier": "T3_wild_bg",
+  "group": "UNIQUE",
+  "letters": {
+   "A": "K094",
+   "B": "K093",
+   "C": "K092"
+  },
+  "gt_letter": "B",
+  "published_top1": "K093",
+  "published_rank": 1,
+  "published_margin": 0.0086
+ },
+ "q056": {
+  "kit": "K027",
+  "tier": "T1_pose",
+  "group": "SEED-MAIN",
+  "letters": {
+   "A": "K026",
+   "B": "K029",
+   "C": "K023",
+   "D": "K032",
+   "E": "K025",
+   "F": "K024",
+   "G": "K030",
+   "H": "K028",
+   "I": "K027"
+  },
+  "gt_letter": "I",
+  "published_top1": "K027",
+  "published_rank": 1,
+  "published_margin": 0.032
+ },
+ "q057": {
+  "kit": "K061",
+  "tier": "T3_wild_bg",
+  "group": "UNIQUE",
+  "letters": {
+   "A": "K061",
+   "B": "K056",
+   "C": "K062"
+  },
+  "gt_letter": "A",
+  "published_top1": "K061",
+  "published_rank": 1,
+  "published_margin": 0.0877
+ },
+ "q058": {
+  "kit": "K066",
+  "tier": "T4_hard_deg",
+  "group": "UNIQUE",
+  "letters": {
+   "A": "K027",
+   "B": "K025",
+   "C": "K026",
+   "D": "K029",
+   "E": "K045",
+   "F": "K028",
+   "G": "K024",
+   "H": "K023",
+   "I": "K030"
+  },
+  "gt_letter": null,
+  "published_top1": "K023",
+  "published_rank": 12,
+  "published_margin": 0.007
+ },
+ "q059": {
+  "kit": "K056",
+  "tier": "T2_closeup",
+  "group": "ZEONG",
+  "letters": {
+   "A": "K056",
+   "B": "K057",
+   "C": "K061"
+  },
+  "gt_letter": "A",
+  "published_top1": "K056",
+  "published_rank": 1,
+  "published_margin": 0.0903
+ },
+ "q060": {
+  "kit": "K018",
+  "tier": "T3_wild_bg",
+  "group": "NU-SAZABI",
+  "letters": {
+   "A": "K024",
+   "B": "K021",
+   "C": "K018",
+   "D": "K019",
+   "E": "K017",
+   "F": "K020",
+   "G": "K022",
+   "H": "K071"
+  },
+  "gt_letter": "C",
+  "published_top1": "K018",
+  "published_rank": 1,
+  "published_margin": 0.0338
+ },
+ "q061": {
+  "kit": "K076",
+  "tier": "T2_closeup",
+  "group": "UNIQUE",
+  "letters": {
+   "A": "K032",
+   "B": "K076",
+   "C": "K033"
+  },
+  "gt_letter": "B",
+  "published_top1": "K076",
+  "published_rank": 1,
+  "published_margin": 0.0389
+ },
+ "q062": {
+  "kit": "K037",
+  "tier": "T3_wild_bg",
+  "group": "COLOR-VAR",
+  "letters": {
+   "A": "K013",
+   "B": "K078",
+   "C": "K037"
+  },
+  "gt_letter": "C",
+  "published_top1": "K078",
+  "published_rank": 2,
+  "published_margin": 0.012
+ },
+ "q063": {
+  "kit": "K073",
+  "tier": "T3_wild_bg",
+  "group": "UNIQUE",
+  "letters": {
+   "A": "K016",
+   "B": "K012",
+   "C": "K073",
+   "D": "K014",
+   "E": "K005",
+   "F": "K013",
+   "G": "K015"
+  },
+  "gt_letter": "C",
+  "published_top1": "K016",
+  "published_rank": 3,
+  "published_margin": 0.0007
+ },
+ "q064": {
+  "kit": "K038",
+  "tier": "T4_hard_deg",
+  "group": "COLOR-VAR",
+  "letters": {
+   "A": "K038",
+   "B": "K036",
+   "C": "K037",
+   "D": "K064",
+   "E": "K039",
+   "F": "K019"
+  },
+  "gt_letter": "A",
+  "published_top1": "K038",
+  "published_rank": 1,
+  "published_margin": 0.0104
+ },
+ "q065": {
+  "kit": "K039",
+  "tier": "T1_pose",
+  "group": "COLOR-VAR",
+  "letters": {
+   "A": "K039",
+   "B": "K036",
+   "C": "K062",
+   "D": "K037",
+   "E": "K038"
+  },
+  "gt_letter": "A",
+  "published_top1": "K039",
+  "published_rank": 1,
+  "published_margin": 0.082
+ },
+ "q066": {
+  "kit": "K022",
+  "tier": "T4_hard_deg",
+  "group": "NU-SAZABI",
+  "letters": {
+   "A": "K017",
+   "B": "K020",
+   "C": "K052",
+   "D": "K018",
+   "E": "K022",
+   "F": "K021",
+   "G": "K053",
+   "H": "K019"
+  },
+  "gt_letter": "E",
+  "published_top1": "K022",
+  "published_rank": 1,
+  "published_margin": 0.0065
+ },
+ "q067": {
+  "kit": "K078",
+  "tier": "T4_hard_deg",
+  "group": "UNIQUE",
+  "letters": {
+   "A": "K061",
+   "B": "K016",
+   "C": "K078"
+  },
+  "gt_letter": "C",
+  "published_top1": "K078",
+  "published_rank": 1,
+  "published_margin": 0.0616
+ },
+ "q068": {
+  "kit": "K001",
+  "tier": "T1_pose",
+  "group": "RX-78-2",
+  "letters": {
+   "A": "K005",
+   "B": "K006",
+   "C": "K002",
+   "D": "K003",
+   "E": "K004",
+   "F": "K001"
+  },
+  "gt_letter": "F",
+  "published_top1": "K001",
+  "published_rank": 1,
+  "published_margin": 0.0189
+ },
+ "q069": {
+  "kit": "K058",
+  "tier": "T4_hard_deg",
+  "group": "UNIQUE",
+  "letters": {
+   "A": "K007",
+   "B": "K009",
+   "C": "K058"
+  },
+  "gt_letter": "C",
+  "published_top1": "K058",
+  "published_rank": 1,
+  "published_margin": 0.0543
+ },
+ "q070": {
+  "kit": "K074",
+  "tier": "T4_hard_deg",
+  "group": "UNIQUE",
+  "letters": {
+   "A": "K079",
+   "B": "K019",
+   "C": "K074"
+  },
+  "gt_letter": "C",
+  "published_top1": "K074",
+  "published_rank": 1,
+  "published_margin": 0.0006
+ },
+ "q071": {
+  "kit": "K060",
+  "tier": "T2_closeup",
+  "group": "UNIQUE",
+  "letters": {
+   "A": "K008",
+   "B": "K007",
+   "C": "K060"
+  },
+  "gt_letter": "C",
+  "published_top1": "K060",
+  "published_rank": 1,
+  "published_margin": 0.1301
+ },
+ "q072": {
+  "kit": "K067",
+  "tier": "T1_pose",
+  "group": "UNIQUE",
+  "letters": {
+   "A": "K067",
+   "B": "K022",
+   "C": "K052"
+  },
+  "gt_letter": "A",
+  "published_top1": "K067",
+  "published_rank": 1,
+  "published_margin": 0.1128
+ },
+ "q073": {
+  "kit": "K075",
+  "tier": "T1_pose",
+  "group": "UNIQUE",
+  "letters": {
+   "A": "K087",
+   "B": "K023",
+   "C": "K075"
+  },
+  "gt_letter": "C",
+  "published_top1": "K075",
+  "published_rank": 1,
+  "published_margin": 0.0363
+ },
+ "q074": {
+  "kit": "K005",
+  "tier": "T1_pose",
+  "group": "RX-78-2",
+  "letters": {
+   "A": "K003",
+   "B": "K001",
+   "C": "K006",
+   "D": "K004",
+   "E": "K005",
+   "F": "K002"
+  },
+  "gt_letter": "E",
+  "published_top1": "K005",
+  "published_rank": 1,
+  "published_margin": 0.0384
+ },
+ "q075": {
+  "kit": "K051",
+  "tier": "T1_pose",
+  "group": "EXIA",
+  "letters": {
+   "A": "K050",
+   "B": "K051",
+   "C": "K094"
+  },
+  "gt_letter": "B",
+  "published_top1": "K050",
+  "published_rank": 2,
+  "published_margin": 0.0152
+ },
+ "q076": {
+  "kit": "K091",
+  "tier": "T1_pose",
+  "group": "UNIQUE",
+  "letters": {
+   "A": "K082",
+   "B": "K083",
+   "C": "K091"
+  },
+  "gt_letter": "C",
+  "published_top1": "K091",
+  "published_rank": 1,
+  "published_margin": 0.0884
+ },
+ "q077": {
+  "kit": "K068",
+  "tier": "T2_closeup",
+  "group": "UNIQUE",
+  "letters": {
+   "A": "K068",
+   "B": "K093",
+   "C": "K033"
+  },
+  "gt_letter": "A",
+  "published_top1": "K068",
+  "published_rank": 1,
+  "published_margin": 0.0668
+ },
+ "q078": {
+  "kit": "K086",
+  "tier": "T4_hard_deg",
+  "group": "UNIQUE",
+  "letters": {
+   "A": "K035",
+   "B": "K023",
+   "C": "K086"
+  },
+  "gt_letter": "C",
+  "published_top1": "K086",
+  "published_rank": 1,
+  "published_margin": 0.0293
+ },
+ "q079": {
+  "kit": "K081",
+  "tier": "T3_wild_bg",
+  "group": "UNIQUE",
+  "letters": {
+   "A": "K083",
+   "B": "K081",
+   "C": "K098"
+  },
+  "gt_letter": "B",
+  "published_top1": "K081",
+  "published_rank": 1,
+  "published_margin": 0.0058
+ },
+ "q080": {
+  "kit": "K096",
+  "tier": "T2_closeup",
+  "group": "UNIQUE",
+  "letters": {
+   "A": "K093",
+   "B": "K032",
+   "C": "K096"
+  },
+  "gt_letter": "C",
+  "published_top1": "K096",
+  "published_rank": 1,
+  "published_margin": 0.0383
+ },
+ "q081": {
+  "kit": "K072",
+  "tier": "T2_closeup",
+  "group": "UNIQUE",
+  "letters": {
+   "A": "K022",
+   "B": "K099",
+   "C": "K072"
+  },
+  "gt_letter": "C",
+  "published_top1": "K072",
+  "published_rank": 1,
+  "published_margin": 0.0912
+ },
+ "q082": {
+  "kit": "K098",
+  "tier": "T4_hard_deg",
+  "group": "UNIQUE",
+  "letters": {
+   "A": "K097",
+   "B": "K098",
+   "C": "K034"
+  },
+  "gt_letter": "B",
+  "published_top1": "K098",
+  "published_rank": 1,
+  "published_margin": 0.0561
+ },
+ "q083": {
+  "kit": "K095",
+  "tier": "T1_pose",
+  "group": "UNIQUE",
+  "letters": {
+   "A": "K094",
+   "B": "K050",
+   "C": "K051",
+   "D": "K095"
+  },
+  "gt_letter": "D",
+  "published_top1": "K050",
+  "published_rank": 2,
+  "published_margin": 0.0037
+ },
+ "q084": {
+  "kit": "K087",
+  "tier": "T1_pose",
+  "group": "UNIQUE",
+  "letters": {
+   "A": "K087",
+   "B": "K050",
+   "C": "K047"
+  },
+  "gt_letter": "A",
+  "published_top1": "K087",
+  "published_rank": 1,
+  "published_margin": 0.0399
+ },
+ "q085": {
+  "kit": "K020",
+  "tier": "T1_pose",
+  "group": "NU-SAZABI",
+  "letters": {
+   "A": "K018",
+   "B": "K020",
+   "C": "K022",
+   "D": "K094",
+   "E": "K033",
+   "F": "K017",
+   "G": "K019",
+   "H": "K021"
+  },
+  "gt_letter": "B",
+  "published_top1": "K020",
+  "published_rank": 1,
+  "published_margin": 0.0722
+ },
+ "q086": {
+  "kit": "K057",
+  "tier": "T3_wild_bg",
+  "group": "ZEONG",
+  "letters": {
+   "A": "K086",
+   "B": "K057",
+   "C": "K056",
+   "D": "K079"
+  },
+  "gt_letter": "B",
+  "published_top1": "K057",
+  "published_rank": 1,
+  "published_margin": 0.0521
+ },
+ "q087": {
+  "kit": "K055",
+  "tier": "T1_pose",
+  "group": "HYAKUSHIKI",
+  "letters": {
+   "A": "K054",
+   "B": "K055",
+   "C": "K072"
+  },
+  "gt_letter": "B",
+  "published_top1": "K055",
+  "published_rank": 1,
+  "published_margin": 0.0643
+ },
+ "q088": {
+  "kit": "K069",
+  "tier": "T3_wild_bg",
+  "group": "UNIQUE",
+  "letters": {
+   "A": "K022",
+   "B": "K053",
+   "C": "K069"
+  },
+  "gt_letter": "C",
+  "published_top1": "K069",
+  "published_rank": 1,
+  "published_margin": 0.1002
+ },
+ "q089": {
+  "kit": "K082",
+  "tier": "T4_hard_deg",
+  "group": "UNIQUE",
+  "letters": {
+   "A": "K082",
+   "B": "K046",
+   "C": "K053"
+  },
+  "gt_letter": "A",
+  "published_top1": "K082",
+  "published_rank": 1,
+  "published_margin": 0.0057
+ },
+ "q090": {
+  "kit": "K012",
+  "tier": "T1_pose",
+  "group": "UNICORN",
+  "letters": {
+   "A": "K080",
+   "B": "K014",
+   "C": "K015",
+   "D": "K013",
+   "E": "K012",
+   "F": "K016"
+  },
+  "gt_letter": "E",
+  "published_top1": "K012",
+  "published_rank": 1,
+  "published_margin": 0.0416
+ },
+ "q091": {
+  "kit": "K100",
+  "tier": "T4_hard_deg",
+  "group": "UNIQUE",
+  "letters": {
+   "A": "K099",
+   "B": "K072",
+   "C": "K100"
+  },
+  "gt_letter": "C",
+  "published_top1": "K100",
+  "published_rank": 1,
+  "published_margin": 0.0898
+ },
+ "q092": {
+  "kit": "K047",
+  "tier": "T1_pose",
+  "group": "WING",
+  "letters": {
+   "A": "K049",
+   "B": "K047",
+   "C": "K048",
+   "D": "K087",
+   "E": "K023"
+  },
+  "gt_letter": "B",
+  "published_top1": "K047",
+  "published_rank": 1,
+  "published_margin": 0.0111
+ },
+ "q093": {
+  "kit": "K070",
+  "tier": "T4_hard_deg",
+  "group": "UNIQUE",
+  "letters": {
+   "A": "K071",
+   "B": "K086",
+   "C": "K070"
+  },
+  "gt_letter": "C",
+  "published_top1": "K070",
+  "published_rank": 1,
+  "published_margin": 0.0288
+ },
+ "q094": {
+  "kit": "K011",
+  "tier": "T2_closeup",
+  "group": "ZAKU-II",
+  "letters": {
+   "A": "K007",
+   "B": "K008",
+   "C": "K009",
+   "D": "K011",
+   "E": "K010"
+  },
+  "gt_letter": "D",
+  "published_top1": "K011",
+  "published_rank": 1,
+  "published_margin": 0.037
+ },
+ "q095": {
+  "kit": "K097",
+  "tier": "T3_wild_bg",
+  "group": "UNIQUE",
+  "letters": {
+   "A": "K098",
+   "B": "K086",
+   "C": "K097"
+  },
+  "gt_letter": "C",
+  "published_top1": "K097",
+  "published_rank": 1,
+  "published_margin": 0.093
+ },
+ "q096": {
+  "kit": "K035",
+  "tier": "T1_pose",
+  "group": "WFM-GUNDAM",
+  "letters": {
+   "A": "K033",
+   "B": "K031",
+   "C": "K034",
+   "D": "K032",
+   "E": "K035"
+  },
+  "gt_letter": "E",
+  "published_top1": "K035",
+  "published_rank": 1,
+  "published_margin": 0.0912
+ },
+ "q097": {
+  "kit": "K040",
+  "tier": "T2_closeup",
+  "group": "ZETA",
+  "letters": {
+   "A": "K041",
+   "B": "K040",
+   "C": "K042"
+  },
+  "gt_letter": "B",
+  "published_top1": "K040",
+  "published_rank": 1,
+  "published_margin": 0.0359
+ },
+ "q098": {
+  "kit": "K023",
+  "tier": "T1_pose",
+  "group": "SEED-MAIN",
+  "letters": {
+   "A": "K025",
+   "B": "K028",
+   "C": "K024",
+   "D": "K027",
+   "E": "K026",
+   "F": "K029",
+   "G": "K045",
+   "H": "K030",
+   "I": "K023"
+  },
+  "gt_letter": "I",
+  "published_top1": "K023",
+  "published_rank": 1,
+  "published_margin": 0.0049
+ },
+ "q099": {
+  "kit": "K006",
+  "tier": "T3_wild_bg",
+  "group": "RX-78-2",
+  "letters": {
+   "A": "K002",
+   "B": "K001",
+   "C": "K004",
+   "D": "K006",
+   "E": "K003",
+   "F": "K005"
+  },
+  "gt_letter": "D",
+  "published_top1": "K006",
+  "published_rank": 1,
+  "published_margin": 0.0146
+ },
+ "q100": {
+  "kit": "K017",
+  "tier": "T2_closeup",
+  "group": "NU-SAZABI",
+  "letters": {
+   "A": "K017",
+   "B": "K019",
+   "C": "K022",
+   "D": "K020",
+   "E": "K075",
+   "F": "K036",
+   "G": "K021",
+   "H": "K018"
+  },
+  "gt_letter": "A",
+  "published_top1": "K017",
+  "published_rank": 1,
+  "published_margin": 0.0031
+ }
+}
