@@ -1,0 +1,11 @@
+const fs=require('fs'),path=require('path');const {chromium}=require('playwright');
+const SP=path.resolve(__dirname,'..'),D=SP+'/deck/project';
+const src=fs.readFileSync(SP+'/scripts/build_deck.py','utf8');const f={inputs:'inputs',c75:'card_K1_75',c56:'card_K1_56',c12:'card_K1_12',c54:'card_K1_54',c24:'card_K1_24',c61:'card_K1_61',f51:'fail_P51',f01:'fail_P01',f33:'fail_P33'};
+const u={};for(const m of src.matchAll(/'(\w+)':'([0-9a-f]{32})'/g))u[m[2]]='file://'+SP+'/deck/img/'+(f[m[1]]||'pair_'+m[1])+'.jpg';
+const base='*{margin:0}section{position:relative;width:1920px;height:1080px;box-sizing:border-box;overflow:hidden}table{border-collapse:collapse}td,th{text-align:left;border-bottom:1px solid #cfcabc}x-shape{display:block;clip-path:polygon(0 30%,60% 30%,60% 0,100% 50%,60% 100%,60% 70%,0 70%)}aside{display:none}';
+(async()=>{const order=JSON.parse(fs.readFileSync(D+'/deck.json')).order;const only=process.argv.slice(2).length?process.argv.slice(2):order;fs.mkdirSync(SP+'/view/s',{recursive:true});
+const b=await chromium.launch();const pg=await b.newPage({viewport:{width:1920,height:1080}});
+for(const i of only){let h=fs.readFileSync(`${D}/slides/${i}.html`,'utf8');for(const k in u)h=h.replaceAll('/_blob/'+k,u[k]);
+const t=`${SP}/view/s/${i}.html`;fs.writeFileSync(t,`<!doctype html><meta charset=utf-8><style>${base}${fs.readFileSync(D+'/deck.css','utf8')}</style><body>${h}`);await pg.goto('file://'+t);await pg.waitForTimeout(100);
+const r=await pg.evaluate(()=>{const o=[];const lim=document.querySelector('.foot')?924:955;document.querySelectorAll('section *').forEach(e=>{const r=e.getBoundingClientRect();if(e.className=='foot'){if(r.height>40)o.push('foot wraps')}else if(r.bottom>lim||r.right>1794)o.push(e.className+' '+e.tagName+' b'+Math.round(r.bottom)+' r'+Math.round(r.right))});const t=document.querySelector('.title');if(t&&t.getBoundingClientRect().height>80)o.push('title wraps');return o.slice(0,5)});
+await pg.screenshot({path:`${SP}/view/s/${i}.png`});console.log(i,JSON.stringify(r))}await b.close()})();

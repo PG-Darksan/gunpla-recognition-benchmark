@@ -1,0 +1,3270 @@
+{
+ "coverage": {
+  "opus": {
+   "A": {
+    "all": {
+     "n": 80,
+     "exact": 54,
+     "group": 5,
+     "none": 21,
+     "exact_pct": 67.5,
+     "any_pct": 73.8,
+     "exact_ci": [
+      56.6,
+      76.8
+     ],
+     "any_ci": [
+      63.2,
+      82.1
+     ]
+    },
+    "armor_white": {
+     "n": 20,
+     "exact": 15,
+     "group": 1,
+     "none": 4,
+     "exact_pct": 75.0,
+     "any_pct": 80.0,
+     "exact_ci": [
+      53.1,
+      88.8
+     ],
+     "any_ci": [
+      58.4,
+      91.9
+     ]
+    },
+    "armor_color": {
+     "n": 20,
+     "exact": 9,
+     "group": 2,
+     "none": 9,
+     "exact_pct": 45.0,
+     "any_pct": 55.0,
+     "exact_ci": [
+      25.8,
+      65.8
+     ],
+     "any_ci": [
+      34.2,
+      74.2
+     ]
+    },
+    "frame_gray": {
+     "n": 20,
+     "exact": 13,
+     "group": 2,
+     "none": 5,
+     "exact_pct": 65.0,
+     "any_pct": 75.0,
+     "exact_ci": [
+      43.3,
+      81.9
+     ],
+     "any_ci": [
+      53.1,
+      88.8
+     ]
+    },
+    "weapon_equip": {
+     "n": 20,
+     "exact": 17,
+     "group": 0,
+     "none": 3,
+     "exact_pct": 85.0,
+     "any_pct": 85.0,
+     "exact_ci": [
+      64.0,
+      94.8
+     ],
+     "any_ci": [
+      64.0,
+      94.8
+     ]
+    },
+    "vis_full": {
+     "n": 56,
+     "exact": 40,
+     "group": 3,
+     "none": 13,
+     "exact_pct": 71.4,
+     "any_pct": 76.8,
+     "exact_ci": [
+      58.5,
+      81.6
+     ],
+     "any_ci": [
+      64.2,
+      85.9
+     ]
+    },
+    "vis_partial": {
+     "n": 23,
+     "exact": 13,
+     "group": 2,
+     "none": 8,
+     "exact_pct": 56.5,
+     "any_pct": 65.2,
+     "exact_ci": [
+      36.8,
+      74.4
+     ],
+     "any_ci": [
+      44.9,
+      81.2
+     ]
+    },
+    "vis_hidden": {
+     "n": 1,
+     "exact": 1,
+     "group": 0,
+     "none": 0,
+     "exact_pct": 100.0,
+     "any_pct": 100.0,
+     "exact_ci": [
+      20.7,
+      100.0
+     ],
+     "any_ci": [
+      20.7,
+      100.0
+     ]
+    },
+    "K1": {
+     "n": 20,
+     "exact": 14,
+     "group": 0,
+     "none": 6,
+     "exact_pct": 70.0,
+     "any_pct": 70.0,
+     "exact_ci": [
+      48.1,
+      85.5
+     ],
+     "any_ci": [
+      48.1,
+      85.5
+     ]
+    },
+    "K2": {
+     "n": 20,
+     "exact": 12,
+     "group": 3,
+     "none": 5,
+     "exact_pct": 60.0,
+     "any_pct": 75.0,
+     "exact_ci": [
+      38.7,
+      78.1
+     ],
+     "any_ci": [
+      53.1,
+      88.8
+     ]
+    },
+    "K3": {
+     "n": 20,
+     "exact": 11,
+     "group": 1,
+     "none": 8,
+     "exact_pct": 55.0,
+     "any_pct": 60.0,
+     "exact_ci": [
+      34.2,
+      74.2
+     ],
+     "any_ci": [
+      38.7,
+      78.1
+     ]
+    },
+    "K4": {
+     "n": 20,
+     "exact": 17,
+     "group": 1,
+     "none": 2,
+     "exact_pct": 85.0,
+     "any_pct": 90.0,
+     "exact_ci": [
+      64.0,
+      94.8
+     ],
+     "any_ci": [
+      69.9,
+      97.2
+     ]
+    }
+   },
+   "B": {
+    "all": {
+     "n": 80,
+     "exact": 66,
+     "group": 6,
+     "none": 8,
+     "exact_pct": 82.5,
+     "any_pct": 90.0,
+     "exact_ci": [
+      72.7,
+      89.3
+     ],
+     "any_ci": [
+      81.5,
+      94.8
+     ]
+    },
+    "armor_white": {
+     "n": 20,
+     "exact": 19,
+     "group": 1,
+     "none": 0,
+     "exact_pct": 95.0,
+     "any_pct": 100.0,
+     "exact_ci": [
+      76.4,
+      99.1
+     ],
+     "any_ci": [
+      83.9,
+      100.0
+     ]
+    },
+    "armor_color": {
+     "n": 20,
+     "exact": 18,
+     "group": 1,
+     "none": 1,
+     "exact_pct": 90.0,
+     "any_pct": 95.0,
+     "exact_ci": [
+      69.9,
+      97.2
+     ],
+     "any_ci": [
+      76.4,
+      99.1
+     ]
+    },
+    "frame_gray": {
+     "n": 20,
+     "exact": 13,
+     "group": 4,
+     "none": 3,
+     "exact_pct": 65.0,
+     "any_pct": 85.0,
+     "exact_ci": [
+      43.3,
+      81.9
+     ],
+     "any_ci": [
+      64.0,
+      94.8
+     ]
+    },
+    "weapon_equip": {
+     "n": 20,
+     "exact": 16,
+     "group": 0,
+     "none": 4,
+     "exact_pct": 80.0,
+     "any_pct": 80.0,
+     "exact_ci": [
+      58.4,
+      91.9
+     ],
+     "any_ci": [
+      58.4,
+      91.9
+     ]
+    },
+    "vis_full": {
+     "n": 56,
+     "exact": 50,
+     "group": 2,
+     "none": 4,
+     "exact_pct": 89.3,
+     "any_pct": 92.9,
+     "exact_ci": [
+      78.5,
+      95.0
+     ],
+     "any_ci": [
+      83.0,
+      97.2
+     ]
+    },
+    "vis_partial": {
+     "n": 23,
+     "exact": 15,
+     "group": 4,
+     "none": 4,
+     "exact_pct": 65.2,
+     "any_pct": 82.6,
+     "exact_ci": [
+      44.9,
+      81.2
+     ],
+     "any_ci": [
+      62.9,
+      93.0
+     ]
+    },
+    "vis_hidden": {
+     "n": 1,
+     "exact": 1,
+     "group": 0,
+     "none": 0,
+     "exact_pct": 100.0,
+     "any_pct": 100.0,
+     "exact_ci": [
+      20.7,
+      100.0
+     ],
+     "any_ci": [
+      20.7,
+      100.0
+     ]
+    },
+    "K1": {
+     "n": 20,
+     "exact": 17,
+     "group": 1,
+     "none": 2,
+     "exact_pct": 85.0,
+     "any_pct": 90.0,
+     "exact_ci": [
+      64.0,
+      94.8
+     ],
+     "any_ci": [
+      69.9,
+      97.2
+     ]
+    },
+    "K2": {
+     "n": 20,
+     "exact": 14,
+     "group": 3,
+     "none": 3,
+     "exact_pct": 70.0,
+     "any_pct": 85.0,
+     "exact_ci": [
+      48.1,
+      85.5
+     ],
+     "any_ci": [
+      64.0,
+      94.8
+     ]
+    },
+    "K3": {
+     "n": 20,
+     "exact": 17,
+     "group": 1,
+     "none": 2,
+     "exact_pct": 85.0,
+     "any_pct": 90.0,
+     "exact_ci": [
+      64.0,
+      94.8
+     ],
+     "any_ci": [
+      69.9,
+      97.2
+     ]
+    },
+    "K4": {
+     "n": 20,
+     "exact": 18,
+     "group": 1,
+     "none": 1,
+     "exact_pct": 90.0,
+     "any_pct": 95.0,
+     "exact_ci": [
+      69.9,
+      97.2
+     ],
+     "any_ci": [
+      76.4,
+      99.1
+     ]
+    }
+   },
+   "C": {
+    "all": {
+     "n": 80,
+     "exact": 76,
+     "group": 3,
+     "none": 1,
+     "exact_pct": 95.0,
+     "any_pct": 98.8,
+     "exact_ci": [
+      87.8,
+      98.0
+     ],
+     "any_ci": [
+      93.3,
+      99.8
+     ]
+    },
+    "armor_white": {
+     "n": 20,
+     "exact": 20,
+     "group": 0,
+     "none": 0,
+     "exact_pct": 100.0,
+     "any_pct": 100.0,
+     "exact_ci": [
+      83.9,
+      100.0
+     ],
+     "any_ci": [
+      83.9,
+      100.0
+     ]
+    },
+    "armor_color": {
+     "n": 20,
+     "exact": 19,
+     "group": 1,
+     "none": 0,
+     "exact_pct": 95.0,
+     "any_pct": 100.0,
+     "exact_ci": [
+      76.4,
+      99.1
+     ],
+     "any_ci": [
+      83.9,
+      100.0
+     ]
+    },
+    "frame_gray": {
+     "n": 20,
+     "exact": 17,
+     "group": 2,
+     "none": 1,
+     "exact_pct": 85.0,
+     "any_pct": 95.0,
+     "exact_ci": [
+      64.0,
+      94.8
+     ],
+     "any_ci": [
+      76.4,
+      99.1
+     ]
+    },
+    "weapon_equip": {
+     "n": 20,
+     "exact": 20,
+     "group": 0,
+     "none": 0,
+     "exact_pct": 100.0,
+     "any_pct": 100.0,
+     "exact_ci": [
+      83.9,
+      100.0
+     ],
+     "any_ci": [
+      83.9,
+      100.0
+     ]
+    },
+    "vis_full": {
+     "n": 56,
+     "exact": 55,
+     "group": 1,
+     "none": 0,
+     "exact_pct": 98.2,
+     "any_pct": 100.0,
+     "exact_ci": [
+      90.6,
+      99.7
+     ],
+     "any_ci": [
+      93.6,
+      100.0
+     ]
+    },
+    "vis_partial": {
+     "n": 23,
+     "exact": 20,
+     "group": 2,
+     "none": 1,
+     "exact_pct": 87.0,
+     "any_pct": 95.7,
+     "exact_ci": [
+      67.9,
+      95.5
+     ],
+     "any_ci": [
+      79.0,
+      99.2
+     ]
+    },
+    "vis_hidden": {
+     "n": 1,
+     "exact": 1,
+     "group": 0,
+     "none": 0,
+     "exact_pct": 100.0,
+     "any_pct": 100.0,
+     "exact_ci": [
+      20.7,
+      100.0
+     ],
+     "any_ci": [
+      20.7,
+      100.0
+     ]
+    },
+    "K1": {
+     "n": 20,
+     "exact": 19,
+     "group": 0,
+     "none": 1,
+     "exact_pct": 95.0,
+     "any_pct": 95.0,
+     "exact_ci": [
+      76.4,
+      99.1
+     ],
+     "any_ci": [
+      76.4,
+      99.1
+     ]
+    },
+    "K2": {
+     "n": 20,
+     "exact": 17,
+     "group": 3,
+     "none": 0,
+     "exact_pct": 85.0,
+     "any_pct": 100.0,
+     "exact_ci": [
+      64.0,
+      94.8
+     ],
+     "any_ci": [
+      83.9,
+      100.0
+     ]
+    },
+    "K3": {
+     "n": 20,
+     "exact": 20,
+     "group": 0,
+     "none": 0,
+     "exact_pct": 100.0,
+     "any_pct": 100.0,
+     "exact_ci": [
+      83.9,
+      100.0
+     ],
+     "any_ci": [
+      83.9,
+      100.0
+     ]
+    },
+    "K4": {
+     "n": 20,
+     "exact": 20,
+     "group": 0,
+     "none": 0,
+     "exact_pct": 100.0,
+     "any_pct": 100.0,
+     "exact_ci": [
+      83.9,
+      100.0
+     ],
+     "any_ci": [
+      83.9,
+      100.0
+     ]
+    }
+   },
+   "D": {
+    "all": {
+     "n": 80,
+     "exact": 73,
+     "group": 5,
+     "none": 2,
+     "exact_pct": 91.2,
+     "any_pct": 97.5,
+     "exact_ci": [
+      83.0,
+      95.7
+     ],
+     "any_ci": [
+      91.3,
+      99.3
+     ]
+    },
+    "armor_white": {
+     "n": 20,
+     "exact": 20,
+     "group": 0,
+     "none": 0,
+     "exact_pct": 100.0,
+     "any_pct": 100.0,
+     "exact_ci": [
+      83.9,
+      100.0
+     ],
+     "any_ci": [
+      83.9,
+      100.0
+     ]
+    },
+    "armor_color": {
+     "n": 20,
+     "exact": 18,
+     "group": 2,
+     "none": 0,
+     "exact_pct": 90.0,
+     "any_pct": 100.0,
+     "exact_ci": [
+      69.9,
+      97.2
+     ],
+     "any_ci": [
+      83.9,
+      100.0
+     ]
+    },
+    "frame_gray": {
+     "n": 20,
+     "exact": 16,
+     "group": 2,
+     "none": 2,
+     "exact_pct": 80.0,
+     "any_pct": 90.0,
+     "exact_ci": [
+      58.4,
+      91.9
+     ],
+     "any_ci": [
+      69.9,
+      97.2
+     ]
+    },
+    "weapon_equip": {
+     "n": 20,
+     "exact": 19,
+     "group": 1,
+     "none": 0,
+     "exact_pct": 95.0,
+     "any_pct": 100.0,
+     "exact_ci": [
+      76.4,
+      99.1
+     ],
+     "any_ci": [
+      83.9,
+      100.0
+     ]
+    },
+    "vis_full": {
+     "n": 56,
+     "exact": 54,
+     "group": 2,
+     "none": 0,
+     "exact_pct": 96.4,
+     "any_pct": 100.0,
+     "exact_ci": [
+      87.9,
+      99.0
+     ],
+     "any_ci": [
+      93.6,
+      100.0
+     ]
+    },
+    "vis_partial": {
+     "n": 23,
+     "exact": 18,
+     "group": 3,
+     "none": 2,
+     "exact_pct": 78.3,
+     "any_pct": 91.3,
+     "exact_ci": [
+      58.1,
+      90.3
+     ],
+     "any_ci": [
+      73.2,
+      97.6
+     ]
+    },
+    "vis_hidden": {
+     "n": 1,
+     "exact": 1,
+     "group": 0,
+     "none": 0,
+     "exact_pct": 100.0,
+     "any_pct": 100.0,
+     "exact_ci": [
+      20.7,
+      100.0
+     ],
+     "any_ci": [
+      20.7,
+      100.0
+     ]
+    },
+    "K1": {
+     "n": 20,
+     "exact": 17,
+     "group": 2,
+     "none": 1,
+     "exact_pct": 85.0,
+     "any_pct": 95.0,
+     "exact_ci": [
+      64.0,
+      94.8
+     ],
+     "any_ci": [
+      76.4,
+      99.1
+     ]
+    },
+    "K2": {
+     "n": 20,
+     "exact": 17,
+     "group": 3,
+     "none": 0,
+     "exact_pct": 85.0,
+     "any_pct": 100.0,
+     "exact_ci": [
+      64.0,
+      94.8
+     ],
+     "any_ci": [
+      83.9,
+      100.0
+     ]
+    },
+    "K3": {
+     "n": 20,
+     "exact": 20,
+     "group": 0,
+     "none": 0,
+     "exact_pct": 100.0,
+     "any_pct": 100.0,
+     "exact_ci": [
+      83.9,
+      100.0
+     ],
+     "any_ci": [
+      83.9,
+      100.0
+     ]
+    },
+    "K4": {
+     "n": 20,
+     "exact": 19,
+     "group": 0,
+     "none": 1,
+     "exact_pct": 95.0,
+     "any_pct": 95.0,
+     "exact_ci": [
+      76.4,
+      99.1
+     ],
+     "any_ci": [
+      76.4,
+      99.1
+     ]
+    }
+   },
+   "S": {
+    "all": {
+     "n": 80,
+     "exact": 64,
+     "group": 13,
+     "none": 3,
+     "exact_pct": 80.0,
+     "any_pct": 96.2,
+     "exact_ci": [
+      70.0,
+      87.3
+     ],
+     "any_ci": [
+      89.5,
+      98.7
+     ]
+    },
+    "armor_white": {
+     "n": 20,
+     "exact": 17,
+     "group": 3,
+     "none": 0,
+     "exact_pct": 85.0,
+     "any_pct": 100.0,
+     "exact_ci": [
+      64.0,
+      94.8
+     ],
+     "any_ci": [
+      83.9,
+      100.0
+     ]
+    },
+    "armor_color": {
+     "n": 20,
+     "exact": 17,
+     "group": 3,
+     "none": 0,
+     "exact_pct": 85.0,
+     "any_pct": 100.0,
+     "exact_ci": [
+      64.0,
+      94.8
+     ],
+     "any_ci": [
+      83.9,
+      100.0
+     ]
+    },
+    "frame_gray": {
+     "n": 20,
+     "exact": 12,
+     "group": 5,
+     "none": 3,
+     "exact_pct": 60.0,
+     "any_pct": 85.0,
+     "exact_ci": [
+      38.7,
+      78.1
+     ],
+     "any_ci": [
+      64.0,
+      94.8
+     ]
+    },
+    "weapon_equip": {
+     "n": 20,
+     "exact": 18,
+     "group": 2,
+     "none": 0,
+     "exact_pct": 90.0,
+     "any_pct": 100.0,
+     "exact_ci": [
+      69.9,
+      97.2
+     ],
+     "any_ci": [
+      83.9,
+      100.0
+     ]
+    },
+    "vis_full": {
+     "n": 56,
+     "exact": 50,
+     "group": 6,
+     "none": 0,
+     "exact_pct": 89.3,
+     "any_pct": 100.0,
+     "exact_ci": [
+      78.5,
+      95.0
+     ],
+     "any_ci": [
+      93.6,
+      100.0
+     ]
+    },
+    "vis_partial": {
+     "n": 23,
+     "exact": 13,
+     "group": 7,
+     "none": 3,
+     "exact_pct": 56.5,
+     "any_pct": 87.0,
+     "exact_ci": [
+      36.8,
+      74.4
+     ],
+     "any_ci": [
+      67.9,
+      95.5
+     ]
+    },
+    "vis_hidden": {
+     "n": 1,
+     "exact": 1,
+     "group": 0,
+     "none": 0,
+     "exact_pct": 100.0,
+     "any_pct": 100.0,
+     "exact_ci": [
+      20.7,
+      100.0
+     ],
+     "any_ci": [
+      20.7,
+      100.0
+     ]
+    },
+    "K1": {
+     "n": 20,
+     "exact": 14,
+     "group": 5,
+     "none": 1,
+     "exact_pct": 70.0,
+     "any_pct": 95.0,
+     "exact_ci": [
+      48.1,
+      85.5
+     ],
+     "any_ci": [
+      76.4,
+      99.1
+     ]
+    },
+    "K2": {
+     "n": 20,
+     "exact": 14,
+     "group": 4,
+     "none": 2,
+     "exact_pct": 70.0,
+     "any_pct": 90.0,
+     "exact_ci": [
+      48.1,
+      85.5
+     ],
+     "any_ci": [
+      69.9,
+      97.2
+     ]
+    },
+    "K3": {
+     "n": 20,
+     "exact": 19,
+     "group": 1,
+     "none": 0,
+     "exact_pct": 95.0,
+     "any_pct": 100.0,
+     "exact_ci": [
+      76.4,
+      99.1
+     ],
+     "any_ci": [
+      83.9,
+      100.0
+     ]
+    },
+    "K4": {
+     "n": 20,
+     "exact": 17,
+     "group": 3,
+     "none": 0,
+     "exact_pct": 85.0,
+     "any_pct": 100.0,
+     "exact_ci": [
+      64.0,
+      94.8
+     ],
+     "any_ci": [
+      83.9,
+      100.0
+     ]
+    }
+   }
+  },
+  "sonnet": {
+   "A": {
+    "all": {
+     "n": 80,
+     "exact": 57,
+     "group": 6,
+     "none": 17,
+     "exact_pct": 71.2,
+     "any_pct": 78.8,
+     "exact_ci": [
+      60.5,
+      80.0
+     ],
+     "any_ci": [
+      68.6,
+      86.3
+     ]
+    },
+    "armor_white": {
+     "n": 20,
+     "exact": 14,
+     "group": 2,
+     "none": 4,
+     "exact_pct": 70.0,
+     "any_pct": 80.0,
+     "exact_ci": [
+      48.1,
+      85.5
+     ],
+     "any_ci": [
+      58.4,
+      91.9
+     ]
+    },
+    "armor_color": {
+     "n": 20,
+     "exact": 11,
+     "group": 3,
+     "none": 6,
+     "exact_pct": 55.0,
+     "any_pct": 70.0,
+     "exact_ci": [
+      34.2,
+      74.2
+     ],
+     "any_ci": [
+      48.1,
+      85.5
+     ]
+    },
+    "frame_gray": {
+     "n": 20,
+     "exact": 15,
+     "group": 1,
+     "none": 4,
+     "exact_pct": 75.0,
+     "any_pct": 80.0,
+     "exact_ci": [
+      53.1,
+      88.8
+     ],
+     "any_ci": [
+      58.4,
+      91.9
+     ]
+    },
+    "weapon_equip": {
+     "n": 20,
+     "exact": 17,
+     "group": 0,
+     "none": 3,
+     "exact_pct": 85.0,
+     "any_pct": 85.0,
+     "exact_ci": [
+      64.0,
+      94.8
+     ],
+     "any_ci": [
+      64.0,
+      94.8
+     ]
+    },
+    "vis_full": {
+     "n": 56,
+     "exact": 40,
+     "group": 4,
+     "none": 12,
+     "exact_pct": 71.4,
+     "any_pct": 78.6,
+     "exact_ci": [
+      58.5,
+      81.6
+     ],
+     "any_ci": [
+      66.2,
+      87.3
+     ]
+    },
+    "vis_partial": {
+     "n": 23,
+     "exact": 16,
+     "group": 2,
+     "none": 5,
+     "exact_pct": 69.6,
+     "any_pct": 78.3,
+     "exact_ci": [
+      49.1,
+      84.4
+     ],
+     "any_ci": [
+      58.1,
+      90.3
+     ]
+    },
+    "vis_hidden": {
+     "n": 1,
+     "exact": 1,
+     "group": 0,
+     "none": 0,
+     "exact_pct": 100.0,
+     "any_pct": 100.0,
+     "exact_ci": [
+      20.7,
+      100.0
+     ],
+     "any_ci": [
+      20.7,
+      100.0
+     ]
+    },
+    "K1": {
+     "n": 20,
+     "exact": 14,
+     "group": 0,
+     "none": 6,
+     "exact_pct": 70.0,
+     "any_pct": 70.0,
+     "exact_ci": [
+      48.1,
+      85.5
+     ],
+     "any_ci": [
+      48.1,
+      85.5
+     ]
+    },
+    "K2": {
+     "n": 20,
+     "exact": 14,
+     "group": 2,
+     "none": 4,
+     "exact_pct": 70.0,
+     "any_pct": 80.0,
+     "exact_ci": [
+      48.1,
+      85.5
+     ],
+     "any_ci": [
+      58.4,
+      91.9
+     ]
+    },
+    "K3": {
+     "n": 20,
+     "exact": 12,
+     "group": 2,
+     "none": 6,
+     "exact_pct": 60.0,
+     "any_pct": 70.0,
+     "exact_ci": [
+      38.7,
+      78.1
+     ],
+     "any_ci": [
+      48.1,
+      85.5
+     ]
+    },
+    "K4": {
+     "n": 20,
+     "exact": 17,
+     "group": 2,
+     "none": 1,
+     "exact_pct": 85.0,
+     "any_pct": 95.0,
+     "exact_ci": [
+      64.0,
+      94.8
+     ],
+     "any_ci": [
+      76.4,
+      99.1
+     ]
+    }
+   },
+   "B": {
+    "all": {
+     "n": 80,
+     "exact": 70,
+     "group": 2,
+     "none": 8,
+     "exact_pct": 87.5,
+     "any_pct": 90.0,
+     "exact_ci": [
+      78.5,
+      93.1
+     ],
+     "any_ci": [
+      81.5,
+      94.8
+     ]
+    },
+    "armor_white": {
+     "n": 20,
+     "exact": 19,
+     "group": 1,
+     "none": 0,
+     "exact_pct": 95.0,
+     "any_pct": 100.0,
+     "exact_ci": [
+      76.4,
+      99.1
+     ],
+     "any_ci": [
+      83.9,
+      100.0
+     ]
+    },
+    "armor_color": {
+     "n": 20,
+     "exact": 18,
+     "group": 1,
+     "none": 1,
+     "exact_pct": 90.0,
+     "any_pct": 95.0,
+     "exact_ci": [
+      69.9,
+      97.2
+     ],
+     "any_ci": [
+      76.4,
+      99.1
+     ]
+    },
+    "frame_gray": {
+     "n": 20,
+     "exact": 17,
+     "group": 0,
+     "none": 3,
+     "exact_pct": 85.0,
+     "any_pct": 85.0,
+     "exact_ci": [
+      64.0,
+      94.8
+     ],
+     "any_ci": [
+      64.0,
+      94.8
+     ]
+    },
+    "weapon_equip": {
+     "n": 20,
+     "exact": 16,
+     "group": 0,
+     "none": 4,
+     "exact_pct": 80.0,
+     "any_pct": 80.0,
+     "exact_ci": [
+      58.4,
+      91.9
+     ],
+     "any_ci": [
+      58.4,
+      91.9
+     ]
+    },
+    "vis_full": {
+     "n": 56,
+     "exact": 50,
+     "group": 2,
+     "none": 4,
+     "exact_pct": 89.3,
+     "any_pct": 92.9,
+     "exact_ci": [
+      78.5,
+      95.0
+     ],
+     "any_ci": [
+      83.0,
+      97.2
+     ]
+    },
+    "vis_partial": {
+     "n": 23,
+     "exact": 19,
+     "group": 0,
+     "none": 4,
+     "exact_pct": 82.6,
+     "any_pct": 82.6,
+     "exact_ci": [
+      62.9,
+      93.0
+     ],
+     "any_ci": [
+      62.9,
+      93.0
+     ]
+    },
+    "vis_hidden": {
+     "n": 1,
+     "exact": 1,
+     "group": 0,
+     "none": 0,
+     "exact_pct": 100.0,
+     "any_pct": 100.0,
+     "exact_ci": [
+      20.7,
+      100.0
+     ],
+     "any_ci": [
+      20.7,
+      100.0
+     ]
+    },
+    "K1": {
+     "n": 20,
+     "exact": 18,
+     "group": 0,
+     "none": 2,
+     "exact_pct": 90.0,
+     "any_pct": 90.0,
+     "exact_ci": [
+      69.9,
+      97.2
+     ],
+     "any_ci": [
+      69.9,
+      97.2
+     ]
+    },
+    "K2": {
+     "n": 20,
+     "exact": 16,
+     "group": 1,
+     "none": 3,
+     "exact_pct": 80.0,
+     "any_pct": 85.0,
+     "exact_ci": [
+      58.4,
+      91.9
+     ],
+     "any_ci": [
+      64.0,
+      94.8
+     ]
+    },
+    "K3": {
+     "n": 20,
+     "exact": 16,
+     "group": 1,
+     "none": 3,
+     "exact_pct": 80.0,
+     "any_pct": 85.0,
+     "exact_ci": [
+      58.4,
+      91.9
+     ],
+     "any_ci": [
+      64.0,
+      94.8
+     ]
+    },
+    "K4": {
+     "n": 20,
+     "exact": 20,
+     "group": 0,
+     "none": 0,
+     "exact_pct": 100.0,
+     "any_pct": 100.0,
+     "exact_ci": [
+      83.9,
+      100.0
+     ],
+     "any_ci": [
+      83.9,
+      100.0
+     ]
+    }
+   },
+   "C": {
+    "all": {
+     "n": 80,
+     "exact": 76,
+     "group": 2,
+     "none": 2,
+     "exact_pct": 95.0,
+     "any_pct": 97.5,
+     "exact_ci": [
+      87.8,
+      98.0
+     ],
+     "any_ci": [
+      91.3,
+      99.3
+     ]
+    },
+    "armor_white": {
+     "n": 20,
+     "exact": 20,
+     "group": 0,
+     "none": 0,
+     "exact_pct": 100.0,
+     "any_pct": 100.0,
+     "exact_ci": [
+      83.9,
+      100.0
+     ],
+     "any_ci": [
+      83.9,
+      100.0
+     ]
+    },
+    "armor_color": {
+     "n": 20,
+     "exact": 19,
+     "group": 1,
+     "none": 0,
+     "exact_pct": 95.0,
+     "any_pct": 100.0,
+     "exact_ci": [
+      76.4,
+      99.1
+     ],
+     "any_ci": [
+      83.9,
+      100.0
+     ]
+    },
+    "frame_gray": {
+     "n": 20,
+     "exact": 17,
+     "group": 1,
+     "none": 2,
+     "exact_pct": 85.0,
+     "any_pct": 90.0,
+     "exact_ci": [
+      64.0,
+      94.8
+     ],
+     "any_ci": [
+      69.9,
+      97.2
+     ]
+    },
+    "weapon_equip": {
+     "n": 20,
+     "exact": 20,
+     "group": 0,
+     "none": 0,
+     "exact_pct": 100.0,
+     "any_pct": 100.0,
+     "exact_ci": [
+      83.9,
+      100.0
+     ],
+     "any_ci": [
+      83.9,
+      100.0
+     ]
+    },
+    "vis_full": {
+     "n": 56,
+     "exact": 55,
+     "group": 1,
+     "none": 0,
+     "exact_pct": 98.2,
+     "any_pct": 100.0,
+     "exact_ci": [
+      90.6,
+      99.7
+     ],
+     "any_ci": [
+      93.6,
+      100.0
+     ]
+    },
+    "vis_partial": {
+     "n": 23,
+     "exact": 20,
+     "group": 1,
+     "none": 2,
+     "exact_pct": 87.0,
+     "any_pct": 91.3,
+     "exact_ci": [
+      67.9,
+      95.5
+     ],
+     "any_ci": [
+      73.2,
+      97.6
+     ]
+    },
+    "vis_hidden": {
+     "n": 1,
+     "exact": 1,
+     "group": 0,
+     "none": 0,
+     "exact_pct": 100.0,
+     "any_pct": 100.0,
+     "exact_ci": [
+      20.7,
+      100.0
+     ],
+     "any_ci": [
+      20.7,
+      100.0
+     ]
+    },
+    "K1": {
+     "n": 20,
+     "exact": 19,
+     "group": 0,
+     "none": 1,
+     "exact_pct": 95.0,
+     "any_pct": 95.0,
+     "exact_ci": [
+      76.4,
+      99.1
+     ],
+     "any_ci": [
+      76.4,
+      99.1
+     ]
+    },
+    "K2": {
+     "n": 20,
+     "exact": 18,
+     "group": 2,
+     "none": 0,
+     "exact_pct": 90.0,
+     "any_pct": 100.0,
+     "exact_ci": [
+      69.9,
+      97.2
+     ],
+     "any_ci": [
+      83.9,
+      100.0
+     ]
+    },
+    "K3": {
+     "n": 20,
+     "exact": 19,
+     "group": 0,
+     "none": 1,
+     "exact_pct": 95.0,
+     "any_pct": 95.0,
+     "exact_ci": [
+      76.4,
+      99.1
+     ],
+     "any_ci": [
+      76.4,
+      99.1
+     ]
+    },
+    "K4": {
+     "n": 20,
+     "exact": 20,
+     "group": 0,
+     "none": 0,
+     "exact_pct": 100.0,
+     "any_pct": 100.0,
+     "exact_ci": [
+      83.9,
+      100.0
+     ],
+     "any_ci": [
+      83.9,
+      100.0
+     ]
+    }
+   },
+   "D": {
+    "all": {
+     "n": 80,
+     "exact": 75,
+     "group": 3,
+     "none": 2,
+     "exact_pct": 93.8,
+     "any_pct": 97.5,
+     "exact_ci": [
+      86.2,
+      97.3
+     ],
+     "any_ci": [
+      91.3,
+      99.3
+     ]
+    },
+    "armor_white": {
+     "n": 20,
+     "exact": 20,
+     "group": 0,
+     "none": 0,
+     "exact_pct": 100.0,
+     "any_pct": 100.0,
+     "exact_ci": [
+      83.9,
+      100.0
+     ],
+     "any_ci": [
+      83.9,
+      100.0
+     ]
+    },
+    "armor_color": {
+     "n": 20,
+     "exact": 18,
+     "group": 2,
+     "none": 0,
+     "exact_pct": 90.0,
+     "any_pct": 100.0,
+     "exact_ci": [
+      69.9,
+      97.2
+     ],
+     "any_ci": [
+      83.9,
+      100.0
+     ]
+    },
+    "frame_gray": {
+     "n": 20,
+     "exact": 17,
+     "group": 1,
+     "none": 2,
+     "exact_pct": 85.0,
+     "any_pct": 90.0,
+     "exact_ci": [
+      64.0,
+      94.8
+     ],
+     "any_ci": [
+      69.9,
+      97.2
+     ]
+    },
+    "weapon_equip": {
+     "n": 20,
+     "exact": 20,
+     "group": 0,
+     "none": 0,
+     "exact_pct": 100.0,
+     "any_pct": 100.0,
+     "exact_ci": [
+      83.9,
+      100.0
+     ],
+     "any_ci": [
+      83.9,
+      100.0
+     ]
+    },
+    "vis_full": {
+     "n": 56,
+     "exact": 55,
+     "group": 1,
+     "none": 0,
+     "exact_pct": 98.2,
+     "any_pct": 100.0,
+     "exact_ci": [
+      90.6,
+      99.7
+     ],
+     "any_ci": [
+      93.6,
+      100.0
+     ]
+    },
+    "vis_partial": {
+     "n": 23,
+     "exact": 19,
+     "group": 2,
+     "none": 2,
+     "exact_pct": 82.6,
+     "any_pct": 91.3,
+     "exact_ci": [
+      62.9,
+      93.0
+     ],
+     "any_ci": [
+      73.2,
+      97.6
+     ]
+    },
+    "vis_hidden": {
+     "n": 1,
+     "exact": 1,
+     "group": 0,
+     "none": 0,
+     "exact_pct": 100.0,
+     "any_pct": 100.0,
+     "exact_ci": [
+      20.7,
+      100.0
+     ],
+     "any_ci": [
+      20.7,
+      100.0
+     ]
+    },
+    "K1": {
+     "n": 20,
+     "exact": 18,
+     "group": 1,
+     "none": 1,
+     "exact_pct": 90.0,
+     "any_pct": 95.0,
+     "exact_ci": [
+      69.9,
+      97.2
+     ],
+     "any_ci": [
+      76.4,
+      99.1
+     ]
+    },
+    "K2": {
+     "n": 20,
+     "exact": 18,
+     "group": 2,
+     "none": 0,
+     "exact_pct": 90.0,
+     "any_pct": 100.0,
+     "exact_ci": [
+      69.9,
+      97.2
+     ],
+     "any_ci": [
+      83.9,
+      100.0
+     ]
+    },
+    "K3": {
+     "n": 20,
+     "exact": 19,
+     "group": 0,
+     "none": 1,
+     "exact_pct": 95.0,
+     "any_pct": 95.0,
+     "exact_ci": [
+      76.4,
+      99.1
+     ],
+     "any_ci": [
+      76.4,
+      99.1
+     ]
+    },
+    "K4": {
+     "n": 20,
+     "exact": 20,
+     "group": 0,
+     "none": 0,
+     "exact_pct": 100.0,
+     "any_pct": 100.0,
+     "exact_ci": [
+      83.9,
+      100.0
+     ],
+     "any_ci": [
+      83.9,
+      100.0
+     ]
+    }
+   },
+   "S": {
+    "all": {
+     "n": 80,
+     "exact": 65,
+     "group": 10,
+     "none": 5,
+     "exact_pct": 81.2,
+     "any_pct": 93.8,
+     "exact_ci": [
+      71.3,
+      88.3
+     ],
+     "any_ci": [
+      86.2,
+      97.3
+     ]
+    },
+    "armor_white": {
+     "n": 20,
+     "exact": 18,
+     "group": 2,
+     "none": 0,
+     "exact_pct": 90.0,
+     "any_pct": 100.0,
+     "exact_ci": [
+      69.9,
+      97.2
+     ],
+     "any_ci": [
+      83.9,
+      100.0
+     ]
+    },
+    "armor_color": {
+     "n": 20,
+     "exact": 17,
+     "group": 3,
+     "none": 0,
+     "exact_pct": 85.0,
+     "any_pct": 100.0,
+     "exact_ci": [
+      64.0,
+      94.8
+     ],
+     "any_ci": [
+      83.9,
+      100.0
+     ]
+    },
+    "frame_gray": {
+     "n": 20,
+     "exact": 14,
+     "group": 1,
+     "none": 5,
+     "exact_pct": 70.0,
+     "any_pct": 75.0,
+     "exact_ci": [
+      48.1,
+      85.5
+     ],
+     "any_ci": [
+      53.1,
+      88.8
+     ]
+    },
+    "weapon_equip": {
+     "n": 20,
+     "exact": 16,
+     "group": 4,
+     "none": 0,
+     "exact_pct": 80.0,
+     "any_pct": 100.0,
+     "exact_ci": [
+      58.4,
+      91.9
+     ],
+     "any_ci": [
+      83.9,
+      100.0
+     ]
+    },
+    "vis_full": {
+     "n": 56,
+     "exact": 49,
+     "group": 7,
+     "none": 0,
+     "exact_pct": 87.5,
+     "any_pct": 100.0,
+     "exact_ci": [
+      76.4,
+      93.8
+     ],
+     "any_ci": [
+      93.6,
+      100.0
+     ]
+    },
+    "vis_partial": {
+     "n": 23,
+     "exact": 15,
+     "group": 3,
+     "none": 5,
+     "exact_pct": 65.2,
+     "any_pct": 78.3,
+     "exact_ci": [
+      44.9,
+      81.2
+     ],
+     "any_ci": [
+      58.1,
+      90.3
+     ]
+    },
+    "vis_hidden": {
+     "n": 1,
+     "exact": 1,
+     "group": 0,
+     "none": 0,
+     "exact_pct": 100.0,
+     "any_pct": 100.0,
+     "exact_ci": [
+      20.7,
+      100.0
+     ],
+     "any_ci": [
+      20.7,
+      100.0
+     ]
+    },
+    "K1": {
+     "n": 20,
+     "exact": 16,
+     "group": 3,
+     "none": 1,
+     "exact_pct": 80.0,
+     "any_pct": 95.0,
+     "exact_ci": [
+      58.4,
+      91.9
+     ],
+     "any_ci": [
+      76.4,
+      99.1
+     ]
+    },
+    "K2": {
+     "n": 20,
+     "exact": 14,
+     "group": 4,
+     "none": 2,
+     "exact_pct": 70.0,
+     "any_pct": 90.0,
+     "exact_ci": [
+      48.1,
+      85.5
+     ],
+     "any_ci": [
+      69.9,
+      97.2
+     ]
+    },
+    "K3": {
+     "n": 20,
+     "exact": 18,
+     "group": 1,
+     "none": 1,
+     "exact_pct": 90.0,
+     "any_pct": 95.0,
+     "exact_ci": [
+      69.9,
+      97.2
+     ],
+     "any_ci": [
+      76.4,
+      99.1
+     ]
+    },
+    "K4": {
+     "n": 20,
+     "exact": 17,
+     "group": 2,
+     "none": 1,
+     "exact_pct": 85.0,
+     "any_pct": 95.0,
+     "exact_ci": [
+      64.0,
+      94.8
+     ],
+     "any_ci": [
+      76.4,
+      99.1
+     ]
+    }
+   }
+  }
+ },
+ "judge_agree": {
+  "level": {
+   "A": 73,
+   "B": 74,
+   "C": 78,
+   "D": 76,
+   "S": 71
+  },
+  "found": {
+   "A": 74,
+   "B": 78,
+   "C": 79,
+   "D": 78,
+   "S": 78
+  },
+  "level_and_no": {
+   "A": 62,
+   "B": 66,
+   "C": 70,
+   "D": 65,
+   "S": 67
+  }
+ },
+ "pairs": {
+  "A->B": {
+   "exact": {
+    "gain": 19,
+    "loss": 7,
+    "p": 0.029
+   },
+   "any": {
+    "gain": 18,
+    "loss": 5,
+    "p": 0.0106
+   }
+  },
+  "B->C": {
+   "exact": {
+    "gain": 10,
+    "loss": 0,
+    "p": 0.002
+   },
+   "any": {
+    "gain": 7,
+    "loss": 0,
+    "p": 0.0156
+   }
+  },
+  "C->D": {
+   "exact": {
+    "gain": 0,
+    "loss": 3,
+    "p": 0.25
+   },
+   "any": {
+    "gain": 0,
+    "loss": 1,
+    "p": 1.0
+   }
+  },
+  "A->C": {
+   "exact": {
+    "gain": 23,
+    "loss": 1,
+    "p": 0.0
+   },
+   "any": {
+    "gain": 20,
+    "loss": 0,
+    "p": 0.0
+   }
+  },
+  "A->D": {
+   "exact": {
+    "gain": 22,
+    "loss": 3,
+    "p": 0.0002
+   },
+   "any": {
+    "gain": 20,
+    "loss": 1,
+    "p": 0.0
+   }
+  },
+  "S->D": {
+   "exact": {
+    "gain": 11,
+    "loss": 2,
+    "p": 0.0225
+   },
+   "any": {
+    "gain": 2,
+    "loss": 1,
+    "p": 1.0
+   }
+  }
+ },
+ "precision": {
+  "kits": {
+   "K1": {
+    "verdict": {
+     "wrong": 6,
+     "single": 56,
+     "merged": 10,
+     "duplicate": 14
+    },
+    "crop": {
+     "good": 66,
+     "partial": 14
+    },
+    "vis_verdict": {
+     "wrong": 3,
+     "single": 53,
+     "merged": 10,
+     "duplicate": 14
+    },
+    "inf_verdict": {
+     "wrong": 3,
+     "single": 3
+    }
+   },
+   "K2": {
+    "verdict": {
+     "single": 62,
+     "wrong": 5,
+     "merged": 10,
+     "duplicate": 4,
+     "unsure": 2
+    },
+    "crop": {
+     "good": 60,
+     "partial": 13,
+     "wrong": 1
+    },
+    "vis_verdict": {
+     "single": 56,
+     "wrong": 5,
+     "merged": 9,
+     "duplicate": 3,
+     "unsure": 1
+    },
+    "inf_verdict": {
+     "single": 6,
+     "merged": 1,
+     "duplicate": 1,
+     "unsure": 1
+    }
+   },
+   "K3": {
+    "verdict": {
+     "single": 77,
+     "duplicate": 27,
+     "wrong": 2,
+     "merged": 4
+    },
+    "crop": {
+     "good": 86,
+     "partial": 20
+    },
+    "vis_verdict": {
+     "single": 74,
+     "duplicate": 26,
+     "wrong": 2,
+     "merged": 4
+    },
+    "inf_verdict": {
+     "single": 3,
+     "duplicate": 1
+    }
+   },
+   "K4": {
+    "verdict": {
+     "single": 68,
+     "duplicate": 17,
+     "wrong": 10,
+     "merged": 3
+    },
+    "crop": {
+     "good": 75,
+     "partial": 11
+    },
+    "vis_verdict": {
+     "single": 65,
+     "duplicate": 15,
+     "merged": 3,
+     "wrong": 3
+    },
+    "inf_verdict": {
+     "duplicate": 2,
+     "wrong": 7,
+     "single": 3
+    }
+   }
+  },
+  "total": {
+   "verdict": {
+    "wrong": 23,
+    "single": 263,
+    "merged": 27,
+    "duplicate": 62,
+    "unsure": 2
+   },
+   "crop": {
+    "good": 287,
+    "partial": 58,
+    "wrong": 1
+   },
+   "vis_verdict": {
+    "wrong": 13,
+    "single": 248,
+    "merged": 26,
+    "duplicate": 58,
+    "unsure": 1
+   },
+   "inf_verdict": {
+    "wrong": 10,
+    "single": 15,
+    "merged": 1,
+    "duplicate": 4,
+    "unsure": 1
+   }
+  }
+ },
+ "entries": {
+  "A": {
+   "K1": {
+    "n": 78,
+    "visible": 0,
+    "pieces": 115
+   },
+   "K2": {
+    "n": 81,
+    "visible": 0,
+    "pieces": 125
+   },
+   "K3": {
+    "n": 90,
+    "visible": 0,
+    "pieces": 144
+   },
+   "K4": {
+    "n": 85,
+    "visible": 0,
+    "pieces": 135
+   }
+  },
+  "B": {
+   "K1": {
+    "n": 69,
+    "visible": 59,
+    "pieces": 111
+   },
+   "K2": {
+    "n": 69,
+    "visible": 62,
+    "pieces": 106
+   },
+   "K3": {
+    "n": 98,
+    "visible": 92,
+    "pieces": 155
+   },
+   "K4": {
+    "n": 89,
+    "visible": 80,
+    "pieces": 142
+   }
+  },
+  "C": {
+   "K1": {
+    "n": 77,
+    "visible": 74,
+    "pieces": 117
+   },
+   "K2": {
+    "n": 79,
+    "visible": 71,
+    "pieces": 120
+   },
+   "K3": {
+    "n": 105,
+    "visible": 100,
+    "pieces": 165
+   },
+   "K4": {
+    "n": 98,
+    "visible": 87,
+    "pieces": 161
+   }
+  },
+  "D": {
+   "K1": {
+    "n": 86,
+    "visible": 80,
+    "pieces": 136
+   },
+   "K2": {
+    "n": 83,
+    "visible": 74,
+    "pieces": 123
+   },
+   "K3": {
+    "n": 110,
+    "visible": 106,
+    "pieces": 177
+   },
+   "K4": {
+    "n": 98,
+    "visible": 86,
+    "pieces": 161
+   }
+  },
+  "S": {
+   "K1": {
+    "n": 67,
+    "visible": 61,
+    "pieces": 101
+   },
+   "K2": {
+    "n": 62,
+    "visible": 57,
+    "pieces": 93
+   },
+   "K3": {
+    "n": 85,
+    "visible": 80,
+    "pieces": 138
+   },
+   "K4": {
+    "n": 76,
+    "visible": 69,
+    "pieces": 120
+   }
+  }
+ },
+ "color": {
+  "A": {
+   "ok": 54,
+   "n": 54,
+   "miss": []
+  },
+  "C": {
+   "ok": 74,
+   "n": 76,
+   "miss": [
+    [
+     "P21",
+     "フロント腰部スカート（暗赤）",
+     "ワインレッド"
+    ],
+    [
+     "P60",
+     "ビームエフェクトブレード（青）",
+     "クリアブルー"
+    ]
+   ]
+  },
+  "D": {
+   "ok": 72,
+   "n": 73,
+   "miss": [
+    [
+     "P21",
+     "フロント腰部スカート（暗赤）",
+     "えんじ"
+    ]
+   ]
+  }
+ },
+ "missed_D": [
+  [
+   "P05",
+   "胸部ダクト・腰中央（黄）",
+   "armor_color",
+   "partial",
+   "group"
+  ],
+  [
+   "P13",
+   "膝関節サイドディスク",
+   "frame_gray",
+   "partial",
+   "none"
+  ],
+  [
+   "P19",
+   "ハイパー・バズーカ砲身（右）",
+   "weapon_equip",
+   "full",
+   "group"
+  ],
+  [
+   "P22",
+   "胸部側面ブロック（暗赤）",
+   "armor_color",
+   "full",
+   "group"
+  ],
+  [
+   "P33",
+   "脛内部フレームプレート",
+   "frame_gray",
+   "partial",
+   "group"
+  ],
+  [
+   "P34",
+   "腹部・腰部センターフレーム",
+   "frame_gray",
+   "partial",
+   "group"
+  ],
+  [
+   "P73",
+   "太もも内部関節プレート",
+   "frame_gray",
+   "partial",
+   "none"
+  ]
+ ],
+ "official": {
+  "ok": 70,
+  "n": 80,
+  "unk_rej": 20,
+  "false_rej": 20
+ },
+ "tests": {
+  "T_D_img": {
+   "ok": 61,
+   "n": 80,
+   "ci": [
+    65.9,
+    84.2
+   ],
+   "with_entry": 70,
+   "false_rej": 5,
+   "unk_rej": 16,
+   "absent_rej": [
+    7,
+    10
+   ],
+   "category": {
+    "armor_white": [
+     14,
+     20,
+     15
+    ],
+    "frame_gray": [
+     9,
+     20,
+     15
+    ],
+    "armor_color": [
+     18,
+     20,
+     20
+    ],
+    "weapon_equip": [
+     20,
+     20,
+     20
+    ]
+   },
+   "vis": {
+    "full": [
+     49,
+     56,
+     51
+    ],
+    "partial": [
+     12,
+     23,
+     18
+    ],
+    "hidden": [
+     0,
+     1,
+     1
+    ]
+   },
+   "level": {
+    "exact": [
+     58,
+     73,
+     64
+    ],
+    "none": [
+     0,
+     2,
+     2
+    ],
+    "group": [
+     3,
+     5,
+     4
+    ]
+   },
+   "tier": {
+    "P-T1": [
+     22,
+     27,
+     25
+    ],
+    "P-T2": [
+     20,
+     27,
+     23
+    ],
+    "P-T3": [
+     19,
+     26,
+     22
+    ]
+   },
+   "vs_official": {
+    "lost": 9,
+    "gained": 0,
+    "p": 0.00391
+   },
+   "conf": {
+    "0.6": [
+     58,
+     65
+    ],
+    "0.7": [
+     56,
+     59
+    ],
+    "0.8": [
+     49,
+     51
+    ],
+    "0.9": [
+     37,
+     38
+    ]
+   },
+   "misses": [
+    [
+     "P005",
+     "P62",
+     "足裏ソール装甲（赤）",
+     "exact",
+     "C",
+     "D",
+     0.7
+    ],
+    [
+     "P009",
+     "P50",
+     "頭部V字アンテナ（白）",
+     "exact",
+     null,
+     "E",
+     0.2
+    ],
+    [
+     "P015",
+     "P73",
+     "太もも内部関節プレート",
+     "none",
+     null,
+     "B",
+     0.25
+    ],
+    [
+     "P016",
+     "P29",
+     "ふくらはぎ外側装甲（桃赤）",
+     "exact",
+     "C",
+     "E",
+     0.55
+    ],
+    [
+     "P020",
+     "P48",
+     "シールドビット翼パネル（白）",
+     "exact",
+     null,
+     "A",
+     0.15
+    ],
+    [
+     "P023",
+     "P09",
+     "脛前面外装アーマー（白）",
+     "exact",
+     null,
+     "B",
+     0.22
+    ],
+    [
+     "P027",
+     "P47",
+     "大腿部リア装甲（白）",
+     "exact",
+     "B",
+     "E",
+     0.93
+    ],
+    [
+     "P031",
+     "P13",
+     "膝関節サイドディスク",
+     "none",
+     null,
+     "B",
+     0.12
+    ],
+    [
+     "P036",
+     "P12",
+     "足首可動フレーム",
+     "exact",
+     null,
+     "E",
+     0.6
+    ],
+    [
+     "P037",
+     "P32",
+     "膝関節内部フレーム",
+     "exact",
+     null,
+     "E",
+     0.65
+    ],
+    [
+     "P038",
+     "P46",
+     "大腿部フロント装甲（白）",
+     "exact",
+     "C",
+     "D",
+     0.8
+    ],
+    [
+     "P040",
+     "P53",
+     "胴体コアジョイントブロック",
+     "exact",
+     "E",
+     "D",
+     0.68
+    ],
+    [
+     "P045",
+     "P01",
+     "足裏ソール装甲（赤）",
+     "exact",
+     "E",
+     "A",
+     0.6
+    ],
+    [
+     "P050",
+     "P15",
+     "股関節・腰部センターブロック",
+     "exact",
+     null,
+     "B",
+     0.18
+    ],
+    [
+     "P057",
+     "P51",
+     "腹部・腰部スイングフレーム",
+     "exact",
+     "A",
+     "C",
+     0.18
+    ],
+    [
+     "P060",
+     "P54",
+     "バックパック内部ベース",
+     "exact",
+     "B",
+     "D",
+     0.28
+    ],
+    [
+     "P064",
+     "P33",
+     "脛内部フレームプレート",
+     "group",
+     "A",
+     "B",
+     0.18
+    ],
+    [
+     "P069",
+     "P34",
+     "腹部・腰部センターフレーム",
+     "group",
+     null,
+     "C",
+     0.33
+    ],
+    [
+     "P091",
+     "P11",
+     "肘関節ジョイントフレーム",
+     "exact",
+     null,
+     "C",
+     0.5
+    ]
+   ],
+   "hit": {
+    "P10": true,
+    "P35": true,
+    "P62": false,
+    "P23": true,
+    "P66": true,
+    "P67": true,
+    "P50": false,
+    "P68": true,
+    "P44": true,
+    "P65": true,
+    "P16": true,
+    "P73": false,
+    "P29": false,
+    "P70": true,
+    "P77": true,
+    "P22": true,
+    "P48": false,
+    "P18": true,
+    "P72": true,
+    "P09": false,
+    "P57": true,
+    "P03": true,
+    "P47": false,
+    "P74": true,
+    "P28": true,
+    "P13": false,
+    "P60": true,
+    "P21": true,
+    "P45": true,
+    "P12": false,
+    "P32": false,
+    "P46": false,
+    "P06": true,
+    "P53": false,
+    "P05": true,
+    "P79": true,
+    "P59": true,
+    "P25": true,
+    "P01": false,
+    "P64": true,
+    "P71": true,
+    "P08": true,
+    "P24": true,
+    "P15": false,
+    "P80": true,
+    "P55": true,
+    "P37": true,
+    "P58": true,
+    "P51": false,
+    "P07": true,
+    "P54": false,
+    "P42": true,
+    "P33": false,
+    "P38": true,
+    "P36": true,
+    "P34": false,
+    "P63": true,
+    "P61": true,
+    "P49": true,
+    "P31": true,
+    "P75": true,
+    "P27": true,
+    "P17": true,
+    "P56": true,
+    "P52": true,
+    "P26": true,
+    "P02": true,
+    "P30": true,
+    "P69": true,
+    "P41": true,
+    "P76": true,
+    "P78": true,
+    "P04": true,
+    "P11": false,
+    "P39": true,
+    "P40": true,
+    "P43": true,
+    "P19": true,
+    "P14": true,
+    "P20": true
+   }
+  },
+  "T_A_text": {
+   "ok": 43,
+   "n": 80,
+   "ci": [
+    42.9,
+    64.3
+   ],
+   "with_entry": 52,
+   "false_rej": 10,
+   "unk_rej": 16,
+   "absent_rej": [
+    19,
+    28
+   ],
+   "category": {
+    "armor_white": [
+     10,
+     20,
+     15
+    ],
+    "frame_gray": [
+     7,
+     20,
+     15
+    ],
+    "armor_color": [
+     9,
+     20,
+     20
+    ],
+    "weapon_equip": [
+     17,
+     20,
+     20
+    ]
+   },
+   "vis": {
+    "full": [
+     35,
+     56,
+     51
+    ],
+    "partial": [
+     7,
+     23,
+     18
+    ],
+    "hidden": [
+     1,
+     1,
+     1
+    ]
+   },
+   "level": {
+    "exact": [
+     41,
+     54,
+     46
+    ],
+    "none": [
+     0,
+     21,
+     20
+    ],
+    "group": [
+     2,
+     5,
+     4
+    ]
+   },
+   "tier": {
+    "P-T1": [
+     17,
+     27,
+     25
+    ],
+    "P-T2": [
+     12,
+     27,
+     23
+    ],
+    "P-T3": [
+     14,
+     26,
+     22
+    ]
+   },
+   "vs_official": {
+    "lost": 27,
+    "gained": 0,
+    "p": 0.0
+   },
+   "conf": {
+    "0.6": [
+     35,
+     47
+    ],
+    "0.7": [
+     24,
+     29
+    ],
+    "0.8": [
+     16,
+     16
+    ],
+    "0.9": [
+     7,
+     7
+    ]
+   },
+   "misses": [
+    [
+     "P003",
+     "P10",
+     "ふくらはぎ外側装甲（白）",
+     "exact",
+     "B",
+     "E",
+     0.35
+    ],
+    [
+     "P004",
+     "P35",
+     "バックパックランドセル本体",
+     "none",
+     null,
+     "C",
+     0.3
+    ],
+    [
+     "P006",
+     "P23",
+     "頭部動力パイプ（朱赤）",
+     "none",
+     null,
+     "E",
+     0.05
+    ],
+    [
+     "P009",
+     "P50",
+     "頭部V字アンテナ（白）",
+     "none",
+     null,
+     "A",
+     0.05
+    ],
+    [
+     "P010",
+     "P68",
+     "頭部V字アンテナ（白）",
+     "none",
+     null,
+     "A",
+     0.05
+    ],
+    [
+     "P011",
+     "P44",
+     "足裏つま先ソール（赤）",
+     "exact",
+     "B",
+     "C",
+     0.62
+    ],
+    [
+     "P016",
+     "P29",
+     "ふくらはぎ外側装甲（桃赤）",
+     "group",
+     "C",
+     "E",
+     0.77
+    ],
+    [
+     "P020",
+     "P48",
+     "シールドビット翼パネル（白）",
+     "exact",
+     null,
+     "E",
+     0.35
+    ],
+    [
+     "P022",
+     "P72",
+     "胴体コア内部フレーム",
+     "exact",
+     "A",
+     "E",
+     0.6
+    ],
+    [
+     "P023",
+     "P09",
+     "脛前面外装アーマー（白）",
+     "exact",
+     null,
+     "A",
+     0.6
+    ],
+    [
+     "P025",
+     "P57",
+     "シールド中央ビット装甲（青）",
+     "none",
+     null,
+     "A",
+     0.68
+    ],
+    [
+     "P027",
+     "P47",
+     "大腿部リア装甲（白）",
+     "exact",
+     "B",
+     "E",
+     0.74
+    ],
+    [
+     "P029",
+     "P74",
+     "肩アーマー内部ブロック",
+     "none",
+     null,
+     "E",
+     0.25
+    ],
+    [
+     "P030",
+     "P28",
+     "脛前面外装カバー（桃赤）",
+     "none",
+     null,
+     "E",
+     0.05
+    ],
+    [
+     "P031",
+     "P13",
+     "膝関節サイドディスク",
+     "none",
+     null,
+     "C",
+     0.55
+    ],
+    [
+     "P033",
+     "P60",
+     "ビームエフェクトブレード（青）",
+     "none",
+     null,
+     "D",
+     0.05
+    ],
+    [
+     "P034",
+     "P21",
+     "フロント腰部スカート（暗赤）",
+     "none",
+     null,
+     "B",
+     0.18
+    ],
+    [
+     "P035",
+     "P45",
+     "腰部リングフレーム（赤）",
+     "none",
+     null,
+     "E",
+     0.18
+    ],
+    [
+     "P036",
+     "P12",
+     "足首可動フレーム",
+     "exact",
+     null,
+     "E",
+     0.76
+    ],
+    [
+     "P037",
+     "P32",
+     "膝関節内部フレーム",
+     "exact",
+     null,
+     "C",
+     0.6
+    ],
+    [
+     "P038",
+     "P46",
+     "大腿部フロント装甲（白）",
+     "exact",
+     "C",
+     "D",
+     0.65
+    ],
+    [
+     "P041",
+     "P05",
+     "胸部ダクト・腰中央（黄）",
+     "none",
+     null,
+     "C",
+     0.05
+    ],
+    [
+     "P044",
+     "P25",
+     "腰部動力パイプ（朱赤）",
+     "none",
+     null,
+     "A",
+     0.05
+    ],
+    [
+     "P045",
+     "P01",
+     "足裏ソール装甲（赤）",
+     "none",
+     null,
+     "A",
+     0.6
+    ],
+    [
+     "P046",
+     "P64",
+     "胸部メイン装甲（青）",
+     "exact",
+     "C",
+     "E",
+     0.78
+    ],
+    [
+     "P048",
+     "P08",
+     "頭部V字アンテナ（白）",
+     "none",
+     null,
+     "D",
+     0.1
+    ],
+    [
+     "P050",
+     "P15",
+     "股関節・腰部センターブロック",
+     "exact",
+     null,
+     "D",
+     0.58
+    ],
+    [
+     "P057",
+     "P51",
+     "腹部・腰部スイングフレーム",
+     "none",
+     null,
+     "E",
+     0.55
+    ],
+    [
+     "P060",
+     "P54",
+     "バックパック内部ベース",
+     "exact",
+     "B",
+     "D",
+     0.35
+    ],
+    [
+     "P064",
+     "P33",
+     "脛内部フレームプレート",
+     "group",
+     "A",
+     "B",
+     0.28
+    ],
+    [
+     "P069",
+     "P34",
+     "腹部・腰部センターフレーム",
+     "group",
+     null,
+     "D",
+     0.35
+    ],
+    [
+     "P077",
+     "P56",
+     "バックパック外装（青）",
+     "none",
+     null,
+     "E",
+     0.35
+    ],
+    [
+     "P086",
+     "P41",
+     "胸部インテーク襟（黄）",
+     "none",
+     null,
+     "D",
+     0.05
+    ],
+    [
+     "P090",
+     "P04",
+     "胸部襟パーツ（黄）",
+     "none",
+     null,
+     "B",
+     0.08
+    ],
+    [
+     "P091",
+     "P11",
+     "肘関節ジョイントフレーム",
+     "exact",
+     null,
+     "B",
+     0.78
+    ],
+    [
+     "P094",
+     "P43",
+     "胸部中央アーマー（青）",
+     "none",
+     null,
+     "E",
+     0.32
+    ],
+    [
+     "P099",
+     "P14",
+     "バックパック本体フレーム",
+     "none",
+     null,
+     "D",
+     0.32
+    ]
+   ],
+   "hit": {
+    "P10": false,
+    "P35": false,
+    "P62": true,
+    "P23": false,
+    "P66": true,
+    "P67": true,
+    "P50": false,
+    "P68": false,
+    "P44": false,
+    "P65": true,
+    "P16": true,
+    "P73": true,
+    "P29": false,
+    "P70": true,
+    "P77": true,
+    "P22": true,
+    "P48": false,
+    "P18": true,
+    "P72": false,
+    "P09": false,
+    "P57": false,
+    "P03": true,
+    "P47": false,
+    "P74": false,
+    "P28": false,
+    "P13": false,
+    "P60": false,
+    "P21": false,
+    "P45": false,
+    "P12": false,
+    "P32": false,
+    "P46": false,
+    "P06": true,
+    "P53": true,
+    "P05": false,
+    "P79": true,
+    "P59": true,
+    "P25": false,
+    "P01": false,
+    "P64": false,
+    "P71": true,
+    "P08": false,
+    "P24": true,
+    "P15": false,
+    "P80": true,
+    "P55": true,
+    "P37": true,
+    "P58": true,
+    "P51": false,
+    "P07": true,
+    "P54": false,
+    "P42": true,
+    "P33": false,
+    "P38": true,
+    "P36": true,
+    "P34": false,
+    "P63": true,
+    "P61": true,
+    "P49": true,
+    "P31": true,
+    "P75": true,
+    "P27": true,
+    "P17": true,
+    "P56": false,
+    "P52": true,
+    "P26": true,
+    "P02": true,
+    "P30": true,
+    "P69": true,
+    "P41": false,
+    "P76": true,
+    "P78": true,
+    "P04": false,
+    "P11": false,
+    "P39": true,
+    "P40": true,
+    "P43": false,
+    "P19": true,
+    "P14": false,
+    "P20": true
+   }
+  }
+ }
+}

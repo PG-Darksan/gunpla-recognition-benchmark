@@ -1,0 +1,102 @@
+[
+ {
+  "id": "P41",
+  "official_no": "A4",
+  "official_name": "胸部インテーク襟（黄）"
+ },
+ {
+  "id": "P42",
+  "official_no": "A21",
+  "official_name": "胸部サイドアーマー（青）"
+ },
+ {
+  "id": "P43",
+  "official_no": "A24",
+  "official_name": "胸部中央アーマー（青）"
+ },
+ {
+  "id": "P44",
+  "official_no": "A25",
+  "official_name": "足裏つま先ソール（赤）"
+ },
+ {
+  "id": "P45",
+  "official_no": "A26",
+  "official_name": "腰部リングフレーム（赤）"
+ },
+ {
+  "id": "P46",
+  "official_no": "B1-10",
+  "official_name": "大腿部フロント装甲（白）"
+ },
+ {
+  "id": "P47",
+  "official_no": "B1-12",
+  "official_name": "大腿部リア装甲（白）"
+ },
+ {
+  "id": "P48",
+  "official_no": "B2-23",
+  "official_name": "シールドビット翼パネル（白）"
+ },
+ {
+  "id": "P49",
+  "official_no": "B2-30",
+  "official_name": "ふくらはぎ外装（白）"
+ },
+ {
+  "id": "P50",
+  "official_no": "B2-36",
+  "official_name": "頭部V字アンテナ（白）"
+ },
+ {
+  "id": "P51",
+  "official_no": "C13",
+  "official_name": "腹部・腰部スイングフレーム"
+ },
+ {
+  "id": "P52",
+  "official_no": "C20",
+  "official_name": "膝関節メインフレーム"
+ },
+ {
+  "id": "P53",
+  "official_no": "C28",
+  "official_name": "胴体コアジョイントブロック"
+ },
+ {
+  "id": "P54",
+  "official_no": "C31",
+  "official_name": "バックパック内部ベース"
+ },
+ {
+  "id": "P55",
+  "official_no": "C9",
+  "official_name": "肘関節ジョイントフレーム"
+ },
+ {
+  "id": "P56",
+  "official_no": "A10",
+  "official_name": "バックパック外装（青）"
+ },
+ {
+  "id": "P57",
+  "official_no": "A12",
+  "official_name": "シールド中央ビット装甲（青）"
+ },
+ {
+  "id": "P58",
+  "official_no": "C27",
+  "official_name": "エスカッシャン・シールド基部"
+ },
+ {
+  "id": "P59",
+  "official_no": "C29",
+  "official_name": "ビーム・ライフル本体（左）"
+ },
+ {
+  "id": "P60",
+  "official_no": "E2",
+  "official_name": "ビームエフェクトブレード（青）"
+ }
+]

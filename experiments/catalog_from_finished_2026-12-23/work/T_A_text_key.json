@@ -1,0 +1,702 @@
+{
+ "P001": {
+  "kind": "unknown",
+  "true_id": "UP01",
+  "gt": null,
+  "official_gt": null,
+  "level": null
+ },
+ "P002": {
+  "kind": "unknown",
+  "true_id": "UP12",
+  "gt": null,
+  "official_gt": null,
+  "level": null
+ },
+ "P003": {
+  "kind": "known",
+  "true_id": "P10",
+  "gt": "B",
+  "official_gt": "B",
+  "level": "exact"
+ },
+ "P004": {
+  "kind": "known",
+  "true_id": "P35",
+  "gt": null,
+  "official_gt": "A",
+  "level": "none"
+ },
+ "P005": {
+  "kind": "known",
+  "true_id": "P62",
+  "gt": "C",
+  "official_gt": "C",
+  "level": "exact"
+ },
+ "P006": {
+  "kind": "known",
+  "true_id": "P23",
+  "gt": null,
+  "official_gt": "B",
+  "level": "none"
+ },
+ "P007": {
+  "kind": "known",
+  "true_id": "P66",
+  "gt": "B",
+  "official_gt": "B",
+  "level": "exact"
+ },
+ "P008": {
+  "kind": "known",
+  "true_id": "P67",
+  "gt": "E",
+  "official_gt": "E",
+  "level": "exact"
+ },
+ "P009": {
+  "kind": "known",
+  "true_id": "P50",
+  "gt": null,
+  "official_gt": null,
+  "level": "none"
+ },
+ "P010": {
+  "kind": "known",
+  "true_id": "P68",
+  "gt": null,
+  "official_gt": "C",
+  "level": "none"
+ },
+ "P011": {
+  "kind": "known",
+  "true_id": "P44",
+  "gt": "B",
+  "official_gt": "B",
+  "level": "exact"
+ },
+ "P012": {
+  "kind": "known",
+  "true_id": "P65",
+  "gt": "D",
+  "official_gt": "D",
+  "level": "group"
+ },
+ "P013": {
+  "kind": "known",
+  "true_id": "P16",
+  "gt": "E",
+  "official_gt": "E",
+  "level": "exact"
+ },
+ "P014": {
+  "kind": "unknown",
+  "true_id": "UP19",
+  "gt": null,
+  "official_gt": null,
+  "level": null
+ },
+ "P015": {
+  "kind": "known",
+  "true_id": "P73",
+  "gt": "C",
+  "official_gt": "C",
+  "level": "exact"
+ },
+ "P016": {
+  "kind": "known",
+  "true_id": "P29",
+  "gt": "C",
+  "official_gt": "C",
+  "level": "group"
+ },
+ "P017": {
+  "kind": "known",
+  "true_id": "P70",
+  "gt": "E",
+  "official_gt": "E",
+  "level": "exact"
+ },
+ "P018": {
+  "kind": "known",
+  "true_id": "P77",
+  "gt": "A",
+  "official_gt": "A",
+  "level": "exact"
+ },
+ "P019": {
+  "kind": "known",
+  "true_id": "P22",
+  "gt": "D",
+  "official_gt": "D",
+  "level": "exact"
+ },
+ "P020": {
+  "kind": "known",
+  "true_id": "P48",
+  "gt": null,
+  "official_gt": null,
+  "level": "exact"
+ },
+ "P021": {
+  "kind": "known",
+  "true_id": "P18",
+  "gt": "D",
+  "official_gt": "D",
+  "level": "exact"
+ },
+ "P022": {
+  "kind": "known",
+  "true_id": "P72",
+  "gt": "A",
+  "official_gt": "A",
+  "level": "exact"
+ },
+ "P023": {
+  "kind": "known",
+  "true_id": "P09",
+  "gt": null,
+  "official_gt": null,
+  "level": "exact"
+ },
+ "P024": {
+  "kind": "unknown",
+  "true_id": "UP04",
+  "gt": null,
+  "official_gt": null,
+  "level": null
+ },
+ "P025": {
+  "kind": "known",
+  "true_id": "P57",
+  "gt": null,
+  "official_gt": "E",
+  "level": "none"
+ },
+ "P026": {
+  "kind": "known",
+  "true_id": "P03",
+  "gt": "D",
+  "official_gt": "D",
+  "level": "exact"
+ },
+ "P027": {
+  "kind": "known",
+  "true_id": "P47",
+  "gt": "B",
+  "official_gt": "B",
+  "level": "exact"
+ },
+ "P028": {
+  "kind": "unknown",
+  "true_id": "UP20",
+  "gt": null,
+  "official_gt": null,
+  "level": null
+ },
+ "P029": {
+  "kind": "known",
+  "true_id": "P74",
+  "gt": null,
+  "official_gt": "B",
+  "level": "none"
+ },
+ "P030": {
+  "kind": "known",
+  "true_id": "P28",
+  "gt": null,
+  "official_gt": "C",
+  "level": "none"
+ },
+ "P031": {
+  "kind": "known",
+  "true_id": "P13",
+  "gt": null,
+  "official_gt": "E",
+  "level": "none"
+ },
+ "P032": {
+  "kind": "unknown",
+  "true_id": "UP02",
+  "gt": null,
+  "official_gt": null,
+  "level": null
+ },
+ "P033": {
+  "kind": "known",
+  "true_id": "P60",
+  "gt": null,
+  "official_gt": "E",
+  "level": "none"
+ },
+ "P034": {
+  "kind": "known",
+  "true_id": "P21",
+  "gt": null,
+  "official_gt": "A",
+  "level": "none"
+ },
+ "P035": {
+  "kind": "known",
+  "true_id": "P45",
+  "gt": null,
+  "official_gt": "B",
+  "level": "none"
+ },
+ "P036": {
+  "kind": "known",
+  "true_id": "P12",
+  "gt": null,
+  "official_gt": null,
+  "level": "exact"
+ },
+ "P037": {
+  "kind": "known",
+  "true_id": "P32",
+  "gt": null,
+  "official_gt": null,
+  "level": "exact"
+ },
+ "P038": {
+  "kind": "known",
+  "true_id": "P46",
+  "gt": "C",
+  "official_gt": "C",
+  "level": "exact"
+ },
+ "P039": {
+  "kind": "known",
+  "true_id": "P06",
+  "gt": "E",
+  "official_gt": "E",
+  "level": "exact"
+ },
+ "P040": {
+  "kind": "known",
+  "true_id": "P53",
+  "gt": "E",
+  "official_gt": "E",
+  "level": "exact"
+ },
+ "P041": {
+  "kind": "known",
+  "true_id": "P05",
+  "gt": null,
+  "official_gt": "E",
+  "level": "none"
+ },
+ "P042": {
+  "kind": "known",
+  "true_id": "P79",
+  "gt": "D",
+  "official_gt": "D",
+  "level": "exact"
+ },
+ "P043": {
+  "kind": "known",
+  "true_id": "P59",
+  "gt": "B",
+  "official_gt": "B",
+  "level": "exact"
+ },
+ "P044": {
+  "kind": "known",
+  "true_id": "P25",
+  "gt": null,
+  "official_gt": "E",
+  "level": "none"
+ },
+ "P045": {
+  "kind": "known",
+  "true_id": "P01",
+  "gt": null,
+  "official_gt": "E",
+  "level": "none"
+ },
+ "P046": {
+  "kind": "known",
+  "true_id": "P64",
+  "gt": "C",
+  "official_gt": "C",
+  "level": "exact"
+ },
+ "P047": {
+  "kind": "known",
+  "true_id": "P71",
+  "gt": "D",
+  "official_gt": "D",
+  "level": "exact"
+ },
+ "P048": {
+  "kind": "known",
+  "true_id": "P08",
+  "gt": null,
+  "official_gt": "C",
+  "level": "none"
+ },
+ "P049": {
+  "kind": "known",
+  "true_id": "P24",
+  "gt": "B",
+  "official_gt": "B",
+  "level": "exact"
+ },
+ "P050": {
+  "kind": "known",
+  "true_id": "P15",
+  "gt": null,
+  "official_gt": null,
+  "level": "exact"
+ },
+ "P051": {
+  "kind": "known",
+  "true_id": "P80",
+  "gt": "C",
+  "official_gt": "C",
+  "level": "exact"
+ },
+ "P052": {
+  "kind": "known",
+  "true_id": "P55",
+  "gt": "E",
+  "official_gt": "E",
+  "level": "exact"
+ },
+ "P053": {
+  "kind": "unknown",
+  "true_id": "UP09",
+  "gt": null,
+  "official_gt": null,
+  "level": null
+ },
+ "P054": {
+  "kind": "known",
+  "true_id": "P37",
+  "gt": "D",
+  "official_gt": "D",
+  "level": "exact"
+ },
+ "P055": {
+  "kind": "known",
+  "true_id": "P58",
+  "gt": "C",
+  "official_gt": "C",
+  "level": "exact"
+ },
+ "P056": {
+  "kind": "unknown",
+  "true_id": "UP13",
+  "gt": null,
+  "official_gt": null,
+  "level": null
+ },
+ "P057": {
+  "kind": "known",
+  "true_id": "P51",
+  "gt": null,
+  "official_gt": "A",
+  "level": "none"
+ },
+ "P058": {
+  "kind": "known",
+  "true_id": "P07",
+  "gt": "B",
+  "official_gt": "B",
+  "level": "exact"
+ },
+ "P059": {
+  "kind": "unknown",
+  "true_id": "UP06",
+  "gt": null,
+  "official_gt": null,
+  "level": null
+ },
+ "P060": {
+  "kind": "known",
+  "true_id": "P54",
+  "gt": "B",
+  "official_gt": "B",
+  "level": "exact"
+ },
+ "P061": {
+  "kind": "unknown",
+  "true_id": "UP14",
+  "gt": null,
+  "official_gt": null,
+  "level": null
+ },
+ "P062": {
+  "kind": "unknown",
+  "true_id": "UP18",
+  "gt": null,
+  "official_gt": null,
+  "level": null
+ },
+ "P063": {
+  "kind": "known",
+  "true_id": "P42",
+  "gt": "B",
+  "official_gt": "B",
+  "level": "group"
+ },
+ "P064": {
+  "kind": "known",
+  "true_id": "P33",
+  "gt": "A",
+  "official_gt": "A",
+  "level": "group"
+ },
+ "P065": {
+  "kind": "known",
+  "true_id": "P38",
+  "gt": "C",
+  "official_gt": "C",
+  "level": "exact"
+ },
+ "P066": {
+  "kind": "known",
+  "true_id": "P36",
+  "gt": "C",
+  "official_gt": "C",
+  "level": "exact"
+ },
+ "P067": {
+  "kind": "unknown",
+  "true_id": "UP07",
+  "gt": null,
+  "official_gt": null,
+  "level": null
+ },
+ "P068": {
+  "kind": "unknown",
+  "true_id": "UP08",
+  "gt": null,
+  "official_gt": null,
+  "level": null
+ },
+ "P069": {
+  "kind": "known",
+  "true_id": "P34",
+  "gt": null,
+  "official_gt": null,
+  "level": "group"
+ },
+ "P070": {
+  "kind": "known",
+  "true_id": "P63",
+  "gt": "A",
+  "official_gt": "A",
+  "level": "exact"
+ },
+ "P071": {
+  "kind": "known",
+  "true_id": "P61",
+  "gt": "E",
+  "official_gt": "E",
+  "level": "exact"
+ },
+ "P072": {
+  "kind": "known",
+  "true_id": "P49",
+  "gt": "D",
+  "official_gt": "D",
+  "level": "exact"
+ },
+ "P073": {
+  "kind": "known",
+  "true_id": "P31",
+  "gt": "E",
+  "official_gt": "E",
+  "level": "exact"
+ },
+ "P074": {
+  "kind": "known",
+  "true_id": "P75",
+  "gt": "E",
+  "official_gt": "E",
+  "level": "exact"
+ },
+ "P075": {
+  "kind": "known",
+  "true_id": "P27",
+  "gt": "E",
+  "official_gt": "E",
+  "level": "exact"
+ },
+ "P076": {
+  "kind": "known",
+  "true_id": "P17",
+  "gt": "B",
+  "official_gt": "B",
+  "level": "exact"
+ },
+ "P077": {
+  "kind": "known",
+  "true_id": "P56",
+  "gt": null,
+  "official_gt": "B",
+  "level": "none"
+ },
+ "P078": {
+  "kind": "known",
+  "true_id": "P52",
+  "gt": "E",
+  "official_gt": "E",
+  "level": "exact"
+ },
+ "P079": {
+  "kind": "known",
+  "true_id": "P26",
+  "gt": "B",
+  "official_gt": "B",
+  "level": "exact"
+ },
+ "P080": {
+  "kind": "known",
+  "true_id": "P02",
+  "gt": "E",
+  "official_gt": "E",
+  "level": "exact"
+ },
+ "P081": {
+  "kind": "known",
+  "true_id": "P30",
+  "gt": "D",
+  "official_gt": "D",
+  "level": "exact"
+ },
+ "P082": {
+  "kind": "unknown",
+  "true_id": "UP05",
+  "gt": null,
+  "official_gt": null,
+  "level": null
+ },
+ "P083": {
+  "kind": "known",
+  "true_id": "P69",
+  "gt": "E",
+  "official_gt": "E",
+  "level": "exact"
+ },
+ "P084": {
+  "kind": "unknown",
+  "true_id": "UP16",
+  "gt": null,
+  "official_gt": null,
+  "level": null
+ },
+ "P085": {
+  "kind": "unknown",
+  "true_id": "UP15",
+  "gt": null,
+  "official_gt": null,
+  "level": null
+ },
+ "P086": {
+  "kind": "known",
+  "true_id": "P41",
+  "gt": null,
+  "official_gt": "B",
+  "level": "none"
+ },
+ "P087": {
+  "kind": "known",
+  "true_id": "P76",
+  "gt": "A",
+  "official_gt": "A",
+  "level": "exact"
+ },
+ "P088": {
+  "kind": "known",
+  "true_id": "P78",
+  "gt": "A",
+  "official_gt": "A",
+  "level": "exact"
+ },
+ "P089": {
+  "kind": "unknown",
+  "true_id": "UP11",
+  "gt": null,
+  "official_gt": null,
+  "level": null
+ },
+ "P090": {
+  "kind": "known",
+  "true_id": "P04",
+  "gt": null,
+  "official_gt": "E",
+  "level": "none"
+ },
+ "P091": {
+  "kind": "known",
+  "true_id": "P11",
+  "gt": null,
+  "official_gt": null,
+  "level": "exact"
+ },
+ "P092": {
+  "kind": "known",
+  "true_id": "P39",
+  "gt": "C",
+  "official_gt": "C",
+  "level": "exact"
+ },
+ "P093": {
+  "kind": "known",
+  "true_id": "P40",
+  "gt": "B",
+  "official_gt": "B",
+  "level": "exact"
+ },
+ "P094": {
+  "kind": "known",
+  "true_id": "P43",
+  "gt": null,
+  "official_gt": "B",
+  "level": "none"
+ },
+ "P095": {
+  "kind": "unknown",
+  "true_id": "UP03",
+  "gt": null,
+  "official_gt": null,
+  "level": null
+ },
+ "P096": {
+  "kind": "unknown",
+  "true_id": "UP17",
+  "gt": null,
+  "official_gt": null,
+  "level": null
+ },
+ "P097": {
+  "kind": "known",
+  "true_id": "P19",
+  "gt": "A",
+  "official_gt": "A",
+  "level": "exact"
+ },
+ "P098": {
+  "kind": "unknown",
+  "true_id": "UP10",
+  "gt": null,
+  "official_gt": null,
+  "level": null
+ },
+ "P099": {
+  "kind": "known",
+  "true_id": "P14",
+  "gt": null,
+  "official_gt": "A",
+  "level": "none"
+ },
+ "P100": {
+  "kind": "known",
+  "true_id": "P20",
+  "gt": "A",
+  "official_gt": "A",
+  "level": "exact"
+ }
+}

@@ -1,0 +1,102 @@
+[
+ {
+  "id": "P01",
+  "official_no": "A4",
+  "official_name": "足裏ソール装甲（赤）"
+ },
+ {
+  "id": "P02",
+  "official_no": "A6",
+  "official_name": "胸部外装フロント（青）"
+ },
+ {
+  "id": "P03",
+  "official_no": "A5",
+  "official_name": "胸部外装バック（青）"
+ },
+ {
+  "id": "P04",
+  "official_no": "A12",
+  "official_name": "胸部襟パーツ（黄）"
+ },
+ {
+  "id": "P05",
+  "official_no": "A13",
+  "official_name": "胸部ダクト・腰中央（黄）"
+ },
+ {
+  "id": "P06",
+  "official_no": "B2",
+  "official_name": "フロントスカート装甲（白）"
+ },
+ {
+  "id": "P07",
+  "official_no": "B6",
+  "official_name": "リアスカート装甲（白）"
+ },
+ {
+  "id": "P08",
+  "official_no": "B21",
+  "official_name": "頭部V字アンテナ（白）"
+ },
+ {
+  "id": "P09",
+  "official_no": "B24",
+  "official_name": "脛前面外装アーマー（白）"
+ },
+ {
+  "id": "P10",
+  "official_no": "B28",
+  "official_name": "ふくらはぎ外側装甲（白）"
+ },
+ {
+  "id": "P11",
+  "official_no": "C3",
+  "official_name": "肘関節ジョイントフレーム"
+ },
+ {
+  "id": "P12",
+  "official_no": "C14",
+  "official_name": "足首可動フレーム"
+ },
+ {
+  "id": "P13",
+  "official_no": "C16",
+  "official_name": "膝関節サイドディスク"
+ },
+ {
+  "id": "P14",
+  "official_no": "C24",
+  "official_name": "バックパック本体フレーム"
+ },
+ {
+  "id": "P15",
+  "official_no": "C31",
+  "official_name": "股関節・腰部センターブロック"
+ },
+ {
+  "id": "P16",
+  "official_no": "A15",
+  "official_name": "シールド前面装甲（赤）"
+ },
+ {
+  "id": "P17",
+  "official_no": "A16",
+  "official_name": "シールド中央十字パーツ（黄）"
+ },
+ {
+  "id": "P18",
+  "official_no": "B7",
+  "official_name": "シールドベース本体（白）"
+ },
+ {
+  "id": "P19",
+  "official_no": "C26",
+  "official_name": "ハイパー・バズーカ砲身（右）"
+ },
+ {
+  "id": "P20",
+  "official_no": "C33",
+  "official_name": "ビーム・ライフル本体（左）"
+ }
+]
