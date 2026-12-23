@@ -1,0 +1,322 @@
+[
+ {
+  "qid": "M001",
+  "sheet": "/tmp/claude-0/s/797606073521/scratchpad/work/blind_input/model_id/sheets/M001.jpg",
+  "candidates": {
+   "A": "HGUC MSM-07S シャア専用ズゴック [HG]",
+   "B": "HGUC MSM-07 ズゴック (量産型) [HG]",
+   "C": "HGUC ドム/リック・ドム [HG]",
+   "D": "HGUC ガンダムMk-II (ティターンズ仕様) [HG]",
+   "E": "HGUC ガンダムMk-II (エゥーゴ仕様) [HG]"
+  }
+ },
+ {
+  "qid": "M002",
+  "sheet": "/tmp/claude-0/s/797606073521/scratchpad/work/blind_input/model_id/sheets/M002.jpg",
+  "candidates": {
+   "A": "RG νガンダム [RG]",
+   "B": "HGUC ガンダムF91 [HG]",
+   "C": "HGUC RX-93 νガンダム [HG]",
+   "D": "RG サザビー [RG]",
+   "E": "RG Hi-νガンダム [RG]",
+   "F": "MG νガンダム Ver.Ka [MG]",
+   "G": "HGUC ガンダムMk-II (エゥーゴ仕様) [HG]",
+   "H": "HGUC サザビー [HG]"
+  }
+ },
+ {
+  "qid": "M003",
+  "sheet": "/tmp/claude-0/s/797606073521/scratchpad/work/blind_input/model_id/sheets/M003.jpg",
+  "candidates": {
+   "A": "HGUC RX-78-2 ガンダム (旧版) [HG]",
+   "B": "HGUC RGM-79 ジム [HG]",
+   "C": "HGUC RX-78-2 ガンダム (REVIVE) [HG]"
+  }
+ },
+ {
+  "qid": "M004",
+  "sheet": "/tmp/claude-0/s/797606073521/scratchpad/work/blind_input/model_id/sheets/M004.jpg",
+  "candidates": {
+   "A": "HGUC シャア専用ザクII (REVIVE) [HG]",
+   "B": "RG MS-06S シャア専用ザク [RG]",
+   "C": "RG MS-06F 量産型ザク [RG]",
+   "D": "MG MS-06S シャア専用ザク Ver.2.0 [MG]",
+   "E": "HGUC 量産型ザクII (REVIVE) [HG]"
+  }
+ },
+ {
+  "qid": "M005",
+  "sheet": "/tmp/claude-0/s/797606073521/scratchpad/work/blind_input/model_id/sheets/M005.jpg",
+  "candidates": {
+   "A": "HG ガンダムキャリバーン [HG]",
+   "B": "HG ガンダムルブリス [HG]",
+   "C": "HG ガンダムエアリアル [HG]",
+   "D": "HG ガンダムエアリアル(改修型) [HG]",
+   "E": "HG ガンダムシュバルゼッテ [HG]"
+  }
+ },
+ {
+  "qid": "M006",
+  "sheet": "/tmp/claude-0/s/797606073521/scratchpad/work/blind_input/model_id/sheets/M006.jpg",
+  "candidates": {
+   "A": "HG ディランザ (グエル専用機) [HG]",
+   "B": "HGUC メッサーF01型 [HG]",
+   "C": "HG ダリルバルデ [HG]"
+  }
+ },
+ {
+  "qid": "M007",
+  "sheet": "/tmp/claude-0/s/797606073521/scratchpad/work/blind_input/model_id/sheets/M007.jpg",
+  "candidates": {
+   "A": "RG サザビー [RG]",
+   "B": "HGUC RX-93 νガンダム [HG]",
+   "C": "MG フルアーマー・ガンダム Ver.Ka (TB版) [MG]",
+   "D": "RG νガンダム [RG]",
+   "E": "HGUC サザビー [HG]",
+   "F": "RG エールストライクガンダム [RG]",
+   "G": "RG Hi-νガンダム [RG]",
+   "H": "MG νガンダム Ver.Ka [MG]"
+  }
+ },
+ {
+  "qid": "M008",
+  "sheet": "/tmp/claude-0/s/797606073521/scratchpad/work/blind_input/model_id/sheets/M008.jpg",
+  "candidates": {
+   "A": "HGUC V2アサルトバスターガンダム [HG]",
+   "B": "HG ガンダムエアリアル [HG]",
+   "C": "HG ガンダムエアリアル(改修型) [HG]"
+  }
+ },
+ {
+  "qid": "M009",
+  "sheet": "/tmp/claude-0/s/797606073521/scratchpad/work/blind_input/model_id/sheets/M009.jpg",
+  "candidates": {
+   "A": "MG ウイングガンダムゼロ EW Ver.Ka [MG]",
+   "B": "HGCE フリーダムガンダム [HG]",
+   "C": "RG ウイングガンダムゼロ EW [RG]",
+   "D": "HGAC ウイングガンダムゼロ [HG]"
+  }
+ },
+ {
+  "qid": "M010",
+  "sheet": "/tmp/claude-0/s/797606073521/scratchpad/work/blind_input/model_id/sheets/M010.jpg",
+  "candidates": {
+   "A": "HGUC メッサーF01型 [HG]",
+   "B": "RG サザビー [RG]",
+   "C": "HGAC ガンダムヘビーアームズ [HG]"
+  }
+ },
+ {
+  "qid": "M011",
+  "sheet": "/tmp/claude-0/s/797606073521/scratchpad/work/blind_input/model_id/sheets/M011.jpg",
+  "candidates": {
+   "A": "MG RX-0 ユニコーンガンダム [MG]",
+   "B": "HGUC ユニコーンガンダム (デストロイ) [HG]",
+   "C": "HGUC ユニコーンガンダム (ユニコーン) [HG]",
+   "D": "HGUC バンシィ (デストロイモード) [HG]",
+   "E": "RG ユニコーンガンダム [RG]"
+  }
+ },
+ {
+  "qid": "M012",
+  "sheet": "/tmp/claude-0/s/797606073521/scratchpad/work/blind_input/model_id/sheets/M012.jpg",
+  "candidates": {
+   "A": "RG Zガンダム [RG]",
+   "B": "RG エールストライクガンダム [RG]",
+   "C": "RG デスティニーガンダム [RG]",
+   "D": "HGCE デスティニーガンダム [HG]"
+  }
+ },
+ {
+  "qid": "M013",
+  "sheet": "/tmp/claude-0/s/797606073521/scratchpad/work/blind_input/model_id/sheets/M013.jpg",
+  "candidates": {
+   "A": "RG Hi-νガンダム [RG]",
+   "B": "HGUC RX-93 νガンダム [HG]",
+   "C": "RG サザビー [RG]",
+   "D": "RG νガンダム [RG]",
+   "E": "HGUC サザビー [HG]",
+   "F": "MG ガンダムヴィダール [MG]",
+   "G": "MG νガンダム Ver.Ka [MG]",
+   "H": "MG フルアーマー・ガンダム Ver.Ka (TB版) [MG]"
+  }
+ },
+ {
+  "qid": "M014",
+  "sheet": "/tmp/claude-0/s/797606073521/scratchpad/work/blind_input/model_id/sheets/M014.jpg",
+  "candidates": {
+   "A": "HGUC ユニコーンガンダム (ユニコーン) [HG]",
+   "B": "HGUC ユニコーンガンダム (デストロイ) [HG]",
+   "C": "MG RX-0 ユニコーンガンダム [MG]",
+   "D": "RG ユニコーンガンダム [RG]",
+   "E": "HGUC バンシィ (デストロイモード) [HG]",
+   "F": "HG ガンダムキャリバーン [HG]"
+  }
+ },
+ {
+  "qid": "M015",
+  "sheet": "/tmp/claude-0/s/797606073521/scratchpad/work/blind_input/model_id/sheets/M015.jpg",
+  "candidates": {
+   "A": "HG ライジングフリーダムガンダム [HG]",
+   "B": "HGCE デスティニーガンダム [HG]",
+   "C": "RG デスティニーガンダム [RG]",
+   "D": "HGCE フォースインパルスガンダム [HG]"
+  }
+ },
+ {
+  "qid": "M016",
+  "sheet": "/tmp/claude-0/s/797606073521/scratchpad/work/blind_input/model_id/sheets/M016.jpg",
+  "candidates": {
+   "A": "HGUC ユニコーンガンダム (デストロイ) [HG]",
+   "B": "RG ユニコーンガンダム [RG]",
+   "C": "MG RX-0 ユニコーンガンダム [MG]",
+   "D": "HGUC ガンダムMk-II (ティターンズ仕様) [HG]",
+   "E": "HGUC ユニコーンガンダム (ユニコーン) [HG]",
+   "F": "HGUC バンシィ (デストロイモード) [HG]",
+   "G": "MG ガンダムヴィダール [MG]"
+  }
+ },
+ {
+  "qid": "M017",
+  "sheet": "/tmp/claude-0/s/797606073521/scratchpad/work/blind_input/model_id/sheets/M017.jpg",
+  "candidates": {
+   "A": "RG トールギス EW [RG]",
+   "B": "RG クロスボーン・ガンダムX1 [RG]",
+   "C": "MG ガンダムバルバトス [MG]"
+  }
+ },
+ {
+  "qid": "M018",
+  "sheet": "/tmp/claude-0/s/797606073521/scratchpad/work/blind_input/model_id/sheets/M018.jpg",
+  "candidates": {
+   "A": "HGUC バンシィ (デストロイモード) [HG]",
+   "B": "RG ユニコーンガンダム [RG]",
+   "C": "HGUC ユニコーンガンダム (デストロイ) [HG]",
+   "D": "HGUC ユニコーンガンダム (ユニコーン) [HG]",
+   "E": "MG RX-0 ユニコーンガンダム [MG]"
+  }
+ },
+ {
+  "qid": "M019",
+  "sheet": "/tmp/claude-0/s/797606073521/scratchpad/work/blind_input/model_id/sheets/M019.jpg",
+  "candidates": {
+   "A": "HGAC ウイングガンダム [HG]",
+   "B": "HG ガンダムエアリアル [HG]",
+   "C": "HG ガンダムキャリバーン [HG]",
+   "D": "HGUC V2アサルトバスターガンダム [HG]",
+   "E": "HG ガンダムシュバルゼッテ [HG]",
+   "F": "HG ガンダムエアリアル(改修型) [HG]",
+   "G": "HG ガンダムルブリス [HG]"
+  }
+ },
+ {
+  "qid": "M020",
+  "sheet": "/tmp/claude-0/s/797606073521/scratchpad/work/blind_input/model_id/sheets/M020.jpg",
+  "candidates": {
+   "A": "HGUC ユニコーンガンダム (デストロイ) [HG]",
+   "B": "HGUC ユニコーンガンダム (ユニコーン) [HG]",
+   "C": "HGUC バンシィ (デストロイモード) [HG]",
+   "D": "MG RX-0 ユニコーンガンダム [MG]",
+   "E": "RG ユニコーンガンダム [RG]"
+  }
+ },
+ {
+  "qid": "M021",
+  "sheet": "/tmp/claude-0/s/797606073521/scratchpad/work/blind_input/model_id/sheets/M021.jpg",
+  "candidates": {
+   "A": "HGUC ギャン (REVIVE) [HG]",
+   "B": "MG ジム・スナイパーII [MG]",
+   "C": "MG RX-0 ユニコーンガンダム [MG]"
+  }
+ },
+ {
+  "qid": "M022",
+  "sheet": "/tmp/claude-0/s/797606073521/scratchpad/work/blind_input/model_id/sheets/M022.jpg",
+  "candidates": {
+   "A": "HGUC 百式 (REVIVE) [HG]",
+   "B": "MG 百式 Ver.2.0 [MG]",
+   "C": "HGUC メッサーF01型 [HG]"
+  }
+ },
+ {
+  "qid": "M023",
+  "sheet": "/tmp/claude-0/s/797606073521/scratchpad/work/blind_input/model_id/sheets/M023.jpg",
+  "candidates": {
+   "A": "RG ガンダムエピオン [RG]",
+   "B": "HG インフィニットジャスティス弐式 [HG]",
+   "C": "HG イモータルジャスティスガンダム [HG]"
+  }
+ },
+ {
+  "qid": "M024",
+  "sheet": "/tmp/claude-0/s/797606073521/scratchpad/work/blind_input/model_id/sheets/M024.jpg",
+  "candidates": {
+   "A": "MG MS-06S シャア専用ザク Ver.2.0 [MG]",
+   "B": "HGUC シャア専用ザクII (REVIVE) [HG]",
+   "C": "RG MS-06F 量産型ザク [RG]",
+   "D": "HGUC 量産型ザクII (REVIVE) [HG]",
+   "E": "RG MS-06S シャア専用ザク [RG]"
+  }
+ },
+ {
+  "qid": "M025",
+  "sheet": "/tmp/claude-0/s/797606073521/scratchpad/work/blind_input/model_id/sheets/M025.jpg",
+  "candidates": {
+   "A": "MG RX-78-2 ガンダム Ver.3.0 [MG]",
+   "B": "HGUC ユニコーンガンダム (デストロイ) [HG]",
+   "C": "HGUC 陸戦型ガンダム [HG]",
+   "D": "RG ユニコーンガンダム [RG]",
+   "E": "MG RX-0 ユニコーンガンダム [MG]",
+   "F": "HGUC ユニコーンガンダム (ユニコーン) [HG]",
+   "G": "HGUC バンシィ (デストロイモード) [HG]"
+  }
+ },
+ {
+  "qid": "M026",
+  "sheet": "/tmp/claude-0/s/797606073521/scratchpad/work/blind_input/model_id/sheets/M026.jpg",
+  "candidates": {
+   "A": "HGUC ナイチンゲール [HG]",
+   "B": "RG アカツキガンダム (オオワシ装備) [RG]",
+   "C": "RG シナンジュ [RG]"
+  }
+ },
+ {
+  "qid": "M027",
+  "sheet": "/tmp/claude-0/s/797606073521/scratchpad/work/blind_input/model_id/sheets/M027.jpg",
+  "candidates": {
+   "A": "HGUC RX-78-2 ガンダム (旧版) [HG]",
+   "B": "HGUC RX-78-2 ガンダム (REVIVE) [HG]",
+   "C": "PG UNLEASHED RX-78-2 ガンダム [PG]",
+   "D": "MG RX-78-2 ガンダム Ver.3.0 [MG]",
+   "E": "RG RX-78-2 ガンダム [RG]",
+   "F": "RG RX-78-2 ガンダム Ver.2.0 [RG]"
+  }
+ },
+ {
+  "qid": "M028",
+  "sheet": "/tmp/claude-0/s/797606073521/scratchpad/work/blind_input/model_id/sheets/M028.jpg",
+  "candidates": {
+   "A": "MG プロヴィデンスガンダム [MG]",
+   "B": "HG ガンダムキャリバーン [HG]",
+   "C": "HGCE エールストライクガンダム [HG]"
+  }
+ },
+ {
+  "qid": "M029",
+  "sheet": "/tmp/claude-0/s/797606073521/scratchpad/work/blind_input/model_id/sheets/M029.jpg",
+  "candidates": {
+   "A": "HGUC ジオング [HG]",
+   "B": "HGUC ギャン (REVIVE) [HG]",
+   "C": "HGUC ドム/リック・ドム [HG]"
+  }
+ },
+ {
+  "qid": "M030",
+  "sheet": "/tmp/claude-0/s/797606073521/scratchpad/work/blind_input/model_id/sheets/M030.jpg",
+  "candidates": {
+   "A": "HG ガンダムシュバルゼッテ [HG]",
+   "B": "MG ガンダムヴィダール [MG]",
+   "C": "HG ガンダムファラクト [HG]"
+  }
+ }
+]

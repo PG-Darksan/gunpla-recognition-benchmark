@@ -1,0 +1,18 @@
+<section id="replication" lang="ja" class="s">
+  <p class="eyebrow">04　追加検証</p>
+  <h2 class="title">再現性: 候補を並び替えても正解率は 1 ポイント以内</h2>
+  <table class="tbl-l">
+    <tr><th style="width:420px">課題とモデル</th><th style="width:220px; text-align:right">1 回目</th><th class="nw" style="width:360px; text-align:right">2 回目（並び替え）</th><th style="width:260px; text-align:right">同じ回答</th><th class="nw" style="width:404px; text-align:right">カタログ外の見抜き</th></tr>
+    <tr class="r-hl"><td>型番特定　Opus 5.6</td><td>94.0%</td><td>93.0%</td><td>99 / 100</td><td>20 → 20</td></tr>
+    <tr><td>型番特定　Fable 5.2</td><td>87.0%</td><td>87.0%</td><td>91 / 100</td><td>17 → 18</td></tr>
+    <tr class="r-hl"><td>部品特定　Opus 5.6</td><td>87.5%</td><td>87.5%</td><td>80 / 80</td><td>20 → 19</td></tr>
+    <tr><td>部品特定　Fable 5.2</td><td>87.5%</td><td>87.5%</td><td>77 / 80</td><td>16 → 17</td></tr>
+  </table>
+  <div class="gap"></div>
+  <div class="grid3">
+    <div class="q"><p class="strong">変えたこと</p><p class="small">2 回目は候補の並び順と記号を入れ替えた別シートを使い、新しい判定役が最初から答え直した。記号や位置を覚えていても当たらない。</p></div>
+    <div class="q-a"><p class="strong">Opus 5.6 は回答がほぼ不変</p><p class="small">型番特定の 100 問中 99 問、部品特定の 80 問中 80 問で同じ製品を選んだ。</p></div>
+    <div class="q"><p class="strong">Fable 5.2 は正解数が同じ</p><p class="small">型番特定では 9 問で回答が変わり、3 問が正解から不正解へ、3 問が不正解から正解へ入れ替わった。</p></div>
+  </div>
+  <p class="foot">「同じ回答」は 1 回目と 2 回目で同じ製品を選んだ問題数（登録済みのみ）。見抜きは 20 問中の数</p>
+</section>

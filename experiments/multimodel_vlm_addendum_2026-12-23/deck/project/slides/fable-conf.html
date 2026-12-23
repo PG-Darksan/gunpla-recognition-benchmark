@@ -1,0 +1,22 @@
+<section id="fable-conf" lang="ja" class="s">
+  <p class="eyebrow">03　Fable 5.2 の結果</p>
+  <h2 class="title">確信度: Fable が 0.70 以上とした 68 問は全問正解</h2>
+  <div class="cols">
+    <div style="flex:1; display:flex; flex-direction:column; gap:28px">
+      <p class="strong">Fable 5.2 の確信度と正解数（型番特定、登録済み 100 問）</p>
+      <div class="chart-l">
+        <div class="row-l"><p class="lab-lb">確信度 0.90 以上</p><div class="bl-f" style="width:396px"></div><p class="val-b">33 問すべて正解</p></div>
+        <div class="row-l"><p class="lab-lb">確信度 0.70〜0.89</p><div class="bl-f" style="width:420px"></div><p class="val-b">35 問すべて正解</p></div>
+        <div class="row-l"><p class="lab-l">確信度 0.70 未満</p><div style="display:flex; flex:none"><div class="bl-f" style="width:216px"></div><div class="bl" style="width:156px"></div></div><p class="val">31 問中 18 問正解、13 問不正解</p></div>
+        <div class="row-l"><p class="lab-l">「カタログ外」と回答</p><div class="bl-o" style="width:12px"></div><p class="val">1 問（実際は登録済み）</p></div>
+      </div>
+      <p class="small">誤りの 13 問はすべて確信度 0.70 未満に集まった。低確信の回答だけを人が確認すれば足りる。</p>
+    </div>
+    <div class="side">
+      <div class="kpi"><p class="mid">68 問</p><p class="small">確信度 0.70 以上の回答数。全問正解で、確認なしに確定できる。</p></div>
+      <div class="kpi"><p class="mid">1 件</p><p class="small">登録済みの製品を「カタログ外」と誤った数。Gemini 4 Carbon は 18 件。</p></div>
+      <div class="kpi"><p class="mid">17 / 20</p><p class="small">カタログ外の 20 問を見抜いた数。Carbon は 20 / 20。</p></div>
+    </div>
+  </div>
+  <p class="foot">濃い棒は正解、灰色の棒は不正解の問題数。確信度はモデル自身が 0〜1 で申告した値</p>
+</section>

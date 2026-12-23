@@ -1,0 +1,3760 @@
+{
+ "M001": {
+  "kind": "known",
+  "true_id": "K012",
+  "name": "HGUC ユニコーンガンダム (デストロイ)",
+  "grade": "HG",
+  "group": "UNICORN",
+  "is_hard_group": true,
+  "eval_tier": "T1_pose",
+  "step7_top1_id": "K012",
+  "step7_top3": [
+   "K012",
+   "K080",
+   "K016"
+  ],
+  "step7_margin": 0.0416,
+  "candidates_raw": [
+   "K012",
+   "K080",
+   "K016",
+   "K013",
+   "K014",
+   "K015"
+  ],
+  "letter_map": {
+   "A": "K014",
+   "B": "K013",
+   "C": "K015",
+   "D": "K016",
+   "E": "K012",
+   "F": "K080"
+  },
+  "gt_letter": "E",
+  "n_candidates": 6,
+  "batch": 1
+ },
+ "M002": {
+  "kind": "known",
+  "true_id": "K033",
+  "name": "HG ガンダムエアリアル(改修型)",
+  "grade": "HG",
+  "group": "WFM-GUNDAM",
+  "is_hard_group": true,
+  "eval_tier": "T3_wild_bg",
+  "step7_top1_id": "K033",
+  "step7_top3": [
+   "K033",
+   "K076",
+   "K087"
+  ],
+  "step7_margin": 0.0416,
+  "candidates_raw": [
+   "K033",
+   "K076",
+   "K087",
+   "K031",
+   "K032",
+   "K034",
+   "K035"
+  ],
+  "letter_map": {
+   "A": "K076",
+   "B": "K031",
+   "C": "K035",
+   "D": "K032",
+   "E": "K087",
+   "F": "K034",
+   "G": "K033"
+  },
+  "gt_letter": "G",
+  "n_candidates": 7,
+  "batch": 1
+ },
+ "M003": {
+  "kind": "known",
+  "true_id": "K075",
+  "name": "HGUC ガンダムF91",
+  "grade": "HG",
+  "group": "UNIQUE",
+  "is_hard_group": false,
+  "eval_tier": "T1_pose",
+  "step7_top1_id": "K075",
+  "step7_top3": [
+   "K075",
+   "K023",
+   "K087"
+  ],
+  "step7_margin": 0.0363,
+  "candidates_raw": [
+   "K075",
+   "K023",
+   "K087"
+  ],
+  "letter_map": {
+   "A": "K075",
+   "B": "K087",
+   "C": "K023"
+  },
+  "gt_letter": "A",
+  "n_candidates": 3,
+  "batch": 1
+ },
+ "M004": {
+  "kind": "known",
+  "true_id": "K078",
+  "name": "MG ジム・スナイパーII",
+  "grade": "MG",
+  "group": "UNIQUE",
+  "is_hard_group": false,
+  "eval_tier": "T4_hard_deg",
+  "step7_top1_id": "K078",
+  "step7_top3": [
+   "K078",
+   "K061",
+   "K016"
+  ],
+  "step7_margin": 0.0616,
+  "candidates_raw": [
+   "K078",
+   "K061",
+   "K016"
+  ],
+  "letter_map": {
+   "A": "K061",
+   "B": "K078",
+   "C": "K016"
+  },
+  "gt_letter": "B",
+  "n_candidates": 3,
+  "batch": 1
+ },
+ "M005": {
+  "kind": "known",
+  "true_id": "K094",
+  "name": "RG ダブルオーライザー",
+  "grade": "RG",
+  "group": "UNIQUE",
+  "is_hard_group": false,
+  "eval_tier": "T4_hard_deg",
+  "step7_top1_id": "K095",
+  "step7_top3": [
+   "K095",
+   "K068",
+   "K094"
+  ],
+  "step7_margin": 0.0056,
+  "candidates_raw": [
+   "K095",
+   "K068",
+   "K094"
+  ],
+  "letter_map": {
+   "A": "K094",
+   "B": "K095",
+   "C": "K068"
+  },
+  "gt_letter": "A",
+  "n_candidates": 3,
+  "batch": 1
+ },
+ "M006": {
+  "kind": "unknown",
+  "true_id": "U006",
+  "name": "HG ガンダムEX (復讐のレクイエム)",
+  "grade": "HG",
+  "difficulty": "HARD_UNK",
+  "closest_cat_id": "K034",
+  "step7_top1_id": "K034",
+  "step7_margin": 0.0007,
+  "candidates_raw": [
+   "K034",
+   "K031",
+   "K032",
+   "K033",
+   "K035"
+  ],
+  "letter_map": {
+   "A": "K035",
+   "B": "K032",
+   "C": "K034",
+   "D": "K033",
+   "E": "K031"
+  },
+  "gt_letter": null,
+  "n_candidates": 5,
+  "batch": 1
+ },
+ "M007": {
+  "kind": "known",
+  "true_id": "K010",
+  "name": "RG MS-06F 量産型ザク",
+  "grade": "RG",
+  "group": "ZAKU-II",
+  "is_hard_group": true,
+  "eval_tier": "T4_hard_deg",
+  "step7_top1_id": "K010",
+  "step7_top3": [
+   "K010",
+   "K008",
+   "K009"
+  ],
+  "step7_margin": 0.0422,
+  "candidates_raw": [
+   "K010",
+   "K008",
+   "K009",
+   "K007",
+   "K011"
+  ],
+  "letter_map": {
+   "A": "K009",
+   "B": "K008",
+   "C": "K007",
+   "D": "K010",
+   "E": "K011"
+  },
+  "gt_letter": "D",
+  "n_candidates": 5,
+  "batch": 1
+ },
+ "M008": {
+  "kind": "known",
+  "true_id": "K096",
+  "name": "MG ガンダムバルバトス",
+  "grade": "MG",
+  "group": "UNIQUE",
+  "is_hard_group": false,
+  "eval_tier": "T2_closeup",
+  "step7_top1_id": "K096",
+  "step7_top3": [
+   "K096",
+   "K032",
+   "K093"
+  ],
+  "step7_margin": 0.0383,
+  "candidates_raw": [
+   "K096",
+   "K032",
+   "K093"
+  ],
+  "letter_map": {
+   "A": "K093",
+   "B": "K032",
+   "C": "K096"
+  },
+  "gt_letter": "C",
+  "n_candidates": 3,
+  "batch": 1
+ },
+ "M009": {
+  "kind": "known",
+  "true_id": "K066",
+  "name": "MG ダブルゼータガンダム Ver.Ka",
+  "grade": "MG",
+  "group": "UNIQUE",
+  "is_hard_group": false,
+  "eval_tier": "T4_hard_deg",
+  "step7_top1_id": "K023",
+  "step7_top3": [
+   "K023",
+   "K045",
+   "K024"
+  ],
+  "step7_margin": 0.007,
+  "candidates_raw": [
+   "K023",
+   "K045",
+   "K024",
+   "K025",
+   "K026",
+   "K027",
+   "K028",
+   "K029",
+   "K030"
+  ],
+  "letter_map": {
+   "A": "K027",
+   "B": "K045",
+   "C": "K026",
+   "D": "K024",
+   "E": "K028",
+   "F": "K025",
+   "G": "K030",
+   "H": "K029",
+   "I": "K023"
+  },
+  "gt_letter": null,
+  "n_candidates": 9,
+  "batch": 1
+ },
+ "M010": {
+  "kind": "known",
+  "true_id": "K093",
+  "name": "RG シャイニングガンダム",
+  "grade": "RG",
+  "group": "UNIQUE",
+  "is_hard_group": false,
+  "eval_tier": "T3_wild_bg",
+  "step7_top1_id": "K093",
+  "step7_top3": [
+   "K093",
+   "K092",
+   "K094"
+  ],
+  "step7_margin": 0.0086,
+  "candidates_raw": [
+   "K093",
+   "K092",
+   "K094"
+  ],
+  "letter_map": {
+   "A": "K094",
+   "B": "K093",
+   "C": "K092"
+  },
+  "gt_letter": "B",
+  "n_candidates": 3,
+  "batch": 1
+ },
+ "M011": {
+  "kind": "known",
+  "true_id": "K058",
+  "name": "HGUC ガンキャノン (REVIVE)",
+  "grade": "HG",
+  "group": "UNIQUE",
+  "is_hard_group": false,
+  "eval_tier": "T4_hard_deg",
+  "step7_top1_id": "K058",
+  "step7_top3": [
+   "K058",
+   "K007",
+   "K009"
+  ],
+  "step7_margin": 0.0543,
+  "candidates_raw": [
+   "K058",
+   "K007",
+   "K009"
+  ],
+  "letter_map": {
+   "A": "K058",
+   "B": "K009",
+   "C": "K007"
+  },
+  "gt_letter": "A",
+  "n_candidates": 3,
+  "batch": 1
+ },
+ "M012": {
+  "kind": "known",
+  "true_id": "K053",
+  "name": "RG シナンジュ",
+  "grade": "RG",
+  "group": "SINANJU",
+  "is_hard_group": true,
+  "eval_tier": "T3_wild_bg",
+  "step7_top1_id": "K053",
+  "step7_top3": [
+   "K053",
+   "K052",
+   "K022"
+  ],
+  "step7_margin": 0.0397,
+  "candidates_raw": [
+   "K053",
+   "K052",
+   "K022"
+  ],
+  "letter_map": {
+   "A": "K052",
+   "B": "K053",
+   "C": "K022"
+  },
+  "gt_letter": "B",
+  "n_candidates": 3,
+  "batch": 1
+ },
+ "M013": {
+  "kind": "unknown",
+  "true_id": "U005",
+  "name": "HG ガンダムルブリスウル",
+  "grade": "HG",
+  "difficulty": "HARD_UNK",
+  "closest_cat_id": "K034",
+  "step7_top1_id": "K034",
+  "step7_margin": 0.0092,
+  "candidates_raw": [
+   "K034",
+   "K031",
+   "K032",
+   "K033",
+   "K035"
+  ],
+  "letter_map": {
+   "A": "K033",
+   "B": "K032",
+   "C": "K035",
+   "D": "K031",
+   "E": "K034"
+  },
+  "gt_letter": null,
+  "n_candidates": 5,
+  "batch": 1
+ },
+ "M014": {
+  "kind": "known",
+  "true_id": "K018",
+  "name": "RG νガンダム",
+  "grade": "RG",
+  "group": "NU-SAZABI",
+  "is_hard_group": true,
+  "eval_tier": "T3_wild_bg",
+  "step7_top1_id": "K018",
+  "step7_top3": [
+   "K018",
+   "K024",
+   "K071"
+  ],
+  "step7_margin": 0.0338,
+  "candidates_raw": [
+   "K018",
+   "K024",
+   "K071",
+   "K017",
+   "K019",
+   "K020",
+   "K021",
+   "K022"
+  ],
+  "letter_map": {
+   "A": "K019",
+   "B": "K017",
+   "C": "K021",
+   "D": "K024",
+   "E": "K071",
+   "F": "K022",
+   "G": "K020",
+   "H": "K018"
+  },
+  "gt_letter": "H",
+  "n_candidates": 8,
+  "batch": 1
+ },
+ "M015": {
+  "kind": "unknown",
+  "true_id": "U019",
+  "name": "MG ガンダムヴァーチェ",
+  "grade": "MG",
+  "difficulty": "EASY_UNK",
+  "closest_cat_id": "K013",
+  "step7_top1_id": "K013",
+  "step7_margin": 0.0005,
+  "candidates_raw": [
+   "K013",
+   "K012",
+   "K014",
+   "K015",
+   "K016"
+  ],
+  "letter_map": {
+   "A": "K014",
+   "B": "K016",
+   "C": "K012",
+   "D": "K013",
+   "E": "K015"
+  },
+  "gt_letter": null,
+  "n_candidates": 5,
+  "batch": 1
+ },
+ "M016": {
+  "kind": "unknown",
+  "true_id": "U001",
+  "name": "HGUC バンシィ・ノルン (デストロイ)",
+  "grade": "HG",
+  "difficulty": "HARD_UNK",
+  "closest_cat_id": "K014",
+  "step7_top1_id": "K014",
+  "step7_margin": 0.018,
+  "candidates_raw": [
+   "K014",
+   "K012",
+   "K013",
+   "K015",
+   "K016"
+  ],
+  "letter_map": {
+   "A": "K014",
+   "B": "K013",
+   "C": "K016",
+   "D": "K012",
+   "E": "K015"
+  },
+  "gt_letter": null,
+  "n_candidates": 5,
+  "batch": 1
+ },
+ "M017": {
+  "kind": "known",
+  "true_id": "K014",
+  "name": "HGUC バンシィ (デストロイモード)",
+  "grade": "HG",
+  "group": "UNICORN",
+  "is_hard_group": true,
+  "eval_tier": "T3_wild_bg",
+  "step7_top1_id": "K014",
+  "step7_top3": [
+   "K014",
+   "K097",
+   "K037"
+  ],
+  "step7_margin": 0.0801,
+  "candidates_raw": [
+   "K014",
+   "K097",
+   "K037",
+   "K012",
+   "K013",
+   "K015",
+   "K016"
+  ],
+  "letter_map": {
+   "A": "K012",
+   "B": "K037",
+   "C": "K013",
+   "D": "K016",
+   "E": "K014",
+   "F": "K015",
+   "G": "K097"
+  },
+  "gt_letter": "E",
+  "n_candidates": 7,
+  "batch": 1
+ },
+ "M018": {
+  "kind": "known",
+  "true_id": "K063",
+  "name": "HGUC RGM-79 ジム",
+  "grade": "HG",
+  "group": "UNIQUE",
+  "is_hard_group": false,
+  "eval_tier": "T1_pose",
+  "step7_top1_id": "K063",
+  "step7_top3": [
+   "K063",
+   "K002",
+   "K001"
+  ],
+  "step7_margin": 0.0678,
+  "candidates_raw": [
+   "K063",
+   "K002",
+   "K001"
+  ],
+  "letter_map": {
+   "A": "K002",
+   "B": "K001",
+   "C": "K063"
+  },
+  "gt_letter": "C",
+  "n_candidates": 3,
+  "batch": 1
+ },
+ "M019": {
+  "kind": "known",
+  "true_id": "K030",
+  "name": "HG マイティーストライクフリーダム",
+  "grade": "HG",
+  "group": "SEED-MAIN",
+  "is_hard_group": true,
+  "eval_tier": "T4_hard_deg",
+  "step7_top1_id": "K030",
+  "step7_top3": [
+   "K030",
+   "K028",
+   "K070"
+  ],
+  "step7_margin": 0.0393,
+  "candidates_raw": [
+   "K030",
+   "K028",
+   "K070",
+   "K023",
+   "K024",
+   "K025",
+   "K026",
+   "K027",
+   "K029"
+  ],
+  "letter_map": {
+   "A": "K025",
+   "B": "K024",
+   "C": "K030",
+   "D": "K028",
+   "E": "K027",
+   "F": "K029",
+   "G": "K023",
+   "H": "K070",
+   "I": "K026"
+  },
+  "gt_letter": "C",
+  "n_candidates": 9,
+  "batch": 1
+ },
+ "M020": {
+  "kind": "known",
+  "true_id": "K091",
+  "name": "RG ガンダムエピオン",
+  "grade": "RG",
+  "group": "UNIQUE",
+  "is_hard_group": false,
+  "eval_tier": "T1_pose",
+  "step7_top1_id": "K091",
+  "step7_top3": [
+   "K091",
+   "K082",
+   "K083"
+  ],
+  "step7_margin": 0.0884,
+  "candidates_raw": [
+   "K091",
+   "K082",
+   "K083"
+  ],
+  "letter_map": {
+   "A": "K083",
+   "B": "K091",
+   "C": "K082"
+  },
+  "gt_letter": "B",
+  "n_candidates": 3,
+  "batch": 1
+ },
+ "M021": {
+  "kind": "known",
+  "true_id": "K036",
+  "name": "HGUC ガンダムMk-II (エゥーゴ仕様)",
+  "grade": "HG",
+  "group": "COLOR-VAR",
+  "is_hard_group": true,
+  "eval_tier": "T2_closeup",
+  "step7_top1_id": "K036",
+  "step7_top3": [
+   "K036",
+   "K073",
+   "K001"
+  ],
+  "step7_margin": 0.0441,
+  "candidates_raw": [
+   "K036",
+   "K073",
+   "K001",
+   "K037",
+   "K038",
+   "K039"
+  ],
+  "letter_map": {
+   "A": "K036",
+   "B": "K039",
+   "C": "K001",
+   "D": "K073",
+   "E": "K037",
+   "F": "K038"
+  },
+  "gt_letter": "A",
+  "n_candidates": 6,
+  "batch": 1
+ },
+ "M022": {
+  "kind": "known",
+  "true_id": "K029",
+  "name": "HG ライジングフリーダムガンダム",
+  "grade": "HG",
+  "group": "SEED-MAIN",
+  "is_hard_group": true,
+  "eval_tier": "T3_wild_bg",
+  "step7_top1_id": "K029",
+  "step7_top3": [
+   "K029",
+   "K020",
+   "K097"
+  ],
+  "step7_margin": 0.0277,
+  "candidates_raw": [
+   "K029",
+   "K020",
+   "K097",
+   "K023",
+   "K024",
+   "K025",
+   "K026",
+   "K027",
+   "K028",
+   "K030"
+  ],
+  "letter_map": {
+   "A": "K025",
+   "B": "K027",
+   "C": "K026",
+   "D": "K029",
+   "E": "K024",
+   "F": "K097",
+   "G": "K028",
+   "H": "K030",
+   "I": "K023",
+   "J": "K020"
+  },
+  "gt_letter": "D",
+  "n_candidates": 10,
+  "batch": 1
+ },
+ "M023": {
+  "kind": "known",
+  "true_id": "K067",
+  "name": "HGUC クシャトリヤ",
+  "grade": "HG",
+  "group": "UNIQUE",
+  "is_hard_group": false,
+  "eval_tier": "T1_pose",
+  "step7_top1_id": "K067",
+  "step7_top3": [
+   "K067",
+   "K052",
+   "K022"
+  ],
+  "step7_margin": 0.1128,
+  "candidates_raw": [
+   "K067",
+   "K052",
+   "K022"
+  ],
+  "letter_map": {
+   "A": "K022",
+   "B": "K052",
+   "C": "K067"
+  },
+  "gt_letter": "C",
+  "n_candidates": 3,
+  "batch": 1
+ },
+ "M024": {
+  "kind": "known",
+  "true_id": "K064",
+  "name": "HGUC キュベレイ (REVIVE)",
+  "grade": "HG",
+  "group": "UNIQUE",
+  "is_hard_group": false,
+  "eval_tier": "T2_closeup",
+  "step7_top1_id": "K064",
+  "step7_top3": [
+   "K064",
+   "K034",
+   "K100"
+  ],
+  "step7_margin": 0.1249,
+  "candidates_raw": [
+   "K064",
+   "K034",
+   "K100"
+  ],
+  "letter_map": {
+   "A": "K100",
+   "B": "K064",
+   "C": "K034"
+  },
+  "gt_letter": "B",
+  "n_candidates": 3,
+  "batch": 1
+ },
+ "M025": {
+  "kind": "known",
+  "true_id": "K086",
+  "name": "MG プロヴィデンスガンダム",
+  "grade": "MG",
+  "group": "UNIQUE",
+  "is_hard_group": false,
+  "eval_tier": "T4_hard_deg",
+  "step7_top1_id": "K086",
+  "step7_top3": [
+   "K086",
+   "K035",
+   "K023"
+  ],
+  "step7_margin": 0.0293,
+  "candidates_raw": [
+   "K086",
+   "K035",
+   "K023"
+  ],
+  "letter_map": {
+   "A": "K035",
+   "B": "K086",
+   "C": "K023"
+  },
+  "gt_letter": "B",
+  "n_candidates": 3,
+  "batch": 1
+ },
+ "M026": {
+  "kind": "known",
+  "true_id": "K071",
+  "name": "HGUC Ξガンダム",
+  "grade": "HG",
+  "group": "UNIQUE",
+  "is_hard_group": false,
+  "eval_tier": "T1_pose",
+  "step7_top1_id": "K071",
+  "step7_top3": [
+   "K071",
+   "K070",
+   "K029"
+  ],
+  "step7_margin": 0.0406,
+  "candidates_raw": [
+   "K071",
+   "K070",
+   "K029"
+  ],
+  "letter_map": {
+   "A": "K071",
+   "B": "K029",
+   "C": "K070"
+  },
+  "gt_letter": "A",
+  "n_candidates": 3,
+  "batch": 1
+ },
+ "M027": {
+  "kind": "known",
+  "true_id": "K065",
+  "name": "HGUC バーザム",
+  "grade": "HG",
+  "group": "UNIQUE",
+  "is_hard_group": false,
+  "eval_tier": "T3_wild_bg",
+  "step7_top1_id": "K065",
+  "step7_top3": [
+   "K065",
+   "K037",
+   "K014"
+  ],
+  "step7_margin": 0.0604,
+  "candidates_raw": [
+   "K065",
+   "K037",
+   "K014"
+  ],
+  "letter_map": {
+   "A": "K037",
+   "B": "K065",
+   "C": "K014"
+  },
+  "gt_letter": "B",
+  "n_candidates": 3,
+  "batch": 1
+ },
+ "M028": {
+  "kind": "known",
+  "true_id": "K026",
+  "name": "MG フリーダムガンダム Ver.2.0",
+  "grade": "MG",
+  "group": "SEED-MAIN",
+  "is_hard_group": true,
+  "eval_tier": "T4_hard_deg",
+  "step7_top1_id": "K027",
+  "step7_top3": [
+   "K027",
+   "K025",
+   "K064"
+  ],
+  "step7_margin": 0.0058,
+  "candidates_raw": [
+   "K027",
+   "K025",
+   "K064",
+   "K023",
+   "K024",
+   "K026",
+   "K028",
+   "K029",
+   "K030"
+  ],
+  "letter_map": {
+   "A": "K030",
+   "B": "K029",
+   "C": "K064",
+   "D": "K027",
+   "E": "K023",
+   "F": "K025",
+   "G": "K024",
+   "H": "K026",
+   "I": "K028"
+  },
+  "gt_letter": "H",
+  "n_candidates": 9,
+  "batch": 1
+ },
+ "M029": {
+  "kind": "known",
+  "true_id": "K050",
+  "name": "RG ガンダムエクシア",
+  "grade": "RG",
+  "group": "EXIA",
+  "is_hard_group": true,
+  "eval_tier": "T4_hard_deg",
+  "step7_top1_id": "K050",
+  "step7_top3": [
+   "K050",
+   "K051",
+   "K094"
+  ],
+  "step7_margin": 0.0235,
+  "candidates_raw": [
+   "K050",
+   "K051",
+   "K094"
+  ],
+  "letter_map": {
+   "A": "K051",
+   "B": "K094",
+   "C": "K050"
+  },
+  "gt_letter": "C",
+  "n_candidates": 3,
+  "batch": 1
+ },
+ "M030": {
+  "kind": "known",
+  "true_id": "K009",
+  "name": "RG MS-06S シャア専用ザク",
+  "grade": "RG",
+  "group": "ZAKU-II",
+  "is_hard_group": true,
+  "eval_tier": "T3_wild_bg",
+  "step7_top1_id": "K009",
+  "step7_top3": [
+   "K009",
+   "K007",
+   "K011"
+  ],
+  "step7_margin": 0.0352,
+  "candidates_raw": [
+   "K009",
+   "K007",
+   "K011",
+   "K008",
+   "K010"
+  ],
+  "letter_map": {
+   "A": "K007",
+   "B": "K008",
+   "C": "K009",
+   "D": "K011",
+   "E": "K010"
+  },
+  "gt_letter": "C",
+  "n_candidates": 5,
+  "batch": 1
+ },
+ "M031": {
+  "kind": "known",
+  "true_id": "K016",
+  "name": "MG RX-0 ユニコーンガンダム",
+  "grade": "MG",
+  "group": "UNICORN",
+  "is_hard_group": true,
+  "eval_tier": "T1_pose",
+  "step7_top1_id": "K016",
+  "step7_top3": [
+   "K016",
+   "K035",
+   "K015"
+  ],
+  "step7_margin": 0.0398,
+  "candidates_raw": [
+   "K016",
+   "K035",
+   "K015",
+   "K012",
+   "K013",
+   "K014"
+  ],
+  "letter_map": {
+   "A": "K015",
+   "B": "K012",
+   "C": "K013",
+   "D": "K035",
+   "E": "K014",
+   "F": "K016"
+  },
+  "gt_letter": "F",
+  "n_candidates": 6,
+  "batch": 2
+ },
+ "M032": {
+  "kind": "known",
+  "true_id": "K034",
+  "name": "HG ガンダムシュバルゼッテ",
+  "grade": "HG",
+  "group": "WFM-GUNDAM",
+  "is_hard_group": true,
+  "eval_tier": "T4_hard_deg",
+  "step7_top1_id": "K019",
+  "step7_top3": [
+   "K019",
+   "K079",
+   "K097"
+  ],
+  "step7_margin": 0.0414,
+  "candidates_raw": [
+   "K019",
+   "K079",
+   "K097",
+   "K017",
+   "K018",
+   "K020",
+   "K021",
+   "K022"
+  ],
+  "letter_map": {
+   "A": "K018",
+   "B": "K019",
+   "C": "K097",
+   "D": "K021",
+   "E": "K017",
+   "F": "K022",
+   "G": "K020",
+   "H": "K079"
+  },
+  "gt_letter": null,
+  "n_candidates": 8,
+  "batch": 2
+ },
+ "M033": {
+  "kind": "known",
+  "true_id": "K084",
+  "name": "RG ガンダムアストレイ レッドフレーム",
+  "grade": "RG",
+  "group": "UNIQUE",
+  "is_hard_group": false,
+  "eval_tier": "T2_closeup",
+  "step7_top1_id": "K084",
+  "step7_top3": [
+   "K084",
+   "K080",
+   "K012"
+  ],
+  "step7_margin": 0.0438,
+  "candidates_raw": [
+   "K084",
+   "K080",
+   "K012"
+  ],
+  "letter_map": {
+   "A": "K084",
+   "B": "K012",
+   "C": "K080"
+  },
+  "gt_letter": "A",
+  "n_candidates": 3,
+  "batch": 2
+ },
+ "M034": {
+  "kind": "known",
+  "true_id": "K099",
+  "name": "HG ダリルバルデ",
+  "grade": "HG",
+  "group": "UNIQUE",
+  "is_hard_group": false,
+  "eval_tier": "T2_closeup",
+  "step7_top1_id": "K099",
+  "step7_top3": [
+   "K099",
+   "K072",
+   "K083"
+  ],
+  "step7_margin": 0.0904,
+  "candidates_raw": [
+   "K099",
+   "K072",
+   "K083"
+  ],
+  "letter_map": {
+   "A": "K072",
+   "B": "K083",
+   "C": "K099"
+  },
+  "gt_letter": "C",
+  "n_candidates": 3,
+  "batch": 2
+ },
+ "M035": {
+  "kind": "known",
+  "true_id": "K037",
+  "name": "HGUC ガンダムMk-II (ティターンズ仕様)",
+  "grade": "HG",
+  "group": "COLOR-VAR",
+  "is_hard_group": true,
+  "eval_tier": "T3_wild_bg",
+  "step7_top1_id": "K078",
+  "step7_top3": [
+   "K078",
+   "K037",
+   "K013"
+  ],
+  "step7_margin": 0.012,
+  "candidates_raw": [
+   "K078",
+   "K037",
+   "K013"
+  ],
+  "letter_map": {
+   "A": "K013",
+   "B": "K078",
+   "C": "K037"
+  },
+  "gt_letter": "C",
+  "n_candidates": 3,
+  "batch": 2
+ },
+ "M036": {
+  "kind": "known",
+  "true_id": "K001",
+  "name": "HGUC RX-78-2 ガンダム (REVIVE)",
+  "grade": "HG",
+  "group": "RX-78-2",
+  "is_hard_group": true,
+  "eval_tier": "T1_pose",
+  "step7_top1_id": "K001",
+  "step7_top3": [
+   "K001",
+   "K005",
+   "K003"
+  ],
+  "step7_margin": 0.0189,
+  "candidates_raw": [
+   "K001",
+   "K005",
+   "K003",
+   "K002",
+   "K004",
+   "K006"
+  ],
+  "letter_map": {
+   "A": "K003",
+   "B": "K001",
+   "C": "K006",
+   "D": "K005",
+   "E": "K002",
+   "F": "K004"
+  },
+  "gt_letter": "B",
+  "n_candidates": 6,
+  "batch": 2
+ },
+ "M037": {
+  "kind": "known",
+  "true_id": "K043",
+  "name": "HGCE デスティニーガンダム",
+  "grade": "HG",
+  "group": "DESTINY",
+  "is_hard_group": true,
+  "eval_tier": "T1_pose",
+  "step7_top1_id": "K043",
+  "step7_top3": [
+   "K043",
+   "K029",
+   "K045"
+  ],
+  "step7_margin": 0.0541,
+  "candidates_raw": [
+   "K043",
+   "K029",
+   "K045",
+   "K044"
+  ],
+  "letter_map": {
+   "A": "K029",
+   "B": "K044",
+   "C": "K043",
+   "D": "K045"
+  },
+  "gt_letter": "C",
+  "n_candidates": 4,
+  "batch": 2
+ },
+ "M038": {
+  "kind": "known",
+  "true_id": "K073",
+  "name": "HGUC 陸戦型ガンダム",
+  "grade": "HG",
+  "group": "UNIQUE",
+  "is_hard_group": false,
+  "eval_tier": "T3_wild_bg",
+  "step7_top1_id": "K016",
+  "step7_top3": [
+   "K016",
+   "K005",
+   "K073"
+  ],
+  "step7_margin": 0.0007,
+  "candidates_raw": [
+   "K016",
+   "K005",
+   "K073",
+   "K012",
+   "K013",
+   "K014",
+   "K015"
+  ],
+  "letter_map": {
+   "A": "K005",
+   "B": "K016",
+   "C": "K013",
+   "D": "K015",
+   "E": "K073",
+   "F": "K012",
+   "G": "K014"
+  },
+  "gt_letter": "E",
+  "n_candidates": 7,
+  "batch": 2
+ },
+ "M039": {
+  "kind": "unknown",
+  "true_id": "U015",
+  "name": "HG ゲルググメナース (ルナマリア機)",
+  "grade": "HG",
+  "difficulty": "EASY_UNK",
+  "closest_cat_id": "K099",
+  "step7_top1_id": "K099",
+  "step7_margin": 0.0072,
+  "candidates_raw": [
+   "K099",
+   "K001",
+   "K002",
+   "K007"
+  ],
+  "letter_map": {
+   "A": "K001",
+   "B": "K007",
+   "C": "K099",
+   "D": "K002"
+  },
+  "gt_letter": null,
+  "n_candidates": 4,
+  "batch": 2
+ },
+ "M040": {
+  "kind": "known",
+  "true_id": "K062",
+  "name": "HGUC ドム/リック・ドム",
+  "grade": "HG",
+  "group": "UNIQUE",
+  "is_hard_group": false,
+  "eval_tier": "T4_hard_deg",
+  "step7_top1_id": "K062",
+  "step7_top3": [
+   "K062",
+   "K010",
+   "K078"
+  ],
+  "step7_margin": 0.0504,
+  "candidates_raw": [
+   "K062",
+   "K010",
+   "K078"
+  ],
+  "letter_map": {
+   "A": "K078",
+   "B": "K062",
+   "C": "K010"
+  },
+  "gt_letter": "B",
+  "n_candidates": 3,
+  "batch": 2
+ },
+ "M041": {
+  "kind": "known",
+  "true_id": "K027",
+  "name": "HGCE ストライクフリーダムガンダム",
+  "grade": "HG",
+  "group": "SEED-MAIN",
+  "is_hard_group": true,
+  "eval_tier": "T1_pose",
+  "step7_top1_id": "K027",
+  "step7_top3": [
+   "K027",
+   "K032",
+   "K028"
+  ],
+  "step7_margin": 0.032,
+  "candidates_raw": [
+   "K027",
+   "K032",
+   "K028",
+   "K023",
+   "K024",
+   "K025",
+   "K026",
+   "K029",
+   "K030"
+  ],
+  "letter_map": {
+   "A": "K028",
+   "B": "K030",
+   "C": "K025",
+   "D": "K024",
+   "E": "K032",
+   "F": "K029",
+   "G": "K026",
+   "H": "K027",
+   "I": "K023"
+  },
+  "gt_letter": "H",
+  "n_candidates": 9,
+  "batch": 2
+ },
+ "M042": {
+  "kind": "known",
+  "true_id": "K047",
+  "name": "HGAC ウイングガンダムゼロ",
+  "grade": "HG",
+  "group": "WING",
+  "is_hard_group": true,
+  "eval_tier": "T1_pose",
+  "step7_top1_id": "K047",
+  "step7_top3": [
+   "K047",
+   "K087",
+   "K023"
+  ],
+  "step7_margin": 0.0111,
+  "candidates_raw": [
+   "K047",
+   "K087",
+   "K023",
+   "K048",
+   "K049"
+  ],
+  "letter_map": {
+   "A": "K047",
+   "B": "K023",
+   "C": "K049",
+   "D": "K087",
+   "E": "K048"
+  },
+  "gt_letter": "A",
+  "n_candidates": 5,
+  "batch": 2
+ },
+ "M043": {
+  "kind": "known",
+  "true_id": "K032",
+  "name": "HG ガンダムエアリアル",
+  "grade": "HG",
+  "group": "WFM-GUNDAM",
+  "is_hard_group": true,
+  "eval_tier": "T2_closeup",
+  "step7_top1_id": "K032",
+  "step7_top3": [
+   "K032",
+   "K033",
+   "K093"
+  ],
+  "step7_margin": 0.0464,
+  "candidates_raw": [
+   "K032",
+   "K033",
+   "K093",
+   "K031",
+   "K034",
+   "K035"
+  ],
+  "letter_map": {
+   "A": "K033",
+   "B": "K031",
+   "C": "K032",
+   "D": "K035",
+   "E": "K034",
+   "F": "K093"
+  },
+  "gt_letter": "C",
+  "n_candidates": 6,
+  "batch": 2
+ },
+ "M044": {
+  "kind": "known",
+  "true_id": "K003",
+  "name": "RG RX-78-2 ガンダム",
+  "grade": "RG",
+  "group": "RX-78-2",
+  "is_hard_group": true,
+  "eval_tier": "T3_wild_bg",
+  "step7_top1_id": "K005",
+  "step7_top3": [
+   "K005",
+   "K003",
+   "K075"
+  ],
+  "step7_margin": 0.0093,
+  "candidates_raw": [
+   "K005",
+   "K003",
+   "K075",
+   "K001",
+   "K002",
+   "K004",
+   "K006"
+  ],
+  "letter_map": {
+   "A": "K075",
+   "B": "K002",
+   "C": "K005",
+   "D": "K004",
+   "E": "K006",
+   "F": "K001",
+   "G": "K003"
+  },
+  "gt_letter": "G",
+  "n_candidates": 7,
+  "batch": 2
+ },
+ "M045": {
+  "kind": "known",
+  "true_id": "K090",
+  "name": "RG トールギス EW",
+  "grade": "RG",
+  "group": "UNIQUE",
+  "is_hard_group": false,
+  "eval_tier": "T4_hard_deg",
+  "step7_top1_id": "K090",
+  "step7_top3": [
+   "K090",
+   "K096",
+   "K077"
+  ],
+  "step7_margin": 0.0241,
+  "candidates_raw": [
+   "K090",
+   "K096",
+   "K077"
+  ],
+  "letter_map": {
+   "A": "K077",
+   "B": "K090",
+   "C": "K096"
+  },
+  "gt_letter": "B",
+  "n_candidates": 3,
+  "batch": 2
+ },
+ "M046": {
+  "kind": "known",
+  "true_id": "K051",
+  "name": "MG ガンダムエクシア",
+  "grade": "MG",
+  "group": "EXIA",
+  "is_hard_group": true,
+  "eval_tier": "T1_pose",
+  "step7_top1_id": "K050",
+  "step7_top3": [
+   "K050",
+   "K051",
+   "K094"
+  ],
+  "step7_margin": 0.0152,
+  "candidates_raw": [
+   "K050",
+   "K051",
+   "K094"
+  ],
+  "letter_map": {
+   "A": "K051",
+   "B": "K050",
+   "C": "K094"
+  },
+  "gt_letter": "A",
+  "n_candidates": 3,
+  "batch": 2
+ },
+ "M047": {
+  "kind": "known",
+  "true_id": "K044",
+  "name": "RG デスティニーガンダム",
+  "grade": "RG",
+  "group": "DESTINY",
+  "is_hard_group": true,
+  "eval_tier": "T2_closeup",
+  "step7_top1_id": "K044",
+  "step7_top3": [
+   "K044",
+   "K041",
+   "K024"
+  ],
+  "step7_margin": 0.0223,
+  "candidates_raw": [
+   "K044",
+   "K041",
+   "K024",
+   "K043"
+  ],
+  "letter_map": {
+   "A": "K043",
+   "B": "K044",
+   "C": "K024",
+   "D": "K041"
+  },
+  "gt_letter": "B",
+  "n_candidates": 4,
+  "batch": 2
+ },
+ "M048": {
+  "kind": "known",
+  "true_id": "K072",
+  "name": "HGUC メッサーF01型",
+  "grade": "HG",
+  "group": "UNIQUE",
+  "is_hard_group": false,
+  "eval_tier": "T2_closeup",
+  "step7_top1_id": "K072",
+  "step7_top3": [
+   "K072",
+   "K022",
+   "K099"
+  ],
+  "step7_margin": 0.0912,
+  "candidates_raw": [
+   "K072",
+   "K022",
+   "K099"
+  ],
+  "letter_map": {
+   "A": "K099",
+   "B": "K072",
+   "C": "K022"
+  },
+  "gt_letter": "B",
+  "n_candidates": 3,
+  "batch": 2
+ },
+ "M049": {
+  "kind": "known",
+  "true_id": "K100",
+  "name": "HG ディランザ (グエル専用機)",
+  "grade": "HG",
+  "group": "UNIQUE",
+  "is_hard_group": false,
+  "eval_tier": "T4_hard_deg",
+  "step7_top1_id": "K100",
+  "step7_top3": [
+   "K100",
+   "K099",
+   "K072"
+  ],
+  "step7_margin": 0.0898,
+  "candidates_raw": [
+   "K100",
+   "K099",
+   "K072"
+  ],
+  "letter_map": {
+   "A": "K099",
+   "B": "K100",
+   "C": "K072"
+  },
+  "gt_letter": "B",
+  "n_candidates": 3,
+  "batch": 2
+ },
+ "M050": {
+  "kind": "unknown",
+  "true_id": "U016",
+  "name": "HGAC ガンダムサンドロック",
+  "grade": "HG",
+  "difficulty": "EASY_UNK",
+  "closest_cat_id": "K071",
+  "step7_top1_id": "K071",
+  "step7_margin": 0.0027,
+  "candidates_raw": [
+   "K071",
+   "K001",
+   "K002",
+   "K007"
+  ],
+  "letter_map": {
+   "A": "K071",
+   "B": "K007",
+   "C": "K001",
+   "D": "K002"
+  },
+  "gt_letter": null,
+  "n_candidates": 4,
+  "batch": 2
+ },
+ "M051": {
+  "kind": "known",
+  "true_id": "K017",
+  "name": "HGUC RX-93 νガンダム",
+  "grade": "HG",
+  "group": "NU-SAZABI",
+  "is_hard_group": true,
+  "eval_tier": "T2_closeup",
+  "step7_top1_id": "K017",
+  "step7_top3": [
+   "K017",
+   "K036",
+   "K075"
+  ],
+  "step7_margin": 0.0031,
+  "candidates_raw": [
+   "K017",
+   "K036",
+   "K075",
+   "K018",
+   "K019",
+   "K020",
+   "K021",
+   "K022"
+  ],
+  "letter_map": {
+   "A": "K022",
+   "B": "K017",
+   "C": "K075",
+   "D": "K020",
+   "E": "K018",
+   "F": "K021",
+   "G": "K019",
+   "H": "K036"
+  },
+  "gt_letter": "B",
+  "n_candidates": 8,
+  "batch": 2
+ },
+ "M052": {
+  "kind": "unknown",
+  "true_id": "U013",
+  "name": "HG デミトレーナー (チュチュ専用機)",
+  "grade": "HG",
+  "difficulty": "EASY_UNK",
+  "closest_cat_id": "K008",
+  "step7_top1_id": "K008",
+  "step7_margin": 0.0101,
+  "candidates_raw": [
+   "K008",
+   "K007",
+   "K009",
+   "K010",
+   "K011"
+  ],
+  "letter_map": {
+   "A": "K010",
+   "B": "K008",
+   "C": "K007",
+   "D": "K009",
+   "E": "K011"
+  },
+  "gt_letter": null,
+  "n_candidates": 5,
+  "batch": 2
+ },
+ "M053": {
+  "kind": "known",
+  "true_id": "K070",
+  "name": "HGUC ペーネロペー",
+  "grade": "HG",
+  "group": "UNIQUE",
+  "is_hard_group": false,
+  "eval_tier": "T4_hard_deg",
+  "step7_top1_id": "K070",
+  "step7_top3": [
+   "K070",
+   "K071",
+   "K086"
+  ],
+  "step7_margin": 0.0288,
+  "candidates_raw": [
+   "K070",
+   "K071",
+   "K086"
+  ],
+  "letter_map": {
+   "A": "K086",
+   "B": "K071",
+   "C": "K070"
+  },
+  "gt_letter": "C",
+  "n_candidates": 3,
+  "batch": 2
+ },
+ "M054": {
+  "kind": "known",
+  "true_id": "K057",
+  "name": "RG ジオング",
+  "grade": "RG",
+  "group": "ZEONG",
+  "is_hard_group": true,
+  "eval_tier": "T3_wild_bg",
+  "step7_top1_id": "K057",
+  "step7_top3": [
+   "K057",
+   "K079",
+   "K086"
+  ],
+  "step7_margin": 0.0521,
+  "candidates_raw": [
+   "K057",
+   "K079",
+   "K086",
+   "K056"
+  ],
+  "letter_map": {
+   "A": "K086",
+   "B": "K079",
+   "C": "K056",
+   "D": "K057"
+  },
+  "gt_letter": "D",
+  "n_candidates": 4,
+  "batch": 2
+ },
+ "M055": {
+  "kind": "known",
+  "true_id": "K007",
+  "name": "HGUC シャア専用ザクII (REVIVE)",
+  "grade": "HG",
+  "group": "ZAKU-II",
+  "is_hard_group": true,
+  "eval_tier": "T1_pose",
+  "step7_top1_id": "K007",
+  "step7_top3": [
+   "K007",
+   "K009",
+   "K008"
+  ],
+  "step7_margin": 0.0614,
+  "candidates_raw": [
+   "K007",
+   "K009",
+   "K008",
+   "K010",
+   "K011"
+  ],
+  "letter_map": {
+   "A": "K010",
+   "B": "K008",
+   "C": "K009",
+   "D": "K011",
+   "E": "K007"
+  },
+  "gt_letter": "E",
+  "n_candidates": 5,
+  "batch": 2
+ },
+ "M056": {
+  "kind": "unknown",
+  "true_id": "U002",
+  "name": "HGUC フェネクス (ナラティブVer.)",
+  "grade": "HG",
+  "difficulty": "HARD_UNK",
+  "closest_cat_id": "K085",
+  "step7_top1_id": "K085",
+  "step7_margin": 0.038,
+  "candidates_raw": [
+   "K085",
+   "K003",
+   "K004",
+   "K009"
+  ],
+  "letter_map": {
+   "A": "K085",
+   "B": "K009",
+   "C": "K003",
+   "D": "K004"
+  },
+  "gt_letter": null,
+  "n_candidates": 4,
+  "batch": 2
+ },
+ "M057": {
+  "kind": "known",
+  "true_id": "K020",
+  "name": "RG Hi-νガンダム",
+  "grade": "RG",
+  "group": "NU-SAZABI",
+  "is_hard_group": true,
+  "eval_tier": "T1_pose",
+  "step7_top1_id": "K020",
+  "step7_top3": [
+   "K020",
+   "K094",
+   "K033"
+  ],
+  "step7_margin": 0.0722,
+  "candidates_raw": [
+   "K020",
+   "K094",
+   "K033",
+   "K017",
+   "K018",
+   "K019",
+   "K021",
+   "K022"
+  ],
+  "letter_map": {
+   "A": "K033",
+   "B": "K022",
+   "C": "K021",
+   "D": "K017",
+   "E": "K018",
+   "F": "K020",
+   "G": "K019",
+   "H": "K094"
+  },
+  "gt_letter": "F",
+  "n_candidates": 8,
+  "batch": 2
+ },
+ "M058": {
+  "kind": "known",
+  "true_id": "K024",
+  "name": "RG エールストライクガンダム",
+  "grade": "RG",
+  "group": "SEED-MAIN",
+  "is_hard_group": true,
+  "eval_tier": "T2_closeup",
+  "step7_top1_id": "K024",
+  "step7_top3": [
+   "K024",
+   "K093",
+   "K041"
+  ],
+  "step7_margin": 0.0023,
+  "candidates_raw": [
+   "K024",
+   "K093",
+   "K041",
+   "K023",
+   "K025",
+   "K026",
+   "K027",
+   "K028",
+   "K029",
+   "K030"
+  ],
+  "letter_map": {
+   "A": "K023",
+   "B": "K093",
+   "C": "K024",
+   "D": "K029",
+   "E": "K025",
+   "F": "K028",
+   "G": "K030",
+   "H": "K026",
+   "I": "K027",
+   "J": "K041"
+  },
+  "gt_letter": "C",
+  "n_candidates": 10,
+  "batch": 2
+ },
+ "M059": {
+  "kind": "known",
+  "true_id": "K079",
+  "name": "MG フルアーマー・ガンダム Ver.Ka (TB版)",
+  "grade": "MG",
+  "group": "UNIQUE",
+  "is_hard_group": false,
+  "eval_tier": "T1_pose",
+  "step7_top1_id": "K079",
+  "step7_top3": [
+   "K079",
+   "K066",
+   "K077"
+  ],
+  "step7_margin": 0.1026,
+  "candidates_raw": [
+   "K079",
+   "K066",
+   "K077"
+  ],
+  "letter_map": {
+   "A": "K066",
+   "B": "K079",
+   "C": "K077"
+  },
+  "gt_letter": "B",
+  "n_candidates": 3,
+  "batch": 2
+ },
+ "M060": {
+  "kind": "known",
+  "true_id": "K069",
+  "name": "HGUC ナイチンゲール",
+  "grade": "HG",
+  "group": "UNIQUE",
+  "is_hard_group": false,
+  "eval_tier": "T3_wild_bg",
+  "step7_top1_id": "K069",
+  "step7_top3": [
+   "K069",
+   "K053",
+   "K022"
+  ],
+  "step7_margin": 0.1002,
+  "candidates_raw": [
+   "K069",
+   "K053",
+   "K022"
+  ],
+  "letter_map": {
+   "A": "K069",
+   "B": "K053",
+   "C": "K022"
+  },
+  "gt_letter": "A",
+  "n_candidates": 3,
+  "batch": 2
+ },
+ "M061": {
+  "kind": "known",
+  "true_id": "K059",
+  "name": "HGUC ガンタンク",
+  "grade": "HG",
+  "group": "UNIQUE",
+  "is_hard_group": false,
+  "eval_tier": "T1_pose",
+  "step7_top1_id": "K059",
+  "step7_top3": [
+   "K059",
+   "K056",
+   "K002"
+  ],
+  "step7_margin": 0.2281,
+  "candidates_raw": [
+   "K059",
+   "K056",
+   "K002"
+  ],
+  "letter_map": {
+   "A": "K059",
+   "B": "K002",
+   "C": "K056"
+  },
+  "gt_letter": "A",
+  "n_candidates": 3,
+  "batch": 3
+ },
+ "M062": {
+  "kind": "known",
+  "true_id": "K019",
+  "name": "MG νガンダム Ver.Ka",
+  "grade": "MG",
+  "group": "NU-SAZABI",
+  "is_hard_group": true,
+  "eval_tier": "T4_hard_deg",
+  "step7_top1_id": "K019",
+  "step7_top3": [
+   "K019",
+   "K079",
+   "K024"
+  ],
+  "step7_margin": 0.0402,
+  "candidates_raw": [
+   "K019",
+   "K079",
+   "K024",
+   "K017",
+   "K018",
+   "K020",
+   "K021",
+   "K022"
+  ],
+  "letter_map": {
+   "A": "K024",
+   "B": "K020",
+   "C": "K022",
+   "D": "K019",
+   "E": "K079",
+   "F": "K021",
+   "G": "K018",
+   "H": "K017"
+  },
+  "gt_letter": "D",
+  "n_candidates": 8,
+  "batch": 3
+ },
+ "M063": {
+  "kind": "unknown",
+  "true_id": "U017",
+  "name": "HGAC シェンロンガンダム",
+  "grade": "HG",
+  "difficulty": "EASY_UNK",
+  "closest_cat_id": "K050",
+  "step7_top1_id": "K050",
+  "step7_margin": 0.0016,
+  "candidates_raw": [
+   "K050",
+   "K051",
+   "K003",
+   "K004"
+  ],
+  "letter_map": {
+   "A": "K050",
+   "B": "K004",
+   "C": "K003",
+   "D": "K051"
+  },
+  "gt_letter": null,
+  "n_candidates": 4,
+  "batch": 3
+ },
+ "M064": {
+  "kind": "known",
+  "true_id": "K042",
+  "name": "MG ゼータガンダム Ver.Ka",
+  "grade": "MG",
+  "group": "ZETA",
+  "is_hard_group": true,
+  "eval_tier": "T4_hard_deg",
+  "step7_top1_id": "K019",
+  "step7_top3": [
+   "K019",
+   "K044",
+   "K024"
+  ],
+  "step7_margin": 0.0034,
+  "candidates_raw": [
+   "K019",
+   "K044",
+   "K024",
+   "K017",
+   "K018",
+   "K020",
+   "K021",
+   "K022"
+  ],
+  "letter_map": {
+   "A": "K018",
+   "B": "K019",
+   "C": "K017",
+   "D": "K022",
+   "E": "K044",
+   "F": "K020",
+   "G": "K024",
+   "H": "K021"
+  },
+  "gt_letter": null,
+  "n_candidates": 8,
+  "batch": 3
+ },
+ "M065": {
+  "kind": "known",
+  "true_id": "K046",
+  "name": "RG フォースインパルスガンダム",
+  "grade": "RG",
+  "group": "IMPULSE",
+  "is_hard_group": true,
+  "eval_tier": "T4_hard_deg",
+  "step7_top1_id": "K046",
+  "step7_top3": [
+   "K046",
+   "K023",
+   "K045"
+  ],
+  "step7_margin": 0.0062,
+  "candidates_raw": [
+   "K046",
+   "K023",
+   "K045"
+  ],
+  "letter_map": {
+   "A": "K023",
+   "B": "K045",
+   "C": "K046"
+  },
+  "gt_letter": "C",
+  "n_candidates": 3,
+  "batch": 3
+ },
+ "M066": {
+  "kind": "unknown",
+  "true_id": "U010",
+  "name": "HGCE デスティニーガンダム (ハイネ専用機)",
+  "grade": "HG",
+  "difficulty": "HARD_UNK",
+  "closest_cat_id": "K043",
+  "step7_top1_id": "K043",
+  "step7_margin": 0.0107,
+  "candidates_raw": [
+   "K043",
+   "K044",
+   "K001",
+   "K002"
+  ],
+  "letter_map": {
+   "A": "K001",
+   "B": "K043",
+   "C": "K002",
+   "D": "K044"
+  },
+  "gt_letter": null,
+  "n_candidates": 4,
+  "batch": 3
+ },
+ "M067": {
+  "kind": "known",
+  "true_id": "K080",
+  "name": "HGUC ナラティブガンダム C装備",
+  "grade": "HG",
+  "group": "UNIQUE",
+  "is_hard_group": false,
+  "eval_tier": "T2_closeup",
+  "step7_top1_id": "K080",
+  "step7_top3": [
+   "K080",
+   "K093",
+   "K092"
+  ],
+  "step7_margin": 0.0623,
+  "candidates_raw": [
+   "K080",
+   "K093",
+   "K092"
+  ],
+  "letter_map": {
+   "A": "K080",
+   "B": "K093",
+   "C": "K092"
+  },
+  "gt_letter": "A",
+  "n_candidates": 3,
+  "batch": 3
+ },
+ "M068": {
+  "kind": "known",
+  "true_id": "K060",
+  "name": "HGUC グフ (REVIVE)",
+  "grade": "HG",
+  "group": "UNIQUE",
+  "is_hard_group": false,
+  "eval_tier": "T2_closeup",
+  "step7_top1_id": "K060",
+  "step7_top3": [
+   "K060",
+   "K007",
+   "K008"
+  ],
+  "step7_margin": 0.1301,
+  "candidates_raw": [
+   "K060",
+   "K007",
+   "K008"
+  ],
+  "letter_map": {
+   "A": "K007",
+   "B": "K060",
+   "C": "K008"
+  },
+  "gt_letter": "B",
+  "n_candidates": 3,
+  "batch": 3
+ },
+ "M069": {
+  "kind": "known",
+  "true_id": "K049",
+  "name": "MG ウイングガンダムゼロ EW Ver.Ka",
+  "grade": "MG",
+  "group": "WING",
+  "is_hard_group": true,
+  "eval_tier": "T3_wild_bg",
+  "step7_top1_id": "K049",
+  "step7_top3": [
+   "K049",
+   "K048",
+   "K025"
+  ],
+  "step7_margin": 0.007,
+  "candidates_raw": [
+   "K049",
+   "K048",
+   "K025",
+   "K047"
+  ],
+  "letter_map": {
+   "A": "K048",
+   "B": "K025",
+   "C": "K047",
+   "D": "K049"
+  },
+  "gt_letter": "D",
+  "n_candidates": 4,
+  "batch": 3
+ },
+ "M070": {
+  "kind": "known",
+  "true_id": "K081",
+  "name": "HGCE インフィニットジャスティス",
+  "grade": "HG",
+  "group": "UNIQUE",
+  "is_hard_group": false,
+  "eval_tier": "T3_wild_bg",
+  "step7_top1_id": "K081",
+  "step7_top3": [
+   "K081",
+   "K083",
+   "K098"
+  ],
+  "step7_margin": 0.0058,
+  "candidates_raw": [
+   "K081",
+   "K083",
+   "K098"
+  ],
+  "letter_map": {
+   "A": "K083",
+   "B": "K081",
+   "C": "K098"
+  },
+  "gt_letter": "B",
+  "n_candidates": 3,
+  "batch": 3
+ },
+ "M071": {
+  "kind": "known",
+  "true_id": "K006",
+  "name": "PG UNLEASHED RX-78-2 ガンダム",
+  "grade": "PG",
+  "group": "RX-78-2",
+  "is_hard_group": true,
+  "eval_tier": "T3_wild_bg",
+  "step7_top1_id": "K006",
+  "step7_top3": [
+   "K006",
+   "K005",
+   "K004"
+  ],
+  "step7_margin": 0.0146,
+  "candidates_raw": [
+   "K006",
+   "K005",
+   "K004",
+   "K001",
+   "K002",
+   "K003"
+  ],
+  "letter_map": {
+   "A": "K006",
+   "B": "K004",
+   "C": "K001",
+   "D": "K003",
+   "E": "K005",
+   "F": "K002"
+  },
+  "gt_letter": "A",
+  "n_candidates": 6,
+  "batch": 3
+ },
+ "M072": {
+  "kind": "known",
+  "true_id": "K085",
+  "name": "RG アカツキガンダム (オオワシ装備)",
+  "grade": "RG",
+  "group": "UNIQUE",
+  "is_hard_group": false,
+  "eval_tier": "T3_wild_bg",
+  "step7_top1_id": "K085",
+  "step7_top3": [
+   "K085",
+   "K053",
+   "K069"
+  ],
+  "step7_margin": 0.0628,
+  "candidates_raw": [
+   "K085",
+   "K053",
+   "K069"
+  ],
+  "letter_map": {
+   "A": "K069",
+   "B": "K053",
+   "C": "K085"
+  },
+  "gt_letter": "C",
+  "n_candidates": 3,
+  "batch": 3
+ },
+ "M073": {
+  "kind": "known",
+  "true_id": "K031",
+  "name": "HG ガンダムルブリス",
+  "grade": "HG",
+  "group": "WFM-GUNDAM",
+  "is_hard_group": true,
+  "eval_tier": "T1_pose",
+  "step7_top1_id": "K031",
+  "step7_top3": [
+   "K031",
+   "K035",
+   "K033"
+  ],
+  "step7_margin": 0.0795,
+  "candidates_raw": [
+   "K031",
+   "K035",
+   "K033",
+   "K032",
+   "K034"
+  ],
+  "letter_map": {
+   "A": "K033",
+   "B": "K035",
+   "C": "K031",
+   "D": "K034",
+   "E": "K032"
+  },
+  "gt_letter": "C",
+  "n_candidates": 5,
+  "batch": 3
+ },
+ "M074": {
+  "kind": "known",
+  "true_id": "K074",
+  "name": "HGUC 陸戦型ジム",
+  "grade": "HG",
+  "group": "UNIQUE",
+  "is_hard_group": false,
+  "eval_tier": "T4_hard_deg",
+  "step7_top1_id": "K074",
+  "step7_top3": [
+   "K074",
+   "K079",
+   "K019"
+  ],
+  "step7_margin": 0.0006,
+  "candidates_raw": [
+   "K074",
+   "K079",
+   "K019"
+  ],
+  "letter_map": {
+   "A": "K079",
+   "B": "K019",
+   "C": "K074"
+  },
+  "gt_letter": "C",
+  "n_candidates": 3,
+  "batch": 3
+ },
+ "M075": {
+  "kind": "known",
+  "true_id": "K061",
+  "name": "HGUC ギャン (REVIVE)",
+  "grade": "HG",
+  "group": "UNIQUE",
+  "is_hard_group": false,
+  "eval_tier": "T3_wild_bg",
+  "step7_top1_id": "K061",
+  "step7_top3": [
+   "K061",
+   "K062",
+   "K056"
+  ],
+  "step7_margin": 0.0877,
+  "candidates_raw": [
+   "K061",
+   "K062",
+   "K056"
+  ],
+  "letter_map": {
+   "A": "K056",
+   "B": "K062",
+   "C": "K061"
+  },
+  "gt_letter": "C",
+  "n_candidates": 3,
+  "batch": 3
+ },
+ "M076": {
+  "kind": "unknown",
+  "true_id": "U009",
+  "name": "RG ガンダムアストレイ ゴールドフレーム天ミナ",
+  "grade": "RG",
+  "difficulty": "HARD_UNK",
+  "closest_cat_id": "K097",
+  "step7_top1_id": "K097",
+  "step7_margin": 0.0026,
+  "candidates_raw": [
+   "K097",
+   "K005",
+   "K011",
+   "K016"
+  ],
+  "letter_map": {
+   "A": "K016",
+   "B": "K011",
+   "C": "K005",
+   "D": "K097"
+  },
+  "gt_letter": null,
+  "n_candidates": 4,
+  "batch": 3
+ },
+ "M077": {
+  "kind": "known",
+  "true_id": "K088",
+  "name": "HGAC ガンダムデスサイズ",
+  "grade": "HG",
+  "group": "UNIQUE",
+  "is_hard_group": false,
+  "eval_tier": "T2_closeup",
+  "step7_top1_id": "K088",
+  "step7_top3": [
+   "K088",
+   "K065",
+   "K032"
+  ],
+  "step7_margin": 0.0824,
+  "candidates_raw": [
+   "K088",
+   "K065",
+   "K032"
+  ],
+  "letter_map": {
+   "A": "K032",
+   "B": "K088",
+   "C": "K065"
+  },
+  "gt_letter": "B",
+  "n_candidates": 3,
+  "batch": 3
+ },
+ "M078": {
+  "kind": "known",
+  "true_id": "K045",
+  "name": "HGCE フォースインパルスガンダム",
+  "grade": "HG",
+  "group": "IMPULSE",
+  "is_hard_group": true,
+  "eval_tier": "T3_wild_bg",
+  "step7_top1_id": "K045",
+  "step7_top3": [
+   "K045",
+   "K046",
+   "K024"
+  ],
+  "step7_margin": 0.0192,
+  "candidates_raw": [
+   "K045",
+   "K046",
+   "K024"
+  ],
+  "letter_map": {
+   "A": "K024",
+   "B": "K046",
+   "C": "K045"
+  },
+  "gt_letter": "C",
+  "n_candidates": 3,
+  "batch": 3
+ },
+ "M079": {
+  "kind": "known",
+  "true_id": "K008",
+  "name": "HGUC 量産型ザクII (REVIVE)",
+  "grade": "HG",
+  "group": "ZAKU-II",
+  "is_hard_group": true,
+  "eval_tier": "T2_closeup",
+  "step7_top1_id": "K008",
+  "step7_top3": [
+   "K008",
+   "K007",
+   "K010"
+  ],
+  "step7_margin": 0.0838,
+  "candidates_raw": [
+   "K008",
+   "K007",
+   "K010",
+   "K009",
+   "K011"
+  ],
+  "letter_map": {
+   "A": "K007",
+   "B": "K010",
+   "C": "K009",
+   "D": "K011",
+   "E": "K008"
+  },
+  "gt_letter": "E",
+  "n_candidates": 5,
+  "batch": 3
+ },
+ "M080": {
+  "kind": "known",
+  "true_id": "K002",
+  "name": "HGUC RX-78-2 ガンダム (旧版)",
+  "grade": "HG",
+  "group": "RX-78-2",
+  "is_hard_group": true,
+  "eval_tier": "T2_closeup",
+  "step7_top1_id": "K002",
+  "step7_top3": [
+   "K002",
+   "K001",
+   "K005"
+  ],
+  "step7_margin": 0.0425,
+  "candidates_raw": [
+   "K002",
+   "K001",
+   "K005",
+   "K003",
+   "K004",
+   "K006"
+  ],
+  "letter_map": {
+   "A": "K003",
+   "B": "K006",
+   "C": "K005",
+   "D": "K001",
+   "E": "K002",
+   "F": "K004"
+  },
+  "gt_letter": "E",
+  "n_candidates": 6,
+  "batch": 3
+ },
+ "M081": {
+  "kind": "unknown",
+  "true_id": "U004",
+  "name": "RG フォースインパルスガンダム SpecII",
+  "grade": "RG",
+  "difficulty": "HARD_UNK",
+  "closest_cat_id": "K068",
+  "step7_top1_id": "K068",
+  "step7_margin": 0.0155,
+  "candidates_raw": [
+   "K068",
+   "K001",
+   "K002",
+   "K007"
+  ],
+  "letter_map": {
+   "A": "K068",
+   "B": "K001",
+   "C": "K007",
+   "D": "K002"
+  },
+  "gt_letter": null,
+  "n_candidates": 4,
+  "batch": 3
+ },
+ "M082": {
+  "kind": "known",
+  "true_id": "K076",
+  "name": "HGUC V2アサルトバスターガンダム",
+  "grade": "HG",
+  "group": "UNIQUE",
+  "is_hard_group": false,
+  "eval_tier": "T2_closeup",
+  "step7_top1_id": "K076",
+  "step7_top3": [
+   "K076",
+   "K032",
+   "K033"
+  ],
+  "step7_margin": 0.0389,
+  "candidates_raw": [
+   "K076",
+   "K032",
+   "K033"
+  ],
+  "letter_map": {
+   "A": "K032",
+   "B": "K033",
+   "C": "K076"
+  },
+  "gt_letter": "C",
+  "n_candidates": 3,
+  "batch": 3
+ },
+ "M083": {
+  "kind": "unknown",
+  "true_id": "U014",
+  "name": "HG ミカエリス",
+  "grade": "HG",
+  "difficulty": "EASY_UNK",
+  "closest_cat_id": "K064",
+  "step7_top1_id": "K064",
+  "step7_margin": 0.002,
+  "candidates_raw": [
+   "K064",
+   "K001",
+   "K002",
+   "K007"
+  ],
+  "letter_map": {
+   "A": "K002",
+   "B": "K064",
+   "C": "K007",
+   "D": "K001"
+  },
+  "gt_letter": null,
+  "n_candidates": 4,
+  "batch": 3
+ },
+ "M084": {
+  "kind": "known",
+  "true_id": "K098",
+  "name": "HG ガンダムファラクト",
+  "grade": "HG",
+  "group": "UNIQUE",
+  "is_hard_group": false,
+  "eval_tier": "T4_hard_deg",
+  "step7_top1_id": "K098",
+  "step7_top3": [
+   "K098",
+   "K097",
+   "K034"
+  ],
+  "step7_margin": 0.0561,
+  "candidates_raw": [
+   "K098",
+   "K097",
+   "K034"
+  ],
+  "letter_map": {
+   "A": "K098",
+   "B": "K097",
+   "C": "K034"
+  },
+  "gt_letter": "A",
+  "n_candidates": 3,
+  "batch": 3
+ },
+ "M085": {
+  "kind": "known",
+  "true_id": "K004",
+  "name": "RG RX-78-2 ガンダム Ver.2.0",
+  "grade": "RG",
+  "group": "RX-78-2",
+  "is_hard_group": true,
+  "eval_tier": "T4_hard_deg",
+  "step7_top1_id": "K079",
+  "step7_top3": [
+   "K079",
+   "K013",
+   "K024"
+  ],
+  "step7_margin": 0.0039,
+  "candidates_raw": [
+   "K079",
+   "K013",
+   "K024"
+  ],
+  "letter_map": {
+   "A": "K013",
+   "B": "K024",
+   "C": "K079"
+  },
+  "gt_letter": null,
+  "n_candidates": 3,
+  "batch": 3
+ },
+ "M086": {
+  "kind": "unknown",
+  "true_id": "U020",
+  "name": "HGUC ディジェ",
+  "grade": "HG",
+  "difficulty": "EASY_UNK",
+  "closest_cat_id": "K057",
+  "step7_top1_id": "K057",
+  "step7_margin": 0.0181,
+  "candidates_raw": [
+   "K057",
+   "K056",
+   "K001",
+   "K002"
+  ],
+  "letter_map": {
+   "A": "K001",
+   "B": "K056",
+   "C": "K057",
+   "D": "K002"
+  },
+  "gt_letter": null,
+  "n_candidates": 4,
+  "batch": 3
+ },
+ "M087": {
+  "kind": "known",
+  "true_id": "K048",
+  "name": "RG ウイングガンダムゼロ EW",
+  "grade": "RG",
+  "group": "WING",
+  "is_hard_group": true,
+  "eval_tier": "T2_closeup",
+  "step7_top1_id": "K047",
+  "step7_top3": [
+   "K047",
+   "K087",
+   "K050"
+  ],
+  "step7_margin": 0.0099,
+  "candidates_raw": [
+   "K047",
+   "K087",
+   "K050",
+   "K048",
+   "K049"
+  ],
+  "letter_map": {
+   "A": "K050",
+   "B": "K087",
+   "C": "K048",
+   "D": "K049",
+   "E": "K047"
+  },
+  "gt_letter": "C",
+  "n_candidates": 5,
+  "batch": 3
+ },
+ "M088": {
+  "kind": "known",
+  "true_id": "K022",
+  "name": "RG サザビー",
+  "grade": "RG",
+  "group": "NU-SAZABI",
+  "is_hard_group": true,
+  "eval_tier": "T4_hard_deg",
+  "step7_top1_id": "K022",
+  "step7_top3": [
+   "K022",
+   "K053",
+   "K052"
+  ],
+  "step7_margin": 0.0065,
+  "candidates_raw": [
+   "K022",
+   "K053",
+   "K052",
+   "K017",
+   "K018",
+   "K019",
+   "K020",
+   "K021"
+  ],
+  "letter_map": {
+   "A": "K052",
+   "B": "K018",
+   "C": "K053",
+   "D": "K021",
+   "E": "K022",
+   "F": "K017",
+   "G": "K020",
+   "H": "K019"
+  },
+  "gt_letter": "E",
+  "n_candidates": 8,
+  "batch": 3
+ },
+ "M089": {
+  "kind": "known",
+  "true_id": "K092",
+  "name": "RG ゴッドガンダム",
+  "grade": "RG",
+  "group": "UNIQUE",
+  "is_hard_group": false,
+  "eval_tier": "T2_closeup",
+  "step7_top1_id": "K092",
+  "step7_top3": [
+   "K092",
+   "K093",
+   "K094"
+  ],
+  "step7_margin": 0.0457,
+  "candidates_raw": [
+   "K092",
+   "K093",
+   "K094"
+  ],
+  "letter_map": {
+   "A": "K094",
+   "B": "K093",
+   "C": "K092"
+  },
+  "gt_letter": "C",
+  "n_candidates": 3,
+  "batch": 3
+ },
+ "M090": {
+  "kind": "known",
+  "true_id": "K082",
+  "name": "HG イモータルジャスティスガンダム",
+  "grade": "HG",
+  "group": "UNIQUE",
+  "is_hard_group": false,
+  "eval_tier": "T4_hard_deg",
+  "step7_top1_id": "K082",
+  "step7_top3": [
+   "K082",
+   "K046",
+   "K053"
+  ],
+  "step7_margin": 0.0057,
+  "candidates_raw": [
+   "K082",
+   "K046",
+   "K053"
+  ],
+  "letter_map": {
+   "A": "K046",
+   "B": "K082",
+   "C": "K053"
+  },
+  "gt_letter": "B",
+  "n_candidates": 3,
+  "batch": 3
+ },
+ "M091": {
+  "kind": "known",
+  "true_id": "K055",
+  "name": "MG 百式 Ver.2.0",
+  "grade": "MG",
+  "group": "HYAKUSHIKI",
+  "is_hard_group": true,
+  "eval_tier": "T1_pose",
+  "step7_top1_id": "K055",
+  "step7_top3": [
+   "K055",
+   "K054",
+   "K072"
+  ],
+  "step7_margin": 0.0643,
+  "candidates_raw": [
+   "K055",
+   "K054",
+   "K072"
+  ],
+  "letter_map": {
+   "A": "K055",
+   "B": "K072",
+   "C": "K054"
+  },
+  "gt_letter": "A",
+  "n_candidates": 3,
+  "batch": 4
+ },
+ "M092": {
+  "kind": "known",
+  "true_id": "K077",
+  "name": "RG クロスボーン・ガンダムX1",
+  "grade": "RG",
+  "group": "UNIQUE",
+  "is_hard_group": false,
+  "eval_tier": "T3_wild_bg",
+  "step7_top1_id": "K077",
+  "step7_top3": [
+   "K077",
+   "K069",
+   "K048"
+  ],
+  "step7_margin": 0.0061,
+  "candidates_raw": [
+   "K077",
+   "K069",
+   "K048"
+  ],
+  "letter_map": {
+   "A": "K069",
+   "B": "K077",
+   "C": "K048"
+  },
+  "gt_letter": "B",
+  "n_candidates": 3,
+  "batch": 4
+ },
+ "M093": {
+  "kind": "known",
+  "true_id": "K040",
+  "name": "HGUC ゼータガンダム (REVIVE)",
+  "grade": "HG",
+  "group": "ZETA",
+  "is_hard_group": true,
+  "eval_tier": "T2_closeup",
+  "step7_top1_id": "K040",
+  "step7_top3": [
+   "K040",
+   "K042",
+   "K041"
+  ],
+  "step7_margin": 0.0359,
+  "candidates_raw": [
+   "K040",
+   "K042",
+   "K041"
+  ],
+  "letter_map": {
+   "A": "K040",
+   "B": "K041",
+   "C": "K042"
+  },
+  "gt_letter": "A",
+  "n_candidates": 3,
+  "batch": 4
+ },
+ "M094": {
+  "kind": "known",
+  "true_id": "K039",
+  "name": "HGUC MSM-07S シャア専用ズゴック",
+  "grade": "HG",
+  "group": "COLOR-VAR",
+  "is_hard_group": true,
+  "eval_tier": "T1_pose",
+  "step7_top1_id": "K039",
+  "step7_top3": [
+   "K039",
+   "K038",
+   "K062"
+  ],
+  "step7_margin": 0.082,
+  "candidates_raw": [
+   "K039",
+   "K038",
+   "K062",
+   "K036",
+   "K037"
+  ],
+  "letter_map": {
+   "A": "K036",
+   "B": "K039",
+   "C": "K062",
+   "D": "K037",
+   "E": "K038"
+  },
+  "gt_letter": "B",
+  "n_candidates": 5,
+  "batch": 4
+ },
+ "M095": {
+  "kind": "known",
+  "true_id": "K095",
+  "name": "RG ダブルオークアンタ",
+  "grade": "RG",
+  "group": "UNIQUE",
+  "is_hard_group": false,
+  "eval_tier": "T1_pose",
+  "step7_top1_id": "K050",
+  "step7_top3": [
+   "K050",
+   "K095",
+   "K094"
+  ],
+  "step7_margin": 0.0037,
+  "candidates_raw": [
+   "K050",
+   "K095",
+   "K094",
+   "K051"
+  ],
+  "letter_map": {
+   "A": "K095",
+   "B": "K051",
+   "C": "K050",
+   "D": "K094"
+  },
+  "gt_letter": "A",
+  "n_candidates": 4,
+  "batch": 4
+ },
+ "M096": {
+  "kind": "unknown",
+  "true_id": "U008",
+  "name": "MG Hi-νガンダム Ver.Ka",
+  "grade": "MG",
+  "difficulty": "HARD_UNK",
+  "closest_cat_id": "K019",
+  "step7_top1_id": "K019",
+  "step7_margin": 0.0513,
+  "candidates_raw": [
+   "K019",
+   "K017",
+   "K018",
+   "K020",
+   "K021",
+   "K022"
+  ],
+  "letter_map": {
+   "A": "K018",
+   "B": "K020",
+   "C": "K019",
+   "D": "K017",
+   "E": "K021",
+   "F": "K022"
+  },
+  "gt_letter": null,
+  "n_candidates": 6,
+  "batch": 4
+ },
+ "M097": {
+  "kind": "known",
+  "true_id": "K013",
+  "name": "HGUC ユニコーンガンダム (ユニコーン)",
+  "grade": "HG",
+  "group": "UNICORN",
+  "is_hard_group": true,
+  "eval_tier": "T2_closeup",
+  "step7_top1_id": "K013",
+  "step7_top3": [
+   "K013",
+   "K016",
+   "K012"
+  ],
+  "step7_margin": 0.043,
+  "candidates_raw": [
+   "K013",
+   "K016",
+   "K012",
+   "K014",
+   "K015"
+  ],
+  "letter_map": {
+   "A": "K016",
+   "B": "K014",
+   "C": "K015",
+   "D": "K012",
+   "E": "K013"
+  },
+  "gt_letter": "E",
+  "n_candidates": 5,
+  "batch": 4
+ },
+ "M098": {
+  "kind": "known",
+  "true_id": "K097",
+  "name": "MG ガンダムヴィダール",
+  "grade": "MG",
+  "group": "UNIQUE",
+  "is_hard_group": false,
+  "eval_tier": "T3_wild_bg",
+  "step7_top1_id": "K097",
+  "step7_top3": [
+   "K097",
+   "K098",
+   "K086"
+  ],
+  "step7_margin": 0.093,
+  "candidates_raw": [
+   "K097",
+   "K098",
+   "K086"
+  ],
+  "letter_map": {
+   "A": "K086",
+   "B": "K097",
+   "C": "K098"
+  },
+  "gt_letter": "B",
+  "n_candidates": 3,
+  "batch": 4
+ },
+ "M099": {
+  "kind": "known",
+  "true_id": "K015",
+  "name": "RG ユニコーンガンダム",
+  "grade": "RG",
+  "group": "UNICORN",
+  "is_hard_group": true,
+  "eval_tier": "T4_hard_deg",
+  "step7_top1_id": "K012",
+  "step7_top3": [
+   "K012",
+   "K015",
+   "K016"
+  ],
+  "step7_margin": 0.0081,
+  "candidates_raw": [
+   "K012",
+   "K015",
+   "K016",
+   "K013",
+   "K014"
+  ],
+  "letter_map": {
+   "A": "K015",
+   "B": "K014",
+   "C": "K016",
+   "D": "K012",
+   "E": "K013"
+  },
+  "gt_letter": "A",
+  "n_candidates": 5,
+  "batch": 4
+ },
+ "M100": {
+  "kind": "known",
+  "true_id": "K021",
+  "name": "HGUC サザビー",
+  "grade": "HG",
+  "group": "NU-SAZABI",
+  "is_hard_group": true,
+  "eval_tier": "T3_wild_bg",
+  "step7_top1_id": "K022",
+  "step7_top3": [
+   "K022",
+   "K021",
+   "K053"
+  ],
+  "step7_margin": 0.0252,
+  "candidates_raw": [
+   "K022",
+   "K021",
+   "K053",
+   "K017",
+   "K018",
+   "K019",
+   "K020"
+  ],
+  "letter_map": {
+   "A": "K020",
+   "B": "K053",
+   "C": "K022",
+   "D": "K018",
+   "E": "K019",
+   "F": "K021",
+   "G": "K017"
+  },
+  "gt_letter": "F",
+  "n_candidates": 7,
+  "batch": 4
+ },
+ "M101": {
+  "kind": "known",
+  "true_id": "K083",
+  "name": "HG インフィニットジャスティス弐式",
+  "grade": "HG",
+  "group": "UNIQUE",
+  "is_hard_group": false,
+  "eval_tier": "T1_pose",
+  "step7_top1_id": "K083",
+  "step7_top3": [
+   "K083",
+   "K081",
+   "K082"
+  ],
+  "step7_margin": 0.0487,
+  "candidates_raw": [
+   "K083",
+   "K081",
+   "K082"
+  ],
+  "letter_map": {
+   "A": "K081",
+   "B": "K082",
+   "C": "K083"
+  },
+  "gt_letter": "C",
+  "n_candidates": 3,
+  "batch": 4
+ },
+ "M102": {
+  "kind": "known",
+  "true_id": "K028",
+  "name": "RG ストライクフリーダムガンダム",
+  "grade": "RG",
+  "group": "SEED-MAIN",
+  "is_hard_group": true,
+  "eval_tier": "T2_closeup",
+  "step7_top1_id": "K028",
+  "step7_top3": [
+   "K028",
+   "K027",
+   "K047"
+  ],
+  "step7_margin": 0.0368,
+  "candidates_raw": [
+   "K028",
+   "K027",
+   "K047",
+   "K023",
+   "K024",
+   "K025",
+   "K026",
+   "K029",
+   "K030"
+  ],
+  "letter_map": {
+   "A": "K028",
+   "B": "K026",
+   "C": "K025",
+   "D": "K047",
+   "E": "K029",
+   "F": "K030",
+   "G": "K023",
+   "H": "K024",
+   "I": "K027"
+  },
+  "gt_letter": "A",
+  "n_candidates": 9,
+  "batch": 4
+ },
+ "M103": {
+  "kind": "known",
+  "true_id": "K023",
+  "name": "HGCE エールストライクガンダム",
+  "grade": "HG",
+  "group": "SEED-MAIN",
+  "is_hard_group": true,
+  "eval_tier": "T1_pose",
+  "step7_top1_id": "K023",
+  "step7_top3": [
+   "K023",
+   "K024",
+   "K045"
+  ],
+  "step7_margin": 0.0049,
+  "candidates_raw": [
+   "K023",
+   "K024",
+   "K045",
+   "K025",
+   "K026",
+   "K027",
+   "K028",
+   "K029",
+   "K030"
+  ],
+  "letter_map": {
+   "A": "K027",
+   "B": "K028",
+   "C": "K023",
+   "D": "K024",
+   "E": "K029",
+   "F": "K026",
+   "G": "K030",
+   "H": "K045",
+   "I": "K025"
+  },
+  "gt_letter": "C",
+  "n_candidates": 9,
+  "batch": 4
+ },
+ "M104": {
+  "kind": "known",
+  "true_id": "K005",
+  "name": "MG RX-78-2 ガンダム Ver.3.0",
+  "grade": "MG",
+  "group": "RX-78-2",
+  "is_hard_group": true,
+  "eval_tier": "T1_pose",
+  "step7_top1_id": "K005",
+  "step7_top3": [
+   "K005",
+   "K003",
+   "K001"
+  ],
+  "step7_margin": 0.0384,
+  "candidates_raw": [
+   "K005",
+   "K003",
+   "K001",
+   "K002",
+   "K004",
+   "K006"
+  ],
+  "letter_map": {
+   "A": "K001",
+   "B": "K002",
+   "C": "K004",
+   "D": "K003",
+   "E": "K006",
+   "F": "K005"
+  },
+  "gt_letter": "F",
+  "n_candidates": 6,
+  "batch": 4
+ },
+ "M105": {
+  "kind": "known",
+  "true_id": "K056",
+  "name": "HGUC ジオング",
+  "grade": "HG",
+  "group": "ZEONG",
+  "is_hard_group": true,
+  "eval_tier": "T2_closeup",
+  "step7_top1_id": "K056",
+  "step7_top3": [
+   "K056",
+   "K057",
+   "K061"
+  ],
+  "step7_margin": 0.0903,
+  "candidates_raw": [
+   "K056",
+   "K057",
+   "K061"
+  ],
+  "letter_map": {
+   "A": "K057",
+   "B": "K056",
+   "C": "K061"
+  },
+  "gt_letter": "B",
+  "n_candidates": 3,
+  "batch": 4
+ },
+ "M106": {
+  "kind": "known",
+  "true_id": "K041",
+  "name": "RG Zガンダム",
+  "grade": "RG",
+  "group": "ZETA",
+  "is_hard_group": true,
+  "eval_tier": "T3_wild_bg",
+  "step7_top1_id": "K041",
+  "step7_top3": [
+   "K041",
+   "K042",
+   "K066"
+  ],
+  "step7_margin": 0.0352,
+  "candidates_raw": [
+   "K041",
+   "K042",
+   "K066",
+   "K040"
+  ],
+  "letter_map": {
+   "A": "K042",
+   "B": "K040",
+   "C": "K066",
+   "D": "K041"
+  },
+  "gt_letter": "D",
+  "n_candidates": 4,
+  "batch": 4
+ },
+ "M107": {
+  "kind": "known",
+  "true_id": "K011",
+  "name": "MG MS-06S シャア専用ザク Ver.2.0",
+  "grade": "MG",
+  "group": "ZAKU-II",
+  "is_hard_group": true,
+  "eval_tier": "T2_closeup",
+  "step7_top1_id": "K011",
+  "step7_top3": [
+   "K011",
+   "K009",
+   "K007"
+  ],
+  "step7_margin": 0.037,
+  "candidates_raw": [
+   "K011",
+   "K009",
+   "K007",
+   "K008",
+   "K010"
+  ],
+  "letter_map": {
+   "A": "K008",
+   "B": "K010",
+   "C": "K009",
+   "D": "K011",
+   "E": "K007"
+  },
+  "gt_letter": "D",
+  "n_candidates": 5,
+  "batch": 4
+ },
+ "M108": {
+  "kind": "known",
+  "true_id": "K054",
+  "name": "HGUC 百式 (REVIVE)",
+  "grade": "HG",
+  "group": "HYAKUSHIKI",
+  "is_hard_group": true,
+  "eval_tier": "T4_hard_deg",
+  "step7_top1_id": "K054",
+  "step7_top3": [
+   "K054",
+   "K055",
+   "K014"
+  ],
+  "step7_margin": 0.0151,
+  "candidates_raw": [
+   "K054",
+   "K055",
+   "K014"
+  ],
+  "letter_map": {
+   "A": "K014",
+   "B": "K054",
+   "C": "K055"
+  },
+  "gt_letter": "B",
+  "n_candidates": 3,
+  "batch": 4
+ },
+ "M109": {
+  "kind": "known",
+  "true_id": "K052",
+  "name": "HGUC シナンジュ",
+  "grade": "HG",
+  "group": "SINANJU",
+  "is_hard_group": true,
+  "eval_tier": "T2_closeup",
+  "step7_top1_id": "K052",
+  "step7_top3": [
+   "K052",
+   "K053",
+   "K022"
+  ],
+  "step7_margin": 0.0267,
+  "candidates_raw": [
+   "K052",
+   "K053",
+   "K022"
+  ],
+  "letter_map": {
+   "A": "K052",
+   "B": "K022",
+   "C": "K053"
+  },
+  "gt_letter": "A",
+  "n_candidates": 3,
+  "batch": 4
+ },
+ "M110": {
+  "kind": "known",
+  "true_id": "K025",
+  "name": "HGCE フリーダムガンダム",
+  "grade": "HG",
+  "group": "SEED-MAIN",
+  "is_hard_group": true,
+  "eval_tier": "T3_wild_bg",
+  "step7_top1_id": "K025",
+  "step7_top3": [
+   "K025",
+   "K027",
+   "K029"
+  ],
+  "step7_margin": 0.0012,
+  "candidates_raw": [
+   "K025",
+   "K027",
+   "K029",
+   "K023",
+   "K024",
+   "K026",
+   "K028",
+   "K030"
+  ],
+  "letter_map": {
+   "A": "K025",
+   "B": "K026",
+   "C": "K029",
+   "D": "K023",
+   "E": "K027",
+   "F": "K028",
+   "G": "K024",
+   "H": "K030"
+  },
+  "gt_letter": "A",
+  "n_candidates": 8,
+  "batch": 4
+ },
+ "M111": {
+  "kind": "unknown",
+  "true_id": "U003",
+  "name": "MG MSN-04 サザビー Ver.Ka",
+  "grade": "MG",
+  "difficulty": "HARD_UNK",
+  "closest_cat_id": "K021",
+  "step7_top1_id": "K021",
+  "step7_margin": 0.0001,
+  "candidates_raw": [
+   "K021",
+   "K017",
+   "K018",
+   "K019",
+   "K020",
+   "K022"
+  ],
+  "letter_map": {
+   "A": "K017",
+   "B": "K021",
+   "C": "K020",
+   "D": "K018",
+   "E": "K019",
+   "F": "K022"
+  },
+  "gt_letter": null,
+  "n_candidates": 6,
+  "batch": 4
+ },
+ "M112": {
+  "kind": "unknown",
+  "true_id": "U018",
+  "name": "MG ガンダムデュナメス",
+  "grade": "MG",
+  "difficulty": "EASY_UNK",
+  "closest_cat_id": "K036",
+  "step7_top1_id": "K036",
+  "step7_margin": 0.0068,
+  "candidates_raw": [
+   "K036",
+   "K037",
+   "K038",
+   "K039"
+  ],
+  "letter_map": {
+   "A": "K038",
+   "B": "K037",
+   "C": "K036",
+   "D": "K039"
+  },
+  "gt_letter": null,
+  "n_candidates": 4,
+  "batch": 4
+ },
+ "M113": {
+  "kind": "unknown",
+  "true_id": "U011",
+  "name": "HGAC リーオー",
+  "grade": "HG",
+  "difficulty": "EASY_UNK",
+  "closest_cat_id": "K010",
+  "step7_top1_id": "K010",
+  "step7_margin": 0.0078,
+  "candidates_raw": [
+   "K010",
+   "K007",
+   "K008",
+   "K009",
+   "K011"
+  ],
+  "letter_map": {
+   "A": "K008",
+   "B": "K007",
+   "C": "K010",
+   "D": "K011",
+   "E": "K009"
+  },
+  "gt_letter": null,
+  "n_candidates": 5,
+  "batch": 4
+ },
+ "M114": {
+  "kind": "known",
+  "true_id": "K038",
+  "name": "HGUC MSM-07 ズゴック (量産型)",
+  "grade": "HG",
+  "group": "COLOR-VAR",
+  "is_hard_group": true,
+  "eval_tier": "T4_hard_deg",
+  "step7_top1_id": "K038",
+  "step7_top3": [
+   "K038",
+   "K064",
+   "K019"
+  ],
+  "step7_margin": 0.0104,
+  "candidates_raw": [
+   "K038",
+   "K064",
+   "K019",
+   "K036",
+   "K037",
+   "K039"
+  ],
+  "letter_map": {
+   "A": "K064",
+   "B": "K037",
+   "C": "K036",
+   "D": "K038",
+   "E": "K039",
+   "F": "K019"
+  },
+  "gt_letter": "D",
+  "n_candidates": 6,
+  "batch": 4
+ },
+ "M115": {
+  "kind": "known",
+  "true_id": "K068",
+  "name": "HGUC ムーンガンダム",
+  "grade": "HG",
+  "group": "UNIQUE",
+  "is_hard_group": false,
+  "eval_tier": "T2_closeup",
+  "step7_top1_id": "K068",
+  "step7_top3": [
+   "K068",
+   "K033",
+   "K093"
+  ],
+  "step7_margin": 0.0668,
+  "candidates_raw": [
+   "K068",
+   "K033",
+   "K093"
+  ],
+  "letter_map": {
+   "A": "K093",
+   "B": "K068",
+   "C": "K033"
+  },
+  "gt_letter": "B",
+  "n_candidates": 3,
+  "batch": 4
+ },
+ "M116": {
+  "kind": "known",
+  "true_id": "K087",
+  "name": "HGAC ウイングガンダム",
+  "grade": "HG",
+  "group": "UNIQUE",
+  "is_hard_group": false,
+  "eval_tier": "T1_pose",
+  "step7_top1_id": "K087",
+  "step7_top3": [
+   "K087",
+   "K047",
+   "K050"
+  ],
+  "step7_margin": 0.0399,
+  "candidates_raw": [
+   "K087",
+   "K047",
+   "K050"
+  ],
+  "letter_map": {
+   "A": "K087",
+   "B": "K047",
+   "C": "K050"
+  },
+  "gt_letter": "A",
+  "n_candidates": 3,
+  "batch": 4
+ },
+ "M117": {
+  "kind": "unknown",
+  "true_id": "U012",
+  "name": "HGUC バウンド・ドック",
+  "grade": "HG",
+  "difficulty": "EASY_UNK",
+  "closest_cat_id": "K019",
+  "step7_top1_id": "K019",
+  "step7_margin": 0.0943,
+  "candidates_raw": [
+   "K019",
+   "K017",
+   "K018",
+   "K020",
+   "K021",
+   "K022"
+  ],
+  "letter_map": {
+   "A": "K019",
+   "B": "K017",
+   "C": "K022",
+   "D": "K018",
+   "E": "K021",
+   "F": "K020"
+  },
+  "gt_letter": null,
+  "n_candidates": 6,
+  "batch": 4
+ },
+ "M118": {
+  "kind": "known",
+  "true_id": "K035",
+  "name": "HG ガンダムキャリバーン",
+  "grade": "HG",
+  "group": "WFM-GUNDAM",
+  "is_hard_group": true,
+  "eval_tier": "T1_pose",
+  "step7_top1_id": "K035",
+  "step7_top3": [
+   "K035",
+   "K032",
+   "K033"
+  ],
+  "step7_margin": 0.0912,
+  "candidates_raw": [
+   "K035",
+   "K032",
+   "K033",
+   "K031",
+   "K034"
+  ],
+  "letter_map": {
+   "A": "K032",
+   "B": "K034",
+   "C": "K033",
+   "D": "K031",
+   "E": "K035"
+  },
+  "gt_letter": "E",
+  "n_candidates": 5,
+  "batch": 4
+ },
+ "M119": {
+  "kind": "unknown",
+  "true_id": "U007",
+  "name": "HG ザクII F型 ソラリ機",
+  "grade": "HG",
+  "difficulty": "HARD_UNK",
+  "closest_cat_id": "K072",
+  "step7_top1_id": "K072",
+  "step7_margin": 0.0456,
+  "candidates_raw": [
+   "K072",
+   "K001",
+   "K002",
+   "K007"
+  ],
+  "letter_map": {
+   "A": "K001",
+   "B": "K007",
+   "C": "K072",
+   "D": "K002"
+  },
+  "gt_letter": null,
+  "n_candidates": 4,
+  "batch": 4
+ },
+ "M120": {
+  "kind": "known",
+  "true_id": "K089",
+  "name": "HGAC ガンダムヘビーアームズ",
+  "grade": "HG",
+  "group": "UNIQUE",
+  "is_hard_group": false,
+  "eval_tier": "T3_wild_bg",
+  "step7_top1_id": "K089",
+  "step7_top3": [
+   "K089",
+   "K072",
+   "K022"
+  ],
+  "step7_margin": 0.0433,
+  "candidates_raw": [
+   "K089",
+   "K072",
+   "K022"
+  ],
+  "letter_map": {
+   "A": "K022",
+   "B": "K072",
+   "C": "K089"
+  },
+  "gt_letter": "C",
+  "n_candidates": 3,
+  "batch": 4
+ }
+}

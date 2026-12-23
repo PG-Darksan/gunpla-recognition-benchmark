@@ -1,0 +1,168 @@
+{
+ "model": "claude-fable-5-2",
+ "served_model": [
+  "claude-fable-5-2"
+ ],
+ "batch": 3,
+ "elapsed_sec": 743.4,
+ "usage": {
+  "api_calls": 5,
+  "input": 10,
+  "cache_write": 244609,
+  "cache_read": 322524,
+  "output": 66513,
+  "thinking": 61695
+ },
+ "answers": {
+  "M061": {
+   "best": "A",
+   "in_catalog": false,
+   "confidence": 0.08
+  },
+  "M062": {
+   "best": "A",
+   "in_catalog": true,
+   "confidence": 0.65
+  },
+  "M063": {
+   "best": "E",
+   "in_catalog": true,
+   "confidence": 0.9
+  },
+  "M064": {
+   "best": "C",
+   "in_catalog": false,
+   "confidence": 0.05
+  },
+  "M065": {
+   "best": "C",
+   "in_catalog": false,
+   "confidence": 0.05
+  },
+  "M066": {
+   "best": "B",
+   "in_catalog": true,
+   "confidence": 0.88
+  },
+  "M067": {
+   "best": "B",
+   "in_catalog": true,
+   "confidence": 0.6
+  },
+  "M068": {
+   "best": "A",
+   "in_catalog": true,
+   "confidence": 0.92
+  },
+  "M069": {
+   "best": "I",
+   "in_catalog": true,
+   "confidence": 0.58
+  },
+  "M070": {
+   "best": "A",
+   "in_catalog": true,
+   "confidence": 0.88
+  },
+  "M071": {
+   "best": "C",
+   "in_catalog": true,
+   "confidence": 0.96
+  },
+  "M072": {
+   "best": "C",
+   "in_catalog": true,
+   "confidence": 0.48
+  },
+  "M073": {
+   "best": "C",
+   "in_catalog": true,
+   "confidence": 0.96
+  },
+  "M074": {
+   "best": "J",
+   "in_catalog": true,
+   "confidence": 0.85
+  },
+  "M075": {
+   "best": "F",
+   "in_catalog": true,
+   "confidence": 0.88
+  },
+  "M076": {
+   "best": "A",
+   "in_catalog": false,
+   "confidence": 0.05
+  },
+  "M077": {
+   "best": "A",
+   "in_catalog": true,
+   "confidence": 0.9
+  },
+  "M078": {
+   "best": "A",
+   "in_catalog": true,
+   "confidence": 0.8
+  },
+  "M079": {
+   "best": "A",
+   "in_catalog": true,
+   "confidence": 0.96
+  },
+  "M080": {
+   "best": "B",
+   "in_catalog": true,
+   "confidence": 0.6
+  },
+  "M081": {
+   "best": "B",
+   "in_catalog": false,
+   "confidence": 0.08
+  },
+  "M082": {
+   "best": "B",
+   "in_catalog": true,
+   "confidence": 0.5
+  },
+  "M083": {
+   "best": "B",
+   "in_catalog": false,
+   "confidence": 0.05
+  },
+  "M084": {
+   "best": "A",
+   "in_catalog": true,
+   "confidence": 0.62
+  },
+  "M085": {
+   "best": "E",
+   "in_catalog": true,
+   "confidence": 0.65
+  },
+  "M086": {
+   "best": "C",
+   "in_catalog": true,
+   "confidence": 0.93
+  },
+  "M087": {
+   "best": "D",
+   "in_catalog": true,
+   "confidence": 0.82
+  },
+  "M088": {
+   "best": "A",
+   "in_catalog": true,
+   "confidence": 0.58
+  },
+  "M089": {
+   "best": "C",
+   "in_catalog": true,
+   "confidence": 0.72
+  },
+  "M090": {
+   "best": "A",
+   "in_catalog": true,
+   "confidence": 0.96
+  }
+ }
+}

@@ -1,0 +1,29 @@
+<section id="recommend" lang="ja" class="s">
+  <p class="eyebrow">05　提案</p>
+  <h2 class="title">推奨: 検索で絞り、Opus 5.6 が判定し、低確信は人が見る</h2>
+  <div class="flow">
+    <div class="step">
+      <p class="step-no">STEP 1</p>
+      <p class="strong">検索で候補を絞る</p>
+      <p class="small">ベクトル検索で候補を最大 10 件にする。正解が候補に残る割合は 96%。</p>
+    </div>
+    <x-shape kind="arrow-right" class="arrow"></x-shape>
+    <div class="step-k">
+      <p class="step-no-k">STEP 2</p>
+      <p class="strong-k">Opus 5.6 が判定する</p>
+      <p class="small-k">候補シートを見て 1 つ選ぶ。型番特定 94.0%、1 問あたり約 1.7 円、約 1.5 秒。</p>
+    </div>
+    <x-shape kind="arrow-right" class="arrow"></x-shape>
+    <div class="step">
+      <p class="step-no">STEP 3</p>
+      <p class="strong">確信度で振り分ける</p>
+      <p class="small">0.90 以上は自動で確定する（70 問、全問正解）。それ未満と「カタログ外」は人が確認する。</p>
+    </div>
+  </div>
+  <div class="gap"></div>
+  <div class="grid2">
+    <div class="q"><p class="strong">呼び出しを減らす場合</p><p class="small">検索の自信が低い 4 割の問題だけ Opus に聞く。正解率は 95.0%、費用は 1 問あたり約 0.7 円。カタログ外の見抜きは検索側のしきい値に頼ることになる。</p></div>
+    <div class="q"><p class="strong">費用をさらに抑える場合</p><p class="small">同じ条件付きの呼び出しを Sonnet 5.6 で行うと、正解率 89.0%、1 問あたり約 0.4 円。Fable を使う理由は今回の結果からは見当たらない。</p></div>
+  </div>
+  <p class="foot">数値は型番特定（登録済み 100 問）。条件付きの呼び出しは、検索の 1 位と 2 位の差が小さい問題だけ判定モデルを使う方式</p>
+</section>

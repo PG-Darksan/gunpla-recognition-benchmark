@@ -1,0 +1,17 @@
+<section id="method" lang="ja" class="s">
+  <p class="eyebrow">02　検証の進め方</p>
+  <h2 class="title">設計: 同じ 220 問を同じ採点器にかけ、条件をそろえた</h2>
+  <div class="cols">
+    <div style="width:800px; flex:none; display:flex; flex-direction:column; gap:16px">
+      <img src="/_blob/db231e913ff31f45368bcf4217e93739" alt="型番特定の問題シートの例。左に赤いザクのアクションポーズの問い合わせ写真、右に候補 A から E の製品が各 3 方向のカタログ写真で並ぶ。" style="width:800px; height:429px; object-fit:contain">
+      <p class="small">型番特定の問題シートの例。左が問い合わせ写真、右が検索で絞った候補（各 3 方向）。</p>
+    </div>
+    <div class="col" style="gap:22px">
+      <div class="item"><p class="strong">型番特定は 120 問</p><p class="small">登録済み 100 問とカタログ外 20 問。候補は 3〜10 件。</p></div>
+      <div class="item"><p class="strong">部品特定は 100 問</p><p class="small">登録済み 80 問とカタログ外 20 問。候補は 5 件。</p></div>
+      <div class="item"><p class="strong">回答は 3 項目</p><p class="small">候補の記号、カタログ内かどうか、確信度（0〜1）。</p></div>
+      <div class="item"><p class="strong">基準はベクトル検索のみ</p><p class="small">型番 86.0%、部品 80.0%。判定モデルはこの上積みを狙う。</p></div>
+    </div>
+  </div>
+  <p class="foot">判定モデルには 1 回に 25〜30 問をまとめて渡した。カタログは 100 製品と 80 部品</p>
+</section>

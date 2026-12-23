@@ -1,0 +1,20 @@
+<section id="significance" lang="ja" class="s">
+  <p class="eyebrow">04　追加検証</p>
+  <h2 class="title">統計: 偶然で説明できないのは Opus 5.6 の差だけ</h2>
+  <div class="ci">
+    <div class="ci-head"><p class="hd" style="width:240px">判定モデル</p><p class="hd" style="width:300px">正解率（95% 信頼区間）</p><p class="hd" style="width:640px">50% から 100% の範囲。縦線は検索のみの 86.0%</p><p class="hd" style="width:200px">直した / 壊した</p><p class="hd" style="width:120px">p 値</p></div>
+    <div class="ci-row"><p class="lab-lb" style="width:240px">Opus 5.6</p><p class="val-b" style="width:300px">94.0%（87.5〜97.2）</p><div class="ci-track"><div style="width:480px; height:10px; flex:none"></div><div class="ci-seg-t" style="width:79px"></div><div class="ci-dot-t"></div><div class="ci-seg-t" style="width:37px"></div></div><p class="val-b" style="width:200px">9 問 / 1 問</p><p class="val-b" style="width:120px">0.021</p></div>
+    <div class="ci-row"><p class="lab-l" style="width:240px">Fable 5.2</p><p class="val" style="width:300px">87.0%（79.0〜92.2）</p><div class="ci-track"><div style="width:371px; height:10px; flex:none"></div><div class="ci-seg" style="width:98px"></div><div class="ci-dot"></div><div class="ci-seg" style="width:63px"></div></div><p class="val" style="width:200px">7 問 / 6 問</p><p class="val" style="width:120px">1.00</p></div>
+    <div class="ci-row"><p class="lab-l" style="width:240px">Gemini 4 Carbon</p><p class="val" style="width:300px">87.0%（79.0〜92.2）</p><div class="ci-track"><div style="width:371px; height:10px; flex:none"></div><div class="ci-seg" style="width:98px"></div><div class="ci-dot"></div><div class="ci-seg" style="width:63px"></div></div><p class="val" style="width:200px">8 問 / 7 問</p><p class="val" style="width:120px">1.00</p></div>
+    <div class="ci-row"><p class="lab-l" style="width:240px">Sonnet 5.6</p><p class="val" style="width:300px">86.0%（77.9〜91.5）</p><div class="ci-track"><div style="width:357px; height:10px; flex:none"></div><div class="ci-seg" style="width:100px"></div><div class="ci-dot"></div><div class="ci-seg" style="width:66px"></div></div><p class="val" style="width:200px">8 問 / 8 問</p><p class="val" style="width:120px">1.00</p></div>
+    <div class="ci-row"><p class="lab-l" style="width:240px">Gemini 4 Neon</p><p class="val" style="width:300px">85.0%（76.7〜90.7）</p><div class="ci-track"><div style="width:342px; height:10px; flex:none"></div><div class="ci-seg" style="width:102px"></div><div class="ci-dot"></div><div class="ci-seg" style="width:69px"></div></div><p class="val" style="width:200px">6 問 / 7 問</p><p class="val" style="width:120px">1.00</p></div>
+    <div class="ci-row"><p class="lab-l" style="width:240px">Haiku 5.5</p><p class="val" style="width:300px">63.0%（53.2〜71.8）</p><div class="ci-track"><div style="width:41px; height:10px; flex:none"></div><div class="ci-seg" style="width:121px"></div><div class="ci-dot"></div><div class="ci-seg" style="width:109px"></div></div><p class="val" style="width:200px">4 問 / 27 問</p><p class="val" style="width:120px">0.001 未満</p></div>
+    <div class="ci-ref" style="left:1041px; top:46px; height:348px"></div>
+  </div>
+  <div class="gap"></div>
+  <div class="grid2">
+    <div class="q-a"><p class="strong">基準を有意に上回ったのは Opus 5.6 だけ</p><p class="small">検索のみに対して 9 問を直し、壊したのは 1 問。ほかの上位モデルは直した数と壊した数がほぼ同じだった。</p></div>
+    <div class="q"><p class="strong">モデル同士を直接比べても同じ</p><p class="small">Opus だけが正解した問題は Fable に対して 7 問、逆は 0 問（p=0.016）。Carbon に対しても 7 問 対 0 問。</p></div>
+  </div>
+  <p class="foot">型番特定、登録済み 100 問。信頼区間は Wilson 法、p 値は検索のみとの対応あり比較（McNemar の正確検定）</p>
+</section>

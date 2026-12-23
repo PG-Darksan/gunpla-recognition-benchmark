@@ -1,0 +1,143 @@
+{
+ "model": "claude-fable-5-2",
+ "served_model": [
+  "claude-fable-5-2"
+ ],
+ "batch": 1,
+ "elapsed_sec": 197.0,
+ "usage": {
+  "api_calls": 3,
+  "input": 6,
+  "cache_write": 49833,
+  "cache_read": 165685,
+  "output": 18423,
+  "thinking": 15080
+ },
+ "answers": {
+  "P001": {
+   "best": "A",
+   "in_catalog": true,
+   "confidence": 0.8
+  },
+  "P002": {
+   "best": "E",
+   "in_catalog": true,
+   "confidence": 0.92
+  },
+  "P003": {
+   "best": "C",
+   "in_catalog": true,
+   "confidence": 0.96
+  },
+  "P004": {
+   "best": "D",
+   "in_catalog": true,
+   "confidence": 0.92
+  },
+  "P005": {
+   "best": "D",
+   "in_catalog": true,
+   "confidence": 0.92
+  },
+  "P006": {
+   "best": "B",
+   "in_catalog": true,
+   "confidence": 0.96
+  },
+  "P007": {
+   "best": "D",
+   "in_catalog": true,
+   "confidence": 0.6
+  },
+  "P008": {
+   "best": "A",
+   "in_catalog": true,
+   "confidence": 0.94
+  },
+  "P009": {
+   "best": "C",
+   "in_catalog": true,
+   "confidence": 0.93
+  },
+  "P010": {
+   "best": "A",
+   "in_catalog": true,
+   "confidence": 0.94
+  },
+  "P011": {
+   "best": "E",
+   "in_catalog": true,
+   "confidence": 0.96
+  },
+  "P012": {
+   "best": "A",
+   "in_catalog": true,
+   "confidence": 0.94
+  },
+  "P013": {
+   "best": "B",
+   "in_catalog": true,
+   "confidence": 0.88
+  },
+  "P014": {
+   "best": "C",
+   "in_catalog": false,
+   "confidence": 0.12
+  },
+  "P015": {
+   "best": "C",
+   "in_catalog": true,
+   "confidence": 0.86
+  },
+  "P016": {
+   "best": "D",
+   "in_catalog": false,
+   "confidence": 0.2
+  },
+  "P017": {
+   "best": "C",
+   "in_catalog": true,
+   "confidence": 0.9
+  },
+  "P018": {
+   "best": "C",
+   "in_catalog": true,
+   "confidence": 0.82
+  },
+  "P019": {
+   "best": "A",
+   "in_catalog": true,
+   "confidence": 0.96
+  },
+  "P020": {
+   "best": "A",
+   "in_catalog": true,
+   "confidence": 0.74
+  },
+  "P021": {
+   "best": "D",
+   "in_catalog": false,
+   "confidence": 0.08
+  },
+  "P022": {
+   "best": "D",
+   "in_catalog": true,
+   "confidence": 0.85
+  },
+  "P023": {
+   "best": "A",
+   "in_catalog": true,
+   "confidence": 0.94
+  },
+  "P024": {
+   "best": "C",
+   "in_catalog": false,
+   "confidence": 0.1
+  },
+  "P025": {
+   "best": "C",
+   "in_catalog": false,
+   "confidence": 0.15
+  }
+ }
+}

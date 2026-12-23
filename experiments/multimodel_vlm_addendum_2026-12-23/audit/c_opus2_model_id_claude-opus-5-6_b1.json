@@ -1,0 +1,43 @@
+{
+ "label": "c_opus2_model_id_claude-opus-5-6_b1",
+ "agent": "a5a8e3e495223159f",
+ "models": {
+  "claude-opus-5-6": 34
+ },
+ "elapsed_sec": 50.1,
+ "n_read": 31,
+ "n_sheet_reads": 30,
+ "n_unique_sheets": 30,
+ "bad_reads": [],
+ "writes": [
+  "/tmp/claude-0/s/797606073521/scratchpad/blindroom/c_opus2/out/model_id/opus_b1.json"
+ ],
+ "other_tools": [
+  [
+   "SubagentHandback",
+   "{\"message\": \"done\"}"
+  ]
+ ],
+ "usage": {
+  "api_calls": 4,
+  "input": 8,
+  "cache_write": 68473,
+  "cache_read": 276319,
+  "output": 5552,
+  "thinking": 1537
+ },
+ "attachments": {
+  "deferred_tools_delta": 1,
+  "environment": 1,
+  "model": 1,
+  "skill_listing": 1,
+  "session_context": 1,
+  "date": 1,
+  "critical_system_reminder": 1,
+  "credential_org": 1,
+  "remote_session_change": 1,
+  "prompt_snapshot": 2,
+  "mcp_instructions_delta": 1,
+  "auto_mode": 1
+ }
+}

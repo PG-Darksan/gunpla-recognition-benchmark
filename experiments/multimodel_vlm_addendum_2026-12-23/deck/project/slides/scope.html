@@ -1,0 +1,24 @@
+<section id="scope" lang="ja" class="s">
+  <p class="eyebrow">02　検証の進め方</p>
+  <h2 class="title">問い: 最上位モデルを足せば、精度はまだ伸びるのか</h2>
+  <p class="body" style="width:1500px">これまでの比較（9 モデル）では Gemini 4 Carbon が 87.0% で首位だった。ただしベクトル検索のみの 86.0% との差は 1 ポイントで、統計的な差はない。Fable は未計測のまま残っていた。</p>
+  <div class="gap"></div>
+  <div class="grid3">
+    <div class="q">
+      <p class="mid-a">1</p>
+      <p class="strong">Fable 5.2 は首位を超えるか</p>
+      <p class="body">既存 9 モデルと同じ 220 問、同じ採点器で本計測する。</p>
+    </div>
+    <div class="q">
+      <p class="mid-a">2</p>
+      <p class="strong">その結果は信用できるか</p>
+      <p class="body">採点器の再現、作業記録の監査、候補を並び替えた再実行で確かめる。</p>
+    </div>
+    <div class="q">
+      <p class="mid-a">3</p>
+      <p class="strong">実運用では何を使うべきか</p>
+      <p class="body">同じ環境で Opus・Sonnet・Haiku を測り、候補なしの条件と費用も比べる。</p>
+    </div>
+  </div>
+  <p class="foot">正解率は型番特定（登録済み 100 問）の値</p>
+</section>
