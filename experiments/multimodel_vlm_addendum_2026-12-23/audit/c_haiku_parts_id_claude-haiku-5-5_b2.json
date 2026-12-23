@@ -1,0 +1,44 @@
+{
+ "label": "c_haiku_parts_id_claude-haiku-5-5_b2",
+ "agent": "a8a6eb24d9ed5837c",
+ "models": {
+  "claude-haiku-5-5": 31
+ },
+ "elapsed_sec": 58.6,
+ "n_read": 26,
+ "n_sheet_reads": 25,
+ "n_unique_sheets": 25,
+ "bad_reads": [],
+ "writes": [
+  "/tmp/claude-0/s/797606073521/scratchpad/blindroom/c_haiku/out/parts_id/haiku_b2.json"
+ ],
+ "other_tools": [
+  [
+   "SubagentHandback",
+   "{\"message\": \"done\"}"
+  ]
+ ],
+ "usage": {
+  "api_calls": 4,
+  "input": 8,
+  "cache_write": 105526,
+  "cache_read": 216360,
+  "output": 12142,
+  "thinking": 8716
+ },
+ "attachments": {
+  "deferred_tools_delta": 1,
+  "environment": 1,
+  "model": 1,
+  "skill_listing": 1,
+  "session_context": 1,
+  "date": 1,
+  "critical_system_reminder": 1,
+  "credential_org": 1,
+  "remote_session_change": 1,
+  "prompt_snapshot": 2,
+  "mcp_instructions_delta": 1,
+  "auto_mode": 1,
+  "total_tokens_reminder": 3
+ }
+}

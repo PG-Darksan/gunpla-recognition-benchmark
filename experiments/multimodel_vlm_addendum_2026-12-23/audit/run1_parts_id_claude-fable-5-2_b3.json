@@ -1,0 +1,43 @@
+{
+ "label": "run1_parts_id_claude-fable-5-2_b3",
+ "agent": "a5357e4f4921b3345",
+ "models": {
+  "claude-fable-5-2": 44
+ },
+ "elapsed_sec": 1071.8,
+ "n_read": 37,
+ "n_sheet_reads": 36,
+ "n_unique_sheets": 25,
+ "bad_reads": [],
+ "writes": [
+  "/tmp/claude-0/s/797606073521/scratchpad/blindroom/run1/out/parts_id/fable_b3.json"
+ ],
+ "other_tools": [
+  [
+   "SubagentHandback",
+   "{\"message\": \"done\"}"
+  ]
+ ],
+ "usage": {
+  "api_calls": 6,
+  "input": 12,
+  "cache_write": 260265,
+  "cache_read": 420844,
+  "output": 92397,
+  "thinking": 88052
+ },
+ "attachments": {
+  "queued_command": 1,
+  "deferred_tools_delta": 1,
+  "environment": 1,
+  "model": 1,
+  "skill_listing": 1,
+  "session_context": 1,
+  "date": 1,
+  "credential_org": 1,
+  "remote_session_change": 1,
+  "prompt_snapshot": 2,
+  "mcp_instructions_delta": 1,
+  "auto_mode": 1
+ }
+}

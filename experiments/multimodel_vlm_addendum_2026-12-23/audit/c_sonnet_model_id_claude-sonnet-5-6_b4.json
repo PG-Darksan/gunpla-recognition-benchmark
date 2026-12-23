@@ -1,0 +1,43 @@
+{
+ "label": "c_sonnet_model_id_claude-sonnet-5-6_b4",
+ "agent": "a424be3350e97f666",
+ "models": {
+  "claude-sonnet-5-6": 34
+ },
+ "elapsed_sec": 37.6,
+ "n_read": 31,
+ "n_sheet_reads": 30,
+ "n_unique_sheets": 30,
+ "bad_reads": [],
+ "writes": [
+  "/tmp/claude-0/s/797606073521/scratchpad/blindroom/c_sonnet/out/model_id/sonnet_b4.json"
+ ],
+ "other_tools": [
+  [
+   "SubagentHandback",
+   "{\"message\": \"done\"}"
+  ]
+ ],
+ "usage": {
+  "api_calls": 4,
+  "input": 8,
+  "cache_write": 114007,
+  "cache_read": 229241,
+  "output": 6055,
+  "thinking": 2004
+ },
+ "attachments": {
+  "deferred_tools_delta": 1,
+  "environment": 1,
+  "model": 1,
+  "skill_listing": 1,
+  "session_context": 1,
+  "date": 1,
+  "critical_system_reminder": 1,
+  "credential_org": 1,
+  "remote_session_change": 1,
+  "prompt_snapshot": 2,
+  "mcp_instructions_delta": 1,
+  "auto_mode": 1
+ }
+}

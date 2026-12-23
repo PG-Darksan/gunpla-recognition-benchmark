@@ -1,0 +1,23 @@
+<section id="zeroshot" lang="ja" class="s">
+  <p class="eyebrow">04　追加検証</p>
+  <h2 class="title">候補なし: 写真と製品名だけでも Opus は 84% 当てた</h2>
+  <div class="cols">
+    <div style="flex:1; display:flex; flex-direction:column; gap:28px">
+      <p class="strong">型番特定の正解率（登録済み 100 問）</p>
+      <div class="chart-l">
+      <div class="row-l"><p class="lab-lb">Opus 5.6　候補あり</p><div class="bl-t" style="width:658px"></div><p class="val-b">94.0%</p></div>
+      <div class="row-l"><p class="lab-lb">Opus 5.6　候補なし</p><div class="bl-to" style="width:588px"></div><p class="val-b">84.0%</p></div>
+      <div class="row-l"><p class="lab-l">Fable 5.2　候補あり</p><div class="bl-f" style="width:609px"></div><p class="val">87.0%</p></div>
+      <div class="row-l"><p class="lab-l">Fable 5.2　候補なし</p><div class="bl-fo" style="width:553px"></div><p class="val">79.0%</p></div>
+      <div class="row-l"><p class="lab-l">ベクトル検索のみ</p><div class="bl-o" style="width:602px"></div><p class="val">86.0%</p></div>
+      </div>
+      <p class="small">候補なしでは、写真 1 枚と登録 100 製品の名前一覧だけを渡した。候補の画像は見せていない。塗りの棒が候補あり、枠だけの棒が候補なし。</p>
+    </div>
+    <div class="side">
+      <div class="kpi"><p class="mid">−10 pt</p><p class="small">候補を外したときの Opus の低下。Fable は −8 pt。検索で候補を絞る工程は引き続き必要。</p></div>
+      <div class="kpi"><p class="mid">92%</p><p class="small">候補なしの Opus が機体まで当てた割合。誤りの半分（8 問）はグレード違い。</p></div>
+      <div class="kpi"><p class="mid">2 / 4</p><p class="small">検索が取りこぼした 4 問のうち、Opus が候補なしで当てた数。</p></div>
+    </div>
+  </div>
+  <p class="foot">候補なしの検証は今回新設。カタログ外 20 問の見抜きは Opus 19 / 20、Fable 14 / 20</p>
+</section>

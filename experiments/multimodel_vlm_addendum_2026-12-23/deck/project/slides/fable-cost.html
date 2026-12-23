@@ -1,0 +1,23 @@
+<section id="fable-cost" lang="ja" class="s">
+  <p class="eyebrow">03　Fable 5.2 の結果</p>
+  <h2 class="title">費用: Fable は 1 問 約 11 円、Carbon の 4.6 倍かかる</h2>
+  <div class="cols">
+    <div style="flex:1; display:flex; flex-direction:column; gap:28px">
+      <p class="strong">1 問あたりの API 費用（型番特定、毎回呼び出す場合）</p>
+      <div class="chart-l">
+      <div class="row-l"><p class="lab-lb">Claude Fable 5.2</p><div class="bl-f" style="width:628px"></div><p class="val-b">約 11.21 円　正解率 87.0%</p></div>
+      <div class="row-l"><p class="lab-l">Gemini 4 Carbon</p><div class="bl" style="width:138px"></div><p class="val">約 2.46 円　正解率 87.0%</p></div>
+      <div class="row-l"><p class="lab-l">Gemini 4 Neon</p><div class="bl" style="width:91px"></div><p class="val">約 1.62 円　正解率 85.0%</p></div>
+      <div class="row-l"><p class="lab-l">Claude Opus 5.5</p><div class="bl" style="width:87px"></div><p class="val">約 1.56 円　正解率 78.0%</p></div>
+      <div class="row-l"><p class="lab-l">Claude Sonnet 5.5</p><div class="bl" style="width:43px"></div><p class="val">約 0.77 円　正解率 78.0%</p></div>
+      <div class="row-l"><p class="lab-l">Gemini 4 Hydrogen</p><div class="bl" style="width:39px"></div><p class="val">約 0.70 円　正解率 83.0%</p></div>
+      <div class="row-l"><p class="lab-l">Gemini 3.8 Flash</p><div class="bl" style="width:20px"></div><p class="val">約 0.36 円　正解率 83.0%</p></div>
+      </div>
+    </div>
+    <div class="side">
+      <div class="kpi"><p class="mid">約 9 割</p><p class="small">Fable の出力のうち思考が占める割合。1 問あたり 1,468 トークンのうち 1,329。</p></div>
+      <div class="kpi"><p class="mid">16.4 秒</p><p class="small">1 問あたりの所要時間。Carbon は 27.9 秒。</p></div>
+    </div>
+  </div>
+  <p class="foot">費用 = 入力 2,000 トークン（仮定）+ 実測の出力トークンを公開単価で換算、150 円/ドル</p>
+</section>

@@ -1,0 +1,19 @@
+<section id="lineup" lang="ja" class="s">
+  <p class="eyebrow">04　追加検証</p>
+  <h2 class="title">同じ環境の 4 機種: 精度は Opus、割安なのは Sonnet</h2>
+  <table class="tbl-l">
+    <tr><th style="width:444px">判定モデル</th><th style="width:190px; text-align:right">型番特定</th><th style="width:190px; text-align:right">部品特定</th><th class="nw" style="width:340px; text-align:right">カタログ外の見抜き</th><th style="width:280px; text-align:right">費用 / 問</th><th style="width:220px; text-align:right">時間 / 問</th></tr>
+    <tr><td>Claude Haiku 5.5</td><td>63.0%</td><td>76.2%</td><td>7 / 20</td><td>約 0.07 円</td><td>2.6 秒</td></tr>
+    <tr><td>Claude Sonnet 5.6</td><td>86.0%</td><td>86.2%</td><td>17 / 20</td><td>約 0.90 円</td><td>1.2 秒</td></tr>
+    <tr class="r-hl"><td>Claude Opus 5.6</td><td>94.0%</td><td>87.5%</td><td>20 / 20</td><td>約 1.73 円</td><td>1.5 秒</td></tr>
+    <tr><td>Claude Fable 5.2</td><td>87.0%</td><td>87.5%</td><td>17 / 20</td><td>約 11.21 円</td><td>16.4 秒</td></tr>
+    <tr><td>ベクトル検索のみ（基準）</td><td>86.0%</td><td>80.0%</td><td>—</td><td>—</td><td>—</td></tr>
+  </table>
+  <div class="gap"></div>
+  <div class="grid3">
+    <div class="q"><p class="strong">Haiku 5.5 は基準を下回る</p><p class="small">型番特定は 63.0%。4 問を直し、27 問を壊した。</p></div>
+    <div class="q"><p class="strong">Sonnet 5.6 は割安</p><p class="small">Fable とほぼ同じ精度で、費用は約 13 分の 1。</p></div>
+    <div class="q-a"><p class="strong">Opus 5.6 が最良</p><p class="small">精度と見抜きがともに最高。費用は Fable の約 6 分の 1。</p></div>
+  </div>
+  <p class="foot">費用と時間は型番特定の値。時間は 25〜30 問をまとめて処理した実測を問題数で割った値</p>
+</section>

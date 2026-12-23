@@ -1,0 +1,28 @@
+<section id="integrity" lang="ja" class="s">
+  <p class="eyebrow">02　検証の進め方</p>
+  <h2 class="title">信頼性: 正解は見せず、採点器は過去結果の再現で確かめた</h2>
+  <div class="grid3">
+    <div class="q">
+      <p class="mid">不一致 0</p>
+      <p class="strong">採点器の再現</p>
+      <p class="small">採点キーを作り直し、既存 9 モデル × 2 課題の公開値をすべて再現した。</p>
+    </div>
+    <div class="q">
+      <p class="mid">56 バッチ</p>
+      <p class="strong">作業記録の全数監査</p>
+      <p class="small">判定役が読んだのは問題文と画像だけ。使った道具は「読む」「書く」と完了報告だけだった。</p>
+    </div>
+    <div class="q">
+      <p class="mid">1,560 判定</p>
+      <p class="strong">今回追加した判定</p>
+      <p class="small">4 機種の本計測に加え、Fable と Opus は並び替え再実行と候補なしの検証も行った。</p>
+    </div>
+  </div>
+  <div class="gap"></div>
+  <div class="grid3">
+    <div class="q"><p class="strong">隔離した作業場所</p><p class="small">判定役は毎回まっさらな状態で起動し、正解キーのないフォルダで問題文と画像だけを読んだ。</p></div>
+    <div class="q"><p class="strong">正解キーへの接触なし</p><p class="small">Opus 5.6 の作業記録を正解キーに関わる文字列で検索し、該当がないことを確認した。</p></div>
+    <div class="q"><p class="strong">過去の回答の写しではない</p><p class="small">Opus 5.6 と Gemini 4 Carbon は部品特定で同じ問題を正解したが、回答・判定・確信度がすべて一致したのは 100 問中 5 問だった。</p></div>
+  </div>
+  <p class="foot">監査は判定役の作業記録から、応答したモデル名、読んだファイル、使った道具を機械的に照合した</p>
+</section>

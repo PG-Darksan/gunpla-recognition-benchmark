@@ -1,0 +1,2862 @@
+{
+ "P001": {
+  "kind": "known",
+  "true_id": "P61",
+  "kit_code": "K023",
+  "kit_name": "HGCE エールストライクガンダム",
+  "part_code": "B1-5",
+  "name_jp": "腹部コアアーマー（赤）",
+  "category": "armor_color",
+  "color_group": "red",
+  "primary_tier": "P-T1",
+  "p5_top1_id": "P61",
+  "p5_margin": 0.0363,
+  "candidates_raw": [
+   "P61",
+   "P62",
+   "P45",
+   "P51",
+   "P54"
+  ],
+  "letter_map": {
+   "A": "P61",
+   "B": "P45",
+   "C": "P54",
+   "D": "P51",
+   "E": "P62"
+  },
+  "gt_letter": "A",
+  "batch": 1
+ },
+ "P002": {
+  "kind": "known",
+  "true_id": "P54",
+  "kit_code": "K032",
+  "kit_name": "HG ガンダムエアリアル",
+  "part_code": "C31",
+  "name_jp": "バックパック内部ベース",
+  "category": "frame_gray",
+  "color_group": "gray",
+  "primary_tier": "P-T3",
+  "p5_top1_id": "P75",
+  "p5_margin": 0.006,
+  "candidates_raw": [
+   "P75",
+   "P33",
+   "P54",
+   "P01",
+   "P63"
+  ],
+  "letter_map": {
+   "A": "P75",
+   "B": "P01",
+   "C": "P33",
+   "D": "P63",
+   "E": "P54"
+  },
+  "gt_letter": "E",
+  "batch": 1
+ },
+ "P003": {
+  "kind": "known",
+  "true_id": "P45",
+  "kit_code": "K032",
+  "kit_name": "HG ガンダムエアリアル",
+  "part_code": "A26",
+  "name_jp": "腰部リングフレーム（赤）",
+  "category": "armor_color",
+  "color_group": "red",
+  "primary_tier": "P-T3",
+  "p5_top1_id": "P45",
+  "p5_margin": 0.1017,
+  "candidates_raw": [
+   "P45",
+   "P61",
+   "P62",
+   "P51",
+   "P54"
+  ],
+  "letter_map": {
+   "A": "P51",
+   "B": "P61",
+   "C": "P45",
+   "D": "P62",
+   "E": "P54"
+  },
+  "gt_letter": "C",
+  "batch": 1
+ },
+ "P004": {
+  "kind": "known",
+  "true_id": "P23",
+  "kit_code": "K007",
+  "kit_name": "HGUC シャア専用ザクII (REVIVE)",
+  "part_code": "A14",
+  "name_jp": "頭部動力パイプ（朱赤）",
+  "category": "armor_color",
+  "color_group": "orange",
+  "primary_tier": "P-T2",
+  "p5_top1_id": "P23",
+  "p5_margin": 0.0089,
+  "candidates_raw": [
+   "P23",
+   "P25",
+   "P42",
+   "P47",
+   "P46"
+  ],
+  "letter_map": {
+   "A": "P25",
+   "B": "P42",
+   "C": "P47",
+   "D": "P23",
+   "E": "P46"
+  },
+  "gt_letter": "D",
+  "batch": 1
+ },
+ "P005": {
+  "kind": "known",
+  "true_id": "P06",
+  "kit_code": "K001",
+  "kit_name": "HGUC RX-78-2 ガンダム (REVIVE)",
+  "part_code": "B2",
+  "name_jp": "フロントスカート装甲（白）",
+  "category": "armor_white",
+  "color_group": "white",
+  "primary_tier": "P-T3",
+  "p5_top1_id": "P06",
+  "p5_margin": 0.0003,
+  "candidates_raw": [
+   "P06",
+   "P07",
+   "P66",
+   "P63",
+   "P64"
+  ],
+  "letter_map": {
+   "A": "P64",
+   "B": "P07",
+   "C": "P63",
+   "D": "P06",
+   "E": "P66"
+  },
+  "gt_letter": "D",
+  "batch": 1
+ },
+ "P006": {
+  "kind": "known",
+  "true_id": "P57",
+  "kit_code": "K032",
+  "kit_name": "HG ガンダムエアリアル",
+  "part_code": "A12",
+  "name_jp": "シールド中央ビット装甲（青）",
+  "category": "weapon_equip",
+  "color_group": "blue",
+  "primary_tier": "P-T3",
+  "p5_top1_id": "P57",
+  "p5_margin": 0.0943,
+  "candidates_raw": [
+   "P57",
+   "P42",
+   "P64",
+   "P54",
+   "P51"
+  ],
+  "letter_map": {
+   "A": "P64",
+   "B": "P57",
+   "C": "P42",
+   "D": "P51",
+   "E": "P54"
+  },
+  "gt_letter": "B",
+  "batch": 1
+ },
+ "P007": {
+  "kind": "known",
+  "true_id": "P72",
+  "kit_code": "K023",
+  "kit_name": "HGCE エールストライクガンダム",
+  "part_code": "C14",
+  "name_jp": "胴体コア内部フレーム",
+  "category": "frame_gray",
+  "color_group": "gray",
+  "primary_tier": "P-T3",
+  "p5_top1_id": "P75",
+  "p5_margin": 0.0175,
+  "candidates_raw": [
+   "P75",
+   "P69",
+   "P72",
+   "P51",
+   "P54"
+  ],
+  "letter_map": {
+   "A": "P51",
+   "B": "P75",
+   "C": "P54",
+   "D": "P72",
+   "E": "P69"
+  },
+  "gt_letter": "D",
+  "batch": 1
+ },
+ "P008": {
+  "kind": "unknown",
+  "true_id": "UP01",
+  "kit_name": "RG RX-78-2 ガンダム Ver.2.0",
+  "name_jp": "RG シールド前面装甲（赤）",
+  "difficulty": "HARD_UNK",
+  "primary_tier": "P-T1",
+  "closest_part_id": "P16",
+  "p5_top1_id": "P16",
+  "p5_margin": 0.0898,
+  "candidates_raw": [
+   "P16",
+   "P54",
+   "P51",
+   "P47",
+   "P46"
+  ],
+  "letter_map": {
+   "A": "P16",
+   "B": "P54",
+   "C": "P47",
+   "D": "P46",
+   "E": "P51"
+  },
+  "gt_letter": null,
+  "batch": 1
+ },
+ "P009": {
+  "kind": "known",
+  "true_id": "P21",
+  "kit_code": "K007",
+  "kit_name": "HGUC シャア専用ザクII (REVIVE)",
+  "part_code": "A8",
+  "name_jp": "フロント腰部スカート（暗赤）",
+  "category": "armor_color",
+  "color_group": "red",
+  "primary_tier": "P-T3",
+  "p5_top1_id": "P21",
+  "p5_margin": 0.0706,
+  "candidates_raw": [
+   "P21",
+   "P22",
+   "P63",
+   "P54",
+   "P51"
+  ],
+  "letter_map": {
+   "A": "P51",
+   "B": "P54",
+   "C": "P21",
+   "D": "P63",
+   "E": "P22"
+  },
+  "gt_letter": "C",
+  "batch": 1
+ },
+ "P010": {
+  "kind": "known",
+  "true_id": "P16",
+  "kit_code": "K001",
+  "kit_name": "HGUC RX-78-2 ガンダム (REVIVE)",
+  "part_code": "A15",
+  "name_jp": "シールド前面装甲（赤）",
+  "category": "weapon_equip",
+  "color_group": "red",
+  "primary_tier": "P-T1",
+  "p5_top1_id": "P16",
+  "p5_margin": 0.1336,
+  "candidates_raw": [
+   "P16",
+   "P77",
+   "P22",
+   "P54",
+   "P51"
+  ],
+  "letter_map": {
+   "A": "P16",
+   "B": "P77",
+   "C": "P22",
+   "D": "P51",
+   "E": "P54"
+  },
+  "gt_letter": "A",
+  "batch": 1
+ },
+ "P011": {
+  "kind": "known",
+  "true_id": "P59",
+  "kit_code": "K032",
+  "kit_name": "HG ガンダムエアリアル",
+  "part_code": "C29",
+  "name_jp": "ビーム・ライフル本体（左）",
+  "category": "weapon_equip",
+  "color_group": "gray",
+  "primary_tier": "P-T2",
+  "p5_top1_id": "P59",
+  "p5_margin": 0.1209,
+  "candidates_raw": [
+   "P59",
+   "P20",
+   "P79",
+   "P54",
+   "P51"
+  ],
+  "letter_map": {
+   "A": "P79",
+   "B": "P51",
+   "C": "P20",
+   "D": "P54",
+   "E": "P59"
+  },
+  "gt_letter": "E",
+  "batch": 1
+ },
+ "P012": {
+  "kind": "known",
+  "true_id": "P56",
+  "kit_code": "K032",
+  "kit_name": "HG ガンダムエアリアル",
+  "part_code": "A10",
+  "name_jp": "バックパック外装（青）",
+  "category": "weapon_equip",
+  "color_group": "blue",
+  "primary_tier": "P-T2",
+  "p5_top1_id": "P56",
+  "p5_margin": 0.0428,
+  "candidates_raw": [
+   "P56",
+   "P42",
+   "P63",
+   "P51",
+   "P54"
+  ],
+  "letter_map": {
+   "A": "P56",
+   "B": "P51",
+   "C": "P54",
+   "D": "P63",
+   "E": "P42"
+  },
+  "gt_letter": "A",
+  "batch": 1
+ },
+ "P013": {
+  "kind": "known",
+  "true_id": "P29",
+  "kit_code": "K007",
+  "kit_name": "HGUC シャア専用ザクII (REVIVE)",
+  "part_code": "B1-17",
+  "name_jp": "ふくらはぎ外側装甲（桃赤）",
+  "category": "armor_white",
+  "color_group": "pink",
+  "primary_tier": "P-T2",
+  "p5_top1_id": "P29",
+  "p5_margin": 0.0426,
+  "candidates_raw": [
+   "P29",
+   "P26",
+   "P30",
+   "P54",
+   "P51"
+  ],
+  "letter_map": {
+   "A": "P26",
+   "B": "P29",
+   "C": "P51",
+   "D": "P54",
+   "E": "P30"
+  },
+  "gt_letter": "B",
+  "batch": 1
+ },
+ "P014": {
+  "kind": "unknown",
+  "true_id": "UP08",
+  "kit_name": "HGUC 量産型ザクII (REVIVE)",
+  "name_jp": "量産型 腰部スカート（濃緑）",
+  "difficulty": "HARD_UNK",
+  "primary_tier": "P-T2",
+  "closest_part_id": "P07",
+  "p5_top1_id": "P07",
+  "p5_margin": 0.0022,
+  "candidates_raw": [
+   "P07",
+   "P51",
+   "P54",
+   "P53",
+   "P27"
+  ],
+  "letter_map": {
+   "A": "P07",
+   "B": "P51",
+   "C": "P27",
+   "D": "P53",
+   "E": "P54"
+  },
+  "gt_letter": null,
+  "batch": 1
+ },
+ "P015": {
+  "kind": "known",
+  "true_id": "P62",
+  "kit_code": "K023",
+  "kit_name": "HGCE エールストライクガンダム",
+  "part_code": "B1-6",
+  "name_jp": "足裏ソール装甲（赤）",
+  "category": "armor_color",
+  "color_group": "red",
+  "primary_tier": "P-T2",
+  "p5_top1_id": "P62",
+  "p5_margin": 0.0529,
+  "candidates_raw": [
+   "P62",
+   "P77",
+   "P01",
+   "P51",
+   "P54"
+  ],
+  "letter_map": {
+   "A": "P01",
+   "B": "P54",
+   "C": "P62",
+   "D": "P77",
+   "E": "P51"
+  },
+  "gt_letter": "C",
+  "batch": 1
+ },
+ "P016": {
+  "kind": "unknown",
+  "true_id": "UP15",
+  "kit_name": "HGUC グフ (REVIVE)",
+  "name_jp": "グフ ふくらはぎ外装（青）",
+  "difficulty": "EASY_UNK",
+  "primary_tier": "P-T3",
+  "closest_part_id": "P02",
+  "p5_top1_id": "P02",
+  "p5_margin": 0.0152,
+  "candidates_raw": [
+   "P02",
+   "P63",
+   "P54",
+   "P01",
+   "P51"
+  ],
+  "letter_map": {
+   "A": "P51",
+   "B": "P01",
+   "C": "P54",
+   "D": "P02",
+   "E": "P63"
+  },
+  "gt_letter": null,
+  "batch": 1
+ },
+ "P017": {
+  "kind": "known",
+  "true_id": "P49",
+  "kit_code": "K032",
+  "kit_name": "HG ガンダムエアリアル",
+  "part_code": "B2-30",
+  "name_jp": "ふくらはぎ外装（白）",
+  "category": "armor_white",
+  "color_group": "white",
+  "primary_tier": "P-T1",
+  "p5_top1_id": "P47",
+  "p5_margin": 0.0011,
+  "candidates_raw": [
+   "P47",
+   "P49",
+   "P46",
+   "P23",
+   "P25"
+  ],
+  "letter_map": {
+   "A": "P23",
+   "B": "P46",
+   "C": "P49",
+   "D": "P47",
+   "E": "P25"
+  },
+  "gt_letter": "C",
+  "batch": 1
+ },
+ "P018": {
+  "kind": "known",
+  "true_id": "P38",
+  "kit_code": "K007",
+  "kit_name": "HGUC シャア専用ザクII (REVIVE)",
+  "part_code": "E1",
+  "name_jp": "ザク・バズーカ砲身（上）",
+  "category": "weapon_equip",
+  "color_group": "gray",
+  "primary_tier": "P-T2",
+  "p5_top1_id": "P38",
+  "p5_margin": 0.067,
+  "candidates_raw": [
+   "P38",
+   "P12",
+   "P32",
+   "P54",
+   "P51"
+  ],
+  "letter_map": {
+   "A": "P54",
+   "B": "P12",
+   "C": "P38",
+   "D": "P51",
+   "E": "P32"
+  },
+  "gt_letter": "C",
+  "batch": 1
+ },
+ "P019": {
+  "kind": "known",
+  "true_id": "P52",
+  "kit_code": "K032",
+  "kit_name": "HG ガンダムエアリアル",
+  "part_code": "C20",
+  "name_jp": "膝関節メインフレーム",
+  "category": "frame_gray",
+  "color_group": "gray",
+  "primary_tier": "P-T1",
+  "p5_top1_id": "P52",
+  "p5_margin": 0.0544,
+  "candidates_raw": [
+   "P52",
+   "P54",
+   "P15",
+   "P51",
+   "P47"
+  ],
+  "letter_map": {
+   "A": "P52",
+   "B": "P54",
+   "C": "P47",
+   "D": "P15",
+   "E": "P51"
+  },
+  "gt_letter": "A",
+  "batch": 1
+ },
+ "P020": {
+  "kind": "known",
+  "true_id": "P73",
+  "kit_code": "K023",
+  "kit_name": "HGCE エールストライクガンダム",
+  "part_code": "C16",
+  "name_jp": "太もも内部関節プレート",
+  "category": "frame_gray",
+  "color_group": "gray",
+  "primary_tier": "P-T1",
+  "p5_top1_id": "P73",
+  "p5_margin": 0.0078,
+  "candidates_raw": [
+   "P73",
+   "P74",
+   "P33",
+   "P51",
+   "P54"
+  ],
+  "letter_map": {
+   "A": "P73",
+   "B": "P54",
+   "C": "P33",
+   "D": "P74",
+   "E": "P51"
+  },
+  "gt_letter": "A",
+  "batch": 1
+ },
+ "P021": {
+  "kind": "unknown",
+  "true_id": "UP18",
+  "kit_name": "HG ガンダムキャリバーン",
+  "name_jp": "キャリバーン 胸部シェルユニット",
+  "difficulty": "EASY_UNK",
+  "primary_tier": "P-T3",
+  "closest_part_id": "P33",
+  "p5_top1_id": "P33",
+  "p5_margin": 0.0187,
+  "candidates_raw": [
+   "P33",
+   "P63",
+   "P64",
+   "P14",
+   "P03"
+  ],
+  "letter_map": {
+   "A": "P03",
+   "B": "P64",
+   "C": "P63",
+   "D": "P33",
+   "E": "P14"
+  },
+  "gt_letter": null,
+  "batch": 1
+ },
+ "P022": {
+  "kind": "known",
+  "true_id": "P65",
+  "kit_code": "K023",
+  "kit_name": "HGCE エールストライクガンダム",
+  "part_code": "M1-1",
+  "name_jp": "頭部サブアンテナ（黄）",
+  "category": "armor_color",
+  "color_group": "yellow",
+  "primary_tier": "P-T2",
+  "p5_top1_id": "P65",
+  "p5_margin": 0.0348,
+  "candidates_raw": [
+   "P65",
+   "P41",
+   "P17",
+   "P47",
+   "P46"
+  ],
+  "letter_map": {
+   "A": "P47",
+   "B": "P46",
+   "C": "P17",
+   "D": "P65",
+   "E": "P41"
+  },
+  "gt_letter": "D",
+  "batch": 1
+ },
+ "P023": {
+  "kind": "known",
+  "true_id": "P77",
+  "kit_code": "K023",
+  "kit_name": "HGCE エールストライクガンダム",
+  "part_code": "B1-14",
+  "name_jp": "シールド前面装甲（赤）",
+  "category": "weapon_equip",
+  "color_group": "red",
+  "primary_tier": "P-T2",
+  "p5_top1_id": "P77",
+  "p5_margin": 0.0295,
+  "candidates_raw": [
+   "P77",
+   "P61",
+   "P62",
+   "P54",
+   "P51"
+  ],
+  "letter_map": {
+   "A": "P77",
+   "B": "P51",
+   "C": "P54",
+   "D": "P62",
+   "E": "P61"
+  },
+  "gt_letter": "A",
+  "batch": 1
+ },
+ "P024": {
+  "kind": "unknown",
+  "true_id": "UP12",
+  "kit_name": "HGUC グフ (REVIVE)",
+  "name_jp": "グフ ヒート・サーベル刃（橙）",
+  "difficulty": "EASY_UNK",
+  "primary_tier": "P-T3",
+  "closest_part_id": "P65",
+  "p5_top1_id": "P65",
+  "p5_margin": 0.0069,
+  "candidates_raw": [
+   "P65",
+   "P01",
+   "P29",
+   "P05",
+   "P62"
+  ],
+  "letter_map": {
+   "A": "P29",
+   "B": "P62",
+   "C": "P65",
+   "D": "P05",
+   "E": "P01"
+  },
+  "gt_letter": null,
+  "batch": 1
+ },
+ "P025": {
+  "kind": "unknown",
+  "true_id": "UP17",
+  "kit_name": "HG ガンダムキャリバーン",
+  "name_jp": "バリアブルロッドライフル砲身",
+  "difficulty": "EASY_UNK",
+  "primary_tier": "P-T2",
+  "closest_part_id": "P20",
+  "p5_top1_id": "P20",
+  "p5_margin": 0.0089,
+  "candidates_raw": [
+   "P20",
+   "P47",
+   "P23",
+   "P46",
+   "P49"
+  ],
+  "letter_map": {
+   "A": "P47",
+   "B": "P49",
+   "C": "P20",
+   "D": "P46",
+   "E": "P23"
+  },
+  "gt_letter": null,
+  "batch": 1
+ },
+ "P026": {
+  "kind": "known",
+  "true_id": "P58",
+  "kit_code": "K032",
+  "kit_name": "HG ガンダムエアリアル",
+  "part_code": "C27",
+  "name_jp": "エスカッシャン・シールド基部",
+  "category": "weapon_equip",
+  "color_group": "gray",
+  "primary_tier": "P-T1",
+  "p5_top1_id": "P58",
+  "p5_margin": 0.0364,
+  "candidates_raw": [
+   "P58",
+   "P54",
+   "P15",
+   "P51",
+   "P47"
+  ],
+  "letter_map": {
+   "A": "P47",
+   "B": "P58",
+   "C": "P15",
+   "D": "P51",
+   "E": "P54"
+  },
+  "gt_letter": "B",
+  "batch": 2
+ },
+ "P027": {
+  "kind": "known",
+  "true_id": "P55",
+  "kit_code": "K032",
+  "kit_name": "HG ガンダムエアリアル",
+  "part_code": "C9",
+  "name_jp": "肘関節ジョイントフレーム",
+  "category": "frame_gray",
+  "color_group": "gray",
+  "primary_tier": "P-T1",
+  "p5_top1_id": "P55",
+  "p5_margin": 0.0123,
+  "candidates_raw": [
+   "P55",
+   "P51",
+   "P53",
+   "P54",
+   "P47"
+  ],
+  "letter_map": {
+   "A": "P51",
+   "B": "P54",
+   "C": "P55",
+   "D": "P47",
+   "E": "P53"
+  },
+  "gt_letter": "C",
+  "batch": 2
+ },
+ "P028": {
+  "kind": "unknown",
+  "true_id": "UP05",
+  "kit_name": "RG RX-78-2 ガンダム Ver.2.0",
+  "name_jp": "RG ビーム・ライフル本体（灰）",
+  "difficulty": "HARD_UNK",
+  "primary_tier": "P-T2",
+  "closest_part_id": "P20",
+  "p5_top1_id": "P20",
+  "p5_margin": 0.0222,
+  "candidates_raw": [
+   "P20",
+   "P47",
+   "P51",
+   "P46",
+   "P54"
+  ],
+  "letter_map": {
+   "A": "P46",
+   "B": "P54",
+   "C": "P20",
+   "D": "P47",
+   "E": "P51"
+  },
+  "gt_letter": null,
+  "batch": 2
+ },
+ "P029": {
+  "kind": "known",
+  "true_id": "P17",
+  "kit_code": "K001",
+  "kit_name": "HGUC RX-78-2 ガンダム (REVIVE)",
+  "part_code": "A16",
+  "name_jp": "シールド中央十字パーツ（黄）",
+  "category": "weapon_equip",
+  "color_group": "yellow",
+  "primary_tier": "P-T2",
+  "p5_top1_id": "P17",
+  "p5_margin": 0.0741,
+  "candidates_raw": [
+   "P17",
+   "P65",
+   "P41",
+   "P47",
+   "P54"
+  ],
+  "letter_map": {
+   "A": "P47",
+   "B": "P54",
+   "C": "P65",
+   "D": "P41",
+   "E": "P17"
+  },
+  "gt_letter": "E",
+  "batch": 2
+ },
+ "P030": {
+  "kind": "known",
+  "true_id": "P12",
+  "kit_code": "K001",
+  "kit_name": "HGUC RX-78-2 ガンダム (REVIVE)",
+  "part_code": "C14",
+  "name_jp": "足首可動フレーム",
+  "category": "frame_gray",
+  "color_group": "gray",
+  "primary_tier": "P-T3",
+  "p5_top1_id": "P51",
+  "p5_margin": 0.0156,
+  "candidates_raw": [
+   "P51",
+   "P55",
+   "P52",
+   "P01",
+   "P63"
+  ],
+  "letter_map": {
+   "A": "P51",
+   "B": "P63",
+   "C": "P55",
+   "D": "P52",
+   "E": "P01"
+  },
+  "gt_letter": null,
+  "batch": 2
+ },
+ "P031": {
+  "kind": "known",
+  "true_id": "P02",
+  "kit_code": "K001",
+  "kit_name": "HGUC RX-78-2 ガンダム (REVIVE)",
+  "part_code": "A6",
+  "name_jp": "胸部外装フロント（青）",
+  "category": "armor_color",
+  "color_group": "blue",
+  "primary_tier": "P-T2",
+  "p5_top1_id": "P02",
+  "p5_margin": 0.0557,
+  "candidates_raw": [
+   "P02",
+   "P03",
+   "P63",
+   "P51",
+   "P54"
+  ],
+  "letter_map": {
+   "A": "P02",
+   "B": "P54",
+   "C": "P03",
+   "D": "P63",
+   "E": "P51"
+  },
+  "gt_letter": "A",
+  "batch": 2
+ },
+ "P032": {
+  "kind": "unknown",
+  "true_id": "UP13",
+  "kit_name": "HGUC グフ (REVIVE)",
+  "name_jp": "グフ 曲面肩アーマー（青）",
+  "difficulty": "EASY_UNK",
+  "primary_tier": "P-T1",
+  "closest_part_id": "P42",
+  "p5_top1_id": "P42",
+  "p5_margin": 0.0081,
+  "candidates_raw": [
+   "P42",
+   "P51",
+   "P54",
+   "P56",
+   "P53"
+  ],
+  "letter_map": {
+   "A": "P42",
+   "B": "P51",
+   "C": "P53",
+   "D": "P54",
+   "E": "P56"
+  },
+  "gt_letter": null,
+  "batch": 2
+ },
+ "P033": {
+  "kind": "known",
+  "true_id": "P33",
+  "kit_code": "K007",
+  "kit_name": "HGUC シャア専用ザクII (REVIVE)",
+  "part_code": "C1-8",
+  "name_jp": "脛内部フレームプレート",
+  "category": "frame_gray",
+  "color_group": "gray",
+  "primary_tier": "P-T3",
+  "p5_top1_id": "P33",
+  "p5_margin": 0.0587,
+  "candidates_raw": [
+   "P33",
+   "P51",
+   "P55",
+   "P54",
+   "P02"
+  ],
+  "letter_map": {
+   "A": "P51",
+   "B": "P33",
+   "C": "P02",
+   "D": "P54",
+   "E": "P55"
+  },
+  "gt_letter": "B",
+  "batch": 2
+ },
+ "P034": {
+  "kind": "known",
+  "true_id": "P71",
+  "kit_code": "K023",
+  "kit_name": "HGCE エールストライクガンダム",
+  "part_code": "C5",
+  "name_jp": "脚部内部フレーム（大）",
+  "category": "frame_gray",
+  "color_group": "gray",
+  "primary_tier": "P-T2",
+  "p5_top1_id": "P71",
+  "p5_margin": 0.0021,
+  "candidates_raw": [
+   "P71",
+   "P33",
+   "P51",
+   "P54",
+   "P47"
+  ],
+  "letter_map": {
+   "A": "P54",
+   "B": "P33",
+   "C": "P71",
+   "D": "P47",
+   "E": "P51"
+  },
+  "gt_letter": "C",
+  "batch": 2
+ },
+ "P035": {
+  "kind": "known",
+  "true_id": "P08",
+  "kit_code": "K001",
+  "kit_name": "HGUC RX-78-2 ガンダム (REVIVE)",
+  "part_code": "B21",
+  "name_jp": "頭部V字アンテナ（白）",
+  "category": "armor_white",
+  "color_group": "white",
+  "primary_tier": "P-T2",
+  "p5_top1_id": "P68",
+  "p5_margin": 0.0096,
+  "candidates_raw": [
+   "P68",
+   "P10",
+   "P08",
+   "P47",
+   "P46"
+  ],
+  "letter_map": {
+   "A": "P46",
+   "B": "P68",
+   "C": "P47",
+   "D": "P08",
+   "E": "P10"
+  },
+  "gt_letter": "D",
+  "batch": 2
+ },
+ "P036": {
+  "kind": "known",
+  "true_id": "P63",
+  "kit_code": "K023",
+  "kit_name": "HGCE エールストライクガンダム",
+  "part_code": "G1",
+  "name_jp": "胸部上側装甲（青）",
+  "category": "armor_color",
+  "color_group": "blue",
+  "primary_tier": "P-T3",
+  "p5_top1_id": "P63",
+  "p5_margin": 0.0355,
+  "candidates_raw": [
+   "P63",
+   "P03",
+   "P02",
+   "P51",
+   "P54"
+  ],
+  "letter_map": {
+   "A": "P02",
+   "B": "P03",
+   "C": "P54",
+   "D": "P51",
+   "E": "P63"
+  },
+  "gt_letter": "E",
+  "batch": 2
+ },
+ "P037": {
+  "kind": "unknown",
+  "true_id": "UP09",
+  "kit_name": "HGUC 量産型ザクII (REVIVE)",
+  "name_jp": "量産型 ふくらはぎ装甲（緑）",
+  "difficulty": "HARD_UNK",
+  "primary_tier": "P-T3",
+  "closest_part_id": "P70",
+  "p5_top1_id": "P70",
+  "p5_margin": 0.0109,
+  "candidates_raw": [
+   "P70",
+   "P54",
+   "P51",
+   "P63",
+   "P80"
+  ],
+  "letter_map": {
+   "A": "P51",
+   "B": "P63",
+   "C": "P80",
+   "D": "P70",
+   "E": "P54"
+  },
+  "gt_letter": null,
+  "batch": 2
+ },
+ "P038": {
+  "kind": "known",
+  "true_id": "P76",
+  "kit_code": "K023",
+  "kit_name": "HGCE エールストライクガンダム",
+  "part_code": "A32",
+  "name_jp": "シールド外装ベース（白）",
+  "category": "weapon_equip",
+  "color_group": "white",
+  "primary_tier": "P-T1",
+  "p5_top1_id": "P76",
+  "p5_margin": 0.0598,
+  "candidates_raw": [
+   "P76",
+   "P18",
+   "P70",
+   "P47",
+   "P46"
+  ],
+  "letter_map": {
+   "A": "P18",
+   "B": "P46",
+   "C": "P76",
+   "D": "P47",
+   "E": "P70"
+  },
+  "gt_letter": "C",
+  "batch": 2
+ },
+ "P039": {
+  "kind": "known",
+  "true_id": "P67",
+  "kit_code": "K023",
+  "kit_name": "HGCE エールストライクガンダム",
+  "part_code": "A18",
+  "name_jp": "リアスカート装甲（白）",
+  "category": "armor_white",
+  "color_group": "white",
+  "primary_tier": "P-T1",
+  "p5_top1_id": "P67",
+  "p5_margin": 0.0094,
+  "candidates_raw": [
+   "P67",
+   "P66",
+   "P75",
+   "P54",
+   "P51"
+  ],
+  "letter_map": {
+   "A": "P75",
+   "B": "P51",
+   "C": "P66",
+   "D": "P67",
+   "E": "P54"
+  },
+  "gt_letter": "D",
+  "batch": 2
+ },
+ "P040": {
+  "kind": "known",
+  "true_id": "P51",
+  "kit_code": "K032",
+  "kit_name": "HG ガンダムエアリアル",
+  "part_code": "C13",
+  "name_jp": "腹部・腰部スイングフレーム",
+  "category": "frame_gray",
+  "color_group": "gray",
+  "primary_tier": "P-T3",
+  "p5_top1_id": "P51",
+  "p5_margin": 0.076,
+  "candidates_raw": [
+   "P51",
+   "P33",
+   "P55",
+   "P54",
+   "P72"
+  ],
+  "letter_map": {
+   "A": "P54",
+   "B": "P33",
+   "C": "P51",
+   "D": "P55",
+   "E": "P72"
+  },
+  "gt_letter": "C",
+  "batch": 2
+ },
+ "P041": {
+  "kind": "known",
+  "true_id": "P66",
+  "kit_code": "K023",
+  "kit_name": "HGCE エールストライクガンダム",
+  "part_code": "A14",
+  "name_jp": "フロントスカート装甲（白）",
+  "category": "armor_white",
+  "color_group": "white",
+  "primary_tier": "P-T3",
+  "p5_top1_id": "P66",
+  "p5_margin": 0.0171,
+  "candidates_raw": [
+   "P66",
+   "P06",
+   "P67",
+   "P78",
+   "P48"
+  ],
+  "letter_map": {
+   "A": "P06",
+   "B": "P66",
+   "C": "P78",
+   "D": "P67",
+   "E": "P48"
+  },
+  "gt_letter": "B",
+  "batch": 2
+ },
+ "P042": {
+  "kind": "unknown",
+  "true_id": "UP19",
+  "kit_name": "HG ガンダムキャリバーン",
+  "name_jp": "キャリバーン 大腿部装甲（白）",
+  "difficulty": "EASY_UNK",
+  "primary_tier": "P-T1",
+  "closest_part_id": "P47",
+  "p5_top1_id": "P47",
+  "p5_margin": 0.0358,
+  "candidates_raw": [
+   "P47",
+   "P46",
+   "P49",
+   "P23",
+   "P25"
+  ],
+  "letter_map": {
+   "A": "P49",
+   "B": "P25",
+   "C": "P47",
+   "D": "P46",
+   "E": "P23"
+  },
+  "gt_letter": null,
+  "batch": 2
+ },
+ "P043": {
+  "kind": "known",
+  "true_id": "P41",
+  "kit_code": "K032",
+  "kit_name": "HG ガンダムエアリアル",
+  "part_code": "A4",
+  "name_jp": "胸部インテーク襟（黄）",
+  "category": "armor_color",
+  "color_group": "yellow",
+  "primary_tier": "P-T2",
+  "p5_top1_id": "P41",
+  "p5_margin": 0.0348,
+  "candidates_raw": [
+   "P41",
+   "P05",
+   "P04",
+   "P23",
+   "P47"
+  ],
+  "letter_map": {
+   "A": "P41",
+   "B": "P05",
+   "C": "P04",
+   "D": "P47",
+   "E": "P23"
+  },
+  "gt_letter": "A",
+  "batch": 2
+ },
+ "P044": {
+  "kind": "unknown",
+  "true_id": "UP06",
+  "kit_name": "HGUC 量産型ザクII (REVIVE)",
+  "name_jp": "量産型 頭部ヘルメット（緑）",
+  "difficulty": "HARD_UNK",
+  "primary_tier": "P-T3",
+  "closest_part_id": "P26",
+  "p5_top1_id": "P26",
+  "p5_margin": 0.0236,
+  "candidates_raw": [
+   "P26",
+   "P54",
+   "P51",
+   "P05",
+   "P01"
+  ],
+  "letter_map": {
+   "A": "P26",
+   "B": "P54",
+   "C": "P51",
+   "D": "P05",
+   "E": "P01"
+  },
+  "gt_letter": null,
+  "batch": 2
+ },
+ "P045": {
+  "kind": "unknown",
+  "true_id": "UP04",
+  "kit_name": "RG RX-78-2 ガンダム Ver.2.0",
+  "name_jp": "RG 胸部襟パーツ（黄）",
+  "difficulty": "HARD_UNK",
+  "primary_tier": "P-T1",
+  "closest_part_id": "P41",
+  "p5_top1_id": "P41",
+  "p5_margin": 0.0064,
+  "candidates_raw": [
+   "P41",
+   "P47",
+   "P46",
+   "P51",
+   "P54"
+  ],
+  "letter_map": {
+   "A": "P54",
+   "B": "P46",
+   "C": "P41",
+   "D": "P51",
+   "E": "P47"
+  },
+  "gt_letter": null,
+  "batch": 2
+ },
+ "P046": {
+  "kind": "known",
+  "true_id": "P36",
+  "kit_code": "K007",
+  "kit_name": "HGUC シャア専用ザクII (REVIVE)",
+  "part_code": "E17",
+  "name_jp": "マシンガン・ドラムマガジン",
+  "category": "weapon_equip",
+  "color_group": "gray",
+  "primary_tier": "P-T3",
+  "p5_top1_id": "P36",
+  "p5_margin": 0.0763,
+  "candidates_raw": [
+   "P36",
+   "P15",
+   "P13",
+   "P01",
+   "P51"
+  ],
+  "letter_map": {
+   "A": "P51",
+   "B": "P13",
+   "C": "P01",
+   "D": "P36",
+   "E": "P15"
+  },
+  "gt_letter": "D",
+  "batch": 2
+ },
+ "P047": {
+  "kind": "known",
+  "true_id": "P07",
+  "kit_code": "K001",
+  "kit_name": "HGUC RX-78-2 ガンダム (REVIVE)",
+  "part_code": "B6",
+  "name_jp": "リアスカート装甲（白）",
+  "category": "armor_white",
+  "color_group": "white",
+  "primary_tier": "P-T1",
+  "p5_top1_id": "P07",
+  "p5_margin": 0.0083,
+  "candidates_raw": [
+   "P07",
+   "P06",
+   "P67",
+   "P47",
+   "P54"
+  ],
+  "letter_map": {
+   "A": "P47",
+   "B": "P67",
+   "C": "P54",
+   "D": "P07",
+   "E": "P06"
+  },
+  "gt_letter": "D",
+  "batch": 2
+ },
+ "P048": {
+  "kind": "unknown",
+  "true_id": "UP07",
+  "kit_name": "HGUC 量産型ザクII (REVIVE)",
+  "name_jp": "量産型 スパイク肩装甲（緑）",
+  "difficulty": "HARD_UNK",
+  "primary_tier": "P-T1",
+  "closest_part_id": "P47",
+  "p5_top1_id": "P47",
+  "p5_margin": 0.0012,
+  "candidates_raw": [
+   "P47",
+   "P51",
+   "P54",
+   "P46",
+   "P28"
+  ],
+  "letter_map": {
+   "A": "P54",
+   "B": "P46",
+   "C": "P28",
+   "D": "P51",
+   "E": "P47"
+  },
+  "gt_letter": null,
+  "batch": 2
+ },
+ "P049": {
+  "kind": "known",
+  "true_id": "P48",
+  "kit_code": "K032",
+  "kit_name": "HG ガンダムエアリアル",
+  "part_code": "B2-23",
+  "name_jp": "シールドビット翼パネル（白）",
+  "category": "armor_white",
+  "color_group": "white",
+  "primary_tier": "P-T3",
+  "p5_top1_id": "P66",
+  "p5_margin": 0.0181,
+  "candidates_raw": [
+   "P66",
+   "P06",
+   "P69",
+   "P05",
+   "P54"
+  ],
+  "letter_map": {
+   "A": "P69",
+   "B": "P05",
+   "C": "P54",
+   "D": "P66",
+   "E": "P06"
+  },
+  "gt_letter": null,
+  "batch": 2
+ },
+ "P050": {
+  "kind": "known",
+  "true_id": "P25",
+  "kit_code": "K007",
+  "kit_name": "HGUC シャア専用ザクII (REVIVE)",
+  "part_code": "A18",
+  "name_jp": "腰部動力パイプ（朱赤）",
+  "category": "armor_color",
+  "color_group": "orange",
+  "primary_tier": "P-T1",
+  "p5_top1_id": "P25",
+  "p5_margin": 0.13,
+  "candidates_raw": [
+   "P25",
+   "P23",
+   "P28",
+   "P47",
+   "P46"
+  ],
+  "letter_map": {
+   "A": "P25",
+   "B": "P23",
+   "C": "P46",
+   "D": "P28",
+   "E": "P47"
+  },
+  "gt_letter": "A",
+  "batch": 2
+ },
+ "P051": {
+  "kind": "known",
+  "true_id": "P50",
+  "kit_code": "K032",
+  "kit_name": "HG ガンダムエアリアル",
+  "part_code": "B2-36",
+  "name_jp": "頭部V字アンテナ（白）",
+  "category": "armor_white",
+  "color_group": "white",
+  "primary_tier": "P-T2",
+  "p5_top1_id": "P68",
+  "p5_margin": 0.0474,
+  "candidates_raw": [
+   "P68",
+   "P10",
+   "P49",
+   "P47",
+   "P46"
+  ],
+  "letter_map": {
+   "A": "P10",
+   "B": "P47",
+   "C": "P49",
+   "D": "P46",
+   "E": "P68"
+  },
+  "gt_letter": null,
+  "batch": 3
+ },
+ "P052": {
+  "kind": "unknown",
+  "true_id": "UP10",
+  "kit_name": "HGUC 量産型ザクII (REVIVE)",
+  "name_jp": "量産型 脛前面外装（緑）",
+  "difficulty": "HARD_UNK",
+  "primary_tier": "P-T1",
+  "closest_part_id": "P28",
+  "p5_top1_id": "P28",
+  "p5_margin": 0.0285,
+  "candidates_raw": [
+   "P28",
+   "P47",
+   "P46",
+   "P54",
+   "P51"
+  ],
+  "letter_map": {
+   "A": "P51",
+   "B": "P46",
+   "C": "P28",
+   "D": "P47",
+   "E": "P54"
+  },
+  "gt_letter": null,
+  "batch": 3
+ },
+ "P053": {
+  "kind": "unknown",
+  "true_id": "UP03",
+  "kit_name": "RG RX-78-2 ガンダム Ver.2.0",
+  "name_jp": "RG 頭部V字アンテナ（白）",
+  "difficulty": "HARD_UNK",
+  "primary_tier": "P-T3",
+  "closest_part_id": "P66",
+  "p5_top1_id": "P66",
+  "p5_margin": 0.008,
+  "candidates_raw": [
+   "P66",
+   "P63",
+   "P01",
+   "P64",
+   "P14"
+  ],
+  "letter_map": {
+   "A": "P01",
+   "B": "P66",
+   "C": "P64",
+   "D": "P63",
+   "E": "P14"
+  },
+  "gt_letter": null,
+  "batch": 3
+ },
+ "P054": {
+  "kind": "known",
+  "true_id": "P75",
+  "kit_code": "K023",
+  "kit_name": "HGCE エールストライクガンダム",
+  "part_code": "O4",
+  "name_jp": "エールストライカー中央フレーム",
+  "category": "frame_gray",
+  "color_group": "gray",
+  "primary_tier": "P-T3",
+  "p5_top1_id": "P75",
+  "p5_margin": 0.0372,
+  "candidates_raw": [
+   "P75",
+   "P66",
+   "P67",
+   "P63",
+   "P64"
+  ],
+  "letter_map": {
+   "A": "P66",
+   "B": "P64",
+   "C": "P63",
+   "D": "P67",
+   "E": "P75"
+  },
+  "gt_letter": "E",
+  "batch": 3
+ },
+ "P055": {
+  "kind": "known",
+  "true_id": "P20",
+  "kit_code": "K001",
+  "kit_name": "HGUC RX-78-2 ガンダム (REVIVE)",
+  "part_code": "C33",
+  "name_jp": "ビーム・ライフル本体（左）",
+  "category": "weapon_equip",
+  "color_group": "gray",
+  "primary_tier": "P-T2",
+  "p5_top1_id": "P20",
+  "p5_margin": 0.0743,
+  "candidates_raw": [
+   "P20",
+   "P19",
+   "P39",
+   "P54",
+   "P51"
+  ],
+  "letter_map": {
+   "A": "P54",
+   "B": "P51",
+   "C": "P20",
+   "D": "P19",
+   "E": "P39"
+  },
+  "gt_letter": "C",
+  "batch": 3
+ },
+ "P056": {
+  "kind": "known",
+  "true_id": "P13",
+  "kit_code": "K001",
+  "kit_name": "HGUC RX-78-2 ガンダム (REVIVE)",
+  "part_code": "C16",
+  "name_jp": "膝関節サイドディスク",
+  "category": "frame_gray",
+  "color_group": "gray",
+  "primary_tier": "P-T1",
+  "p5_top1_id": "P13",
+  "p5_margin": 0.0462,
+  "candidates_raw": [
+   "P13",
+   "P36",
+   "P74",
+   "P51",
+   "P54"
+  ],
+  "letter_map": {
+   "A": "P51",
+   "B": "P74",
+   "C": "P13",
+   "D": "P36",
+   "E": "P54"
+  },
+  "gt_letter": "C",
+  "batch": 3
+ },
+ "P057": {
+  "kind": "known",
+  "true_id": "P53",
+  "kit_code": "K032",
+  "kit_name": "HG ガンダムエアリアル",
+  "part_code": "C28",
+  "name_jp": "胴体コアジョイントブロック",
+  "category": "frame_gray",
+  "color_group": "gray",
+  "primary_tier": "P-T2",
+  "p5_top1_id": "P51",
+  "p5_margin": 0.0026,
+  "candidates_raw": [
+   "P51",
+   "P53",
+   "P12",
+   "P54",
+   "P56"
+  ],
+  "letter_map": {
+   "A": "P12",
+   "B": "P56",
+   "C": "P51",
+   "D": "P53",
+   "E": "P54"
+  },
+  "gt_letter": "D",
+  "batch": 3
+ },
+ "P058": {
+  "kind": "known",
+  "true_id": "P40",
+  "kit_code": "K007",
+  "kit_name": "HGUC シャア専用ザクII (REVIVE)",
+  "part_code": "E19",
+  "name_jp": "ヒート・ホーク本体",
+  "category": "weapon_equip",
+  "color_group": "gray",
+  "primary_tier": "P-T1",
+  "p5_top1_id": "P40",
+  "p5_margin": 0.1139,
+  "candidates_raw": [
+   "P40",
+   "P19",
+   "P20",
+   "P47",
+   "P46"
+  ],
+  "letter_map": {
+   "A": "P19",
+   "B": "P46",
+   "C": "P40",
+   "D": "P20",
+   "E": "P47"
+  },
+  "gt_letter": "C",
+  "batch": 3
+ },
+ "P059": {
+  "kind": "unknown",
+  "true_id": "UP14",
+  "kit_name": "HGUC グフ (REVIVE)",
+  "name_jp": "グフ 頭部動力パイプ（青）",
+  "difficulty": "EASY_UNK",
+  "primary_tier": "P-T2",
+  "closest_part_id": "P25",
+  "p5_top1_id": "P25",
+  "p5_margin": 0.0014,
+  "candidates_raw": [
+   "P25",
+   "P43",
+   "P23",
+   "P51",
+   "P47"
+  ],
+  "letter_map": {
+   "A": "P23",
+   "B": "P47",
+   "C": "P25",
+   "D": "P43",
+   "E": "P51"
+  },
+  "gt_letter": null,
+  "batch": 3
+ },
+ "P060": {
+  "kind": "known",
+  "true_id": "P27",
+  "kit_code": "K007",
+  "kit_name": "HGUC シャア専用ザクII (REVIVE)",
+  "part_code": "B1-15",
+  "name_jp": "左肩スパイクアーマー本体",
+  "category": "armor_white",
+  "color_group": "pink",
+  "primary_tier": "P-T3",
+  "p5_top1_id": "P26",
+  "p5_margin": 0.0188,
+  "candidates_raw": [
+   "P26",
+   "P27",
+   "P29",
+   "P51",
+   "P54"
+  ],
+  "letter_map": {
+   "A": "P29",
+   "B": "P27",
+   "C": "P51",
+   "D": "P54",
+   "E": "P26"
+  },
+  "gt_letter": "B",
+  "batch": 3
+ },
+ "P061": {
+  "kind": "known",
+  "true_id": "P80",
+  "kit_code": "K023",
+  "kit_name": "HGCE エールストライクガンダム",
+  "part_code": "O1",
+  "name_jp": "エールストライカー主翼（黒）",
+  "category": "weapon_equip",
+  "color_group": "black",
+  "primary_tier": "P-T2",
+  "p5_top1_id": "P80",
+  "p5_margin": 0.0617,
+  "candidates_raw": [
+   "P80",
+   "P75",
+   "P69",
+   "P47",
+   "P46"
+  ],
+  "letter_map": {
+   "A": "P75",
+   "B": "P80",
+   "C": "P46",
+   "D": "P69",
+   "E": "P47"
+  },
+  "gt_letter": "B",
+  "batch": 3
+ },
+ "P062": {
+  "kind": "known",
+  "true_id": "P74",
+  "kit_code": "K023",
+  "kit_name": "HGCE エールストライクガンダム",
+  "part_code": "N10",
+  "name_jp": "肩アーマー内部ブロック",
+  "category": "frame_gray",
+  "color_group": "gray",
+  "primary_tier": "P-T2",
+  "p5_top1_id": "P74",
+  "p5_margin": 0.0017,
+  "candidates_raw": [
+   "P74",
+   "P51",
+   "P33",
+   "P54",
+   "P53"
+  ],
+  "letter_map": {
+   "A": "P51",
+   "B": "P53",
+   "C": "P54",
+   "D": "P74",
+   "E": "P33"
+  },
+  "gt_letter": "D",
+  "batch": 3
+ },
+ "P063": {
+  "kind": "known",
+  "true_id": "P60",
+  "kit_code": "K032",
+  "kit_name": "HG ガンダムエアリアル",
+  "part_code": "E2",
+  "name_jp": "ビームエフェクトブレード（青）",
+  "category": "weapon_equip",
+  "color_group": "blue",
+  "primary_tier": "P-T3",
+  "p5_top1_id": "P60",
+  "p5_margin": 0.11,
+  "candidates_raw": [
+   "P60",
+   "P59",
+   "P57",
+   "P63",
+   "P64"
+  ],
+  "letter_map": {
+   "A": "P57",
+   "B": "P60",
+   "C": "P64",
+   "D": "P63",
+   "E": "P59"
+  },
+  "gt_letter": "B",
+  "batch": 3
+ },
+ "P064": {
+  "kind": "known",
+  "true_id": "P69",
+  "kit_code": "K023",
+  "kit_name": "HGCE エールストライクガンダム",
+  "part_code": "A20",
+  "name_jp": "前腕部外装アーマー（白）",
+  "category": "armor_white",
+  "color_group": "white",
+  "primary_tier": "P-T3",
+  "p5_top1_id": "P69",
+  "p5_margin": 0.0163,
+  "candidates_raw": [
+   "P69",
+   "P67",
+   "P66",
+   "P51",
+   "P54"
+  ],
+  "letter_map": {
+   "A": "P51",
+   "B": "P69",
+   "C": "P54",
+   "D": "P67",
+   "E": "P66"
+  },
+  "gt_letter": "B",
+  "batch": 3
+ },
+ "P065": {
+  "kind": "known",
+  "true_id": "P11",
+  "kit_code": "K001",
+  "kit_name": "HGUC RX-78-2 ガンダム (REVIVE)",
+  "part_code": "C3",
+  "name_jp": "肘関節ジョイントフレーム",
+  "category": "frame_gray",
+  "color_group": "gray",
+  "primary_tier": "P-T2",
+  "p5_top1_id": "P51",
+  "p5_margin": 0.0209,
+  "candidates_raw": [
+   "P51",
+   "P12",
+   "P55",
+   "P54",
+   "P56"
+  ],
+  "letter_map": {
+   "A": "P56",
+   "B": "P54",
+   "C": "P51",
+   "D": "P55",
+   "E": "P12"
+  },
+  "gt_letter": null,
+  "batch": 3
+ },
+ "P066": {
+  "kind": "known",
+  "true_id": "P28",
+  "kit_code": "K007",
+  "kit_name": "HGUC シャア専用ザクII (REVIVE)",
+  "part_code": "B1-12",
+  "name_jp": "脛前面外装カバー（桃赤）",
+  "category": "armor_white",
+  "color_group": "pink",
+  "primary_tier": "P-T1",
+  "p5_top1_id": "P28",
+  "p5_margin": 0.0854,
+  "candidates_raw": [
+   "P28",
+   "P43",
+   "P42",
+   "P47",
+   "P46"
+  ],
+  "letter_map": {
+   "A": "P43",
+   "B": "P42",
+   "C": "P47",
+   "D": "P46",
+   "E": "P28"
+  },
+  "gt_letter": "E",
+  "batch": 3
+ },
+ "P067": {
+  "kind": "known",
+  "true_id": "P18",
+  "kit_code": "K001",
+  "kit_name": "HGUC RX-78-2 ガンダム (REVIVE)",
+  "part_code": "B7",
+  "name_jp": "シールドベース本体（白）",
+  "category": "weapon_equip",
+  "color_group": "white",
+  "primary_tier": "P-T3",
+  "p5_top1_id": "P18",
+  "p5_margin": 0.0483,
+  "candidates_raw": [
+   "P18",
+   "P76",
+   "P67",
+   "P63",
+   "P64"
+  ],
+  "letter_map": {
+   "A": "P63",
+   "B": "P67",
+   "C": "P76",
+   "D": "P64",
+   "E": "P18"
+  },
+  "gt_letter": "E",
+  "batch": 3
+ },
+ "P068": {
+  "kind": "known",
+  "true_id": "P03",
+  "kit_code": "K001",
+  "kit_name": "HGUC RX-78-2 ガンダム (REVIVE)",
+  "part_code": "A5",
+  "name_jp": "胸部外装バック（青）",
+  "category": "armor_color",
+  "color_group": "blue",
+  "primary_tier": "P-T3",
+  "p5_top1_id": "P03",
+  "p5_margin": 0.0504,
+  "candidates_raw": [
+   "P03",
+   "P02",
+   "P63",
+   "P01",
+   "P51"
+  ],
+  "letter_map": {
+   "A": "P02",
+   "B": "P03",
+   "C": "P63",
+   "D": "P01",
+   "E": "P51"
+  },
+  "gt_letter": "B",
+  "batch": 3
+ },
+ "P069": {
+  "kind": "known",
+  "true_id": "P09",
+  "kit_code": "K001",
+  "kit_name": "HGUC RX-78-2 ガンダム (REVIVE)",
+  "part_code": "B24",
+  "name_jp": "脛前面外装アーマー（白）",
+  "category": "armor_white",
+  "color_group": "white",
+  "primary_tier": "P-T3",
+  "p5_top1_id": "P70",
+  "p5_margin": 0.0075,
+  "candidates_raw": [
+   "P70",
+   "P10",
+   "P66",
+   "P63",
+   "P01"
+  ],
+  "letter_map": {
+   "A": "P63",
+   "B": "P66",
+   "C": "P70",
+   "D": "P10",
+   "E": "P01"
+  },
+  "gt_letter": null,
+  "batch": 3
+ },
+ "P070": {
+  "kind": "known",
+  "true_id": "P04",
+  "kit_code": "K001",
+  "kit_name": "HGUC RX-78-2 ガンダム (REVIVE)",
+  "part_code": "A12",
+  "name_jp": "胸部襟パーツ（黄）",
+  "category": "armor_color",
+  "color_group": "yellow",
+  "primary_tier": "P-T1",
+  "p5_top1_id": "P04",
+  "p5_margin": 0.0552,
+  "candidates_raw": [
+   "P04",
+   "P05",
+   "P61",
+   "P41",
+   "P51"
+  ],
+  "letter_map": {
+   "A": "P05",
+   "B": "P04",
+   "C": "P41",
+   "D": "P61",
+   "E": "P51"
+  },
+  "gt_letter": "B",
+  "batch": 3
+ },
+ "P071": {
+  "kind": "known",
+  "true_id": "P47",
+  "kit_code": "K032",
+  "kit_name": "HG ガンダムエアリアル",
+  "part_code": "B1-12",
+  "name_jp": "大腿部リア装甲（白）",
+  "category": "armor_white",
+  "color_group": "white",
+  "primary_tier": "P-T2",
+  "p5_top1_id": "P47",
+  "p5_margin": 0.0054,
+  "candidates_raw": [
+   "P47",
+   "P46",
+   "P66",
+   "P54",
+   "P51"
+  ],
+  "letter_map": {
+   "A": "P47",
+   "B": "P51",
+   "C": "P54",
+   "D": "P66",
+   "E": "P46"
+  },
+  "gt_letter": "A",
+  "batch": 3
+ },
+ "P072": {
+  "kind": "known",
+  "true_id": "P01",
+  "kit_code": "K001",
+  "kit_name": "HGUC RX-78-2 ガンダム (REVIVE)",
+  "part_code": "A4",
+  "name_jp": "足裏ソール装甲（赤）",
+  "category": "armor_color",
+  "color_group": "red",
+  "primary_tier": "P-T1",
+  "p5_top1_id": "P01",
+  "p5_margin": 0.0141,
+  "candidates_raw": [
+   "P01",
+   "P62",
+   "P61",
+   "P54",
+   "P51"
+  ],
+  "letter_map": {
+   "A": "P54",
+   "B": "P01",
+   "C": "P51",
+   "D": "P62",
+   "E": "P61"
+  },
+  "gt_letter": "B",
+  "batch": 3
+ },
+ "P073": {
+  "kind": "known",
+  "true_id": "P35",
+  "kit_code": "K007",
+  "kit_name": "HGUC シャア専用ザクII (REVIVE)",
+  "part_code": "C1-37",
+  "name_jp": "バックパックランドセル本体",
+  "category": "frame_gray",
+  "color_group": "gray",
+  "primary_tier": "P-T2",
+  "p5_top1_id": "P35",
+  "p5_margin": 0.0201,
+  "candidates_raw": [
+   "P35",
+   "P14",
+   "P51",
+   "P54",
+   "P53"
+  ],
+  "letter_map": {
+   "A": "P51",
+   "B": "P53",
+   "C": "P35",
+   "D": "P14",
+   "E": "P54"
+  },
+  "gt_letter": "C",
+  "batch": 3
+ },
+ "P074": {
+  "kind": "known",
+  "true_id": "P78",
+  "kit_code": "K023",
+  "kit_name": "HGCE エールストライクガンダム",
+  "part_code": "M1-3",
+  "name_jp": "シールド装飾フレーム（黄）",
+  "category": "weapon_equip",
+  "color_group": "yellow",
+  "primary_tier": "P-T3",
+  "p5_top1_id": "P78",
+  "p5_margin": 0.0474,
+  "candidates_raw": [
+   "P78",
+   "P17",
+   "P41",
+   "P63",
+   "P64"
+  ],
+  "letter_map": {
+   "A": "P17",
+   "B": "P78",
+   "C": "P63",
+   "D": "P41",
+   "E": "P64"
+  },
+  "gt_letter": "B",
+  "batch": 3
+ },
+ "P075": {
+  "kind": "unknown",
+  "true_id": "UP20",
+  "kit_name": "HG ガンダムキャリバーン",
+  "name_jp": "キャリバーン 胴体フレーム（灰）",
+  "difficulty": "EASY_UNK",
+  "primary_tier": "P-T2",
+  "closest_part_id": "P53",
+  "p5_top1_id": "P53",
+  "p5_margin": 0.0013,
+  "candidates_raw": [
+   "P53",
+   "P51",
+   "P54",
+   "P28",
+   "P27"
+  ],
+  "letter_map": {
+   "A": "P27",
+   "B": "P51",
+   "C": "P53",
+   "D": "P28",
+   "E": "P54"
+  },
+  "gt_letter": null,
+  "batch": 3
+ },
+ "P076": {
+  "kind": "known",
+  "true_id": "P70",
+  "kit_code": "K023",
+  "kit_name": "HGCE エールストライクガンダム",
+  "part_code": "A16",
+  "name_jp": "ふくらはぎ外装アーマー（白）",
+  "category": "armor_white",
+  "color_group": "white",
+  "primary_tier": "P-T1",
+  "p5_top1_id": "P70",
+  "p5_margin": 0.0619,
+  "candidates_raw": [
+   "P70",
+   "P66",
+   "P47",
+   "P46",
+   "P54"
+  ],
+  "letter_map": {
+   "A": "P70",
+   "B": "P47",
+   "C": "P66",
+   "D": "P46",
+   "E": "P54"
+  },
+  "gt_letter": "A",
+  "batch": 4
+ },
+ "P077": {
+  "kind": "known",
+  "true_id": "P68",
+  "kit_code": "K023",
+  "kit_name": "HGCE エールストライクガンダム",
+  "part_code": "A29",
+  "name_jp": "頭部V字アンテナ（白）",
+  "category": "armor_white",
+  "color_group": "white",
+  "primary_tier": "P-T2",
+  "p5_top1_id": "P69",
+  "p5_margin": 0.0139,
+  "candidates_raw": [
+   "P69",
+   "P68",
+   "P08",
+   "P47",
+   "P46"
+  ],
+  "letter_map": {
+   "A": "P68",
+   "B": "P46",
+   "C": "P69",
+   "D": "P47",
+   "E": "P08"
+  },
+  "gt_letter": "A",
+  "batch": 4
+ },
+ "P078": {
+  "kind": "known",
+  "true_id": "P37",
+  "kit_code": "K007",
+  "kit_name": "HGUC シャア専用ザクII (REVIVE)",
+  "part_code": "C1-30",
+  "name_jp": "左平手ハンドパーツ",
+  "category": "weapon_equip",
+  "color_group": "gray",
+  "primary_tier": "P-T1",
+  "p5_top1_id": "P37",
+  "p5_margin": 0.0908,
+  "candidates_raw": [
+   "P37",
+   "P55",
+   "P34",
+   "P54",
+   "P51"
+  ],
+  "letter_map": {
+   "A": "P34",
+   "B": "P37",
+   "C": "P55",
+   "D": "P54",
+   "E": "P51"
+  },
+  "gt_letter": "B",
+  "batch": 4
+ },
+ "P079": {
+  "kind": "unknown",
+  "true_id": "UP11",
+  "kit_name": "HGUC グフ (REVIVE)",
+  "name_jp": "グフ 専用シールド（青）",
+  "difficulty": "EASY_UNK",
+  "primary_tier": "P-T2",
+  "closest_part_id": "P63",
+  "p5_top1_id": "P63",
+  "p5_margin": 0.0336,
+  "candidates_raw": [
+   "P63",
+   "P54",
+   "P51",
+   "P56",
+   "P53"
+  ],
+  "letter_map": {
+   "A": "P54",
+   "B": "P56",
+   "C": "P53",
+   "D": "P63",
+   "E": "P51"
+  },
+  "gt_letter": null,
+  "batch": 4
+ },
+ "P080": {
+  "kind": "known",
+  "true_id": "P19",
+  "kit_code": "K001",
+  "kit_name": "HGUC RX-78-2 ガンダム (REVIVE)",
+  "part_code": "C26",
+  "name_jp": "ハイパー・バズーカ砲身（右）",
+  "category": "weapon_equip",
+  "color_group": "gray",
+  "primary_tier": "P-T1",
+  "p5_top1_id": "P19",
+  "p5_margin": 0.078,
+  "candidates_raw": [
+   "P19",
+   "P20",
+   "P38",
+   "P47",
+   "P46"
+  ],
+  "letter_map": {
+   "A": "P46",
+   "B": "P20",
+   "C": "P19",
+   "D": "P38",
+   "E": "P47"
+  },
+  "gt_letter": "C",
+  "batch": 4
+ },
+ "P081": {
+  "kind": "known",
+  "true_id": "P15",
+  "kit_code": "K001",
+  "kit_name": "HGUC RX-78-2 ガンダム (REVIVE)",
+  "part_code": "C31",
+  "name_jp": "股関節・腰部センターブロック",
+  "category": "frame_gray",
+  "color_group": "gray",
+  "primary_tier": "P-T3",
+  "p5_top1_id": "P58",
+  "p5_margin": 0.0031,
+  "candidates_raw": [
+   "P58",
+   "P32",
+   "P14",
+   "P54",
+   "P51"
+  ],
+  "letter_map": {
+   "A": "P51",
+   "B": "P54",
+   "C": "P58",
+   "D": "P14",
+   "E": "P32"
+  },
+  "gt_letter": null,
+  "batch": 4
+ },
+ "P082": {
+  "kind": "known",
+  "true_id": "P30",
+  "kit_code": "K007",
+  "kit_name": "HGUC シャア専用ザクII (REVIVE)",
+  "part_code": "B1-26",
+  "name_jp": "太もも装甲パーツ（桃赤）",
+  "category": "armor_white",
+  "color_group": "pink",
+  "primary_tier": "P-T3",
+  "p5_top1_id": "P30",
+  "p5_margin": 0.0192,
+  "candidates_raw": [
+   "P30",
+   "P22",
+   "P26",
+   "P01",
+   "P62"
+  ],
+  "letter_map": {
+   "A": "P26",
+   "B": "P30",
+   "C": "P22",
+   "D": "P62",
+   "E": "P01"
+  },
+  "gt_letter": "B",
+  "batch": 4
+ },
+ "P083": {
+  "kind": "known",
+  "true_id": "P14",
+  "kit_code": "K001",
+  "kit_name": "HGUC RX-78-2 ガンダム (REVIVE)",
+  "part_code": "C24",
+  "name_jp": "バックパック本体フレーム",
+  "category": "frame_gray",
+  "color_group": "gray",
+  "primary_tier": "P-T2",
+  "p5_top1_id": "P14",
+  "p5_margin": 0.054,
+  "candidates_raw": [
+   "P14",
+   "P75",
+   "P35",
+   "P51",
+   "P54"
+  ],
+  "letter_map": {
+   "A": "P14",
+   "B": "P35",
+   "C": "P51",
+   "D": "P54",
+   "E": "P75"
+  },
+  "gt_letter": "A",
+  "batch": 4
+ },
+ "P084": {
+  "kind": "known",
+  "true_id": "P34",
+  "kit_code": "K007",
+  "kit_name": "HGUC シャア専用ザクII (REVIVE)",
+  "part_code": "C1-25",
+  "name_jp": "腹部・腰部センターフレーム",
+  "category": "frame_gray",
+  "color_group": "gray",
+  "primary_tier": "P-T1",
+  "p5_top1_id": "P51",
+  "p5_margin": 0.0286,
+  "candidates_raw": [
+   "P51",
+   "P32",
+   "P53",
+   "P54",
+   "P28"
+  ],
+  "letter_map": {
+   "A": "P54",
+   "B": "P28",
+   "C": "P32",
+   "D": "P53",
+   "E": "P51"
+  },
+  "gt_letter": null,
+  "batch": 4
+ },
+ "P085": {
+  "kind": "known",
+  "true_id": "P32",
+  "kit_code": "K007",
+  "kit_name": "HGUC シャア専用ザクII (REVIVE)",
+  "part_code": "C1-18",
+  "name_jp": "膝関節内部フレーム",
+  "category": "frame_gray",
+  "color_group": "gray",
+  "primary_tier": "P-T2",
+  "p5_top1_id": "P51",
+  "p5_margin": 0.0116,
+  "candidates_raw": [
+   "P51",
+   "P55",
+   "P33",
+   "P54",
+   "P56"
+  ],
+  "letter_map": {
+   "A": "P54",
+   "B": "P33",
+   "C": "P55",
+   "D": "P51",
+   "E": "P56"
+  },
+  "gt_letter": null,
+  "batch": 4
+ },
+ "P086": {
+  "kind": "known",
+  "true_id": "P10",
+  "kit_code": "K001",
+  "kit_name": "HGUC RX-78-2 ガンダム (REVIVE)",
+  "part_code": "B28",
+  "name_jp": "ふくらはぎ外側装甲（白）",
+  "category": "armor_white",
+  "color_group": "white",
+  "primary_tier": "P-T1",
+  "p5_top1_id": "P10",
+  "p5_margin": 0.0607,
+  "candidates_raw": [
+   "P10",
+   "P70",
+   "P47",
+   "P46",
+   "P54"
+  ],
+  "letter_map": {
+   "A": "P70",
+   "B": "P47",
+   "C": "P54",
+   "D": "P10",
+   "E": "P46"
+  },
+  "gt_letter": "D",
+  "batch": 4
+ },
+ "P087": {
+  "kind": "known",
+  "true_id": "P39",
+  "kit_code": "K007",
+  "kit_name": "HGUC シャア専用ザクII (REVIVE)",
+  "part_code": "E13",
+  "name_jp": "ザク・マシンガン本体",
+  "category": "weapon_equip",
+  "color_group": "gray",
+  "primary_tier": "P-T3",
+  "p5_top1_id": "P39",
+  "p5_margin": 0.0267,
+  "candidates_raw": [
+   "P39",
+   "P20",
+   "P79",
+   "P01",
+   "P62"
+  ],
+  "letter_map": {
+   "A": "P20",
+   "B": "P01",
+   "C": "P79",
+   "D": "P62",
+   "E": "P39"
+  },
+  "gt_letter": "E",
+  "batch": 4
+ },
+ "P088": {
+  "kind": "known",
+  "true_id": "P26",
+  "kit_code": "K007",
+  "kit_name": "HGUC シャア専用ザクII (REVIVE)",
+  "part_code": "B1-19",
+  "name_jp": "頭部ヘルメット上部（桃赤）",
+  "category": "armor_white",
+  "color_group": "pink",
+  "primary_tier": "P-T2",
+  "p5_top1_id": "P26",
+  "p5_margin": 0.055,
+  "candidates_raw": [
+   "P26",
+   "P29",
+   "P27",
+   "P54",
+   "P51"
+  ],
+  "letter_map": {
+   "A": "P26",
+   "B": "P54",
+   "C": "P27",
+   "D": "P29",
+   "E": "P51"
+  },
+  "gt_letter": "A",
+  "batch": 4
+ },
+ "P089": {
+  "kind": "known",
+  "true_id": "P22",
+  "kit_code": "K007",
+  "kit_name": "HGUC シャア専用ザクII (REVIVE)",
+  "part_code": "A6",
+  "name_jp": "胸部側面ブロック（暗赤）",
+  "category": "armor_color",
+  "color_group": "red",
+  "primary_tier": "P-T1",
+  "p5_top1_id": "P22",
+  "p5_margin": 0.1028,
+  "candidates_raw": [
+   "P22",
+   "P61",
+   "P27",
+   "P51",
+   "P54"
+  ],
+  "letter_map": {
+   "A": "P61",
+   "B": "P54",
+   "C": "P27",
+   "D": "P51",
+   "E": "P22"
+  },
+  "gt_letter": "E",
+  "batch": 4
+ },
+ "P090": {
+  "kind": "known",
+  "true_id": "P31",
+  "kit_code": "K007",
+  "kit_name": "HGUC シャア専用ザクII (REVIVE)",
+  "part_code": "A19",
+  "name_jp": "足裏ソールパーツ（濃灰）",
+  "category": "frame_gray",
+  "color_group": "gray",
+  "primary_tier": "P-T1",
+  "p5_top1_id": "P31",
+  "p5_margin": 0.0482,
+  "candidates_raw": [
+   "P31",
+   "P51",
+   "P12",
+   "P54",
+   "P53"
+  ],
+  "letter_map": {
+   "A": "P12",
+   "B": "P53",
+   "C": "P51",
+   "D": "P54",
+   "E": "P31"
+  },
+  "gt_letter": "E",
+  "batch": 4
+ },
+ "P091": {
+  "kind": "known",
+  "true_id": "P46",
+  "kit_code": "K032",
+  "kit_name": "HG ガンダムエアリアル",
+  "part_code": "B1-10",
+  "name_jp": "大腿部フロント装甲（白）",
+  "category": "armor_white",
+  "color_group": "white",
+  "primary_tier": "P-T1",
+  "p5_top1_id": "P47",
+  "p5_margin": 0.0392,
+  "candidates_raw": [
+   "P47",
+   "P46",
+   "P66",
+   "P49",
+   "P23"
+  ],
+  "letter_map": {
+   "A": "P49",
+   "B": "P23",
+   "C": "P46",
+   "D": "P66",
+   "E": "P47"
+  },
+  "gt_letter": "C",
+  "batch": 4
+ },
+ "P092": {
+  "kind": "known",
+  "true_id": "P42",
+  "kit_code": "K032",
+  "kit_name": "HG ガンダムエアリアル",
+  "part_code": "A21",
+  "name_jp": "胸部サイドアーマー（青）",
+  "category": "armor_color",
+  "color_group": "blue",
+  "primary_tier": "P-T3",
+  "p5_top1_id": "P42",
+  "p5_margin": 0.0448,
+  "candidates_raw": [
+   "P42",
+   "P43",
+   "P63",
+   "P64",
+   "P60"
+  ],
+  "letter_map": {
+   "A": "P42",
+   "B": "P60",
+   "C": "P63",
+   "D": "P64",
+   "E": "P43"
+  },
+  "gt_letter": "A",
+  "batch": 4
+ },
+ "P093": {
+  "kind": "known",
+  "true_id": "P64",
+  "kit_code": "K023",
+  "kit_name": "HGCE エールストライクガンダム",
+  "part_code": "G2",
+  "name_jp": "胸部メイン装甲（青）",
+  "category": "armor_color",
+  "color_group": "blue",
+  "primary_tier": "P-T1",
+  "p5_top1_id": "P64",
+  "p5_margin": 0.0571,
+  "candidates_raw": [
+   "P64",
+   "P63",
+   "P02",
+   "P51",
+   "P54"
+  ],
+  "letter_map": {
+   "A": "P63",
+   "B": "P64",
+   "C": "P51",
+   "D": "P02",
+   "E": "P54"
+  },
+  "gt_letter": "B",
+  "batch": 4
+ },
+ "P094": {
+  "kind": "known",
+  "true_id": "P43",
+  "kit_code": "K032",
+  "kit_name": "HG ガンダムエアリアル",
+  "part_code": "A24",
+  "name_jp": "胸部中央アーマー（青）",
+  "category": "armor_color",
+  "color_group": "blue",
+  "primary_tier": "P-T1",
+  "p5_top1_id": "P43",
+  "p5_margin": 0.0682,
+  "candidates_raw": [
+   "P43",
+   "P42",
+   "P57",
+   "P51",
+   "P47"
+  ],
+  "letter_map": {
+   "A": "P47",
+   "B": "P42",
+   "C": "P51",
+   "D": "P57",
+   "E": "P43"
+  },
+  "gt_letter": "E",
+  "batch": 4
+ },
+ "P095": {
+  "kind": "known",
+  "true_id": "P44",
+  "kit_code": "K032",
+  "kit_name": "HG ガンダムエアリアル",
+  "part_code": "A25",
+  "name_jp": "足裏つま先ソール（赤）",
+  "category": "armor_color",
+  "color_group": "red",
+  "primary_tier": "P-T2",
+  "p5_top1_id": "P44",
+  "p5_margin": 0.0111,
+  "candidates_raw": [
+   "P44",
+   "P62",
+   "P61",
+   "P51",
+   "P54"
+  ],
+  "letter_map": {
+   "A": "P61",
+   "B": "P51",
+   "C": "P44",
+   "D": "P62",
+   "E": "P54"
+  },
+  "gt_letter": "C",
+  "batch": 4
+ },
+ "P096": {
+  "kind": "known",
+  "true_id": "P05",
+  "kit_code": "K001",
+  "kit_name": "HGUC RX-78-2 ガンダム (REVIVE)",
+  "part_code": "A13",
+  "name_jp": "胸部ダクト・腰中央（黄）",
+  "category": "armor_color",
+  "color_group": "yellow",
+  "primary_tier": "P-T2",
+  "p5_top1_id": "P05",
+  "p5_margin": 0.0532,
+  "candidates_raw": [
+   "P05",
+   "P41",
+   "P04",
+   "P51",
+   "P54"
+  ],
+  "letter_map": {
+   "A": "P51",
+   "B": "P05",
+   "C": "P04",
+   "D": "P54",
+   "E": "P41"
+  },
+  "gt_letter": "B",
+  "batch": 4
+ },
+ "P097": {
+  "kind": "known",
+  "true_id": "P79",
+  "kit_code": "K023",
+  "kit_name": "HGCE エールストライクガンダム",
+  "part_code": "N4",
+  "name_jp": "ビーム・ライフル本体（右）",
+  "category": "weapon_equip",
+  "color_group": "gray",
+  "primary_tier": "P-T1",
+  "p5_top1_id": "P79",
+  "p5_margin": 0.0739,
+  "candidates_raw": [
+   "P79",
+   "P20",
+   "P19",
+   "P54",
+   "P51"
+  ],
+  "letter_map": {
+   "A": "P54",
+   "B": "P51",
+   "C": "P79",
+   "D": "P20",
+   "E": "P19"
+  },
+  "gt_letter": "C",
+  "batch": 4
+ },
+ "P098": {
+  "kind": "known",
+  "true_id": "P24",
+  "kit_code": "K007",
+  "kit_name": "HGUC シャア専用ザクII (REVIVE)",
+  "part_code": "A15",
+  "name_jp": "胸部背面カバー（暗赤）",
+  "category": "armor_color",
+  "color_group": "red",
+  "primary_tier": "P-T3",
+  "p5_top1_id": "P24",
+  "p5_margin": 0.0681,
+  "candidates_raw": [
+   "P24",
+   "P22",
+   "P02",
+   "P54",
+   "P51"
+  ],
+  "letter_map": {
+   "A": "P51",
+   "B": "P02",
+   "C": "P24",
+   "D": "P22",
+   "E": "P54"
+  },
+  "gt_letter": "C",
+  "batch": 4
+ },
+ "P099": {
+  "kind": "unknown",
+  "true_id": "UP02",
+  "kit_name": "RG RX-78-2 ガンダム Ver.2.0",
+  "name_jp": "RG シールドベース本体（白）",
+  "difficulty": "HARD_UNK",
+  "primary_tier": "P-T2",
+  "closest_part_id": "P18",
+  "p5_top1_id": "P18",
+  "p5_margin": 0.009,
+  "candidates_raw": [
+   "P18",
+   "P47",
+   "P46",
+   "P49",
+   "P25"
+  ],
+  "letter_map": {
+   "A": "P49",
+   "B": "P25",
+   "C": "P47",
+   "D": "P18",
+   "E": "P46"
+  },
+  "gt_letter": null,
+  "batch": 4
+ },
+ "P100": {
+  "kind": "unknown",
+  "true_id": "UP16",
+  "kit_name": "HG ガンダムキャリバーン",
+  "name_jp": "キャリバーン 虹色V字アンテナ",
+  "difficulty": "EASY_UNK",
+  "primary_tier": "P-T1",
+  "closest_part_id": "P57",
+  "p5_top1_id": "P57",
+  "p5_margin": 0.0043,
+  "candidates_raw": [
+   "P57",
+   "P47",
+   "P46",
+   "P49",
+   "P23"
+  ],
+  "letter_map": {
+   "A": "P47",
+   "B": "P46",
+   "C": "P57",
+   "D": "P23",
+   "E": "P49"
+  },
+  "gt_letter": null,
+  "batch": 4
+ }
+}

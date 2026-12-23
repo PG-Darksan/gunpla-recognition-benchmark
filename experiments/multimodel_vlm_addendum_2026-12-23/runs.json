@@ -1,0 +1,486 @@
+[
+ {
+  "run": "run1",
+  "suite": "parts_id",
+  "model_key": "claude-fable-5-2",
+  "file": "fable",
+  "batch": 1,
+  "agent": "aa27168a5951b09ac"
+ },
+ {
+  "run": "run1",
+  "suite": "parts_id",
+  "model_key": "claude-fable-5-2",
+  "file": "fable",
+  "batch": 2,
+  "agent": "a6fb179e42bc048f9"
+ },
+ {
+  "run": "run1",
+  "suite": "parts_id",
+  "model_key": "claude-fable-5-2",
+  "file": "fable",
+  "batch": 3,
+  "agent": "a5357e4f4921b3345"
+ },
+ {
+  "run": "run1",
+  "suite": "parts_id",
+  "model_key": "claude-fable-5-2",
+  "file": "fable",
+  "batch": 4,
+  "agent": "a2f9d354b2a833c26"
+ },
+ {
+  "run": "run1",
+  "suite": "model_id",
+  "model_key": "claude-fable-5-2",
+  "file": "fable",
+  "batch": 1,
+  "agent": "aa3e1a25d4852e6cb"
+ },
+ {
+  "run": "run1",
+  "suite": "model_id",
+  "model_key": "claude-fable-5-2",
+  "file": "fable",
+  "batch": 2,
+  "agent": "a214d10c79a51c411"
+ },
+ {
+  "run": "run1",
+  "suite": "model_id",
+  "model_key": "claude-fable-5-2",
+  "file": "fable",
+  "batch": 3,
+  "agent": "a4ece7ab8351e044b"
+ },
+ {
+  "run": "run1",
+  "suite": "model_id",
+  "model_key": "claude-fable-5-2",
+  "file": "fable",
+  "batch": 4,
+  "agent": "a181e585fc3e3916c"
+ },
+ {
+  "run": "zeroshot",
+  "suite": "zeroshot",
+  "model_key": "claude-fable-5-2",
+  "file": "fable",
+  "batch": 1,
+  "agent": "aad36051ac68b6c97"
+ },
+ {
+  "run": "zeroshot",
+  "suite": "zeroshot",
+  "model_key": "claude-fable-5-2",
+  "file": "fable",
+  "batch": 2,
+  "agent": "aa5934d58b369253f"
+ },
+ {
+  "run": "zeroshot",
+  "suite": "zeroshot",
+  "model_key": "claude-fable-5-2",
+  "file": "fable",
+  "batch": 3,
+  "agent": "a0f5e2d9013f6a41c"
+ },
+ {
+  "run": "zeroshot",
+  "suite": "zeroshot",
+  "model_key": "claude-fable-5-2",
+  "file": "fable",
+  "batch": 4,
+  "agent": "ae399da1797e05766"
+ },
+ {
+  "run": "run2",
+  "suite": "parts_id",
+  "model_key": "claude-fable-5-2",
+  "file": "fable",
+  "batch": 1,
+  "agent": "a6be83b5db79cea19"
+ },
+ {
+  "run": "run2",
+  "suite": "parts_id",
+  "model_key": "claude-fable-5-2",
+  "file": "fable",
+  "batch": 2,
+  "agent": "a3bed1f61c02b5c18"
+ },
+ {
+  "run": "run2",
+  "suite": "parts_id",
+  "model_key": "claude-fable-5-2",
+  "file": "fable",
+  "batch": 3,
+  "agent": "ad718d1fb7fe1bc8d"
+ },
+ {
+  "run": "run2",
+  "suite": "parts_id",
+  "model_key": "claude-fable-5-2",
+  "file": "fable",
+  "batch": 4,
+  "agent": "a93d9d3fa0d213029"
+ },
+ {
+  "run": "run2",
+  "suite": "model_id",
+  "model_key": "claude-fable-5-2",
+  "file": "fable",
+  "batch": 1,
+  "agent": "a4c11a26fb85b9065"
+ },
+ {
+  "run": "run2",
+  "suite": "model_id",
+  "model_key": "claude-fable-5-2",
+  "file": "fable",
+  "batch": 2,
+  "agent": "a79a8e495fbb5c8bc"
+ },
+ {
+  "run": "run2",
+  "suite": "model_id",
+  "model_key": "claude-fable-5-2",
+  "file": "fable",
+  "batch": 3,
+  "agent": "a952822b8670c4ef4"
+ },
+ {
+  "run": "run2",
+  "suite": "model_id",
+  "model_key": "claude-fable-5-2",
+  "file": "fable",
+  "batch": 4,
+  "agent": "aa2162e17e8a82fd9"
+ },
+ {
+  "run": "c_opus",
+  "suite": "parts_id",
+  "model_key": "claude-opus-5-6",
+  "expect_model": "claude-opus-5-6",
+  "file": "opus",
+  "batch": 1,
+  "agent": "a27630053a17e2910"
+ },
+ {
+  "run": "c_opus",
+  "suite": "parts_id",
+  "model_key": "claude-opus-5-6",
+  "expect_model": "claude-opus-5-6",
+  "file": "opus",
+  "batch": 2,
+  "agent": "afe462fffbce855f3"
+ },
+ {
+  "run": "c_opus",
+  "suite": "parts_id",
+  "model_key": "claude-opus-5-6",
+  "expect_model": "claude-opus-5-6",
+  "file": "opus",
+  "batch": 3,
+  "agent": "ab50bf1a868ae4e40"
+ },
+ {
+  "run": "c_opus",
+  "suite": "parts_id",
+  "model_key": "claude-opus-5-6",
+  "expect_model": "claude-opus-5-6",
+  "file": "opus",
+  "batch": 4,
+  "agent": "ad525b0e7b1d67808"
+ },
+ {
+  "run": "c_opus",
+  "suite": "model_id",
+  "model_key": "claude-opus-5-6",
+  "expect_model": "claude-opus-5-6",
+  "file": "opus",
+  "batch": 1,
+  "agent": "adcdf7bf607017b0a"
+ },
+ {
+  "run": "c_opus",
+  "suite": "model_id",
+  "model_key": "claude-opus-5-6",
+  "expect_model": "claude-opus-5-6",
+  "file": "opus",
+  "batch": 2,
+  "agent": "a9a6e31f3a7fa058c"
+ },
+ {
+  "run": "c_opus",
+  "suite": "model_id",
+  "model_key": "claude-opus-5-6",
+  "expect_model": "claude-opus-5-6",
+  "file": "opus",
+  "batch": 3,
+  "agent": "a559f35f04349922d"
+ },
+ {
+  "run": "c_opus",
+  "suite": "model_id",
+  "model_key": "claude-opus-5-6",
+  "expect_model": "claude-opus-5-6",
+  "file": "opus",
+  "batch": 4,
+  "agent": "a970153f20f40f901"
+ },
+ {
+  "run": "c_opus2",
+  "suite": "parts_id",
+  "model_key": "claude-opus-5-6",
+  "expect_model": "claude-opus-5-6",
+  "file": "opus",
+  "batch": 1,
+  "agent": "a520093f8d877483e"
+ },
+ {
+  "run": "c_opus2",
+  "suite": "parts_id",
+  "model_key": "claude-opus-5-6",
+  "expect_model": "claude-opus-5-6",
+  "file": "opus",
+  "batch": 2,
+  "agent": "a44750063bbd25f72"
+ },
+ {
+  "run": "c_opus2",
+  "suite": "parts_id",
+  "model_key": "claude-opus-5-6",
+  "expect_model": "claude-opus-5-6",
+  "file": "opus",
+  "batch": 3,
+  "agent": "ad4cfac75607677cf"
+ },
+ {
+  "run": "c_opus2",
+  "suite": "parts_id",
+  "model_key": "claude-opus-5-6",
+  "expect_model": "claude-opus-5-6",
+  "file": "opus",
+  "batch": 4,
+  "agent": "ac72eabe33b40baba"
+ },
+ {
+  "run": "c_opus2",
+  "suite": "model_id",
+  "model_key": "claude-opus-5-6",
+  "expect_model": "claude-opus-5-6",
+  "file": "opus",
+  "batch": 1,
+  "agent": "a5a8e3e495223159f"
+ },
+ {
+  "run": "c_opus2",
+  "suite": "model_id",
+  "model_key": "claude-opus-5-6",
+  "expect_model": "claude-opus-5-6",
+  "file": "opus",
+  "batch": 2,
+  "agent": "ace77b49df82594b5"
+ },
+ {
+  "run": "c_opus2",
+  "suite": "model_id",
+  "model_key": "claude-opus-5-6",
+  "expect_model": "claude-opus-5-6",
+  "file": "opus",
+  "batch": 3,
+  "agent": "a133cf7239d3efc4a"
+ },
+ {
+  "run": "c_opus2",
+  "suite": "model_id",
+  "model_key": "claude-opus-5-6",
+  "expect_model": "claude-opus-5-6",
+  "file": "opus",
+  "batch": 4,
+  "agent": "aeb2f48714105f372"
+ },
+ {
+  "run": "c_opus_zs",
+  "suite": "zeroshot",
+  "model_key": "claude-opus-5-6",
+  "expect_model": "claude-opus-5-6",
+  "file": "opus",
+  "batch": 1,
+  "agent": "a278a17b41f0d0792"
+ },
+ {
+  "run": "c_opus_zs",
+  "suite": "zeroshot",
+  "model_key": "claude-opus-5-6",
+  "expect_model": "claude-opus-5-6",
+  "file": "opus",
+  "batch": 2,
+  "agent": "aca09523917a02563"
+ },
+ {
+  "run": "c_opus_zs",
+  "suite": "zeroshot",
+  "model_key": "claude-opus-5-6",
+  "expect_model": "claude-opus-5-6",
+  "file": "opus",
+  "batch": 3,
+  "agent": "ab1d8294064a0353e"
+ },
+ {
+  "run": "c_opus_zs",
+  "suite": "zeroshot",
+  "model_key": "claude-opus-5-6",
+  "expect_model": "claude-opus-5-6",
+  "file": "opus",
+  "batch": 4,
+  "agent": "ae63631a578ace929"
+ },
+ {
+  "run": "c_sonnet",
+  "suite": "parts_id",
+  "model_key": "claude-sonnet-5-6",
+  "expect_model": "claude-sonnet-5-6",
+  "file": "sonnet",
+  "batch": 1,
+  "agent": "a0a0ef4a3380cc929"
+ },
+ {
+  "run": "c_sonnet",
+  "suite": "parts_id",
+  "model_key": "claude-sonnet-5-6",
+  "expect_model": "claude-sonnet-5-6",
+  "file": "sonnet",
+  "batch": 2,
+  "agent": "a89c94014bd868b9c"
+ },
+ {
+  "run": "c_sonnet",
+  "suite": "parts_id",
+  "model_key": "claude-sonnet-5-6",
+  "expect_model": "claude-sonnet-5-6",
+  "file": "sonnet",
+  "batch": 3,
+  "agent": "ad63cdc7e11fadff0"
+ },
+ {
+  "run": "c_sonnet",
+  "suite": "parts_id",
+  "model_key": "claude-sonnet-5-6",
+  "expect_model": "claude-sonnet-5-6",
+  "file": "sonnet",
+  "batch": 4,
+  "agent": "ad5313f15864ab6ac"
+ },
+ {
+  "run": "c_sonnet",
+  "suite": "model_id",
+  "model_key": "claude-sonnet-5-6",
+  "expect_model": "claude-sonnet-5-6",
+  "file": "sonnet",
+  "batch": 1,
+  "agent": "ac7227c1b5fbddef4"
+ },
+ {
+  "run": "c_sonnet",
+  "suite": "model_id",
+  "model_key": "claude-sonnet-5-6",
+  "expect_model": "claude-sonnet-5-6",
+  "file": "sonnet",
+  "batch": 2,
+  "agent": "a4227904763ff40b6"
+ },
+ {
+  "run": "c_sonnet",
+  "suite": "model_id",
+  "model_key": "claude-sonnet-5-6",
+  "expect_model": "claude-sonnet-5-6",
+  "file": "sonnet",
+  "batch": 3,
+  "agent": "a3bfd4bf53d5e6bb4"
+ },
+ {
+  "run": "c_sonnet",
+  "suite": "model_id",
+  "model_key": "claude-sonnet-5-6",
+  "expect_model": "claude-sonnet-5-6",
+  "file": "sonnet",
+  "batch": 4,
+  "agent": "a424be3350e97f666"
+ },
+ {
+  "run": "c_haiku",
+  "suite": "parts_id",
+  "model_key": "claude-haiku-5-5",
+  "expect_model": "claude-haiku-5-5",
+  "file": "haiku",
+  "batch": 1,
+  "agent": "a009454bcf6e6acf9"
+ },
+ {
+  "run": "c_haiku",
+  "suite": "parts_id",
+  "model_key": "claude-haiku-5-5",
+  "expect_model": "claude-haiku-5-5",
+  "file": "haiku",
+  "batch": 2,
+  "agent": "a8a6eb24d9ed5837c"
+ },
+ {
+  "run": "c_haiku",
+  "suite": "parts_id",
+  "model_key": "claude-haiku-5-5",
+  "expect_model": "claude-haiku-5-5",
+  "file": "haiku",
+  "batch": 3,
+  "agent": "a137ce995de2d0599"
+ },
+ {
+  "run": "c_haiku",
+  "suite": "parts_id",
+  "model_key": "claude-haiku-5-5",
+  "expect_model": "claude-haiku-5-5",
+  "file": "haiku",
+  "batch": 4,
+  "agent": "ae7abcbd4856ca868"
+ },
+ {
+  "run": "c_haiku",
+  "suite": "model_id",
+  "model_key": "claude-haiku-5-5",
+  "expect_model": "claude-haiku-5-5",
+  "file": "haiku",
+  "batch": 1,
+  "agent": "a12799a8090ff195c"
+ },
+ {
+  "run": "c_haiku",
+  "suite": "model_id",
+  "model_key": "claude-haiku-5-5",
+  "expect_model": "claude-haiku-5-5",
+  "file": "haiku",
+  "batch": 2,
+  "agent": "a27205eee1aa18656"
+ },
+ {
+  "run": "c_haiku",
+  "suite": "model_id",
+  "model_key": "claude-haiku-5-5",
+  "expect_model": "claude-haiku-5-5",
+  "file": "haiku",
+  "batch": 3,
+  "agent": "a818ba5e053e66809"
+ },
+ {
+  "run": "c_haiku",
+  "suite": "model_id",
+  "model_key": "claude-haiku-5-5",
+  "expect_model": "claude-haiku-5-5",
+  "file": "haiku",
+  "batch": 4,
+  "agent": "a0d0a024fa0153e50"
+ }
+]
