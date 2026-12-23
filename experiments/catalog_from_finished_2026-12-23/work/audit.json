@@ -1,0 +1,580 @@
+{
+ "A_all": {
+  "models": {
+   "Opus 5.6": 8
+  },
+  "reads": 2,
+  "bad": [],
+  "other": [],
+  "usage": {
+   "calls": 3,
+   "in": 6,
+   "cw": 93524,
+   "cr": 112886,
+   "out": 35427
+  },
+  "sec": 442.02,
+  "done": true
+ },
+ "C_K1": {
+  "models": {
+   "Opus 5.6": 20
+  },
+  "reads": 16,
+  "bad": [],
+  "other": [],
+  "usage": {
+   "calls": 4,
+   "in": 8,
+   "cw": 61345,
+   "cr": 239930,
+   "out": 26623
+  },
+  "sec": 623.797,
+  "done": true
+ },
+ "C_K2": {
+  "models": {
+   "Opus 5.6": 19
+  },
+  "reads": 16,
+  "bad": [],
+  "other": [],
+  "usage": {
+   "calls": 4,
+   "in": 8,
+   "cw": 65771,
+   "cr": 246910,
+   "out": 24039
+  },
+  "sec": 595.149,
+  "done": true
+ },
+ "C_K3": {
+  "models": {
+   "Opus 5.6": 20
+  },
+  "reads": 16,
+  "bad": [],
+  "other": [],
+  "usage": {
+   "calls": 4,
+   "in": 8,
+   "cw": 67135,
+   "cr": 245498,
+   "out": 26846
+  },
+  "sec": 608.763,
+  "done": true
+ },
+ "C_K4": {
+  "models": {
+   "Opus 5.6": 21
+  },
+  "reads": 16,
+  "bad": [],
+  "other": [],
+  "usage": {
+   "calls": 4,
+   "in": 8,
+   "cw": 64578,
+   "cr": 242826,
+   "out": 26995
+  },
+  "sec": 634.35,
+  "done": true
+ },
+ "D_K1": {
+  "models": {
+   "Opus 5.6": 19
+  },
+  "reads": 16,
+  "bad": [],
+  "other": [],
+  "usage": {
+   "calls": 4,
+   "in": 8,
+   "cw": 64396,
+   "cr": 239924,
+   "out": 29664
+  },
+  "sec": 652.259,
+  "done": true
+ },
+ "D_K2": {
+  "models": {
+   "Opus 5.6": 20
+  },
+  "reads": 16,
+  "bad": [],
+  "other": [],
+  "usage": {
+   "calls": 4,
+   "in": 8,
+   "cw": 67221,
+   "cr": 246978,
+   "out": 25470
+  },
+  "sec": 609.509,
+  "done": true
+ },
+ "D_K3": {
+  "models": {
+   "Opus 5.6": 19
+  },
+  "reads": 16,
+  "bad": [],
+  "other": [],
+  "usage": {
+   "calls": 4,
+   "in": 8,
+   "cw": 70075,
+   "cr": 245475,
+   "out": 29785
+  },
+  "sec": 635.537,
+  "done": true
+ },
+ "D_K4": {
+  "models": {
+   "Opus 5.6": 20
+  },
+  "reads": 16,
+  "bad": [],
+  "other": [],
+  "usage": {
+   "calls": 4,
+   "in": 8,
+   "cw": 61294,
+   "cr": 242887,
+   "out": 23633
+  },
+  "sec": 603.854,
+  "done": true
+ },
+ "B_K1K2": {
+  "models": {
+   "Opus 5.6": 16
+  },
+  "reads": 9,
+  "bad": [],
+  "other": [],
+  "usage": {
+   "calls": 6,
+   "in": 12,
+   "cw": 59998,
+   "cr": 395855,
+   "out": 34699
+  },
+  "sec": 682.602,
+  "done": true
+ },
+ "B_K3K4": {
+  "models": {
+   "Opus 5.6": 15
+  },
+  "reads": 9,
+  "bad": [],
+  "other": [],
+  "usage": {
+   "calls": 6,
+   "in": 12,
+   "cw": 63953,
+   "cr": 401917,
+   "out": 37489
+  },
+  "sec": 689.889,
+  "done": true
+ },
+ "S_K1K2": {
+  "models": {
+   "Sonnet 5.6": 36
+  },
+  "reads": 31,
+  "bad": [],
+  "other": [],
+  "usage": {
+   "calls": 6,
+   "in": 12,
+   "cw": 126349,
+   "cr": 405744,
+   "out": 15905
+  },
+  "sec": 487.738,
+  "done": true
+ },
+ "S_K3K4": {
+  "models": {
+   "Sonnet 5.6": 36
+  },
+  "reads": 31,
+  "bad": [],
+  "other": [],
+  "usage": {
+   "calls": 5,
+   "in": 10,
+   "cw": 122663,
+   "cr": 297031,
+   "out": 17808
+  },
+  "sec": 496.031,
+  "done": true
+ },
+ "V": {
+  "models": {
+   "Opus 5.6": 69
+  },
+  "reads": 62,
+  "bad": [],
+  "other": [],
+  "usage": {
+   "calls": 7,
+   "in": 14,
+   "cw": 149671,
+   "cr": 674537,
+   "out": 20484
+  },
+  "sec": 639.321,
+  "done": true
+ },
+ "J1o_K3": {
+  "models": {
+   "Opus 5.6": 17
+  },
+  "reads": 12,
+  "bad": [],
+  "other": [],
+  "usage": {
+   "calls": 4,
+   "in": 10,
+   "cw": 88561,
+   "cr": 274838,
+   "out": 18450
+  },
+  "sec": 807.795,
+  "done": true
+ },
+ "J1s_K3": {
+  "models": {
+   "Sonnet 5.6": 15
+  },
+  "reads": 12,
+  "bad": [],
+  "other": [],
+  "usage": {
+   "calls": 4,
+   "in": 10,
+   "cw": 77661,
+   "cr": 274837,
+   "out": 7467
+  },
+  "sec": 697.587,
+  "done": true
+ },
+ "J2_K3": {
+  "models": {
+   "Opus 5.6": 13
+  },
+  "reads": 8,
+  "bad": [],
+  "other": [],
+  "usage": {
+   "calls": 4,
+   "in": 10,
+   "cw": 54248,
+   "cr": 240846,
+   "out": 17682
+  },
+  "sec": 809.361,
+  "done": true
+ },
+ "J1o_K1": {
+  "models": {
+   "Opus 5.6": 17
+  },
+  "reads": 12,
+  "bad": [],
+  "other": [],
+  "usage": {
+   "calls": 4,
+   "in": 8,
+   "cw": 74042,
+   "cr": 264816,
+   "out": 13977
+  },
+  "sec": 799.672,
+  "done": true
+ },
+ "J1s_K1": {
+  "models": {
+   "Sonnet 5.6": 15
+  },
+  "reads": 12,
+  "bad": [],
+  "other": [],
+  "usage": {
+   "calls": 4,
+   "in": 8,
+   "cw": 67664,
+   "cr": 264832,
+   "out": 7481
+  },
+  "sec": 724.819,
+  "done": true
+ },
+ "J2_K1": {
+  "models": {
+   "Opus 5.6": 13
+  },
+  "reads": 8,
+  "bad": [],
+  "other": [],
+  "usage": {
+   "calls": 4,
+   "in": 8,
+   "cw": 44489,
+   "cr": 235902,
+   "out": 12854
+  },
+  "sec": 788.627,
+  "done": true
+ },
+ "J1o_K2": {
+  "models": {
+   "Opus 5.6": 17
+  },
+  "reads": 12,
+  "bad": [],
+  "other": [],
+  "usage": {
+   "calls": 4,
+   "in": 8,
+   "cw": 75865,
+   "cr": 264932,
+   "out": 15807
+  },
+  "sec": 834.909,
+  "done": true
+ },
+ "J1s_K2": {
+  "models": {
+   "Sonnet 5.6": 15
+  },
+  "reads": 12,
+  "bad": [],
+  "other": [],
+  "usage": {
+   "calls": 4,
+   "in": 8,
+   "cw": 68835,
+   "cr": 264910,
+   "out": 8558
+  },
+  "sec": 754.298,
+  "done": true
+ },
+ "J2_K2": {
+  "models": {
+   "Opus 5.6": 13
+  },
+  "reads": 8,
+  "bad": [],
+  "other": [],
+  "usage": {
+   "calls": 4,
+   "in": 8,
+   "cw": 49200,
+   "cr": 238298,
+   "out": 15173
+  },
+  "sec": 835.967,
+  "done": true
+ },
+ "J1o_K4": {
+  "models": {
+   "Opus 5.6": 16
+  },
+  "reads": 12,
+  "bad": [],
+  "other": [],
+  "usage": {
+   "calls": 4,
+   "in": 8,
+   "cw": 77000,
+   "cr": 270811,
+   "out": 10947
+  },
+  "sec": 808.484,
+  "done": true
+ },
+ "J1s_K4": {
+  "models": {
+   "Sonnet 5.6": 15
+  },
+  "reads": 12,
+  "bad": [],
+  "other": [],
+  "usage": {
+   "calls": 4,
+   "in": 8,
+   "cw": 75107,
+   "cr": 270825,
+   "out": 8923
+  },
+  "sec": 774.143,
+  "done": true
+ },
+ "J2_K4": {
+  "models": {
+   "Opus 5.6": 13
+  },
+  "reads": 9,
+  "bad": [],
+  "other": [],
+  "usage": {
+   "calls": 4,
+   "in": 8,
+   "cw": 51914,
+   "cr": 239598,
+   "out": 16667
+  },
+  "sec": 865.808,
+  "done": true
+ },
+ "T_D_img_b1": {
+  "models": {
+   "Opus 5.6": 30
+  },
+  "reads": 27,
+  "bad": [],
+  "other": [],
+  "usage": {
+   "calls": 5,
+   "in": 10,
+   "cw": 63105,
+   "cr": 323685,
+   "out": 12406
+  },
+  "sec": 121.347,
+  "done": true
+ },
+ "T_D_img_b2": {
+  "models": {
+   "Opus 5.6": 31
+  },
+  "reads": 27,
+  "bad": [],
+  "other": [],
+  "usage": {
+   "calls": 5,
+   "in": 10,
+   "cw": 66811,
+   "cr": 323939,
+   "out": 16004
+  },
+  "sec": 149.67,
+  "done": true
+ },
+ "T_D_img_b3": {
+  "models": {
+   "Opus 5.6": 30
+  },
+  "reads": 27,
+  "bad": [],
+  "other": [],
+  "usage": {
+   "calls": 5,
+   "in": 10,
+   "cw": 57753,
+   "cr": 323935,
+   "out": 6929
+  },
+  "sec": 65.148,
+  "done": true
+ },
+ "T_D_img_b4": {
+  "models": {
+   "Opus 5.6": 31
+  },
+  "reads": 27,
+  "bad": [],
+  "other": [],
+  "usage": {
+   "calls": 5,
+   "in": 10,
+   "cw": 58144,
+   "cr": 324181,
+   "out": 7215
+  },
+  "sec": 64.367,
+  "done": true
+ },
+ "T_A_text_b1": {
+  "models": {
+   "Opus 5.6": 30
+  },
+  "reads": 27,
+  "bad": [],
+  "other": [],
+  "usage": {
+   "calls": 5,
+   "in": 10,
+   "cw": 37222,
+   "cr": 297650,
+   "out": 9443
+  },
+  "sec": 88.228,
+  "done": true
+ },
+ "T_A_text_b2": {
+  "models": {
+   "Opus 5.6": 31
+  },
+  "reads": 27,
+  "bad": [],
+  "other": [],
+  "usage": {
+   "calls": 5,
+   "in": 10,
+   "cw": 37813,
+   "cr": 296712,
+   "out": 10541
+  },
+  "sec": 93.243,
+  "done": true
+ },
+ "T_A_text_b3": {
+  "models": {
+   "Opus 5.6": 31
+  },
+  "reads": 27,
+  "bad": [],
+  "other": [],
+  "usage": {
+   "calls": 5,
+   "in": 10,
+   "cw": 37558,
+   "cr": 297868,
+   "out": 9689
+  },
+  "sec": 86.936,
+  "done": true
+ },
+ "T_A_text_b4": {
+  "models": {
+   "Opus 5.6": 30
+  },
+  "reads": 27,
+  "bad": [],
+  "other": [],
+  "usage": {
+   "calls": 5,
+   "in": 10,
+   "cw": 36812,
+   "cr": 297350,
+   "out": 9183
+  },
+  "sec": 80.714,
+  "done": true
+ }
+}

@@ -1,0 +1,102 @@
+[
+ {
+  "id": "P21",
+  "official_no": "A8",
+  "official_name": "フロント腰部スカート（暗赤）"
+ },
+ {
+  "id": "P22",
+  "official_no": "A6",
+  "official_name": "胸部側面ブロック（暗赤）"
+ },
+ {
+  "id": "P23",
+  "official_no": "A14",
+  "official_name": "頭部動力パイプ（朱赤）"
+ },
+ {
+  "id": "P24",
+  "official_no": "A15",
+  "official_name": "胸部背面カバー（暗赤）"
+ },
+ {
+  "id": "P25",
+  "official_no": "A18",
+  "official_name": "腰部動力パイプ（朱赤）"
+ },
+ {
+  "id": "P26",
+  "official_no": "B1-19",
+  "official_name": "頭部ヘルメット上部（桃赤）"
+ },
+ {
+  "id": "P27",
+  "official_no": "B1-15",
+  "official_name": "左肩スパイクアーマー本体"
+ },
+ {
+  "id": "P28",
+  "official_no": "B1-12",
+  "official_name": "脛前面外装カバー（桃赤）"
+ },
+ {
+  "id": "P29",
+  "official_no": "B1-17",
+  "official_name": "ふくらはぎ外側装甲（桃赤）"
+ },
+ {
+  "id": "P30",
+  "official_no": "B1-26",
+  "official_name": "太もも装甲パーツ（桃赤）"
+ },
+ {
+  "id": "P31",
+  "official_no": "A19",
+  "official_name": "足裏ソールパーツ（濃灰）"
+ },
+ {
+  "id": "P32",
+  "official_no": "C1-18",
+  "official_name": "膝関節内部フレーム"
+ },
+ {
+  "id": "P33",
+  "official_no": "C1-8",
+  "official_name": "脛内部フレームプレート"
+ },
+ {
+  "id": "P34",
+  "official_no": "C1-25",
+  "official_name": "腹部・腰部センターフレーム"
+ },
+ {
+  "id": "P35",
+  "official_no": "C1-37",
+  "official_name": "バックパックランドセル本体"
+ },
+ {
+  "id": "P36",
+  "official_no": "E17",
+  "official_name": "マシンガン・ドラムマガジン"
+ },
+ {
+  "id": "P37",
+  "official_no": "C1-30",
+  "official_name": "左平手ハンドパーツ"
+ },
+ {
+  "id": "P38",
+  "official_no": "E1",
+  "official_name": "ザク・バズーカ砲身（上）"
+ },
+ {
+  "id": "P39",
+  "official_no": "E13",
+  "official_name": "ザク・マシンガン本体"
+ },
+ {
+  "id": "P40",
+  "official_no": "E19",
+  "official_name": "ヒート・ホーク本体"
+ }
+]
