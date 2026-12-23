@@ -13,8 +13,9 @@
 
 ## 統合資料の閲覧・暗号化ビルド構成
 
-本リポジトリ（`gunpla-recognition-benchmark` / Private）に、全検証コード・生結果・平文Web資料・1ファイル完結HTML・AES-256-GCM暗号化バンドルを一元管理しています。
+本リポジトリ（`gunpla-recognition-benchmark` / Public）に、全検証コード・生結果・平文Web資料・1ファイル完結HTML・AES-256-GCM暗号化バンドルを一元管理しています。
 
+- **公開Webレポート（GitHub Pages）**: https://pg-darksan.github.io/gunpla-recognition-benchmark/
 - **① 平文インタラクティブWeb資料（ソース）**: [`docs/index.html`](./docs/index.html)
 - **② 1ファイル完結スタンドアロンHTML**: [`dist/gunpla-recognition-unified-report.html`](./dist/gunpla-recognition-unified-report.html)（全画像・データ埋め込み済み）
   ```bash
