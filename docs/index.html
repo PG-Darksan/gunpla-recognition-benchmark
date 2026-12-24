@@ -792,11 +792,50 @@
           </tbody>
         </table>
       </div>
-      <ul style="margin:0; padding-left:18px; font-size:0.86rem; color:var(--ink-secondary); line-height:1.65;">
+      <ul style="margin:0 0 14px; padding-left:18px; font-size:0.86rem; color:var(--ink-secondary); line-height:1.65;">
         <li><strong>新製品追加のたびに再学習は不要</strong>：評価100製品を1枚も見ていない Track 1（別ガンプラ60種のみ）と Track 2 の差は SigLIP 2 でわずか 1〜2pt。ガンプラ特有のポーズ・背景不変表現を一度 LoRA 学習しておけば、後から1枚登録した未見の新製品にも即座に効果を発揮。</li>
         <li><strong>前処理ゼロで既存 Step 4（81.0%）に肉薄</strong>：BBoxクロップ・TTA・Lab色彩・密パッチなしの生画像1パスで Top-1 <strong>80.0%</strong>（T3実環境は既存 Step 4 の 64% を上回る <strong>76%</strong>）。軽量 224px（74〜76%）が未学習 384px（65%）を大幅超過。</li>
         <li><strong>未知検知 AUROC も劣化せず向上＆事後CSLS不要</strong>：LoRA＋距離学習により表現崩壊を回避（384単体3視点 <strong>0.744</strong>）。埋め込み空間のハブ集中も学習段階で解消されるため、再学習後は素直なコサイン類似度が最良（事後CSLS併用は 80→74% へ微減）。</li>
       </ul>
+      <details style="border:1px solid var(--border); border-radius:8px; padding:12px 14px; background:var(--surface-alt);">
+        <summary style="cursor:pointer; font-weight:700; font-size:0.88rem; color:var(--ink);">モデル構造の違い・更新箇所（凍結 vs 学習層）・学習ハイパーパラメータ詳細</summary>
+        <div style="margin-top:12px; font-size:0.84rem; color:var(--ink-secondary); line-height:1.65;">
+          <p style="margin:0 0 10px;">両モデルとも 12 層の <strong>ViT-Base（768次元）</strong>を骨格とするが、<strong>DINOv2</strong> は自己教師あり学習（画像のみ）で <code>[CLS]</code>＋256パッチ（14×14分割）から専用ヘッド無しで <code>0.5×L2(CLS)+0.5×L2(Patch平均)</code> を出力するのに対し、<strong>SigLIP 2</strong> は画像-テキスト対照学習（今回は画像エンコーダ <code>vision_model</code> のみ分離使用）で <code>[CLS]</code> を持たず、末尾の専用 <strong>MAP Head（Multi-head Attention Pooling: <code>head.attention</code>）</strong>で 196（224px）/ 576（384px）パッチから重要領域を重み付け集約して <code>pooler_output</code> を出力する点が決定的に異なる。</p>
+          <div class="table-wrap" style="margin-bottom:10px;">
+            <table>
+              <thead>
+                <tr>
+                  <th>モデル</th>
+                  <th>完全凍結した層（低次特徴・汎用性保持）</th>
+                  <th>学習させた層（実更新パラメータ数）</th>
+                  <th>主な学習ハイパーパラメータ</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>DINOv2-Base</strong><br><code>dinov2-base</code></td>
+                  <td>パッチ埋込 / <code>[CLS]</code> / 位置埋込 / 前半6層 (<code>layer.0–5</code>) / 全12層 MLP</td>
+                  <td>後半6層 (<code>layer.6–11</code>) Attention <code>q/k/v/o</code> LoRA (<code>589,824</code>) ＋ 最終 <code>layernorm</code> (<code>1,536</code>) ＝ <strong>591,360 (0.68%)</strong></td>
+                  <td>LoRA <code>r=16, α=32, drop=0.1</code>｜LR <code>3.5e-4</code> (Head 6倍)｜PK <code>6×2 (B=12)</code>｜72 steps (6.3–6.9分/CPU)</td>
+                </tr>
+                <tr>
+                  <td><strong>SigLIP 2-224</strong><br><code>siglip2-b224</code></td>
+                  <td>テキスト側（不使用） / パッチ埋込 / 前半6層 (<code>layers.0–5</code>) / 全12層 MLP / <code>head.mlp</code></td>
+                  <td>後半6層 Attention <code>q/k/v/out</code> LoRA (<code>589,824</code>) ＋ <strong>MAP Pooling Head</strong> (<code>2,363,904</code>) ＋ <code>post_layernorm</code> (<code>1,536</code>) ＝ <strong>2,955,264 (3.16%)</strong></td>
+                  <td>LoRA <code>r=16, α=32, drop=0.1</code>｜LR <code>2.5e-4</code> (Head 6倍)｜PK <code>8×2 (B=16)</code>｜72 steps (6.5–6.6分/CPU)</td>
+                </tr>
+                <tr>
+                  <td><strong>SigLIP 2-384</strong><br><code>siglip2-b384</code></td>
+                  <td>テキスト側（不使用） / パッチ埋込 / 前半8層 (<code>layers.0–7</code>) / 全12層 MLP / <code>head.mlp</code></td>
+                  <td>後半4層 (<code>layers.8–11</code>) Attention <code>q/k/v/out</code> LoRA (<code>393,216</code>) ＋ <strong>MAP Pooling Head</strong> (<code>2,363,904</code>) ＋ <code>post_layernorm</code> (<code>1,536</code>) ＝ <strong>2,758,656 (2.95%)</strong></td>
+                  <td>LoRA <code>r=16, α=32, drop=0.1</code>｜LR <code>2.0e-4</code> (Head 6倍)｜PK <code>5×2 (B=10)</code>｜32 steps (4.7–5.1分/CPU)</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p style="margin:0;"><strong>共通設定</strong>：損失関数は <strong>事前学習埋め込み平均で初期化した CosFace</strong>（<code>s=22, m=0.25, label_smoothing=0.05</code>、推論時は破棄）＋ <strong>0.5×Multi-Positive SupCon</strong>（<code>τ=0.08</code>）。最適化は AdamW（<code>wd=0.02</code>, grad clip <code>1.0</code>）＋ Linear Warmup (12%) ＋ Cosine Decay。各バッチでは同一製品の別アングル2枚を「クリーン寄りアンカー（カタログ分布）」＋「強拡張クエリ（手続き生成背景置換55%・ランダムクロップ65%・±14°回転45%・色調変動60%・ブラー/JPEG劣化）」の非対称ペアで投入。</p>
+        </div>
+      </details>
     </div>
   </div>
 
