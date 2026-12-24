@@ -1,0 +1,53 @@
+{
+  "run_id": "siglip2_b384__disjoint",
+  "model_key": "siglip2_b384",
+  "hf_id": "google/siglip2-base-patch16-384",
+  "family": "siglip",
+  "track": "disjoint",
+  "config": {
+    "model": "siglip2_b384",
+    "track": "disjoint",
+    "epochs": 4,
+    "steps_per_epoch": 8,
+    "batch_p": 5,
+    "lr": 0.0002,
+    "lora_r": 16,
+    "last_n": 4,
+    "margin": 0.25,
+    "scale": 22.0,
+    "supcon_w": 0.5,
+    "seed": 42,
+    "skip_eval": true
+  },
+  "train_classes": 60,
+  "train_images": 360,
+  "trainable_params": 2758656,
+  "total_params": 93569280,
+  "train_total_sec": 302.8,
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 6.9558,
+      "lr": 0.000194,
+      "sec": 81.6
+    },
+    {
+      "epoch": 2,
+      "loss": 5.8209,
+      "lr": 0.000134,
+      "sec": 73.5
+    },
+    {
+      "epoch": 3,
+      "loss": 4.8694,
+      "lr": 5.3e-05,
+      "sec": 77.9
+    },
+    {
+      "epoch": 4,
+      "loss": 4.542,
+      "lr": 1.6e-05,
+      "sec": 69.8
+    }
+  ]
+}

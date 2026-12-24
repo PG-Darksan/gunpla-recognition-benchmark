@@ -2594,6 +2594,168 @@ footer p {
         </div>
       </div>
     </div>
+
+    <div class="figure-card" id="m-finetune-study">
+      <div class="figure-head">
+        <h3 class="figure-title">追試検証（2026-12-24）：SigLIP 2・DINOv2 再学習（LoRA＋距離学習）の効果実証</h3>
+        <span class="figure-caption">厳格ゼロリーク2トラック（未見60キット汎化 vs 登録100製品非重複ビュー）｜前処理ゼロ・生画像1パス比較</span>
+      </div>
+      <div class="kpi-strip" style="margin-bottom:14px;">
+        <div class="kpi-card">
+          <div class="kpi-label">SigLIP 2-224（未見60種のみ学習）</div>
+          <div class="kpi-value positive">74.0%</div>
+          <div class="kpi-sub">未学習 52.0% → <strong>+22.0pt</strong> (p=10⁻⁵)｜3視点 <strong>79.0%</strong></div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">DINOv2-Base（登録100種適応）</div>
+          <div class="kpi-value accent">52.0%</div>
+          <div class="kpi-sub">未学習 23.0% → <strong>+29.0pt（2.26倍）</strong>｜3視点 <strong>59.0%</strong></div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">3モデル融合（未見60種・前処理ゼロ）</div>
+          <div class="kpi-value positive">80.0%</div>
+          <div class="kpi-sub">1視点生画像のみ｜T1 100% / T2 96% / T3 <strong>76%</strong></div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-label">未知検知 AUROC（SigLIP 2-384 単体）</div>
+          <div class="kpi-value">0.744</div>
+          <div class="kpi-sub">未学習 0.679 → <strong>+0.065</strong>（Step 7 の 0.723 を単体超過）</div>
+        </div>
+      </div>
+      <div class="table-wrap" style="margin-bottom:12px;">
+        <table>
+          <thead>
+            <tr>
+              <th>モデル</th>
+              <th>学習条件（LoRA＋CosFace＋SupCon）</th>
+              <th class="num">1視点<br>Top-1</th>
+              <th class="num">Top-3 /<br>Top-5</th>
+              <th class="num">T1/T2/T3/T4</th>
+              <th class="num">未知AUC<br>(top1/comb)</th>
+              <th class="num">vs 未学習<br>(McNemar)</th>
+              <th class="num">3視点 Top-1<br>(Top-5 / AUC)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>DINOv2-Base</td>
+              <td>未学習 (Pretrained)</td>
+              <td class="num">23.0%</td>
+              <td class="num">35.0% / 38.0%</td>
+              <td class="num">40/32/16/4</td>
+              <td class="num">0.599 / 0.600</td>
+              <td class="num">—</td>
+              <td class="num">33.0% (54.0% / 0.584)</td>
+            </tr>
+            <tr>
+              <td><strong>DINOv2-Base</strong></td>
+              <td>Track 1: 未見60キット汎化 (0.68%更新)</td>
+              <td class="num"><strong>43.0%</strong></td>
+              <td class="num">63.0% / 72.0%</td>
+              <td class="num">56/64/36/16</td>
+              <td class="num">0.595 / 0.619</td>
+              <td class="num"><strong>+20.0pt</strong> (p&lt;10⁻⁴)</td>
+              <td class="num"><strong>49.0%</strong> (75.0% / 0.644)</td>
+            </tr>
+            <tr>
+              <td><strong>DINOv2-Base</strong></td>
+              <td>Track 2: 登録100製品非重複8視点</td>
+              <td class="num"><strong>52.0%</strong></td>
+              <td class="num">66.0% / 72.0%</td>
+              <td class="num">72/80/40/16</td>
+              <td class="num">0.600 / 0.598</td>
+              <td class="num"><strong>+29.0pt</strong> (p&lt;10⁻⁷)</td>
+              <td class="num"><strong>59.0%</strong> (80.0% / 0.614)</td>
+            </tr>
+            <tr>
+              <td>SigLIP 2-224</td>
+              <td>未学習 (Pretrained)</td>
+              <td class="num">52.0%</td>
+              <td class="num">65.0% / 72.0%</td>
+              <td class="num">72/92/32/12</td>
+              <td class="num">0.673 / 0.661</td>
+              <td class="num">—</td>
+              <td class="num">66.0% (79.0% / 0.678)</td>
+            </tr>
+            <tr>
+              <td><strong>SigLIP 2-224</strong></td>
+              <td>Track 1: 未見60キット汎化 (3.16%更新)</td>
+              <td class="num"><strong>74.0%</strong></td>
+              <td class="num">82.0% / 89.0%</td>
+              <td class="num">96/92/<strong>68</strong>/40</td>
+              <td class="num">0.697 / 0.706</td>
+              <td class="num"><strong>+22.0pt</strong> (p=10⁻⁵)</td>
+              <td class="num"><strong>79.0%</strong> (90.0% / 0.713)</td>
+            </tr>
+            <tr>
+              <td><strong>SigLIP 2-224</strong></td>
+              <td>Track 2: 登録100製品非重複8視点</td>
+              <td class="num"><strong>76.0%</strong></td>
+              <td class="num">81.0% / 86.0%</td>
+              <td class="num"><strong>100</strong>/96/64/44</td>
+              <td class="num">0.727 / 0.723</td>
+              <td class="num"><strong>+24.0pt</strong> (p=10⁻⁵)</td>
+              <td class="num">77.0% (87.0% / 0.721)</td>
+            </tr>
+            <tr>
+              <td>SigLIP 2-384</td>
+              <td>未学習 (Pretrained)</td>
+              <td class="num">65.0%</td>
+              <td class="num">76.0% / 81.0%</td>
+              <td class="num">92/96/44/28</td>
+              <td class="num">0.673 / 0.679</td>
+              <td class="num">—</td>
+              <td class="num">67.0% (84.0% / 0.679)</td>
+            </tr>
+            <tr>
+              <td><strong>SigLIP 2-384</strong></td>
+              <td>Track 1: 未見60キット汎化 (2.95%更新)</td>
+              <td class="num"><strong>75.0%</strong></td>
+              <td class="num">87.0% / 89.0%</td>
+              <td class="num">92/96/<strong>68</strong>/44</td>
+              <td class="num"><strong>0.732 / 0.731</strong></td>
+              <td class="num"><strong>+10.0pt</strong> (p=0.013)</td>
+              <td class="num">76.0% (<strong>93.0%</strong> / <strong>0.744</strong>)</td>
+            </tr>
+            <tr>
+              <td><strong>SigLIP 2-384</strong></td>
+              <td>Track 2: 登録100製品非重複8視点</td>
+              <td class="num"><strong>76.0%</strong></td>
+              <td class="num"><strong>88.0% / 90.0%</strong></td>
+              <td class="num">92/96/64/<strong>52</strong></td>
+              <td class="num">0.708 / 0.693</td>
+              <td class="num"><strong>+11.0pt</strong> (p=0.013)</td>
+              <td class="num"><strong>78.0%</strong> (<strong>93.0%</strong> / 0.715)</td>
+            </tr>
+            <tr style="background:rgba(29,78,216,0.05);">
+              <td><strong>3モデル融合</strong></td>
+              <td><strong>Track 1 未見60キット</strong> (384+224+DINOv2)</td>
+              <td class="num"><strong>80.0%</strong></td>
+              <td class="num">87.0% / 88.0%</td>
+              <td class="num"><strong>100/96/76/48</strong></td>
+              <td class="num">0.694 / 0.703</td>
+              <td class="num"><strong>+15.0pt</strong> (p=0.0007)</td>
+              <td class="num"><strong>80.0%</strong> (90.0% / 0.723)</td>
+            </tr>
+            <tr style="background:rgba(29,78,216,0.05);">
+              <td><strong>3モデル融合</strong></td>
+              <td><strong>Track 2 登録100製品</strong> (384+224+DINOv2)</td>
+              <td class="num"><strong>79.0%</strong></td>
+              <td class="num">87.0% / <strong>90.0%</strong></td>
+              <td class="num">96/96/<strong>76/48</strong></td>
+              <td class="num">0.718 / 0.707</td>
+              <td class="num"><strong>+14.0pt</strong> (p=0.0043)</td>
+              <td class="num"><strong>79.0%</strong> (<strong>92.0%</strong> / 0.719)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <ul style="margin:0; padding-left:18px; font-size:0.86rem; color:var(--ink-secondary); line-height:1.65;">
+        <li><strong>新製品追加のたびに再学習は不要</strong>：評価100製品を1枚も見ていない Track 1（別ガンプラ60種のみ）と Track 2 の差は SigLIP 2 でわずか 1〜2pt。ガンプラ特有のポーズ・背景不変表現を一度 LoRA 学習しておけば、後から1枚登録した未見の新製品にも即座に効果を発揮。</li>
+        <li><strong>前処理ゼロで既存 Step 4（81.0%）に肉薄</strong>：BBoxクロップ・TTA・Lab色彩・密パッチなしの生画像1パスで Top-1 <strong>80.0%</strong>（T3実環境は既存 Step 4 の 64% を上回る <strong>76%</strong>）。軽量 224px（74〜76%）が未学習 384px（65%）を大幅超過。</li>
+        <li><strong>未知検知 AUROC も劣化せず向上＆事後CSLS不要</strong>：LoRA＋距離学習により表現崩壊を回避（384単体3視点 <strong>0.744</strong>）。埋め込み空間のハブ集中も学習段階で解消されるため、再学習後は素直なコサイン類似度が最良（事後CSLS併用は 80→74% へ微減）。</li>
+      </ul>
+    </div>
   </div>
 
   <!-- M SUBTAB 3: 9-MODEL VLM + CLAUDE 5.5 13-CONFIG COMPARISON -->

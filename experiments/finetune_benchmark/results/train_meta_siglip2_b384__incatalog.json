@@ -1,0 +1,53 @@
+{
+  "run_id": "siglip2_b384__incatalog",
+  "model_key": "siglip2_b384",
+  "hf_id": "google/siglip2-base-patch16-384",
+  "family": "siglip",
+  "track": "incatalog",
+  "config": {
+    "model": "siglip2_b384",
+    "track": "incatalog",
+    "epochs": 4,
+    "steps_per_epoch": 8,
+    "batch_p": 5,
+    "lr": 0.0002,
+    "lora_r": 16,
+    "last_n": 4,
+    "margin": 0.25,
+    "scale": 22.0,
+    "supcon_w": 0.5,
+    "seed": 42,
+    "skip_eval": true
+  },
+  "train_classes": 100,
+  "train_images": 793,
+  "trainable_params": 2758656,
+  "total_params": 93569280,
+  "train_total_sec": 282.2,
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 7.966,
+      "lr": 0.000194,
+      "sec": 80.9
+    },
+    {
+      "epoch": 2,
+      "loss": 7.069,
+      "lr": 0.000134,
+      "sec": 68.1
+    },
+    {
+      "epoch": 3,
+      "loss": 6.6845,
+      "lr": 5.3e-05,
+      "sec": 68.0
+    },
+    {
+      "epoch": 4,
+      "loss": 5.9558,
+      "lr": 1.6e-05,
+      "sec": 65.2
+    }
+  ]
+}

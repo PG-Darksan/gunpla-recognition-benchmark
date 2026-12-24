@@ -66,6 +66,10 @@
   - 4製品 × 20部品 = 80部品（実写ランナー部品表・説明書モノクロ線画・切り離し単体部品のゼロリーク対応）。
   - 4方向回転不変パイプライン（P-Step 0: 55.0% → **P-Step 5: 横断 80.0% / Top-3 90.0% / Top-5 95.0% / 未知 AUROC 0.855**）。P-Opt 1 の `DINOv2-reg4 Large` パッチ＋CLAHE 併用で **Top-5 98.8%（79/80部品）**。
 
+- **埋め込みモデル再学習（SigLIP 2・DINOv2 LoRA＋距離学習・2026-12-24 追試）**（[`experiments/finetune_benchmark/`](./experiments/finetune_benchmark/README.md)）：
+  - これまでの全検証（学習なし / Zero-shot）に対し、厳格ゼロリーク2トラック（**Track 1: 完全別ガンプラ60キットのみでの未見製品汎化** / **Track 2: 登録100製品の非重複最大8視点適応**）で後半4〜6層 LoRA（更新パラメータ 0.68%〜3.16%）＋ CosFace ＋ SupCon を実測。
+  - **前処理ゼロ・カタログ正面1枚のみ**の純粋コサイン類似度で、`DINOv2-Base` 23.0% → **43.0%（未見60種）/ 52.0%（登録100種, +29pt, p<10⁻⁷）**、`SigLIP 2-224` 52.0% → **74.0%（未見60種, +22pt）/ 76.0%（登録100種, +24pt）**、`SigLIP 2-384` 65.0% → **75.0% / 76.0%**（未知 AUROC 0.673 → **0.732・3視点 0.744**）、**3モデル融合（未見60種学習）Top-1 80.0%（T1 100% / T2 96% / T3 76%, p=0.0007）** を達成。
+
 ---
 
 ## ディレクトリ構成
@@ -75,6 +79,8 @@
   - `dist/gunpla-recognition-unified-report.html`: 1ファイル完結スタンドアロン統合資料
   - `dist/encrypted-report/`: AES-256-GCM 暗号化公開バンドル（`index.html`, `payload.enc`, `favicon.svg`, `robots.txt`, `.nojekyll`）
 - `experiments/`:
+  - `experiments/finetune_benchmark/`: 2026-12-24 SigLIP 2・DINOv2 LoRA＋距離学習 厳格ゼロリーク再学習ベンチマーク（スクリプト・生JSON・詳細レポート）
+  - `experiments/smartphone_display_opt/`: 2026-12-24 スマートフォン・ディスプレイ精度改善 13仮説検証（Track 1/2/3）
   - `experiments/multimodel_vlm/`: 2026-12-06 全9モデル × 2タスク（計1,980件）生出力 JSONL・集計 `summary.json`
   - `experiments/claude_rerank/`: Claude 5.5（Opus / Sonnet / Haiku × 推論レベル）13構成・1,300判定生データ・詳細レポート
 - `scripts/`:
