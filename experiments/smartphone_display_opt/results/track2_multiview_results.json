@@ -1,0 +1,1981 @@
+{
+  "display_model": {
+    "task": "display_model",
+    "items_with_extra_views": 100,
+    "total_extra_views": 400,
+    "leaks_blocked": 22,
+    "per_backbone": {
+      "siglip2_base_224": {
+        "single_view": {
+          "n": 100,
+          "top1": 21.0,
+          "top3": 33.0,
+          "top5": 39.0,
+          "top6": 40.0,
+          "top8": 44.0,
+          "top10": 48.0,
+          "mrr": 0.31,
+          "tiers": {
+            "T1_pose": {
+              "top1": 44.0,
+              "top5": 64.0
+            },
+            "T2_closeup": {
+              "top1": 8.0,
+              "top5": 36.0
+            },
+            "T3_wild_bg": {
+              "top1": 20.0,
+              "top5": 40.0
+            },
+            "T4_hard_deg": {
+              "top1": 12.0,
+              "top5": 16.0
+            }
+          }
+        },
+        "multi_view": {
+          "n": 100,
+          "top1": 29.0,
+          "top3": 50.0,
+          "top5": 58.0,
+          "top6": 58.0,
+          "top8": 61.0,
+          "top10": 62.0,
+          "mrr": 0.4223,
+          "tiers": {
+            "T1_pose": {
+              "top1": 56.0,
+              "top5": 80.0
+            },
+            "T2_closeup": {
+              "top1": 20.0,
+              "top5": 60.0
+            },
+            "T3_wild_bg": {
+              "top1": 16.0,
+              "top5": 44.0
+            },
+            "T4_hard_deg": {
+              "top1": 24.0,
+              "top5": 48.0
+            }
+          }
+        },
+        "multi_view_csls": {
+          "n": 100,
+          "top1": 35.0,
+          "top3": 50.0,
+          "top5": 55.0,
+          "top6": 58.0,
+          "top8": 63.0,
+          "top10": 65.0,
+          "mrr": 0.4518,
+          "tiers": {
+            "T1_pose": {
+              "top1": 56.0,
+              "top5": 84.0
+            },
+            "T2_closeup": {
+              "top1": 40.0,
+              "top5": 52.0
+            },
+            "T3_wild_bg": {
+              "top1": 20.0,
+              "top5": 36.0
+            },
+            "T4_hard_deg": {
+              "top1": 24.0,
+              "top5": 48.0
+            }
+          }
+        }
+      },
+      "siglip1_base_224": {
+        "single_view": {
+          "n": 100,
+          "top1": 20.0,
+          "top3": 33.0,
+          "top5": 39.0,
+          "top6": 40.0,
+          "top8": 41.0,
+          "top10": 47.0,
+          "mrr": 0.3012,
+          "tiers": {
+            "T1_pose": {
+              "top1": 40.0,
+              "top5": 64.0
+            },
+            "T2_closeup": {
+              "top1": 12.0,
+              "top5": 32.0
+            },
+            "T3_wild_bg": {
+              "top1": 16.0,
+              "top5": 44.0
+            },
+            "T4_hard_deg": {
+              "top1": 12.0,
+              "top5": 16.0
+            }
+          }
+        },
+        "multi_view": {
+          "n": 100,
+          "top1": 27.0,
+          "top3": 45.0,
+          "top5": 54.0,
+          "top6": 56.0,
+          "top8": 57.0,
+          "top10": 62.0,
+          "mrr": 0.3859,
+          "tiers": {
+            "T1_pose": {
+              "top1": 48.0,
+              "top5": 84.0
+            },
+            "T2_closeup": {
+              "top1": 20.0,
+              "top5": 56.0
+            },
+            "T3_wild_bg": {
+              "top1": 16.0,
+              "top5": 36.0
+            },
+            "T4_hard_deg": {
+              "top1": 24.0,
+              "top5": 40.0
+            }
+          }
+        },
+        "multi_view_csls": {
+          "n": 100,
+          "top1": 27.0,
+          "top3": 46.0,
+          "top5": 56.0,
+          "top6": 58.0,
+          "top8": 62.0,
+          "top10": 64.0,
+          "mrr": 0.3979,
+          "tiers": {
+            "T1_pose": {
+              "top1": 48.0,
+              "top5": 84.0
+            },
+            "T2_closeup": {
+              "top1": 28.0,
+              "top5": 60.0
+            },
+            "T3_wild_bg": {
+              "top1": 12.0,
+              "top5": 36.0
+            },
+            "T4_hard_deg": {
+              "top1": 20.0,
+              "top5": 44.0
+            }
+          }
+        }
+      },
+      "convnext_base": {
+        "single_view": {
+          "n": 100,
+          "top1": 10.0,
+          "top3": 24.0,
+          "top5": 36.0,
+          "top6": 36.0,
+          "top8": 42.0,
+          "top10": 44.0,
+          "mrr": 0.2131,
+          "tiers": {
+            "T1_pose": {
+              "top1": 28.0,
+              "top5": 60.0
+            },
+            "T2_closeup": {
+              "top1": 8.0,
+              "top5": 36.0
+            },
+            "T3_wild_bg": {
+              "top1": 4.0,
+              "top5": 32.0
+            },
+            "T4_hard_deg": {
+              "top1": 0.0,
+              "top5": 16.0
+            }
+          }
+        },
+        "multi_view": {
+          "n": 100,
+          "top1": 15.0,
+          "top3": 28.0,
+          "top5": 43.0,
+          "top6": 47.0,
+          "top8": 50.0,
+          "top10": 52.0,
+          "mrr": 0.2674,
+          "tiers": {
+            "T1_pose": {
+              "top1": 32.0,
+              "top5": 76.0
+            },
+            "T2_closeup": {
+              "top1": 20.0,
+              "top5": 48.0
+            },
+            "T3_wild_bg": {
+              "top1": 4.0,
+              "top5": 16.0
+            },
+            "T4_hard_deg": {
+              "top1": 4.0,
+              "top5": 32.0
+            }
+          }
+        },
+        "multi_view_csls": {
+          "n": 100,
+          "top1": 17.0,
+          "top3": 33.0,
+          "top5": 40.0,
+          "top6": 42.0,
+          "top8": 50.0,
+          "top10": 52.0,
+          "mrr": 0.2872,
+          "tiers": {
+            "T1_pose": {
+              "top1": 36.0,
+              "top5": 76.0
+            },
+            "T2_closeup": {
+              "top1": 20.0,
+              "top5": 40.0
+            },
+            "T3_wild_bg": {
+              "top1": 8.0,
+              "top5": 12.0
+            },
+            "T4_hard_deg": {
+              "top1": 4.0,
+              "top5": 32.0
+            }
+          }
+        }
+      },
+      "dinov2_base": {
+        "single_view": {
+          "n": 100,
+          "top1": 13.0,
+          "top3": 20.0,
+          "top5": 23.0,
+          "top6": 23.0,
+          "top8": 26.0,
+          "top10": 29.0,
+          "mrr": 0.1987,
+          "tiers": {
+            "T1_pose": {
+              "top1": 40.0,
+              "top5": 56.0
+            },
+            "T2_closeup": {
+              "top1": 4.0,
+              "top5": 12.0
+            },
+            "T3_wild_bg": {
+              "top1": 4.0,
+              "top5": 16.0
+            },
+            "T4_hard_deg": {
+              "top1": 4.0,
+              "top5": 8.0
+            }
+          }
+        },
+        "multi_view": {
+          "n": 100,
+          "top1": 20.0,
+          "top3": 34.0,
+          "top5": 37.0,
+          "top6": 39.0,
+          "top8": 42.0,
+          "top10": 43.0,
+          "mrr": 0.2995,
+          "tiers": {
+            "T1_pose": {
+              "top1": 48.0,
+              "top5": 72.0
+            },
+            "T2_closeup": {
+              "top1": 20.0,
+              "top5": 28.0
+            },
+            "T3_wild_bg": {
+              "top1": 4.0,
+              "top5": 16.0
+            },
+            "T4_hard_deg": {
+              "top1": 8.0,
+              "top5": 32.0
+            }
+          }
+        },
+        "multi_view_csls": {
+          "n": 100,
+          "top1": 22.0,
+          "top3": 29.0,
+          "top5": 35.0,
+          "top6": 37.0,
+          "top8": 42.0,
+          "top10": 43.0,
+          "mrr": 0.2986,
+          "tiers": {
+            "T1_pose": {
+              "top1": 56.0,
+              "top5": 72.0
+            },
+            "T2_closeup": {
+              "top1": 24.0,
+              "top5": 32.0
+            },
+            "T3_wild_bg": {
+              "top1": 4.0,
+              "top5": 16.0
+            },
+            "T4_hard_deg": {
+              "top1": 4.0,
+              "top5": 20.0
+            }
+          }
+        }
+      }
+    },
+    "fused_single_csls": {
+      "n": 100,
+      "top1": 23.0,
+      "top3": 35.0,
+      "top5": 40.0,
+      "top6": 41.0,
+      "top8": 44.0,
+      "top10": 45.0,
+      "mrr": 0.3212,
+      "tiers": {
+        "T1_pose": {
+          "top1": 48.0,
+          "top5": 68.0
+        },
+        "T2_closeup": {
+          "top1": 16.0,
+          "top5": 44.0
+        },
+        "T3_wild_bg": {
+          "top1": 16.0,
+          "top5": 32.0
+        },
+        "T4_hard_deg": {
+          "top1": 12.0,
+          "top5": 16.0
+        }
+      }
+    },
+    "fused_mv_raw": {
+      "n": 100,
+      "top1": 28.0,
+      "top3": 54.0,
+      "top5": 62.0,
+      "top6": 65.0,
+      "top8": 66.0,
+      "top10": 66.0,
+      "mrr": 0.427,
+      "tiers": {
+        "T1_pose": {
+          "top1": 56.0,
+          "top5": 88.0
+        },
+        "T2_closeup": {
+          "top1": 24.0,
+          "top5": 68.0
+        },
+        "T3_wild_bg": {
+          "top1": 8.0,
+          "top5": 44.0
+        },
+        "T4_hard_deg": {
+          "top1": 24.0,
+          "top5": 48.0
+        }
+      }
+    },
+    "fused_mv_csls": {
+      "n": 100,
+      "top1": 37.0,
+      "top3": 56.0,
+      "top5": 62.0,
+      "top6": 62.0,
+      "top8": 64.0,
+      "top10": 66.0,
+      "mrr": 0.4762,
+      "tiers": {
+        "T1_pose": {
+          "top1": 64.0,
+          "top5": 88.0
+        },
+        "T2_closeup": {
+          "top1": 36.0,
+          "top5": 64.0
+        },
+        "T3_wild_bg": {
+          "top1": 12.0,
+          "top5": 44.0
+        },
+        "T4_hard_deg": {
+          "top1": 36.0,
+          "top5": 52.0
+        }
+      }
+    },
+    "fused_t1_plus_mv": {
+      "n": 100,
+      "top1": 29.0,
+      "top3": 50.0,
+      "top5": 59.0,
+      "top6": 60.0,
+      "top8": 63.0,
+      "top10": 65.0,
+      "mrr": 0.4244,
+      "tiers": {
+        "T1_pose": {
+          "top1": 52.0,
+          "top5": 88.0
+        },
+        "T2_closeup": {
+          "top1": 20.0,
+          "top5": 64.0
+        },
+        "T3_wild_bg": {
+          "top1": 28.0,
+          "top5": 44.0
+        },
+        "T4_hard_deg": {
+          "top1": 16.0,
+          "top5": 40.0
+        }
+      }
+    },
+    "mv_plus_h12": {
+      "n": 100,
+      "top1": 50.0,
+      "top3": 70.0,
+      "top5": 77.0,
+      "top6": 82.0,
+      "top8": 87.0,
+      "top10": 93.0,
+      "mrr": 0.6293,
+      "tiers": {
+        "T1_pose": {
+          "top1": 72.0,
+          "top5": 92.0
+        },
+        "T2_closeup": {
+          "top1": 52.0,
+          "top5": 76.0
+        },
+        "T3_wild_bg": {
+          "top1": 32.0,
+          "top5": 64.0
+        },
+        "T4_hard_deg": {
+          "top1": 44.0,
+          "top5": 76.0
+        }
+      }
+    },
+    "mv_equipped_subset": {
+      "subset_n": 100,
+      "single_top1": 23.0,
+      "single_top5": 40.0,
+      "single_top8": 44.0,
+      "mv_csls_top1": 37.0,
+      "mv_csls_top5": 62.0,
+      "mv_csls_top8": 64.0
+    }
+  },
+  "smartphone_parts": {
+    "task": "smartphone_parts",
+    "items_with_extra_views": 63,
+    "total_extra_views": 104,
+    "leaks_blocked": 37,
+    "per_backbone": {
+      "siglip2_base_224": {
+        "single_view": {
+          "n": 80,
+          "top1": 38.8,
+          "top3": 63.7,
+          "top5": 81.2,
+          "top6": 83.8,
+          "top8": 90.0,
+          "top10": 93.8,
+          "mrr": 0.5521,
+          "categories": {
+            "audio_flex": {
+              "top1": 30.0,
+              "top5": 75.0
+            },
+            "battery_power": {
+              "top1": 30.0,
+              "top5": 75.0
+            },
+            "camera_sensor": {
+              "top1": 50.0,
+              "top5": 80.0
+            },
+            "display_glass": {
+              "top1": 45.0,
+              "top5": 95.0
+            }
+          },
+          "tiers": {
+            "P-T1": {
+              "top1": 33.3,
+              "top5": 77.8
+            },
+            "P-T2": {
+              "top1": 51.9,
+              "top5": 88.9
+            },
+            "P-T3": {
+              "top1": 30.8,
+              "top5": 76.9
+            }
+          }
+        },
+        "multi_view": {
+          "n": 80,
+          "top1": 61.3,
+          "top3": 75.0,
+          "top5": 82.5,
+          "top6": 86.2,
+          "top8": 87.5,
+          "top10": 88.8,
+          "mrr": 0.7049,
+          "categories": {
+            "audio_flex": {
+              "top1": 55.0,
+              "top5": 70.0
+            },
+            "battery_power": {
+              "top1": 65.0,
+              "top5": 85.0
+            },
+            "camera_sensor": {
+              "top1": 65.0,
+              "top5": 85.0
+            },
+            "display_glass": {
+              "top1": 60.0,
+              "top5": 90.0
+            }
+          },
+          "tiers": {
+            "P-T1": {
+              "top1": 48.1,
+              "top5": 74.1
+            },
+            "P-T2": {
+              "top1": 77.8,
+              "top5": 96.3
+            },
+            "P-T3": {
+              "top1": 57.7,
+              "top5": 76.9
+            }
+          }
+        },
+        "multi_view_csls": {
+          "n": 80,
+          "top1": 61.3,
+          "top3": 76.2,
+          "top5": 82.5,
+          "top6": 85.0,
+          "top8": 87.5,
+          "top10": 88.8,
+          "mrr": 0.7088,
+          "categories": {
+            "audio_flex": {
+              "top1": 55.0,
+              "top5": 70.0
+            },
+            "battery_power": {
+              "top1": 65.0,
+              "top5": 85.0
+            },
+            "camera_sensor": {
+              "top1": 65.0,
+              "top5": 85.0
+            },
+            "display_glass": {
+              "top1": 60.0,
+              "top5": 90.0
+            }
+          },
+          "tiers": {
+            "P-T1": {
+              "top1": 51.9,
+              "top5": 77.8
+            },
+            "P-T2": {
+              "top1": 81.5,
+              "top5": 96.3
+            },
+            "P-T3": {
+              "top1": 50.0,
+              "top5": 73.1
+            }
+          }
+        }
+      },
+      "siglip1_base_224": {
+        "single_view": {
+          "n": 80,
+          "top1": 33.8,
+          "top3": 62.5,
+          "top5": 72.5,
+          "top6": 77.5,
+          "top8": 85.0,
+          "top10": 87.5,
+          "mrr": 0.5158,
+          "categories": {
+            "audio_flex": {
+              "top1": 35.0,
+              "top5": 55.0
+            },
+            "battery_power": {
+              "top1": 30.0,
+              "top5": 80.0
+            },
+            "camera_sensor": {
+              "top1": 45.0,
+              "top5": 75.0
+            },
+            "display_glass": {
+              "top1": 25.0,
+              "top5": 80.0
+            }
+          },
+          "tiers": {
+            "P-T1": {
+              "top1": 37.0,
+              "top5": 74.1
+            },
+            "P-T2": {
+              "top1": 48.1,
+              "top5": 88.9
+            },
+            "P-T3": {
+              "top1": 15.4,
+              "top5": 53.8
+            }
+          }
+        },
+        "multi_view": {
+          "n": 80,
+          "top1": 56.2,
+          "top3": 72.5,
+          "top5": 76.2,
+          "top6": 78.8,
+          "top8": 85.0,
+          "top10": 85.0,
+          "mrr": 0.6656,
+          "categories": {
+            "audio_flex": {
+              "top1": 50.0,
+              "top5": 65.0
+            },
+            "battery_power": {
+              "top1": 55.0,
+              "top5": 80.0
+            },
+            "camera_sensor": {
+              "top1": 60.0,
+              "top5": 75.0
+            },
+            "display_glass": {
+              "top1": 60.0,
+              "top5": 85.0
+            }
+          },
+          "tiers": {
+            "P-T1": {
+              "top1": 51.9,
+              "top5": 74.1
+            },
+            "P-T2": {
+              "top1": 70.4,
+              "top5": 96.3
+            },
+            "P-T3": {
+              "top1": 46.2,
+              "top5": 57.7
+            }
+          }
+        },
+        "multi_view_csls": {
+          "n": 80,
+          "top1": 61.3,
+          "top3": 72.5,
+          "top5": 78.8,
+          "top6": 81.2,
+          "top8": 85.0,
+          "top10": 90.0,
+          "mrr": 0.6965,
+          "categories": {
+            "audio_flex": {
+              "top1": 50.0,
+              "top5": 70.0
+            },
+            "battery_power": {
+              "top1": 60.0,
+              "top5": 85.0
+            },
+            "camera_sensor": {
+              "top1": 65.0,
+              "top5": 75.0
+            },
+            "display_glass": {
+              "top1": 70.0,
+              "top5": 85.0
+            }
+          },
+          "tiers": {
+            "P-T1": {
+              "top1": 55.6,
+              "top5": 74.1
+            },
+            "P-T2": {
+              "top1": 77.8,
+              "top5": 100.0
+            },
+            "P-T3": {
+              "top1": 50.0,
+              "top5": 61.5
+            }
+          }
+        }
+      },
+      "convnext_base": {
+        "single_view": {
+          "n": 80,
+          "top1": 38.8,
+          "top3": 61.3,
+          "top5": 76.2,
+          "top6": 77.5,
+          "top8": 82.5,
+          "top10": 83.8,
+          "mrr": 0.5417,
+          "categories": {
+            "audio_flex": {
+              "top1": 35.0,
+              "top5": 85.0
+            },
+            "battery_power": {
+              "top1": 45.0,
+              "top5": 75.0
+            },
+            "camera_sensor": {
+              "top1": 30.0,
+              "top5": 65.0
+            },
+            "display_glass": {
+              "top1": 45.0,
+              "top5": 80.0
+            }
+          },
+          "tiers": {
+            "P-T1": {
+              "top1": 40.7,
+              "top5": 77.8
+            },
+            "P-T2": {
+              "top1": 44.4,
+              "top5": 85.2
+            },
+            "P-T3": {
+              "top1": 30.8,
+              "top5": 65.4
+            }
+          }
+        },
+        "multi_view": {
+          "n": 80,
+          "top1": 56.2,
+          "top3": 76.2,
+          "top5": 81.2,
+          "top6": 87.5,
+          "top8": 91.2,
+          "top10": 91.2,
+          "mrr": 0.6806,
+          "categories": {
+            "audio_flex": {
+              "top1": 55.0,
+              "top5": 80.0
+            },
+            "battery_power": {
+              "top1": 45.0,
+              "top5": 80.0
+            },
+            "camera_sensor": {
+              "top1": 60.0,
+              "top5": 75.0
+            },
+            "display_glass": {
+              "top1": 65.0,
+              "top5": 90.0
+            }
+          },
+          "tiers": {
+            "P-T1": {
+              "top1": 55.6,
+              "top5": 77.8
+            },
+            "P-T2": {
+              "top1": 66.7,
+              "top5": 92.6
+            },
+            "P-T3": {
+              "top1": 46.2,
+              "top5": 73.1
+            }
+          }
+        },
+        "multi_view_csls": {
+          "n": 80,
+          "top1": 58.8,
+          "top3": 77.5,
+          "top5": 86.2,
+          "top6": 86.2,
+          "top8": 87.5,
+          "top10": 91.2,
+          "mrr": 0.7005,
+          "categories": {
+            "audio_flex": {
+              "top1": 60.0,
+              "top5": 85.0
+            },
+            "battery_power": {
+              "top1": 40.0,
+              "top5": 85.0
+            },
+            "camera_sensor": {
+              "top1": 70.0,
+              "top5": 80.0
+            },
+            "display_glass": {
+              "top1": 65.0,
+              "top5": 95.0
+            }
+          },
+          "tiers": {
+            "P-T1": {
+              "top1": 55.6,
+              "top5": 88.9
+            },
+            "P-T2": {
+              "top1": 74.1,
+              "top5": 100.0
+            },
+            "P-T3": {
+              "top1": 46.2,
+              "top5": 69.2
+            }
+          }
+        }
+      },
+      "dinov2_base": {
+        "single_view": {
+          "n": 80,
+          "top1": 32.5,
+          "top3": 60.0,
+          "top5": 70.0,
+          "top6": 72.5,
+          "top8": 77.5,
+          "top10": 80.0,
+          "mrr": 0.4907,
+          "categories": {
+            "audio_flex": {
+              "top1": 40.0,
+              "top5": 85.0
+            },
+            "battery_power": {
+              "top1": 25.0,
+              "top5": 75.0
+            },
+            "camera_sensor": {
+              "top1": 35.0,
+              "top5": 50.0
+            },
+            "display_glass": {
+              "top1": 30.0,
+              "top5": 70.0
+            }
+          },
+          "tiers": {
+            "P-T1": {
+              "top1": 37.0,
+              "top5": 70.4
+            },
+            "P-T2": {
+              "top1": 37.0,
+              "top5": 77.8
+            },
+            "P-T3": {
+              "top1": 23.1,
+              "top5": 61.5
+            }
+          }
+        },
+        "multi_view": {
+          "n": 80,
+          "top1": 43.8,
+          "top3": 71.2,
+          "top5": 76.2,
+          "top6": 80.0,
+          "top8": 85.0,
+          "top10": 86.2,
+          "mrr": 0.5904,
+          "categories": {
+            "audio_flex": {
+              "top1": 35.0,
+              "top5": 80.0
+            },
+            "battery_power": {
+              "top1": 45.0,
+              "top5": 75.0
+            },
+            "camera_sensor": {
+              "top1": 45.0,
+              "top5": 75.0
+            },
+            "display_glass": {
+              "top1": 50.0,
+              "top5": 75.0
+            }
+          },
+          "tiers": {
+            "P-T1": {
+              "top1": 51.9,
+              "top5": 81.5
+            },
+            "P-T2": {
+              "top1": 55.6,
+              "top5": 88.9
+            },
+            "P-T3": {
+              "top1": 23.1,
+              "top5": 57.7
+            }
+          }
+        },
+        "multi_view_csls": {
+          "n": 80,
+          "top1": 51.2,
+          "top3": 73.8,
+          "top5": 78.8,
+          "top6": 78.8,
+          "top8": 86.2,
+          "top10": 88.8,
+          "mrr": 0.6413,
+          "categories": {
+            "audio_flex": {
+              "top1": 40.0,
+              "top5": 80.0
+            },
+            "battery_power": {
+              "top1": 50.0,
+              "top5": 80.0
+            },
+            "camera_sensor": {
+              "top1": 65.0,
+              "top5": 75.0
+            },
+            "display_glass": {
+              "top1": 50.0,
+              "top5": 80.0
+            }
+          },
+          "tiers": {
+            "P-T1": {
+              "top1": 55.6,
+              "top5": 81.5
+            },
+            "P-T2": {
+              "top1": 66.7,
+              "top5": 88.9
+            },
+            "P-T3": {
+              "top1": 30.8,
+              "top5": 65.4
+            }
+          }
+        }
+      }
+    },
+    "fused_single_csls": {
+      "n": 80,
+      "top1": 51.2,
+      "top3": 77.5,
+      "top5": 83.8,
+      "top6": 88.8,
+      "top8": 91.2,
+      "top10": 92.5,
+      "mrr": 0.6529,
+      "categories": {
+        "audio_flex": {
+          "top1": 40.0,
+          "top5": 75.0
+        },
+        "battery_power": {
+          "top1": 50.0,
+          "top5": 80.0
+        },
+        "camera_sensor": {
+          "top1": 70.0,
+          "top5": 90.0
+        },
+        "display_glass": {
+          "top1": 45.0,
+          "top5": 90.0
+        }
+      },
+      "tiers": {
+        "P-T1": {
+          "top1": 48.1,
+          "top5": 92.6
+        },
+        "P-T2": {
+          "top1": 63.0,
+          "top5": 92.6
+        },
+        "P-T3": {
+          "top1": 42.3,
+          "top5": 65.4
+        }
+      }
+    },
+    "fused_mv_raw": {
+      "n": 80,
+      "top1": 70.0,
+      "top3": 77.5,
+      "top5": 83.8,
+      "top6": 86.2,
+      "top8": 88.8,
+      "top10": 88.8,
+      "mrr": 0.759,
+      "categories": {
+        "audio_flex": {
+          "top1": 55.0,
+          "top5": 75.0
+        },
+        "battery_power": {
+          "top1": 75.0,
+          "top5": 90.0
+        },
+        "camera_sensor": {
+          "top1": 80.0,
+          "top5": 80.0
+        },
+        "display_glass": {
+          "top1": 70.0,
+          "top5": 90.0
+        }
+      },
+      "tiers": {
+        "P-T1": {
+          "top1": 59.3,
+          "top5": 81.5
+        },
+        "P-T2": {
+          "top1": 88.9,
+          "top5": 96.3
+        },
+        "P-T3": {
+          "top1": 61.5,
+          "top5": 73.1
+        }
+      }
+    },
+    "fused_mv_csls": {
+      "n": 80,
+      "top1": 72.5,
+      "top3": 80.0,
+      "top5": 86.2,
+      "top6": 86.2,
+      "top8": 91.2,
+      "top10": 92.5,
+      "mrr": 0.786,
+      "categories": {
+        "audio_flex": {
+          "top1": 60.0,
+          "top5": 80.0
+        },
+        "battery_power": {
+          "top1": 80.0,
+          "top5": 90.0
+        },
+        "camera_sensor": {
+          "top1": 80.0,
+          "top5": 80.0
+        },
+        "display_glass": {
+          "top1": 70.0,
+          "top5": 95.0
+        }
+      },
+      "tiers": {
+        "P-T1": {
+          "top1": 66.7,
+          "top5": 85.2
+        },
+        "P-T2": {
+          "top1": 92.6,
+          "top5": 100.0
+        },
+        "P-T3": {
+          "top1": 57.7,
+          "top5": 73.1
+        }
+      }
+    },
+    "fused_t1_plus_mv": {
+      "n": 80,
+      "top1": 61.3,
+      "top3": 85.0,
+      "top5": 92.5,
+      "top6": 93.8,
+      "top8": 95.0,
+      "top10": 95.0,
+      "mrr": 0.7484,
+      "categories": {
+        "audio_flex": {
+          "top1": 65.0,
+          "top5": 95.0
+        },
+        "battery_power": {
+          "top1": 55.0,
+          "top5": 90.0
+        },
+        "camera_sensor": {
+          "top1": 75.0,
+          "top5": 90.0
+        },
+        "display_glass": {
+          "top1": 50.0,
+          "top5": 95.0
+        }
+      },
+      "tiers": {
+        "P-T1": {
+          "top1": 59.3,
+          "top5": 92.6
+        },
+        "P-T2": {
+          "top1": 77.8,
+          "top5": 100.0
+        },
+        "P-T3": {
+          "top1": 46.2,
+          "top5": 84.6
+        }
+      }
+    },
+    "mv_plus_h12": {
+      "n": 80,
+      "top1": 75.0,
+      "top3": 85.0,
+      "top5": 93.8,
+      "top6": 96.2,
+      "top8": 97.5,
+      "top10": 98.8,
+      "mrr": 0.8206,
+      "categories": {
+        "audio_flex": {
+          "top1": 60.0,
+          "top5": 90.0
+        },
+        "battery_power": {
+          "top1": 90.0,
+          "top5": 100.0
+        },
+        "camera_sensor": {
+          "top1": 80.0,
+          "top5": 90.0
+        },
+        "display_glass": {
+          "top1": 70.0,
+          "top5": 95.0
+        }
+      },
+      "tiers": {
+        "P-T1": {
+          "top1": 66.7,
+          "top5": 92.6
+        },
+        "P-T2": {
+          "top1": 92.6,
+          "top5": 100.0
+        },
+        "P-T3": {
+          "top1": 65.4,
+          "top5": 88.5
+        }
+      }
+    },
+    "mv_equipped_subset": {
+      "subset_n": 63,
+      "single_top1": 50.8,
+      "single_top5": 84.1,
+      "single_top8": 92.1,
+      "mv_csls_top1": 74.6,
+      "mv_csls_top5": 87.3,
+      "mv_csls_top8": 92.1
+    }
+  },
+  "display_parts": {
+    "task": "display_parts",
+    "items_with_extra_views": 55,
+    "total_extra_views": 69,
+    "leaks_blocked": 22,
+    "per_backbone": {
+      "siglip2_base_224": {
+        "single_view": {
+          "n": 80,
+          "top1": 50.0,
+          "top3": 75.0,
+          "top5": 81.2,
+          "top6": 83.8,
+          "top8": 88.8,
+          "top10": 92.5,
+          "mrr": 0.6373,
+          "categories": {
+            "boards_modules": {
+              "top1": 55.0,
+              "top5": 85.0
+            },
+            "cables_audio": {
+              "top1": 70.0,
+              "top5": 85.0
+            },
+            "display_panel": {
+              "top1": 35.0,
+              "top5": 60.0
+            },
+            "power_thermal": {
+              "top1": 40.0,
+              "top5": 95.0
+            }
+          },
+          "tiers": {
+            "P-T1": {
+              "top1": 59.3,
+              "top5": 85.2
+            },
+            "P-T2": {
+              "top1": 55.6,
+              "top5": 88.9
+            },
+            "P-T3": {
+              "top1": 34.6,
+              "top5": 69.2
+            }
+          }
+        },
+        "multi_view": {
+          "n": 80,
+          "top1": 65.0,
+          "top3": 87.5,
+          "top5": 92.5,
+          "top6": 92.5,
+          "top8": 92.5,
+          "top10": 93.8,
+          "mrr": 0.7611,
+          "categories": {
+            "boards_modules": {
+              "top1": 70.0,
+              "top5": 100.0
+            },
+            "cables_audio": {
+              "top1": 80.0,
+              "top5": 95.0
+            },
+            "display_panel": {
+              "top1": 45.0,
+              "top5": 80.0
+            },
+            "power_thermal": {
+              "top1": 65.0,
+              "top5": 95.0
+            }
+          },
+          "tiers": {
+            "P-T1": {
+              "top1": 59.3,
+              "top5": 92.6
+            },
+            "P-T2": {
+              "top1": 70.4,
+              "top5": 96.3
+            },
+            "P-T3": {
+              "top1": 65.4,
+              "top5": 88.5
+            }
+          }
+        },
+        "multi_view_csls": {
+          "n": 80,
+          "top1": 67.5,
+          "top3": 86.2,
+          "top5": 90.0,
+          "top6": 91.2,
+          "top8": 92.5,
+          "top10": 93.8,
+          "mrr": 0.7754,
+          "categories": {
+            "boards_modules": {
+              "top1": 65.0,
+              "top5": 100.0
+            },
+            "cables_audio": {
+              "top1": 80.0,
+              "top5": 95.0
+            },
+            "display_panel": {
+              "top1": 55.0,
+              "top5": 75.0
+            },
+            "power_thermal": {
+              "top1": 70.0,
+              "top5": 90.0
+            }
+          },
+          "tiers": {
+            "P-T1": {
+              "top1": 63.0,
+              "top5": 88.9
+            },
+            "P-T2": {
+              "top1": 70.4,
+              "top5": 96.3
+            },
+            "P-T3": {
+              "top1": 69.2,
+              "top5": 84.6
+            }
+          }
+        }
+      },
+      "siglip1_base_224": {
+        "single_view": {
+          "n": 80,
+          "top1": 41.2,
+          "top3": 67.5,
+          "top5": 80.0,
+          "top6": 83.8,
+          "top8": 87.5,
+          "top10": 91.2,
+          "mrr": 0.5783,
+          "categories": {
+            "boards_modules": {
+              "top1": 45.0,
+              "top5": 75.0
+            },
+            "cables_audio": {
+              "top1": 60.0,
+              "top5": 90.0
+            },
+            "display_panel": {
+              "top1": 20.0,
+              "top5": 65.0
+            },
+            "power_thermal": {
+              "top1": 40.0,
+              "top5": 90.0
+            }
+          },
+          "tiers": {
+            "P-T1": {
+              "top1": 40.7,
+              "top5": 88.9
+            },
+            "P-T2": {
+              "top1": 51.9,
+              "top5": 81.5
+            },
+            "P-T3": {
+              "top1": 30.8,
+              "top5": 69.2
+            }
+          }
+        },
+        "multi_view": {
+          "n": 80,
+          "top1": 65.0,
+          "top3": 82.5,
+          "top5": 90.0,
+          "top6": 91.2,
+          "top8": 93.8,
+          "top10": 93.8,
+          "mrr": 0.7597,
+          "categories": {
+            "boards_modules": {
+              "top1": 70.0,
+              "top5": 100.0
+            },
+            "cables_audio": {
+              "top1": 80.0,
+              "top5": 95.0
+            },
+            "display_panel": {
+              "top1": 45.0,
+              "top5": 80.0
+            },
+            "power_thermal": {
+              "top1": 65.0,
+              "top5": 85.0
+            }
+          },
+          "tiers": {
+            "P-T1": {
+              "top1": 59.3,
+              "top5": 85.2
+            },
+            "P-T2": {
+              "top1": 77.8,
+              "top5": 96.3
+            },
+            "P-T3": {
+              "top1": 57.7,
+              "top5": 88.5
+            }
+          }
+        },
+        "multi_view_csls": {
+          "n": 80,
+          "top1": 70.0,
+          "top3": 83.8,
+          "top5": 86.2,
+          "top6": 88.8,
+          "top8": 91.2,
+          "top10": 95.0,
+          "mrr": 0.7817,
+          "categories": {
+            "boards_modules": {
+              "top1": 75.0,
+              "top5": 90.0
+            },
+            "cables_audio": {
+              "top1": 80.0,
+              "top5": 95.0
+            },
+            "display_panel": {
+              "top1": 60.0,
+              "top5": 75.0
+            },
+            "power_thermal": {
+              "top1": 65.0,
+              "top5": 85.0
+            }
+          },
+          "tiers": {
+            "P-T1": {
+              "top1": 70.4,
+              "top5": 85.2
+            },
+            "P-T2": {
+              "top1": 81.5,
+              "top5": 92.6
+            },
+            "P-T3": {
+              "top1": 57.7,
+              "top5": 80.8
+            }
+          }
+        }
+      },
+      "convnext_base": {
+        "single_view": {
+          "n": 80,
+          "top1": 42.5,
+          "top3": 70.0,
+          "top5": 80.0,
+          "top6": 83.8,
+          "top8": 85.0,
+          "top10": 85.0,
+          "mrr": 0.5856,
+          "categories": {
+            "boards_modules": {
+              "top1": 50.0,
+              "top5": 85.0
+            },
+            "cables_audio": {
+              "top1": 45.0,
+              "top5": 95.0
+            },
+            "display_panel": {
+              "top1": 20.0,
+              "top5": 60.0
+            },
+            "power_thermal": {
+              "top1": 55.0,
+              "top5": 80.0
+            }
+          },
+          "tiers": {
+            "P-T1": {
+              "top1": 40.7,
+              "top5": 81.5
+            },
+            "P-T2": {
+              "top1": 48.1,
+              "top5": 85.2
+            },
+            "P-T3": {
+              "top1": 38.5,
+              "top5": 73.1
+            }
+          }
+        },
+        "multi_view": {
+          "n": 80,
+          "top1": 62.5,
+          "top3": 83.8,
+          "top5": 92.5,
+          "top6": 92.5,
+          "top8": 95.0,
+          "top10": 95.0,
+          "mrr": 0.7464,
+          "categories": {
+            "boards_modules": {
+              "top1": 65.0,
+              "top5": 100.0
+            },
+            "cables_audio": {
+              "top1": 65.0,
+              "top5": 100.0
+            },
+            "display_panel": {
+              "top1": 50.0,
+              "top5": 85.0
+            },
+            "power_thermal": {
+              "top1": 70.0,
+              "top5": 85.0
+            }
+          },
+          "tiers": {
+            "P-T1": {
+              "top1": 55.6,
+              "top5": 85.2
+            },
+            "P-T2": {
+              "top1": 70.4,
+              "top5": 96.3
+            },
+            "P-T3": {
+              "top1": 61.5,
+              "top5": 96.2
+            }
+          }
+        },
+        "multi_view_csls": {
+          "n": 80,
+          "top1": 66.2,
+          "top3": 87.5,
+          "top5": 93.8,
+          "top6": 95.0,
+          "top8": 95.0,
+          "top10": 96.2,
+          "mrr": 0.771,
+          "categories": {
+            "boards_modules": {
+              "top1": 70.0,
+              "top5": 100.0
+            },
+            "cables_audio": {
+              "top1": 80.0,
+              "top5": 100.0
+            },
+            "display_panel": {
+              "top1": 45.0,
+              "top5": 80.0
+            },
+            "power_thermal": {
+              "top1": 70.0,
+              "top5": 95.0
+            }
+          },
+          "tiers": {
+            "P-T1": {
+              "top1": 55.6,
+              "top5": 88.9
+            },
+            "P-T2": {
+              "top1": 81.5,
+              "top5": 96.3
+            },
+            "P-T3": {
+              "top1": 61.5,
+              "top5": 96.2
+            }
+          }
+        }
+      },
+      "dinov2_base": {
+        "single_view": {
+          "n": 80,
+          "top1": 41.2,
+          "top3": 61.3,
+          "top5": 63.7,
+          "top6": 66.2,
+          "top8": 70.0,
+          "top10": 72.5,
+          "mrr": 0.5356,
+          "categories": {
+            "boards_modules": {
+              "top1": 50.0,
+              "top5": 60.0
+            },
+            "cables_audio": {
+              "top1": 50.0,
+              "top5": 75.0
+            },
+            "display_panel": {
+              "top1": 15.0,
+              "top5": 45.0
+            },
+            "power_thermal": {
+              "top1": 50.0,
+              "top5": 75.0
+            }
+          },
+          "tiers": {
+            "P-T1": {
+              "top1": 40.7,
+              "top5": 74.1
+            },
+            "P-T2": {
+              "top1": 51.9,
+              "top5": 74.1
+            },
+            "P-T3": {
+              "top1": 30.8,
+              "top5": 42.3
+            }
+          }
+        },
+        "multi_view": {
+          "n": 80,
+          "top1": 51.2,
+          "top3": 76.2,
+          "top5": 82.5,
+          "top6": 85.0,
+          "top8": 86.2,
+          "top10": 86.2,
+          "mrr": 0.6514,
+          "categories": {
+            "boards_modules": {
+              "top1": 55.0,
+              "top5": 85.0
+            },
+            "cables_audio": {
+              "top1": 55.0,
+              "top5": 85.0
+            },
+            "display_panel": {
+              "top1": 35.0,
+              "top5": 70.0
+            },
+            "power_thermal": {
+              "top1": 60.0,
+              "top5": 90.0
+            }
+          },
+          "tiers": {
+            "P-T1": {
+              "top1": 48.1,
+              "top5": 88.9
+            },
+            "P-T2": {
+              "top1": 74.1,
+              "top5": 88.9
+            },
+            "P-T3": {
+              "top1": 30.8,
+              "top5": 69.2
+            }
+          }
+        },
+        "multi_view_csls": {
+          "n": 80,
+          "top1": 47.5,
+          "top3": 78.8,
+          "top5": 82.5,
+          "top6": 82.5,
+          "top8": 85.0,
+          "top10": 85.0,
+          "mrr": 0.6427,
+          "categories": {
+            "boards_modules": {
+              "top1": 50.0,
+              "top5": 85.0
+            },
+            "cables_audio": {
+              "top1": 40.0,
+              "top5": 85.0
+            },
+            "display_panel": {
+              "top1": 40.0,
+              "top5": 70.0
+            },
+            "power_thermal": {
+              "top1": 60.0,
+              "top5": 90.0
+            }
+          },
+          "tiers": {
+            "P-T1": {
+              "top1": 51.9,
+              "top5": 88.9
+            },
+            "P-T2": {
+              "top1": 63.0,
+              "top5": 85.2
+            },
+            "P-T3": {
+              "top1": 26.9,
+              "top5": 73.1
+            }
+          }
+        }
+      }
+    },
+    "fused_single_csls": {
+      "n": 80,
+      "top1": 53.8,
+      "top3": 75.0,
+      "top5": 83.8,
+      "top6": 88.8,
+      "top8": 91.2,
+      "top10": 92.5,
+      "mrr": 0.6766,
+      "categories": {
+        "boards_modules": {
+          "top1": 60.0,
+          "top5": 90.0
+        },
+        "cables_audio": {
+          "top1": 75.0,
+          "top5": 95.0
+        },
+        "display_panel": {
+          "top1": 30.0,
+          "top5": 60.0
+        },
+        "power_thermal": {
+          "top1": 50.0,
+          "top5": 90.0
+        }
+      },
+      "tiers": {
+        "P-T1": {
+          "top1": 51.9,
+          "top5": 85.2
+        },
+        "P-T2": {
+          "top1": 59.3,
+          "top5": 85.2
+        },
+        "P-T3": {
+          "top1": 50.0,
+          "top5": 80.8
+        }
+      }
+    },
+    "fused_mv_raw": {
+      "n": 80,
+      "top1": 68.8,
+      "top3": 86.2,
+      "top5": 92.5,
+      "top6": 93.8,
+      "top8": 93.8,
+      "top10": 95.0,
+      "mrr": 0.792,
+      "categories": {
+        "boards_modules": {
+          "top1": 85.0,
+          "top5": 100.0
+        },
+        "cables_audio": {
+          "top1": 80.0,
+          "top5": 95.0
+        },
+        "display_panel": {
+          "top1": 50.0,
+          "top5": 80.0
+        },
+        "power_thermal": {
+          "top1": 60.0,
+          "top5": 95.0
+        }
+      },
+      "tiers": {
+        "P-T1": {
+          "top1": 63.0,
+          "top5": 88.9
+        },
+        "P-T2": {
+          "top1": 81.5,
+          "top5": 96.3
+        },
+        "P-T3": {
+          "top1": 61.5,
+          "top5": 92.3
+        }
+      }
+    },
+    "fused_mv_csls": {
+      "n": 80,
+      "top1": 70.0,
+      "top3": 88.8,
+      "top5": 93.8,
+      "top6": 93.8,
+      "top8": 96.2,
+      "top10": 96.2,
+      "mrr": 0.806,
+      "categories": {
+        "boards_modules": {
+          "top1": 80.0,
+          "top5": 100.0
+        },
+        "cables_audio": {
+          "top1": 80.0,
+          "top5": 100.0
+        },
+        "display_panel": {
+          "top1": 55.0,
+          "top5": 80.0
+        },
+        "power_thermal": {
+          "top1": 65.0,
+          "top5": 95.0
+        }
+      },
+      "tiers": {
+        "P-T1": {
+          "top1": 63.0,
+          "top5": 88.9
+        },
+        "P-T2": {
+          "top1": 77.8,
+          "top5": 96.3
+        },
+        "P-T3": {
+          "top1": 69.2,
+          "top5": 96.2
+        }
+      }
+    },
+    "fused_t1_plus_mv": {
+      "n": 80,
+      "top1": 75.0,
+      "top3": 90.0,
+      "top5": 92.5,
+      "top6": 95.0,
+      "top8": 96.2,
+      "top10": 96.2,
+      "mrr": 0.8287,
+      "categories": {
+        "boards_modules": {
+          "top1": 75.0,
+          "top5": 95.0
+        },
+        "cables_audio": {
+          "top1": 95.0,
+          "top5": 100.0
+        },
+        "display_panel": {
+          "top1": 50.0,
+          "top5": 75.0
+        },
+        "power_thermal": {
+          "top1": 80.0,
+          "top5": 100.0
+        }
+      },
+      "tiers": {
+        "P-T1": {
+          "top1": 81.5,
+          "top5": 92.6
+        },
+        "P-T2": {
+          "top1": 70.4,
+          "top5": 92.6
+        },
+        "P-T3": {
+          "top1": 73.1,
+          "top5": 92.3
+        }
+      }
+    },
+    "mv_plus_h12": {
+      "n": 80,
+      "top1": 76.2,
+      "top3": 92.5,
+      "top5": 96.2,
+      "top6": 96.2,
+      "top8": 96.2,
+      "top10": 96.2,
+      "mrr": 0.8432,
+      "categories": {
+        "boards_modules": {
+          "top1": 75.0,
+          "top5": 100.0
+        },
+        "cables_audio": {
+          "top1": 95.0,
+          "top5": 100.0
+        },
+        "display_panel": {
+          "top1": 55.0,
+          "top5": 85.0
+        },
+        "power_thermal": {
+          "top1": 80.0,
+          "top5": 100.0
+        }
+      },
+      "tiers": {
+        "P-T1": {
+          "top1": 81.5,
+          "top5": 96.3
+        },
+        "P-T2": {
+          "top1": 74.1,
+          "top5": 96.3
+        },
+        "P-T3": {
+          "top1": 73.1,
+          "top5": 96.2
+        }
+      }
+    },
+    "mv_equipped_subset": {
+      "subset_n": 55,
+      "single_top1": 54.5,
+      "single_top5": 85.5,
+      "single_top8": 90.9,
+      "mv_csls_top1": 80.0,
+      "mv_csls_top5": 98.2,
+      "mv_csls_top8": 98.2
+    }
+  }
+}
