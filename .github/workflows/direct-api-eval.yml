@@ -1,0 +1,42 @@
+name: direct-api-eval
+# experiments/direct_api_2026-12-28/config.json を変えて push すると動く。結果は同じブランチに書き戻す
+on:
+  push:
+    branches: [direct-api-verification]
+    paths: ["experiments/direct_api_2026-12-28/config.json"]
+permissions:
+  contents: write
+concurrency:
+  group: direct-api-eval
+jobs:
+  run:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    env:
+      WORK: /tmp/direct_api_work
+      EXP: experiments/direct_api_2026-12-28
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/cache@v5
+        with:
+          path: /tmp/direct_api_work/dalong_cache
+          key: dalong-${{ hashFiles('scripts/dataset_manifest_raw.json') }}-${{ github.run_id }}
+          restore-keys: dalong-${{ hashFiles('scripts/dataset_manifest_raw.json') }}-
+      - name: Build sheets
+        run: |
+          python3 -m venv /tmp/venv && /tmp/venv/bin/pip -q install pillow==13.0.0
+          RUN=$(python3 -c "import json;print(json.load(open('$EXP/config.json'))['run'])"); mkdir -p "$EXP/results/$RUN"
+          echo "RUN=$RUN" >> "$GITHUB_ENV"
+          /tmp/venv/bin/python "$EXP/build_sheets.py" "$WORK" "$EXP/results/$RUN/build.json" 2>&1 | tee "$EXP/results/$RUN/build.log"
+      - name: Ask the API directly
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python3 "$EXP/run_direct.py" "$WORK" "$EXP/results/$RUN/build.json"
+      - name: Save results
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$EXP/results"
+          git diff --cached --quiet || git commit -qm "Direct API results: ${RUN:-unknown}"
+          git pull -q --rebase origin "$GITHUB_REF_NAME" && git push -q origin "HEAD:$GITHUB_REF_NAME"
