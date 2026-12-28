@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>動画：PDFカタログの写真と型番を結ぶモデルを、一晩で作った記録</title>
+  <meta name="description" content="PDFカタログの写真と型番を結び付ける、手元で動く小さなモデルを作り、Haiku 5.5 と同じ試験で比べた記録。動画（2分18秒）と結果。">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <style>
+    :root { --bg: #faf9f6; --surface: #fff; --ink: #14171a; --ink-2: #374151; --muted: #5b6673; --border: #e2dfd7; --strong: #cdc9be; --blue: #1d4ed8; --red: #c81e1e; }
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--ink); font-family: 'IBM Plex Sans', 'Noto Sans JP', -apple-system, BlinkMacSystemFont, sans-serif; line-height: 1.75; -webkit-font-smoothing: antialiased; }
+    main { max-width: 920px; margin: 0 auto; padding: 20px 16px 72px; }
+    .back { display: inline-block; padding: 10px 0; font-size: .9rem; color: var(--blue); }
+    h1 { margin: 6px 0 10px; font-size: clamp(1.5rem, 5.2vw, 2.3rem); font-weight: 900; line-height: 1.35; letter-spacing: -.01em; text-wrap: balance; }
+    h2 { margin: 48px 0 12px; font-size: 1.3rem; font-weight: 900; line-height: 1.4; }
+    p { margin: 0 0 14px; max-width: 42em; color: var(--ink-2); }
+    video { display: block; width: 100%; aspect-ratio: 16 / 9; margin: 20px 0 0; background: #15191c; border-radius: 6px; }
+    .wrap { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+    th, td { padding: 11px 10px; border-bottom: 1px solid var(--border); text-align: right; white-space: nowrap; word-break: keep-all; }
+    th:first-child, td:first-child { padding-left: 0; text-align: left; white-space: normal; }
+    td small { display: block; font-weight: 400; line-height: 1.5; }
+    thead th { white-space: normal; line-height: 1.45; }
+    thead th { font-size: .84rem; font-weight: 600; color: var(--muted); border-bottom-color: var(--strong); vertical-align: bottom; }
+    td b { font-size: 1.12rem; }
+    .p { display: inline-block; }
+    @media (max-width: 480px) { th, td { padding: 11px 6px; } td { font-size: .95rem; } }
+    .main td { background: #eff4ff; }
+    .main td:first-child { padding-left: 10px; font-weight: 700; }
+    .us { color: var(--blue); }
+    small, .note { font-size: .86rem; color: var(--muted); }
+    ul { margin: 0; padding-left: 1.3em; color: var(--ink-2); }
+    li { margin-bottom: 8px; max-width: 42em; }
+    details { margin-top: 48px; border-top: 1px solid var(--border); padding-top: 14px; }
+    summary { font-weight: 700; padding: 8px 0; cursor: pointer; }
+    a { color: var(--blue); }
+    :is(a, summary, video):focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
+  </style>
+</head>
+<body>
+<main>
+  <a class="back" href="../">← 検証レポートへ戻る</a>
+  <h1><span class="p">PDFカタログの</span><span class="p">写真と型番を結ぶモデルを、</span><span class="p">一晩で作った記録</span></h1>
+  <p>データを外に出さず、手元のCPUだけで動く小さなモデルです。目標の「Haiku 5.5以上」には届きませんでした。どこ迄出来て、何が足りなかったかを、2分18秒の動画にまとめました。</p>
+  <video controls playsinline preload="metadata" poster="poster.jpg" src="pdf-linker.mp4">このブラウザでは動画を再生できません。<a href="pdf-linker.mp4">動画ファイルを開く</a></video>
+
+  <h2><span class="p">結果：初めて見る並べ方では、</span><span class="p">Haiku 5.5に届かなかった</span></h2>
+  <div class="wrap">
+    <table>
+      <thead><tr><th scope="col">型番が<wbr>正しい割合</th><th scope="col">今の<wbr>規則</th><th scope="col">作った<wbr>モデル</th><th scope="col">Haiku 5.5<br>画像のみ</th></tr></thead>
+      <tbody>
+        <tr class="main"><td>初めて見る<wbr>並べ方<small>359図・<wbr>合否はこの行</small></td><td>74.4%</td><td class="us"><b>82.2%</b></td><td><b>100%</b></td></tr>
+        <tr><td>一般的な頁<small>362図・<wbr>調整に使用</small></td><td>89.0%</td><td class="us">96.4%</td><td>100%</td></tr>
+        <tr><td>詰まった頁<small>369図・<wbr>調整に使用</small></td><td>76.2%</td><td class="us">97.6%</td><td>99.7%</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="note" style="margin-top:12px">合否は一番上の行で見ます。学習用の頁を知らない別のAIが作った試験を、モデルを固定してから1回だけ解いた結果です。下の2行は、間違いを見て直すのに使った試験なので、高めに出ます。「今の規則」は、人が書いた手順で組を決める、これまでのプログラムです。</p>
+
+  <h2>使える所：73%は自動で通せる</h2>
+  <p>モデルの自信が90%以上で、今の規則とも答えが同じ図は、3つの試験の合計で1,090図中792図でした。その中の間違いは1図です。残りの298図には印を付けて、人が見ます。</p>
+  <p>対応付けに掛かる時間は1頁0.02〜0.17秒です（CPU 2コア。文字認識と図の検出は含みません）。</p>
+
+  <h2>強化学習は効かなかった</h2>
+  <p>同じ重みから、同じデータと歩数で比べました。教師あり学習を続けた場合は97.09%、強化学習を足した場合は97.11%です（検証用の7,934図）。差が無いので使っていません。</p>
+
+  <h2>まだ言えない事</h2>
+  <ul>
+    <li>試験は全て、自作の文字入りPDFです。実在のカタログとスキャンでは測っていません。</li>
+    <li>図の枠は、全員に正解の物を渡しています。図を見付ける精度は含みません。</li>
+    <li>名称は、型番が正しかった図の57%しか合っておらず、まだ実用になりません。</li>
+  </ul>
+
+  <details>
+    <summary>動画の台本を読む</summary>
+    <p>部品カタログのPDFから、写真と型番を、正しい組で取り出したい。データを外に出さず、手元のパソコンだけで動く小さなモデルを、一晩で作りました。</p>
+    <p>目標は、Haiku 5.5以上の精度です。同じ頁を解かせると、Haikuは1090問中1089問が正解。目標は、ほぼ満点という事です。</p>
+    <p>作ったモデルは、写真の中身を見ません。見るのは、文字と、その置かれた場所だけ。写真ごとに、どの文字が型番かを指さします。書かないので、頁に無い型番を作る事は有りません。</p>
+    <p>練習問題は自動で作りました。最後の1周だけで、約3万6千頁です。</p>
+    <p>間違えた頁を見て、直す。これを繰り返しました。例えば、写真には番号だけが有り、型番は別の表に有る頁。番号をたどって、表の同じ行を指せる様にしました。写真の下に何行も続く表は、行をひとかたまりとして見る様にしました。</p>
+    <p>調整用の頁の正解率は、85%から100%まで上がりました。</p>
+    <p>強化学習も試しましたが、普通の学習と差は有りませんでした。</p>
+    <p>そして本番。学習用の頁を知らない別のAIが作った試験を、1回だけ解かせます。結果は82%。今の規則の74%は超えましたが、Haikuの100%には届きませんでした。</p>
+    <p>苦手なのは、練習に無かった並べ方。この頁では、縦書きの型番を全て外しました。</p>
+    <p>それでも、使える所が見付かりました。モデルの自信が高く、今の規則とも答えが同じ。その792問のうち、間違いは1問だけです。全体の73%を自動で通し、残りだけを人が見れば済みます。</p>
+    <p>試験は、どれも自作の頁です。実在のカタログでは、まだ測っていません。次の候補は、頁の画像も見るモデルを、手元のGPUで同じ試験にかける事です。</p>
+  </details>
+  <p class="note" style="margin-top:28px">計測日：2026年12月29日。動画の部品の絵と頁は、全てこの実験の為に描いた物です。音声：<a href="https://github.com/icn-lab/htsvoice-tohoku-f01">HTS voice tohoku-f01</a>（東北大学 伊藤・能勢研究室、<a href="https://creativecommons.org/licenses/by/4.0/deed.ja">CC BY 4.0</a>。話す速さと音量を変えています）。</p>
+</main>
+</body>
+</html>
