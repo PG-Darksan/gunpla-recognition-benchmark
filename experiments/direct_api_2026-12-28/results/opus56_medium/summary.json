@@ -1,0 +1,171 @@
+{
+ "run": "opus56_medium",
+ "suites": {
+  "model_id": {
+   "direct_api": {
+    "correct": 94,
+    "n": 100,
+    "top1": 94.0,
+    "ci95": [
+     87.5,
+     97.2
+    ],
+    "tiers": {
+     "T1_pose": "25/25",
+     "T2_closeup": "25/25",
+     "T3_wild_bg": "25/25",
+     "T4_hard_deg": "19/25"
+    },
+    "within_candidates": "94/96",
+    "vector_only_top1": 86.0,
+    "unknown_rejected": "19/20",
+    "known_wrongly_rejected": "5/100",
+    "auroc": 0.987
+   },
+   "claude_code_1223": {
+    "correct": 94,
+    "n": 100,
+    "top1": 94.0,
+    "ci95": [
+     87.5,
+     97.2
+    ],
+    "tiers": {
+     "T1_pose": "25/25",
+     "T2_closeup": "25/25",
+     "T3_wild_bg": "25/25",
+     "T4_hard_deg": "19/25"
+    },
+    "within_candidates": "94/96",
+    "vector_only_top1": 86.0,
+    "unknown_rejected": "20/20",
+    "known_wrongly_rejected": "3/100",
+    "auroc": 0.99
+   },
+   "same_answer": "113/120",
+   "same_answer_known": "97/100",
+   "only_direct_correct": [
+    "M007 MG νガンダム Ver.Ka"
+   ],
+   "only_claude_code_correct": [
+    "M109 RG ガンダムエクシア"
+   ],
+   "mcnemar_p": 1.0,
+   "mcnemar_p_vs_vector_only": 0.0215,
+   "wrong_direct": [
+    "M013 正解=HG ガンダムシュバルゼッテ 候補内=無",
+    "M041 正解=RG RX-78-2 ガンダム Ver.2.0 候補内=無",
+    "M069 正解=MG フリーダムガンダム Ver.2.0 候補内=有",
+    "M072 正解=MG ダブルゼータガンダム Ver.Ka 候補内=無",
+    "M098 正解=MG ゼータガンダム Ver.Ka 候補内=無",
+    "M109 正解=RG ガンダムエクシア 候補内=有"
+   ],
+   "direct_usage": {
+    "requests": 120,
+    "input_tokens": 235630,
+    "output_tokens": 15966,
+    "thinking_tokens": 10954,
+    "questions_with_thinking": 40,
+    "usd": 1.2618,
+    "jpy": 189.3,
+    "jpy_per_question": 1.58,
+    "sec_median": 1.49,
+    "sec_mean": 2.2,
+    "sec_p95": 5.45,
+    "waits": 0
+   },
+   "claude_code_1223_usage": {
+    "input_side_tokens": 1375464,
+    "output_tokens": 20988,
+    "thinking_tokens": 5056,
+    "usd_list_price": 2.8779,
+    "jpy_list_price": 431.7,
+    "jpy_per_question": 3.6,
+    "sec_per_question": 1.54
+   }
+  },
+  "parts_id": {
+   "direct_api": {
+    "correct": 70,
+    "n": 80,
+    "top1": 87.5,
+    "ci95": [
+     78.5,
+     93.1
+    ],
+    "tiers": {
+     "P-T1": "25/27",
+     "P-T2": "23/27",
+     "P-T3": "22/26"
+    },
+    "within_candidates": "70/72",
+    "vector_only_top1": 80.0,
+    "unknown_rejected": "18/20",
+    "known_wrongly_rejected": "15/80",
+    "auroc": 0.942
+   },
+   "claude_code_1223": {
+    "correct": 70,
+    "n": 80,
+    "top1": 87.5,
+    "ci95": [
+     78.5,
+     93.1
+    ],
+    "tiers": {
+     "P-T1": "25/27",
+     "P-T2": "23/27",
+     "P-T3": "22/26"
+    },
+    "within_candidates": "70/72",
+    "vector_only_top1": 80.0,
+    "unknown_rejected": "20/20",
+    "known_wrongly_rejected": "20/80",
+    "auroc": 0.949
+   },
+   "same_answer": "97/100",
+   "same_answer_known": "79/80",
+   "only_direct_correct": [],
+   "only_claude_code_correct": [],
+   "mcnemar_p": 1.0,
+   "mcnemar_p_vs_vector_only": 0.0703,
+   "wrong_direct": [
+    "P009 正解=頭部V字アンテナ（白） 候補内=無",
+    "P020 正解=シールドビット翼パネル（白） 候補内=無",
+    "P023 正解=脛前面外装アーマー（白） 候補内=無",
+    "P027 正解=大腿部リア装甲（白） 候補内=有",
+    "P036 正解=足首可動フレーム 候補内=無",
+    "P037 正解=膝関節内部フレーム 候補内=無",
+    "P038 正解=大腿部フロント装甲（白） 候補内=有",
+    "P050 正解=股関節・腰部センターブロック 候補内=無",
+    "P069 正解=腹部・腰部センターフレーム 候補内=無",
+    "P091 正解=肘関節ジョイントフレーム 候補内=無"
+   ],
+   "direct_usage": {
+    "requests": 100,
+    "input_tokens": 173184,
+    "output_tokens": 15804,
+    "thinking_tokens": 12219,
+    "questions_with_thinking": 35,
+    "usd": 1.0088,
+    "jpy": 151.3,
+    "jpy_per_question": 1.51,
+    "sec_median": 1.44,
+    "sec_mean": 2.64,
+    "sec_p95": 6.87,
+    "waits": 0
+   },
+   "claude_code_1223_usage": {
+    "input_side_tokens": 1258302,
+    "output_tokens": 22478,
+    "thinking_tokens": 8898,
+    "usd_list_price": 2.6002,
+    "jpy_list_price": 390.0,
+    "jpy_per_question": 3.9,
+    "sec_per_question": 2.06
+   }
+  }
+ },
+ "total_usd": 2.2707,
+ "total_jpy": 340.6
+}
