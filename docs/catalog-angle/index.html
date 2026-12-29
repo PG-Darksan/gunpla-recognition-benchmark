@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>カタログ写真は何枚、どの角度から撮れば足りるか</title>
+  <meta name="description" content="ガンプラ100製品の写真1,876枚で、カタログに載せる写真の枚数と角度を変え、製品を当てられる割合を比べた記録。">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <style>
+    :root { --bg: #faf9f6; --surface: #fff; --ink: #14171a; --ink-2: #374151; --muted: #5b6673; --border: #e2dfd7; --strong: #cdc9be; --blue: #1d4ed8; --red: #c81e1e; }
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--ink); font-family: 'IBM Plex Sans', 'Noto Sans JP', -apple-system, BlinkMacSystemFont, sans-serif; line-height: 1.75; -webkit-font-smoothing: antialiased; }
+    main { max-width: 920px; margin: 0 auto; padding: 20px 16px 72px; }
+    .back { display: inline-block; padding: 10px 0; font-size: .9rem; color: var(--blue); }
+    h1 { margin: 6px 0 10px; font-size: clamp(1.5rem, 5.2vw, 2.3rem); font-weight: 900; line-height: 1.35; letter-spacing: -.01em; text-wrap: balance; }
+    h2 { margin: 48px 0 12px; font-size: 1.3rem; font-weight: 900; line-height: 1.4; }
+    p { margin: 0 0 14px; max-width: 42em; color: var(--ink-2); }
+    video { display: block; width: 100%; aspect-ratio: 16 / 9; margin: 20px 0 0; background: #15191c; border-radius: 6px; }
+    .wrap { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+    th, td { padding: 11px 10px; border-bottom: 1px solid var(--border); text-align: right; white-space: nowrap; word-break: keep-all; }
+    th:first-child, td:first-child { padding-left: 0; text-align: left; white-space: normal; }
+    td small, th small { display: block; font-weight: 400; line-height: 1.5; }
+    thead th { white-space: normal; line-height: 1.45; }
+    thead th { font-size: .84rem; font-weight: 600; color: var(--muted); border-bottom-color: var(--strong); vertical-align: bottom; }
+    td b { font-size: 1.12rem; }
+    .p { display: inline-block; }
+    @media (max-width: 480px) { th, td { padding: 11px 6px; } td { font-size: .95rem; } }
+    .main td { background: #eff4ff; }
+    .main td:first-child { padding-left: 10px; font-weight: 700; }
+    .us { color: var(--blue); }
+    small, .note { font-size: .86rem; color: var(--muted); }
+    ul { margin: 0; padding-left: 1.3em; color: var(--ink-2); }
+    li { margin-bottom: 8px; max-width: 42em; }
+    details { margin-top: 48px; border-top: 1px solid var(--border); padding-top: 14px; }
+    summary { font-weight: 700; padding: 8px 0; cursor: pointer; }
+    a { color: var(--blue); }
+    :is(a, summary, video):focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
+    .facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 0 24px; margin: 24px 0 22px; padding: 0; border-top: 1px solid var(--strong); }
+    .facts div { padding: 14px 0; border-bottom: 1px solid var(--border); }
+    .facts dt { font-size: .84rem; color: var(--muted); }
+    .facts dd { margin: 2px 0 0; font-size: 1.5rem; font-weight: 700; line-height: 1.3; font-variant-numeric: tabular-nums; }
+    .facts dd small { display: block; font-weight: 400; line-height: 1.5; }
+    h3 { margin: 28px 0 8px; font-size: 1.08rem; font-weight: 700; line-height: 1.5; }
+    .pages { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin: 18px 0 8px; }
+    .pages figure { margin: 0; }
+    .pages img { display: block; width: 100%; height: auto; border: 1px solid var(--border); }
+    .pages figcaption { margin-top: 6px; font-size: .86rem; line-height: 1.5; color: var(--ink-2); }
+    @media (max-width: 640px) { .pages { grid-template-columns: repeat(2, 1fr); } }
+  
+    .chart { position: relative; margin: 18px 0 8px; }
+    .ct { font-weight: 700; color: var(--ink); margin-bottom: 4px; }
+    .leg { display: flex; flex-wrap: wrap; gap: 4px 18px; font-size: .88rem; color: var(--ink-2); }
+    .leg i { display: inline-block; width: 18px; height: 3px; border-radius: 2px; margin-right: 7px; vertical-align: middle; }
+    .panels { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 12px 20px; }
+    .panels figure { margin: 8px 0 0; max-width: 600px; } .panels svg, .compass svg { display: block; width: 100%; height: auto; font-family: inherit; }
+    .compass { max-width: 520px; margin: 14px 0; }
+    .tip { position: absolute; pointer-events: none; background: #fff; border: 1px solid var(--strong); border-radius: 6px; padding: 7px 10px; font-size: .84rem; line-height: 1.5; box-shadow: 0 2px 8px rgba(0,0,0,.09); white-space: nowrap; z-index: 2; }
+    .tip b { margin-right: 6px; } .tip i { display: inline-block; width: 12px; height: 3px; border-radius: 2px; margin-right: 6px; vertical-align: middle; }
+    th small { display: block; font-weight: 400; } .tight td, .tight th { white-space: normal; word-break: normal; } @media (max-width: 480px) { .heat th, .heat td { font-size: .82rem !important; } }
+    .heat { border-collapse: separate; border-spacing: 2px; table-layout: fixed; }
+    .heat th, .heat td { border: 0; padding: 10px 4px; text-align: center; white-space: normal; font-size: .92rem; } .heat tbody th { text-align: left; font-weight: 600; padding-left: 0; } .heat td { border-radius: 4px; }
+  </style>
+</head>
+<body>
+<main>
+  <a class="back" href="../">← 検証レポートへ戻る</a>
+  <h1><span class="p">カタログ写真は何枚、</span><span class="p">どの角度から撮れば足りるか</span></h1>
+  <p>ガンプラ100製品の写真1,876枚で調べました。カタログに載せる写真の枚数と角度を変え、別のポーズの写真から製品を当てられる割合を比べています。</p>
+  <p><strong>答えは3〜4枚です。</strong>正面、背面、斜め後ろの3枚を撮り、余裕が有れば斜め前を足します。前からしか見られない物なら、正面と斜め前の2枚で足ります。</p>
+  <p>ただし、枚数より背景の方が大きく効きました。撮る枚数を増やす前に、調べる写真から背景を消す事を勧めます。</p>
+
+  <h2>撮る角度と順番</h2>
+  <div class="compass"><svg viewBox="0 0 520 380" role="img" aria-label="上から見た、写真を撮る位置の図"><circle cx="230" cy="190" r="128" fill="none" stroke="#e2dfd7" stroke-width="1.5"/><rect x="196" y="176" width="68" height="28" rx="12" fill="#cdc9be"/><circle cx="230" cy="190" r="13" fill="#5b6673"/><path d="M230 236 l-9 -16 h18 z" fill="#5b6673"/><text x="230" y="160" font-size="13" text-anchor="middle" fill="#5b6673">上から見た図</text><text x="230" y="256" font-size="13" text-anchor="middle" fill="#5b6673">胸の向き</text><circle cx="230.0" cy="318.0" r="17" fill="#257de0" stroke="#faf9f6" stroke-width="2"/><text x="230.0" y="324.0" font-size="17" font-weight="700" text-anchor="middle" fill="#fff">1</text><text x="256.0" y="328.0" font-size="16" font-weight="700" text-anchor="start" fill="#14171a">正面</text><text x="256.0" y="346.0" font-size="13" text-anchor="start" fill="#374151">必ず撮る</text><circle cx="320.5" cy="280.5" r="17" fill="#257de0" stroke="#faf9f6" stroke-width="2"/><text x="320.5" y="286.5" font-size="17" font-weight="700" text-anchor="middle" fill="#fff">4</text><text x="346.5" y="281.5" font-size="16" font-weight="700" text-anchor="start" fill="#14171a">斜め前</text><text x="346.5" y="299.5" font-size="13" text-anchor="start" fill="#374151">余裕が有れば4枚目</text><circle cx="358.0" cy="190.0" r="9" fill="#faf9f6" stroke="#5b6673" stroke-width="2"/><text x="384.0" y="191.0" font-size="16" font-weight="700" text-anchor="start" fill="#14171a">横</text><text x="384.0" y="209.0" font-size="13" text-anchor="start" fill="#374151">足すと下がった</text><circle cx="320.5" cy="99.5" r="17" fill="#257de0" stroke="#faf9f6" stroke-width="2"/><text x="320.5" y="105.5" font-size="17" font-weight="700" text-anchor="middle" fill="#fff">3</text><text x="346.5" y="100.5" font-size="16" font-weight="700" text-anchor="start" fill="#14171a">斜め後ろ</text><text x="346.5" y="118.5" font-size="13" text-anchor="start" fill="#374151">3枚目</text><circle cx="230.0" cy="62.0" r="17" fill="#257de0" stroke="#faf9f6" stroke-width="2"/><text x="230.0" y="68.0" font-size="17" font-weight="700" text-anchor="middle" fill="#fff">2</text><text x="256.0" y="58.0" font-size="16" font-weight="700" text-anchor="start" fill="#14171a">背面</text><text x="256.0" y="76.0" font-size="13" text-anchor="start" fill="#374151">2枚目</text></svg></div>
+  <div class="wrap">
+    <table>
+      <thead><tr><th scope="col">カタログの<wbr>写真</th><th scope="col">全方向の<wbr>平均</th><th scope="col">前から</th><th scope="col">真横から</th><th scope="col">後ろから</th></tr></thead>
+      <tbody><tr><td>1枚<small>正面</small></td><td><b>81.5%</b></td><td>86.8%</td><td>73.1%</td><td>80.5%</td></tr><tr><td>2枚<small>＋背面</small></td><td><b>84.5%</b></td><td>86.5%</td><td>76.6%</td><td>86.5%</td></tr><tr><td>3枚<small>＋斜め後ろ</small></td><td><b>86.4%</b></td><td>87.5%</td><td>79.5%</td><td>88.8%</td></tr><tr class=main><td>4枚<small>＋斜め前</small></td><td class=us><b>86.9%</b></td><td>88.6%</td><td>81.8%</td><td>87.7%</td></tr><tr><td>5枚<small>＋横</small></td><td><b>84.6%</b></td><td>88.2%</td><td>68.8%</td><td>88.9%</td></tr></tbody>
+    </table>
+  </div>
+  <p class="note" style="margin-top:12px">製品を1位で当てた割合です。100製品をカタログに入れ、5方向の写真が揃う77製品で測りました。「前から」などは、当てる写真を撮った向きです。</p>
+  <p>はっきり上がったのは、白い背景では3枚目までです。2枚目で3.0点、3枚目で1.9点上がりました。4枚目の斜め前は0.4点で、誤差の範囲です。それでも4枚の組は、31通りの組み合わせの中で一番良い成績でした。</p>
+
+  <h2>見られる向きに合わせて選ぶ</h2>
+  <p>同じ2枚でも、選ぶ角度で得意な向きが変わります。</p>
+  <div class="wrap">
+    <table>
+      <thead><tr><th scope="col">2枚の選び方</th><th scope="col">前から撮った<wbr>写真</th><th scope="col">後ろから撮った<wbr>写真</th></tr></thead>
+      <tbody>
+        <tr><td>正面と斜め前</td><td class="us"><b>89.7%</b></td><td>80.2%</td></tr>
+        <tr><td>正面と背面</td><td>87.6%</td><td class="us"><b>85.9%</b></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p style="margin-top:14px">4枚に増やすと、この差は縮みます。全方向の平均では、角度を散らした4枚と、正面側だけの4枚に、はっきりした差は有りませんでした。</p>
+
+  <h2>横の写真は、足すと下がった</h2>
+  <p>4枚に真横の写真を足すと、全方向の平均が2.2点下がりました。横から見ると胴体の模様が隠れ、違う製品どうしが似て見えるからだと考えています。</p>
+  <p>横を入れるなら、比べ方を変えます。一番似た1枚で決めず、全部の写真との似ている度合いを平均すると、下がりませんでした。</p>
+
+  <h2>枚数より、背景が効く</h2>
+  <div class="chart" id="bgchart"><p class="ct">カタログの枚数と正解率（全方向の平均）</p><div class="leg"><span><i style="background:#257de0"></i>白い背景</span><span><i style="background:#f47230"></i>切り抜いて背景を消す</span><span><i style="background:#00b894"></i>本体の周りで切る</span><span><i style="background:#f2a600"></i>部屋の写真のまま</span></div><div class="panels"><figure><svg viewBox="0 0 420 270" role="img" aria-label="の折れ線。値は下の表に有る" data-x="1|2|3|4|5|6" data-s="白い背景:#257de0:85.2,87.2,87.6,87.9,88.6,89.6|切り抜いて背景を消す:#f47230:59.3,64.2,63.9,66.0,67.5,67.9|本体の周りで切る:#00b894:53.7,58.1,55.8,57.7,58.7,59.4|部屋の写真のまま:#f2a600:47.1,51.6,50.3,51.9,52.7,53.5" data-g="36,368,14,226"><text x="36" y="18" font-size="15" font-weight="700" fill="#14171a"></text><line x1="36" x2="368" y1="226.0" y2="226.0" stroke="#e2dfd7"/><text x="28" y="230.5" font-size="13" text-anchor="end" fill="#5b6673">0</text><line x1="36" x2="368" y1="173.0" y2="173.0" stroke="#e2dfd7"/><text x="28" y="177.5" font-size="13" text-anchor="end" fill="#5b6673">25</text><line x1="36" x2="368" y1="120.0" y2="120.0" stroke="#e2dfd7"/><text x="28" y="124.5" font-size="13" text-anchor="end" fill="#5b6673">50</text><line x1="36" x2="368" y1="67.0" y2="67.0" stroke="#e2dfd7"/><text x="28" y="71.5" font-size="13" text-anchor="end" fill="#5b6673">75</text><line x1="36" x2="368" y1="14.0" y2="14.0" stroke="#e2dfd7"/><text x="28" y="18.5" font-size="13" text-anchor="end" fill="#5b6673">100</text><text x="36.0" y="246" font-size="13" text-anchor="middle" fill="#5b6673">1</text><text x="102.4" y="246" font-size="13" text-anchor="middle" fill="#5b6673">2</text><text x="168.8" y="246" font-size="13" text-anchor="middle" fill="#5b6673">3</text><text x="235.2" y="246" font-size="13" text-anchor="middle" fill="#5b6673">4</text><text x="301.6" y="246" font-size="13" text-anchor="middle" fill="#5b6673">5</text><text x="368.0" y="246" font-size="13" text-anchor="middle" fill="#5b6673">6</text><text x="202.0" y="264" font-size="13" text-anchor="middle" fill="#5b6673">カタログ写真の枚数（1製品あたり）</text><polyline points="36.0,45.4 102.4,41.2 168.8,40.2 235.2,39.6 301.6,38.1 368.0,36.1" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="36.0" cy="45.4" r="4" fill="#257de0" stroke="#faf9f6" stroke-width="2"/><circle cx="102.4" cy="41.2" r="4" fill="#257de0" stroke="#faf9f6" stroke-width="2"/><circle cx="168.8" cy="40.2" r="4" fill="#257de0" stroke="#faf9f6" stroke-width="2"/><circle cx="235.2" cy="39.6" r="4" fill="#257de0" stroke="#faf9f6" stroke-width="2"/><circle cx="301.6" cy="38.1" r="4" fill="#257de0" stroke="#faf9f6" stroke-width="2"/><circle cx="368.0" cy="36.1" r="4" fill="#257de0" stroke="#faf9f6" stroke-width="2"/><polyline points="36.0,100.2 102.4,90.0 168.8,90.5 235.2,86.0 301.6,83.0 368.0,82.1" fill="none" stroke="#f47230" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="36.0" cy="100.2" r="4" fill="#f47230" stroke="#faf9f6" stroke-width="2"/><circle cx="102.4" cy="90.0" r="4" fill="#f47230" stroke="#faf9f6" stroke-width="2"/><circle cx="168.8" cy="90.5" r="4" fill="#f47230" stroke="#faf9f6" stroke-width="2"/><circle cx="235.2" cy="86.0" r="4" fill="#f47230" stroke="#faf9f6" stroke-width="2"/><circle cx="301.6" cy="83.0" r="4" fill="#f47230" stroke="#faf9f6" stroke-width="2"/><circle cx="368.0" cy="82.1" r="4" fill="#f47230" stroke="#faf9f6" stroke-width="2"/><polyline points="36.0,112.1 102.4,102.9 168.8,107.6 235.2,103.6 301.6,101.5 368.0,100.0" fill="none" stroke="#00b894" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="36.0" cy="112.1" r="4" fill="#00b894" stroke="#faf9f6" stroke-width="2"/><circle cx="102.4" cy="102.9" r="4" fill="#00b894" stroke="#faf9f6" stroke-width="2"/><circle cx="168.8" cy="107.6" r="4" fill="#00b894" stroke="#faf9f6" stroke-width="2"/><circle cx="235.2" cy="103.6" r="4" fill="#00b894" stroke="#faf9f6" stroke-width="2"/><circle cx="301.6" cy="101.5" r="4" fill="#00b894" stroke="#faf9f6" stroke-width="2"/><circle cx="368.0" cy="100.0" r="4" fill="#00b894" stroke="#faf9f6" stroke-width="2"/><polyline points="36.0,126.2 102.4,116.5 168.8,119.3 235.2,116.0 301.6,114.3 368.0,112.6" fill="none" stroke="#f2a600" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="36.0" cy="126.2" r="4" fill="#f2a600" stroke="#faf9f6" stroke-width="2"/><circle cx="102.4" cy="116.5" r="4" fill="#f2a600" stroke="#faf9f6" stroke-width="2"/><circle cx="168.8" cy="119.3" r="4" fill="#f2a600" stroke="#faf9f6" stroke-width="2"/><circle cx="235.2" cy="116.0" r="4" fill="#f2a600" stroke="#faf9f6" stroke-width="2"/><circle cx="301.6" cy="114.3" r="4" fill="#f2a600" stroke="#faf9f6" stroke-width="2"/><circle cx="368.0" cy="112.6" r="4" fill="#f2a600" stroke="#faf9f6" stroke-width="2"/><text x="378.0" y="40.6" font-size="14" font-weight="700" fill="#14171a">90%</text><text x="378.0" y="86.6" font-size="14" font-weight="700" fill="#14171a">68%</text><text x="378.0" y="104.5" font-size="14" font-weight="700" fill="#14171a">59%</text><text x="378.0" y="121.5" font-size="14" font-weight="700" fill="#14171a">53%</text><line class="cross" y1="14" y2="226" stroke="#5b6673" visibility="hidden"/></svg></figure></div><div class="tip" hidden></div></div>
+  <div class="wrap">
+    <table class="tight">
+      <thead><tr><th scope="col">当てる写真</th><th scope="col">1枚</th><th scope="col">4枚</th><th scope="col">4枚で<br>5位以内</th></tr></thead>
+      <tbody><tr><td>白い背景<small>カタログと同じ</small></td><td>81.5%</td><td>86.9%</td><td>96.0%</td></tr><tr><td>切り抜いて背景を消す<small>部屋の写真から</small></td><td>52.9%</td><td>60.9%</td><td>85.8%</td></tr><tr><td>本体の周りで切る<small>部屋の写真から</small></td><td>46.7%</td><td>51.2%</td><td>80.1%</td></tr><tr><td>部屋の写真のまま<small>何もしない</small></td><td>38.6%</td><td>43.0%</td><td>74.8%</td></tr></tbody>
+    </table>
+  </div>
+  <p style="margin-top:14px">部屋の写真のままだと、4枚載せても43.0%でした。本体の周りで切ると51.2%、更に背景を消すと60.9%に上がります。1枚を4枚に増やした効果は、どの背景でも4〜8点です。</p>
+  <p>背景を消しても、白い背景の成績には戻りません。残りの差は、明るさ、色、傾き、ぼけの違いだと考えています。</p>
+  <p>部屋の写真では、一番似た1枚で決めるより、4枚との平均で比べる方が良い傾向でした。本体の周りで切った写真では、3.5点上がっています。</p>
+  <p class="note">グラフは、6枚揃う製品だけ（平均46製品）で枚数の効果を測った物です。表は100製品で測ったので、グラフより低くなります。「部屋の写真」は、製品を切り抜いて14種類の部屋などの写真に重ね、傾き、明るさ、ぼけを加えて作りました。</p>
+
+  <h2>製品が増えるほど難しい</h2>
+  <div class="wrap">
+    <table class="tight">
+      <thead><tr><th scope="col">製品の数<small>写真は4枚ずつ</small></th><th scope="col">10</th><th scope="col">25</th><th scope="col">50</th><th scope="col">100</th></tr></thead>
+      <tbody><tr><td>白い背景</td><td>96%</td><td>93%</td><td>90%</td><td>87%</td></tr><tr><td>部屋の写真<wbr>のまま</td><td>77%</td><td>64%</td><td>53%</td><td>43%</td></tr></tbody>
+    </table>
+  </div>
+  <p style="margin-top:14px">100製品より多い時は測っていません。同じ枚数なら、更に下がる見込みです。</p>
+
+  <h2>調べ方</h2>
+  <ul>
+    <li>写真を、画像を数値に変えるモデル（SigLIP 2）に通し、カタログの写真と一番似た製品を答えにしました。追加の学習はしていません。</li>
+    <li>胸の向きを、正面、斜め前、横、斜め後ろ、背面の5つに分けました。向きは複数のAIが別々に判定し、2つ以上が一致した写真だけを使いました。</li>
+    <li>カタログに使った写真と同じポーズの写真は、当てる側から外しました。</li>
+    <li>カタログに使う写真を200回選び直し、平均を取りました。5方向の成績は、同じ重みで平均しています。「上がった」「下がった」は、製品を選び直しても変わらない（95%区間が0をまたがない）時だけ書いています。</li>
+  </ul>
+
+  <h2>まだ言えない事</h2>
+  <ul>
+    <li>実際にスマホで撮った写真での成績。当てる写真も、カタログと同じ個体を同じ人が撮った物です。部屋の背景は合成です。</li>
+    <li>ガンプラ以外の製品。左右で形の違う物や、横にしか特徴が無い物では、横の写真が必要かも知れません。</li>
+    <li>Haikuの様に、写真を見て考えるモデルに選ばせた時の必要枚数。</li>
+    <li>正面と斜め前など、隣どうしの細かい違い。向きの境目の判定には、ぶれが有ります。</li>
+  </ul>
+
+  <details>
+    <summary>1枚だけ載せた時の、角度ごとの成績</summary>
+    <div class="wrap" style="margin-top:8px"><table class="heat"><thead><tr><th scope="col">載せた1枚</th><th scope="col">正面</th><th scope="col">斜め前</th><th scope="col">横</th><th scope="col">斜め後ろ</th><th scope="col">背面</th></tr></thead><tbody><tr><th scope="row">正面</th><td style="background:#0f4a96;color:#fff">88%</td><td style="background:#0f4a96;color:#fff">86%</td><td style="background:#1b64be;color:#fff">73%</td><td style="background:#1757ac;color:#fff">79%</td><td style="background:#1757ac;color:#fff">82%</td></tr><tr><th scope="row">斜め前</th><td style="background:#1757ac;color:#fff">82%</td><td style="background:#1757ac;color:#fff">79%</td><td style="background:#1b64be;color:#fff">75%</td><td style="background:#1b64be;color:#fff">75%</td><td style="background:#1b64be;color:#fff">76%</td></tr><tr><th scope="row">横</th><td style="background:#338ced;color:#14171a">51%</td><td style="background:#338ced;color:#14171a">51%</td><td style="background:#257de0;color:#fff">55%</td><td style="background:#2370cd;color:#fff">63%</td><td style="background:#2370cd;color:#fff">64%</td></tr><tr><th scope="row">斜め後ろ</th><td style="background:#1b64be;color:#fff">74%</td><td style="background:#1b64be;color:#fff">75%</td><td style="background:#1b64be;color:#fff">74%</td><td style="background:#1757ac;color:#fff">84%</td><td style="background:#1b64be;color:#fff">76%</td></tr><tr><th scope="row">背面</th><td style="background:#1757ac;color:#fff">78%</td><td style="background:#1b64be;color:#fff">75%</td><td style="background:#1b64be;color:#fff">74%</td><td style="background:#1757ac;color:#fff">81%</td><td style="background:#1757ac;color:#fff">84%</td></tr></tbody></table></div>
+    <p style="margin-top:12px">縦がカタログに載せた1枚、横が当てる写真の向きです（白い背景）。横の1枚は、横からの写真を当てる時も一番低い成績でした。</p>
+  </details>
+  <details style="margin-top:14px">
+    <summary>別のモデル（DINOv2）で確かめた結果</summary>
+    <div class="wrap"><table>
+      <thead><tr><th scope="col">カタログの写真</th><th scope="col">白い背景</th><th scope="col">部屋の写真のまま</th></tr></thead>
+      <tbody><tr><td>1枚<small>正面</small></td><td>38.5%</td><td>13.5%</td></tr><tr><td>2枚<small>＋背面</small></td><td>43.2%</td><td>16.8%</td></tr><tr><td>3枚<small>＋斜め後ろ</small></td><td>48.7%</td><td>18.6%</td></tr><tr><td>4枚<small>＋斜め前</small></td><td>50.0%</td><td>18.9%</td></tr><tr><td>5枚<small>＋横</small></td><td>49.1%</td><td>18.3%</td></tr></tbody>
+    </table></div>
+    <p style="margin-top:12px">全体の成績は低いものの、4枚目までで上がり、横を足しても上がらない傾向は同じです。横を足した時の低下は、このモデルでは誤差の範囲でした。</p>
+  </details>
+  <details style="margin-top:14px">
+    <summary>結果の幅と、確かめた事</summary>
+    <ul style="margin-top:8px">
+      <li>枚数を1枚増やした時の差（95%区間）：2枚目 +3.0点（0.6〜5.7）、3枚目 +1.9点（0.8〜3.0）、4枚目 +0.4点（−0.8〜1.7）、横 −2.2点（−4.1〜−0.5）。</li>
+      <li>良い組み合わせを選び過ぎていないか、製品を半分に分けて確かめました。片方の製品で一番良かった4枚の組は、200回中198回が同じ組です。</li>
+      <li>横の写真だけ、動きの有るポーズが多めでした。同じ条件のポーズ写真を1枚足して比べても、下がったのは横だけです（−3.2点、−6.7〜−0.3。48製品）。</li>
+      <li>「正面側だけの4枚」の比較は、どの製品も4枚揃う時だけで測りました（平均85製品）。散らした4枚の方が1.2点高いものの、誤差の範囲です（−1.1〜3.3）。</li>
+    </ul>
+  </details>
+  <p class="note" style="margin-top:28px">計測日：2026年12月30日。写真：<a href="https://www.dalong.net/">Dalong.net</a>のレビュー写真（この頁には載せていません）。部屋などの背景：Wikimedia Commonsの写真14枚（<a href="backgrounds.json">出典の一覧</a>）。ガンプラは株式会社バンダイの商品で、この頁は同社と関係有りません。</p>
+</main>
+<script>
+  document.querySelectorAll('.chart').forEach(function (c) {
+    var tip = c.querySelector('.tip');
+    c.querySelectorAll('svg').forEach(function (s) {
+      var X = s.dataset.x.split('|'), S = s.dataset.s.split('|').map(function (t) { var p = t.split(':'); return { n: p[0], c: p[1], v: p[2].split(',') }; }), g = s.dataset.g.split(',').map(Number), cr = s.querySelector('.cross'), cur = X.length - 1;
+      function show(i) {
+        cur = i; var r = s.getBoundingClientRect(), b = c.getBoundingClientRect(), k = r.width / s.viewBox.baseVal.width, x = g[0] + (g[1] - g[0]) * i / (X.length - 1);
+        cr.setAttribute('x1', x); cr.setAttribute('x2', x); cr.setAttribute('visibility', 'visible'); tip.textContent = ''; var h = document.createElement('div'); h.textContent = X[i] + '枚'; tip.appendChild(h);
+        S.forEach(function (q) { var d = document.createElement('div'), m = document.createElement('i'), v = document.createElement('b'); m.style.background = q.c; v.textContent = q.v[i] + '%'; d.appendChild(m); d.appendChild(v); d.appendChild(document.createTextNode(q.n)); tip.appendChild(d); });
+        tip.hidden = false; var l = r.left - b.left + x * k + 12; if (l + tip.offsetWidth > b.width) l = r.left - b.left + x * k - tip.offsetWidth - 12; tip.style.left = Math.max(0, l) + 'px'; tip.style.top = (r.top - b.top + g[3] * k - tip.offsetHeight - 8) + 'px';
+      }
+      function hide() { tip.hidden = true; cr.setAttribute('visibility', 'hidden'); }
+      s.setAttribute('tabindex', '0'); s.addEventListener('pointermove', function (e) { var r = s.getBoundingClientRect(), k = r.width / s.viewBox.baseVal.width; show(Math.max(0, Math.min(X.length - 1, Math.round(((e.clientX - r.left) / k - g[0]) / (g[1] - g[0]) * (X.length - 1))))); });
+      s.addEventListener('pointerleave', hide); s.addEventListener('blur', hide); s.addEventListener('focus', function () { show(cur); }); s.addEventListener('keydown', function (e) { if (e.key === 'ArrowRight') { show(Math.min(X.length - 1, cur + 1)); e.preventDefault(); } if (e.key === 'ArrowLeft') { show(Math.max(0, cur - 1)); e.preventDefault(); } });
+    });
+  });
+</script>
+</body>
+</html>

@@ -1,0 +1,17225 @@
+{
+"K001_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K001_002": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K001_003": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"d"
+]
+},
+"K001_004": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"r"
+]
+},
+"K001_005": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"f",
+"d"
+]
+},
+"K001_006": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K001_019": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K001_023": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K001_024": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K001_025": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"d",
+"f"
+]
+},
+"K001_026": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K001_027": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K001_028": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K001_030": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K001_031": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K001_032": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K001_036": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K001_037": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"x",
+"d"
+]
+},
+"K001_038": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K001_039": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K001_040": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K001_041": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K001_042": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"rl"
+]
+},
+"K001_043": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K001_044": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"x",
+"rl"
+]
+},
+"K001_045": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"d",
+"d"
+]
+},
+"K001_046": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"f",
+"d"
+]
+},
+"K001_048": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K001_051": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K001_052": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K002_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"f",
+"f"
+]
+},
+"K002_002": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"r"
+]
+},
+"K002_004": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"x",
+"d"
+]
+},
+"K002_006": {
+"ang": "s",
+"h": false,
+"head": true,
+"votes": [
+"s",
+"s"
+]
+},
+"K003_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K003_002": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K003_003": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"d"
+]
+},
+"K003_004": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"rh"
+]
+},
+"K003_005": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K003_006": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"r"
+]
+},
+"K003_032": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K003_057": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K003_058": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K003_122": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K003_124": {
+"ang": "d",
+"h": true,
+"head": false,
+"votes": [
+"dh",
+"dh"
+]
+},
+"K003_125": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K003_126": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K003_127": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K003_136": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K003_138": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K003_144": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K003_145": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K003_154": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K004_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K004_002": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K004_003": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K004_004": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K004_005": {
+"ang": "d",
+"h": true,
+"head": true,
+"votes": [
+"dh",
+"dh"
+]
+},
+"K004_006": {
+"ang": "r",
+"h": true,
+"head": true,
+"votes": [
+"rh",
+"rh"
+]
+},
+"K004_007": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"d"
+]
+},
+"K004_008": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"r",
+"r"
+]
+},
+"K004_037": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K004_038": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K004_046": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K004_077": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K004_085": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K004_091": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K004_101": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K004_105": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K004_107": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K004_108": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K004_112": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K005_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K005_002": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K005_003": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"d"
+]
+},
+"K005_004": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"rh",
+"r"
+]
+},
+"K005_005": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K005_006": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K005_073": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K005_095": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K005_097": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K005_100": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K005_102": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K005_114": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K005_115": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K005_116": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K005_117": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K005_135": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K005_136": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K006_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K006_002": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K006_003": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"dh",
+"d"
+]
+},
+"K006_004": {
+"ang": "r",
+"h": true,
+"head": true,
+"votes": [
+"rh",
+"rh"
+]
+},
+"K006_005": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K006_006": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K006_069": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K006_070": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K006_071": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K006_072": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K006_073": {
+"ang": "d",
+"h": true,
+"head": false,
+"votes": [
+"dh",
+"dh"
+]
+},
+"K006_074": {
+"ang": "r",
+"h": true,
+"head": false,
+"votes": [
+"rh",
+"rh"
+]
+},
+"K006_075": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K006_076": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K006_127": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K006_129": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K006_132": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K006_137": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K006_138": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K006_139": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K006_140": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K006_143": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K007_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K007_002": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K007_003": {
+"ang": "d",
+"h": true,
+"head": true,
+"votes": [
+"dh",
+"dh"
+]
+},
+"K007_004": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"rh",
+"r"
+]
+},
+"K007_005": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K007_006": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K007_014": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"x",
+"b",
+"b"
+]
+},
+"K007_023": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K007_028": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"x",
+"b",
+"b"
+]
+},
+"K007_029": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K007_030": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K007_031": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K007_032": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"f",
+"f"
+]
+},
+"K007_033": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K007_034": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K007_039": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"f",
+"f"
+]
+},
+"K007_040": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K007_041": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"dh",
+"r",
+"d"
+]
+},
+"K007_042": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K007_046": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K007_047": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K008_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K008_002": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K008_003": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"d"
+]
+},
+"K008_004": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"r"
+]
+},
+"K008_005": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"d"
+]
+},
+"K008_006": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"r"
+]
+},
+"K008_013": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"x",
+"b",
+"b"
+]
+},
+"K008_018": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"s",
+"s"
+]
+},
+"K008_020": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K008_021": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"bh",
+"rh"
+]
+},
+"K008_022": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"d",
+"d"
+]
+},
+"K008_023": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K008_024": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"dl"
+]
+},
+"K008_025": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K008_026": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K008_027": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"r",
+"r"
+]
+},
+"K008_028": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K008_029": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"dl",
+"s",
+"dl"
+]
+},
+"K008_033": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K009_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K009_002": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"b",
+"b"
+]
+},
+"K009_003": {
+"ang": "d",
+"h": true,
+"head": true,
+"votes": [
+"dh",
+"dh"
+]
+},
+"K009_004": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"rh",
+"r"
+]
+},
+"K009_005": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K009_006": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K009_057": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K009_065": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K009_067": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K009_068": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K009_072": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K009_075": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K009_076": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K009_079": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K009_080": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K009_081": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K009_084": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K009_085": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K009_087": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K009_088": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K009_093": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K010_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K010_002": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K010_003": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"d"
+]
+},
+"K010_004": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"r"
+]
+},
+"K010_005": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K010_006": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"b",
+"b"
+]
+},
+"K010_012": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K010_029": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K010_030": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K010_031": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K010_033": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K010_035": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K010_036": {
+"ang": "d",
+"h": true,
+"head": false,
+"votes": [
+"dh",
+"fh",
+"dh"
+]
+},
+"K010_037": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"dh"
+]
+},
+"K010_038": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K010_039": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K010_040": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K010_041": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K010_042": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K010_043": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K010_044": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K010_047": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K010_048": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K010_049": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K011_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K011_002": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K011_003": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"dl",
+"d"
+]
+},
+"K011_004": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K011_025": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"d",
+"d"
+]
+},
+"K011_026": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K011_046": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K011_047": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"dh"
+]
+},
+"K011_049": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K011_050": {
+"ang": "r",
+"h": true,
+"head": false,
+"votes": [
+"bh",
+"rh",
+"rh"
+]
+},
+"K011_051": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"f",
+"d"
+]
+},
+"K011_054": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K011_060": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K011_061": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K011_085": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K011_091": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K011_092": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K011_093": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"bl"
+]
+},
+"K011_098": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K012_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K012_002": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K012_003": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"d"
+]
+},
+"K012_004": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"rh",
+"r"
+]
+},
+"K012_005": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K012_006": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"r"
+]
+},
+"K012_033": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K012_038": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K012_039": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K012_042": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K012_043": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"d",
+"f"
+]
+},
+"K012_046": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K012_051": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K012_052": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K013_001": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"f",
+"d"
+]
+},
+"K013_002": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K013_003": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"dh",
+"d"
+]
+},
+"K013_004": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"r"
+]
+},
+"K013_005": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"d",
+"d"
+]
+},
+"K013_006": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"r",
+"r"
+]
+},
+"K013_014": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K013_021": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"r",
+"r"
+]
+},
+"K013_022": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K013_024": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K013_025": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K013_026": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K013_028": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K013_029": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K013_030": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K013_042": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"d",
+"d"
+]
+},
+"K013_043": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K014_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"d",
+"f"
+]
+},
+"K014_003": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"dh"
+]
+},
+"K014_004": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"d",
+"r"
+]
+},
+"K014_005": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K014_019": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K014_020": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K014_021": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K014_022": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K014_023": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K014_024": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K014_025": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K014_026": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K014_027": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K014_028": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K014_029": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K014_030": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"d",
+"r"
+]
+},
+"K014_031": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K014_032": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K014_034": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K015_002": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K015_003": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K015_004": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"d"
+]
+},
+"K015_005": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"rh",
+"r"
+]
+},
+"K015_006": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"d"
+]
+},
+"K015_007": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K015_031": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"r",
+"r"
+]
+},
+"K015_037": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K015_043": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K015_044": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K015_045": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K015_046": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K015_048": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K015_079": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K015_080": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K015_081": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"f",
+"d"
+]
+},
+"K015_083": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K015_084": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K015_085": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K015_086": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K015_095": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K015_096": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K015_098": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K016_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K016_002": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K016_003": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"d"
+]
+},
+"K016_004": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"r"
+]
+},
+"K016_005": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"d",
+"dl"
+]
+},
+"K016_006": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"r"
+]
+},
+"K016_010": {
+"ang": "s",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"s",
+"s"
+]
+},
+"K016_061": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K016_065": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K016_066": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K016_069": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K016_071": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K016_076": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K016_080": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K016_081": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K016_096": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K016_097": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K016_098": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K016_112": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K016_113": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K017_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K017_002": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"r"
+]
+},
+"K017_003": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"d"
+]
+},
+"K017_004": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"r"
+]
+},
+"K017_005": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K017_006": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"r"
+]
+},
+"K017_007": {
+"ang": "s",
+"h": false,
+"head": true,
+"votes": [
+"s",
+"s"
+]
+},
+"K017_017": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"x",
+"f",
+"f"
+]
+},
+"K017_018": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K017_019": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K017_037": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K017_042": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"x",
+"r",
+"r"
+]
+},
+"K017_046": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"d",
+"f"
+]
+},
+"K017_047": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K017_048": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K017_051": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K017_053": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"d",
+"d"
+]
+},
+"K017_055": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K017_057": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K017_058": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K017_059": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K017_062": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K017_064": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K017_065": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K017_066": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K017_067": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"rh",
+"r"
+]
+},
+"K017_087": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K018_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K018_002": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"r"
+]
+},
+"K018_003": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"dh"
+]
+},
+"K018_004": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"x",
+"rh"
+]
+},
+"K018_005": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"d"
+]
+},
+"K018_006": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"r",
+"b"
+]
+},
+"K018_008": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"r"
+]
+},
+"K018_012": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K018_013": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K018_042": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K018_043": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K018_063": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K018_065": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K018_072": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K018_073": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K018_075": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K018_079": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K018_080": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K019_054": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"f",
+"f"
+]
+},
+"K019_055": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K019_056": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"r",
+"b"
+]
+},
+"K019_107": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K019_108": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K019_109": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K019_110": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K019_111": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K019_115": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K019_117": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K019_179": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K019_221": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K019_222": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K019_229": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K019_232": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K019_233": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K020_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K020_002": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K020_003": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"r"
+]
+},
+"K020_004": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"r"
+]
+},
+"K020_005": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K020_006": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K020_007": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"r"
+]
+},
+"K020_012": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"f",
+"b"
+]
+},
+"K020_037": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K020_038": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K020_039": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K020_040": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K020_051": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K020_062": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K020_065": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K020_071": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"x",
+"d",
+"d"
+]
+},
+"K020_074": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K020_076": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K020_077": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K020_079": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K020_080": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K020_082": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K020_083": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K020_084": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K020_086": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K020_089": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K020_102": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K021_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"f",
+"f"
+]
+},
+"K021_002": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K021_003": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"d"
+]
+},
+"K021_004": {
+"ang": "r",
+"h": true,
+"head": true,
+"votes": [
+"rh",
+"d",
+"rh"
+]
+},
+"K021_006": {
+"ang": "s",
+"h": false,
+"head": true,
+"votes": [
+"s",
+"s"
+]
+},
+"K021_007": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"b",
+"f"
+]
+},
+"K021_008": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"s",
+"r"
+]
+},
+"K021_022": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K021_037": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K021_038": {
+"ang": "f",
+"h": true,
+"head": false,
+"votes": [
+"fh",
+"fh"
+]
+},
+"K021_039": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K021_040": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K021_041": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K021_042": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"b",
+"r"
+]
+},
+"K021_043": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K021_052": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K021_057": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K021_058": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K021_071": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K022_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K022_002": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K022_003": {
+"ang": "d",
+"h": true,
+"head": true,
+"votes": [
+"dh",
+"dh"
+]
+},
+"K022_004": {
+"ang": "r",
+"h": true,
+"head": true,
+"votes": [
+"rh",
+"rh"
+]
+},
+"K022_005": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"f",
+"f"
+]
+},
+"K022_006": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K022_057": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K022_070": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"d",
+"d"
+]
+},
+"K022_072": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"rh",
+"r"
+]
+},
+"K022_073": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K022_074": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K022_077": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K022_080": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K022_081": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K022_084": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K022_085": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K022_086": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"f",
+"f"
+]
+},
+"K022_087": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K022_094": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K023_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K023_002": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K023_003": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"d",
+"d"
+]
+},
+"K023_004": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"rh",
+"r"
+]
+},
+"K023_005": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K023_006": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K023_007": {
+"ang": "s",
+"h": false,
+"head": true,
+"votes": [
+"s",
+"s"
+]
+},
+"K023_010": {
+"ang": "d",
+"h": true,
+"head": false,
+"votes": [
+"dh",
+"dh"
+]
+},
+"K023_018": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K023_021": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K023_023": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K023_024": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K023_025": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K023_027": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"d",
+"d"
+]
+},
+"K023_028": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K023_029": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K023_031": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K023_032": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"f",
+"f"
+]
+},
+"K023_035": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"dh",
+"d"
+]
+},
+"K023_037": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K023_042": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K023_043": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K024_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K024_002": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"f",
+"b"
+]
+},
+"K024_003": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"d"
+]
+},
+"K024_004": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"rh",
+"r"
+]
+},
+"K024_005": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"d"
+]
+},
+"K024_006": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"b",
+"b"
+]
+},
+"K024_007": {
+"ang": "s",
+"h": false,
+"head": true,
+"votes": [
+"s",
+"s"
+]
+},
+"K024_008": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K024_009": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K024_038": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K024_039": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K024_041": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K024_043": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K024_073": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K024_090": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K024_091": {
+"ang": "r",
+"h": true,
+"head": false,
+"votes": [
+"rh",
+"rh"
+]
+},
+"K024_092": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K024_093": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K024_096": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K024_100": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K024_101": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K024_104": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K024_105": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K024_106": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K024_107": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K024_111": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K024_113": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K024_114": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K024_125": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K025_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"d",
+"f"
+]
+},
+"K025_002": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"b",
+"b"
+]
+},
+"K025_003": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"dh"
+]
+},
+"K025_004": {
+"ang": "s",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"s",
+"s"
+]
+},
+"K025_005": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"d"
+]
+},
+"K025_006": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K025_007": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K025_014": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K025_016": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"x",
+"d"
+]
+},
+"K025_017": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K025_018": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K025_019": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K025_020": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K025_021": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K025_022": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K025_024": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K025_025": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K025_026": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"d",
+"d"
+]
+},
+"K025_027": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K025_028": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K025_029": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K025_030": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K025_031": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"dh"
+]
+},
+"K025_032": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K025_033": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K025_034": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K025_041": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K025_042": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"b",
+"b"
+]
+},
+"K026_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K026_002": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"b",
+"b"
+]
+},
+"K026_003": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"d"
+]
+},
+"K026_004": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"d",
+"rh"
+]
+},
+"K026_005": {
+"ang": "s",
+"h": false,
+"head": true,
+"votes": [
+"s",
+"s"
+]
+},
+"K026_006": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"f",
+"f"
+]
+},
+"K026_007": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K026_012": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K026_013": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K026_063": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K026_075": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K026_076": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K026_077": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K026_078": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K026_080": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K026_084": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K026_091": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K026_093": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K026_095": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K026_097": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K026_098": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K026_100": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K026_101": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K026_102": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K026_103": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K026_107": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K026_108": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K026_109": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K026_114": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K027_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K027_002": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K027_003": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"dh"
+]
+},
+"K027_004": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"r"
+]
+},
+"K027_005": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K027_006": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K027_013": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K027_020": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K027_021": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K027_022": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K027_024": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K027_025": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K027_026": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"r",
+"r"
+]
+},
+"K027_027": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K027_028": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"f",
+"f"
+]
+},
+"K027_029": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K027_030": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K027_031": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K027_032": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"d",
+"d"
+]
+},
+"K027_033": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"f",
+"bh"
+]
+},
+"K028_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K028_002": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K028_003": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"d"
+]
+},
+"K028_004": {
+"ang": "s",
+"h": false,
+"head": true,
+"votes": [
+"s",
+"s"
+]
+},
+"K028_005": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"d"
+]
+},
+"K028_006": {
+"ang": "s",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"s",
+"s"
+]
+},
+"K028_010": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"x",
+"b",
+"b"
+]
+},
+"K028_042": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K028_043": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"f",
+"b"
+]
+},
+"K028_049": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K028_051": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K028_053": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K028_054": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"f",
+"d"
+]
+},
+"K028_056": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K028_057": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K028_065": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K028_066": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K029_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K029_002": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K029_003": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"dh"
+]
+},
+"K029_005": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"f",
+"d"
+]
+},
+"K029_006": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K029_021": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"x",
+"d"
+]
+},
+"K029_024": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K029_031": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K029_032": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"f",
+"bh"
+]
+},
+"K029_037": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"f",
+"d"
+]
+},
+"K029_038": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K029_042": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K029_043": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K029_045": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"d",
+"d"
+]
+},
+"K029_047": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K029_048": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K029_063": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K029_064": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K030_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K030_002": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K030_003": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"dh",
+"d"
+]
+},
+"K030_004": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"r"
+]
+},
+"K030_005": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"d"
+]
+},
+"K030_006": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K030_015": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"b",
+"f"
+]
+},
+"K030_024": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K030_031": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K030_032": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K030_033": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K030_034": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K030_036": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K030_041": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"f",
+"d"
+]
+},
+"K030_043": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K030_046": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K030_049": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K030_050": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K031_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K031_002": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K031_003": {
+"ang": "d",
+"h": true,
+"head": true,
+"votes": [
+"dh",
+"dh"
+]
+},
+"K031_004": {
+"ang": "r",
+"h": true,
+"head": true,
+"votes": [
+"rh",
+"rh"
+]
+},
+"K031_005": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"f",
+"d"
+]
+},
+"K031_006": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"r"
+]
+},
+"K031_013": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K031_022": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K031_032": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K031_033": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K031_034": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K031_035": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"r",
+"b"
+]
+},
+"K031_036": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K031_037": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K031_038": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"d",
+"f"
+]
+},
+"K031_039": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K031_040": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"f",
+"d"
+]
+},
+"K031_041": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K031_042": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K032_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K032_002": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K032_003": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"d"
+]
+},
+"K032_004": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"dh",
+"rh"
+]
+},
+"K032_005": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"d"
+]
+},
+"K032_006": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"f",
+"r"
+]
+},
+"K032_026": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K032_031": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K032_032": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K032_033": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K032_034": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"d",
+"d"
+]
+},
+"K032_037": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K033_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K033_002": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K033_003": {
+"ang": "d",
+"h": true,
+"head": true,
+"votes": [
+"dh",
+"dh"
+]
+},
+"K033_004": {
+"ang": "r",
+"h": true,
+"head": true,
+"votes": [
+"rh",
+"rh"
+]
+},
+"K033_005": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"d"
+]
+},
+"K033_006": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"r",
+"b"
+]
+},
+"K033_017": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"x",
+"r"
+]
+},
+"K033_021": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K033_022": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K033_030": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K033_034": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"d",
+"f"
+]
+},
+"K033_035": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K033_037": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K033_038": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K033_039": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"x",
+"d",
+"d"
+]
+},
+"K033_040": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K033_042": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"f",
+"f"
+]
+},
+"K034_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K034_002": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K034_003": {
+"ang": "d",
+"h": true,
+"head": true,
+"votes": [
+"rh",
+"dh",
+"dh"
+]
+},
+"K034_004": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"rh",
+"r"
+]
+},
+"K034_005": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K034_006": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"r",
+"r"
+]
+},
+"K034_019": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K034_020": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"b",
+"b"
+]
+},
+"K034_021": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K034_022": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K034_024": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K034_026": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K034_029": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"x",
+"s"
+]
+},
+"K034_033": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"d",
+"d"
+]
+},
+"K034_034": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K034_035": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K034_036": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K034_037": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K034_038": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"d",
+"d"
+]
+},
+"K034_039": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K034_040": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"r",
+"b"
+]
+},
+"K034_041": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K034_045": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K034_046": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K034_047": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K034_048": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K035_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K035_002": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"r"
+]
+},
+"K035_003": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"d"
+]
+},
+"K035_004": {
+"ang": "d",
+"h": true,
+"head": true,
+"votes": [
+"dh",
+"dh"
+]
+},
+"K035_005": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"f",
+"d"
+]
+},
+"K035_006": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"b",
+"b"
+]
+},
+"K035_007": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"d"
+]
+},
+"K035_029": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K035_030": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K035_032": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K035_037": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"f",
+"d"
+]
+},
+"K035_038": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K035_039": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K035_042": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K035_043": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"s",
+"r"
+]
+},
+"K035_044": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"f",
+"d"
+]
+},
+"K035_045": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"s",
+"r"
+]
+},
+"K035_046": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"f",
+"d"
+]
+},
+"K035_047": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K036_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K036_002": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K036_003": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"d"
+]
+},
+"K036_004": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"r"
+]
+},
+"K036_005": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K036_006": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K036_022": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K036_023": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K036_025": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K036_026": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K036_032": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"f",
+"d"
+]
+},
+"K036_033": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"f",
+"f"
+]
+},
+"K036_034": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K036_035": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K036_036": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K036_038": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K036_039": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K036_040": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K036_041": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"b",
+"b"
+]
+},
+"K036_042": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"f",
+"d"
+]
+},
+"K036_043": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"b",
+"r"
+]
+},
+"K036_044": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K036_045": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K036_056": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K037_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K037_002": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K037_003": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"d"
+]
+},
+"K037_004": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"r",
+"r"
+]
+},
+"K037_005": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"d"
+]
+},
+"K037_006": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K037_012": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K037_013": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"b",
+"b"
+]
+},
+"K037_014": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K037_015": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"bl",
+"b"
+]
+},
+"K037_016": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K037_017": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K037_018": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K037_019": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K037_020": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K037_021": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K037_022": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"b",
+"b"
+]
+},
+"K037_027": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K037_028": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K038_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K038_002": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K038_003": {
+"ang": "s",
+"h": false,
+"head": true,
+"votes": [
+"s",
+"s"
+]
+},
+"K038_004": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"d"
+]
+},
+"K038_005": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"d"
+]
+},
+"K038_006": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"r"
+]
+},
+"K038_007": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"x",
+"d",
+"d"
+]
+},
+"K039_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K039_002": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"b",
+"r"
+]
+},
+"K039_003": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"d"
+]
+},
+"K040_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K040_002": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K040_003": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"dh",
+"d"
+]
+},
+"K040_004": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"s",
+"r"
+]
+},
+"K040_005": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K040_006": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K040_014": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K040_021": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K040_022": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K040_023": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K040_024": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K040_025": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K040_026": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K040_027": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"d",
+"d"
+]
+},
+"K040_028": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K040_030": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K040_031": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K040_032": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K040_033": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K040_035": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K041_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K041_002": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K041_003": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K041_004": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"r"
+]
+},
+"K041_005": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K041_006": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K041_076": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"f",
+"d"
+]
+},
+"K041_077": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K041_078": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K041_079": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K041_088": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K041_090": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K041_091": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K041_140": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K042_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K042_002": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K042_003": {
+"ang": "d",
+"h": true,
+"head": true,
+"votes": [
+"dh",
+"dh"
+]
+},
+"K042_005": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"f",
+"f"
+]
+},
+"K042_006": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"r",
+"r"
+]
+},
+"K042_047": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K042_048": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K042_051": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K042_052": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K042_128": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K043_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K043_002": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K043_003": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"dh"
+]
+},
+"K043_004": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"r"
+]
+},
+"K043_005": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K043_006": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K043_014": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K043_019": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K043_020": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"d",
+"d"
+]
+},
+"K043_021": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"dh",
+"d"
+]
+},
+"K043_022": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"d",
+"d"
+]
+},
+"K043_023": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"f",
+"d"
+]
+},
+"K043_024": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"f",
+"f"
+]
+},
+"K043_025": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K043_026": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K043_027": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K043_028": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K043_029": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"b",
+"b"
+]
+},
+"K043_035": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K043_036": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K044_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K044_002": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K044_003": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"dh"
+]
+},
+"K044_004": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"r"
+]
+},
+"K044_005": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"x",
+"f"
+]
+},
+"K044_006": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K044_007": {
+"ang": "s",
+"h": false,
+"head": true,
+"votes": [
+"s",
+"s"
+]
+},
+"K044_010": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K044_040": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K044_050": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"b",
+"b"
+]
+},
+"K044_053": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"f",
+"d"
+]
+},
+"K044_056": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"d",
+"f"
+]
+},
+"K044_058": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K044_063": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K044_066": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"x",
+"b"
+]
+},
+"K044_067": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K044_070": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K044_071": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K044_074": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K045_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K045_002": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K045_003": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"d"
+]
+},
+"K045_004": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"rh",
+"r"
+]
+},
+"K045_005": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K045_006": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K045_011": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K045_020": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K045_022": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K045_024": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K045_025": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K045_026": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K045_028": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"d",
+"f"
+]
+},
+"K045_029": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K045_030": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K045_031": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K045_055": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K046_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K046_002": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K046_003": {
+"ang": "d",
+"h": true,
+"head": true,
+"votes": [
+"dh",
+"dh"
+]
+},
+"K046_004": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"rh",
+"r"
+]
+},
+"K046_005": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K046_006": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K046_011": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"b",
+"b"
+]
+},
+"K046_040": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"b",
+"r"
+]
+},
+"K046_041": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K046_068": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K046_071": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K046_072": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K046_075": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K046_078": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K046_082": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K046_089": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K046_090": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K047_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K047_002": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K047_003": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"d",
+"d"
+]
+},
+"K047_004": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"r",
+"r"
+]
+},
+"K047_005": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K047_006": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K047_007": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"d"
+]
+},
+"K047_020": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K047_023": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K047_024": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"fh",
+"f"
+]
+},
+"K047_025": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K047_027": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K047_028": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K047_029": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K047_030": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K047_031": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"dh"
+]
+},
+"K047_032": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K047_033": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K047_052": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K047_053": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K048_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K048_002": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K048_003": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"dh"
+]
+},
+"K048_004": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"r",
+"r"
+]
+},
+"K048_005": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K048_006": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K048_038": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K048_041": {
+"ang": "d",
+"h": true,
+"head": false,
+"votes": [
+"dh",
+"dh"
+]
+},
+"K048_042": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K048_044": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K048_045": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K048_047": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K048_048": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K048_049": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K048_051": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K048_052": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K048_054": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"f",
+"d"
+]
+},
+"K048_057": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"f",
+"f"
+]
+},
+"K048_060": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K048_065": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K048_067": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K048_068": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K048_072": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K048_073": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K049_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K049_002": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K049_003": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"d"
+]
+},
+"K049_004": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"rh",
+"r"
+]
+},
+"K049_005": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"x",
+"f"
+]
+},
+"K049_006": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K049_046": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K049_047": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K049_051": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K049_056": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K049_067": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K049_068": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K049_069": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K049_071": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K049_076": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K049_078": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K049_082": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K049_083": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K049_117": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K050_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K050_002": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"b",
+"f"
+]
+},
+"K050_003": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"d"
+]
+},
+"K050_005": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K050_006": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K050_007": {
+"ang": "s",
+"h": false,
+"head": true,
+"votes": [
+"s",
+"b",
+"s"
+]
+},
+"K050_066": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K050_068": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K050_071": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K050_074": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K050_078": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K050_087": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K051_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K051_002": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K051_003": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"d"
+]
+},
+"K051_004": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"r"
+]
+},
+"K051_005": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K051_013": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K051_044": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K051_118": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K051_119": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K051_120": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K051_129": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K051_149": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K052_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K052_002": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"x",
+"b"
+]
+},
+"K052_003": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"dh"
+]
+},
+"K052_004": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"rh",
+"r"
+]
+},
+"K052_005": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K052_006": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K052_007": {
+"ang": "s",
+"h": false,
+"head": true,
+"votes": [
+"s",
+"s"
+]
+},
+"K052_008": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"x",
+"f"
+]
+},
+"K052_017": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K052_042": {
+"ang": "b",
+"h": true,
+"head": false,
+"votes": [
+"bh",
+"bh"
+]
+},
+"K052_046": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K052_048": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K052_049": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K052_051": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K052_053": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K052_054": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K052_057": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K052_064": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K052_070": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K053_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K053_002": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K053_003": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"d"
+]
+},
+"K053_004": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"r"
+]
+},
+"K053_005": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K053_006": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K053_007": {
+"ang": "s",
+"h": false,
+"head": true,
+"votes": [
+"s",
+"s"
+]
+},
+"K053_060": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K053_073": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K053_075": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K053_077": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K053_078": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K053_079": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K053_082": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K053_084": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K053_090": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K053_091": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K054_001": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"f",
+"d"
+]
+},
+"K054_002": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K054_003": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"x",
+"d"
+]
+},
+"K054_004": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"r"
+]
+},
+"K054_005": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"d",
+"d"
+]
+},
+"K054_006": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"b",
+"b"
+]
+},
+"K054_018": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"x",
+"s"
+]
+},
+"K054_019": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"r",
+"r"
+]
+},
+"K054_020": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"f",
+"d"
+]
+},
+"K054_021": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K054_022": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K054_023": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K054_024": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K054_025": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"f",
+"f"
+]
+},
+"K054_026": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"d",
+"r"
+]
+},
+"K054_027": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K054_028": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"f",
+"d"
+]
+},
+"K054_029": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"rh",
+"r"
+]
+},
+"K054_030": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"d",
+"d"
+]
+},
+"K054_031": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"d",
+"r"
+]
+},
+"K054_037": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K054_038": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"b",
+"b"
+]
+},
+"K055_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K055_002": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K055_003": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"d"
+]
+},
+"K055_004": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"r"
+]
+},
+"K055_005": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"d",
+"d"
+]
+},
+"K055_006": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"b",
+"b"
+]
+},
+"K055_058": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"r",
+"b"
+]
+},
+"K055_059": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"r",
+"b"
+]
+},
+"K055_060": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K055_064": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K055_066": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K055_067": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K055_070": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K055_071": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K055_072": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K055_073": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K055_076": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K055_077": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K055_078": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K055_081": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K055_088": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K055_089": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K055_090": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K055_091": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K055_092": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K055_099": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K056_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K056_002": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K056_005": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"x",
+"d",
+"d"
+]
+},
+"K056_009": {
+"ang": "d",
+"h": true,
+"head": true,
+"votes": [
+"f",
+"dh",
+"dh"
+]
+},
+"K057_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K057_002": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K057_003": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"dh",
+"d"
+]
+},
+"K057_004": {
+"ang": "s",
+"h": false,
+"head": true,
+"votes": [
+"s",
+"s"
+]
+},
+"K057_005": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K057_007": {
+"ang": "s",
+"h": false,
+"head": true,
+"votes": [
+"s",
+"s"
+]
+},
+"K057_073": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"fl",
+"f"
+]
+},
+"K057_076": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"f",
+"dh"
+]
+},
+"K057_077": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"d",
+"f"
+]
+},
+"K057_079": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K057_085": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K057_086": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K057_090": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K057_092": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K057_093": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K057_099": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K058_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K058_002": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"b",
+"b"
+]
+},
+"K058_003": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"d"
+]
+},
+"K058_004": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"r"
+]
+},
+"K058_005": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"fl",
+"d",
+"fl"
+]
+},
+"K058_006": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"b",
+"r"
+]
+},
+"K058_025": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K058_028": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K058_030": {
+"ang": "r",
+"h": true,
+"head": false,
+"votes": [
+"rh",
+"rh"
+]
+},
+"K058_031": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K058_032": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K058_033": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K058_034": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K058_035": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K058_037": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"f",
+"d"
+]
+},
+"K058_038": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"f",
+"d"
+]
+},
+"K058_039": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K058_040": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K058_041": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K058_042": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"d",
+"f"
+]
+},
+"K058_045": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K058_046": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K058_047": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K058_048": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K058_049": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K059_001": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"d"
+]
+},
+"K059_002": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"rh"
+]
+},
+"K059_009": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"d"
+]
+},
+"K060_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K060_002": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K060_003": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"dh",
+"d"
+]
+},
+"K060_004": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"r"
+]
+},
+"K060_005": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"x",
+"f"
+]
+},
+"K060_006": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K060_022": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K060_024": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K060_025": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K060_026": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K060_027": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K060_028": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"f",
+"f"
+]
+},
+"K060_030": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"f",
+"dh"
+]
+},
+"K060_031": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K060_032": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K060_033": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"f",
+"d"
+]
+},
+"K060_035": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"d",
+"f"
+]
+},
+"K060_036": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"d",
+"rl"
+]
+},
+"K060_042": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"x",
+"f"
+]
+},
+"K060_043": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K061_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K061_002": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K061_003": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"f",
+"d"
+]
+},
+"K061_004": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"d",
+"r"
+]
+},
+"K061_005": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K061_006": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K061_035": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K061_036": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K061_037": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"f",
+"b"
+]
+},
+"K061_038": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K061_039": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"d",
+"r"
+]
+},
+"K061_040": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K061_044": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K061_045": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K062_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K062_002": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"b",
+"b"
+]
+},
+"K062_003": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"d",
+"f"
+]
+},
+"K062_018": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K062_024": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K062_025": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K062_026": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K062_027": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K062_028": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K062_029": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K062_030": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K062_031": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"dh",
+"d"
+]
+},
+"K062_032": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"d",
+"d"
+]
+},
+"K063_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K063_002": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K063_003": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"d"
+]
+},
+"K063_004": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"s",
+"d"
+]
+},
+"K063_005": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"r"
+]
+},
+"K063_006": {
+"ang": "s",
+"h": false,
+"head": true,
+"votes": [
+"s",
+"s"
+]
+},
+"K064_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K064_002": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K064_004": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"x",
+"r",
+"rh"
+]
+},
+"K064_006": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K064_029": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"f",
+"dh"
+]
+},
+"K064_032": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K064_033": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"r",
+"b"
+]
+},
+"K064_034": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K064_037": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K064_038": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K064_045": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K064_046": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"b",
+"b"
+]
+},
+"K065_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K065_002": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"b",
+"b"
+]
+},
+"K065_003": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"d"
+]
+},
+"K065_004": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"dh",
+"r",
+"r"
+]
+},
+"K065_005": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K065_019": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"x",
+"s",
+"s"
+]
+},
+"K065_020": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K065_021": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K065_022": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K065_027": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"d",
+"f"
+]
+},
+"K065_028": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K065_029": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K065_030": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"rh",
+"r"
+]
+},
+"K065_031": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"f",
+"d"
+]
+},
+"K065_033": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K065_034": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"r",
+"s"
+]
+},
+"K065_037": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K065_038": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K065_039": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"d",
+"f"
+]
+},
+"K065_040": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K065_044": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K065_045": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K066_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K066_002": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K066_003": {
+"ang": "d",
+"h": true,
+"head": true,
+"votes": [
+"dh",
+"dh"
+]
+},
+"K066_004": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"r"
+]
+},
+"K066_005": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"f",
+"d"
+]
+},
+"K066_006": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K066_007": {
+"ang": "s",
+"h": false,
+"head": true,
+"votes": [
+"s",
+"s"
+]
+},
+"K066_046": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K066_049": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K066_050": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K066_051": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K066_056": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K066_057": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K066_134": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K066_135": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K067_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"f",
+"f"
+]
+},
+"K067_002": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K067_003": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"r"
+]
+},
+"K067_004": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"r",
+"b"
+]
+},
+"K067_006": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"r"
+]
+},
+"K067_007": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"r",
+"b"
+]
+},
+"K067_014": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"d",
+"f"
+]
+},
+"K067_015": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K067_037": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"f",
+"f"
+]
+},
+"K067_045": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K067_051": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K067_060": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K067_064": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K067_066": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K067_069": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K067_074": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"rh"
+]
+},
+"K067_075": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K067_076": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K067_077": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K067_078": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K067_082": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K067_085": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K067_086": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K067_087": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"dh",
+"d"
+]
+},
+"K067_089": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K067_090": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K067_092": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K067_093": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K067_094": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K067_095": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K067_096": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K067_097": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K067_098": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K067_099": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K067_102": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K067_103": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K067_106": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K067_107": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K067_108": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K067_118": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K068_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K068_002": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K068_003": {
+"ang": "d",
+"h": true,
+"head": true,
+"votes": [
+"dh",
+"dh"
+]
+},
+"K068_005": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K068_006": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"r"
+]
+},
+"K068_011": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"b",
+"b"
+]
+},
+"K068_012": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"x",
+"r"
+]
+},
+"K068_013": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"x",
+"d",
+"d"
+]
+},
+"K068_038": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K068_043": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"d",
+"d"
+]
+},
+"K068_044": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K068_045": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K068_046": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K068_047": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K068_048": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K068_049": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K068_050": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K068_051": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K068_052": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K068_056": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"f",
+"d"
+]
+},
+"K068_057": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K068_058": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K068_060": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K068_061": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K069_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K069_002": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"rh",
+"f",
+"r"
+]
+},
+"K069_003": {
+"ang": "d",
+"h": true,
+"head": true,
+"votes": [
+"dh",
+"dh"
+]
+},
+"K069_005": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"d"
+]
+},
+"K069_006": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"x",
+"r"
+]
+},
+"K069_037": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"r",
+"s"
+]
+},
+"K069_046": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K069_048": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K069_058": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K069_070": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K070_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K070_002": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"r"
+]
+},
+"K070_005": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"d"
+]
+},
+"K070_006": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"b",
+"b"
+]
+},
+"K070_011": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"r"
+]
+},
+"K070_013": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K070_014": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K070_018": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"x",
+"s"
+]
+},
+"K070_022": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"f",
+"d"
+]
+},
+"K070_023": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K070_024": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"d",
+"f"
+]
+},
+"K070_025": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K070_046": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K070_049": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K070_053": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K070_062": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K070_065": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K071_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K071_002": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K071_003": {
+"ang": "d",
+"h": true,
+"head": true,
+"votes": [
+"dh",
+"dh"
+]
+},
+"K071_004": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"rh"
+]
+},
+"K071_005": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K071_006": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"b",
+"r"
+]
+},
+"K071_037": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K071_038": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K071_039": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"dh"
+]
+},
+"K071_040": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"dh"
+]
+},
+"K071_041": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K071_042": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K071_049": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K071_051": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K071_054": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K071_055": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K071_056": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K071_057": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"dh"
+]
+},
+"K071_058": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K072_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K072_002": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"f",
+"b"
+]
+},
+"K072_003": {
+"ang": "d",
+"h": true,
+"head": true,
+"votes": [
+"dh",
+"dh"
+]
+},
+"K072_004": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"r"
+]
+},
+"K072_005": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"f",
+"d"
+]
+},
+"K072_006": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K072_020": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K072_024": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K072_025": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K072_026": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"bl",
+"bl"
+]
+},
+"K072_027": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K072_029": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K072_033": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K073_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K073_002": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"r"
+]
+},
+"K073_003": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"d"
+]
+},
+"K073_004": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"rh"
+]
+},
+"K073_005": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K073_006": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"r"
+]
+},
+"K073_020": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K073_021": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K073_022": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"dh",
+"d"
+]
+},
+"K073_023": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"sh"
+]
+},
+"K073_024": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K073_025": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"r",
+"d"
+]
+},
+"K073_026": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K073_027": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"f",
+"d"
+]
+},
+"K073_028": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K073_029": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"d",
+"f"
+]
+},
+"K073_030": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K073_034": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K073_035": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"r",
+"b"
+]
+},
+"K074_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K074_002": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"f",
+"b"
+]
+},
+"K074_003": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"d"
+]
+},
+"K074_004": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"rh"
+]
+},
+"K074_005": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K074_006": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"r",
+"b"
+]
+},
+"K074_017": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K074_018": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"dh",
+"d"
+]
+},
+"K074_019": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K074_020": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K074_021": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K074_022": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K074_023": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"d",
+"f"
+]
+},
+"K074_024": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K074_025": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K074_029": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K074_030": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K074_033": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"f",
+"f"
+]
+},
+"K074_034": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"r",
+"b"
+]
+},
+"K075_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K075_002": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K075_003": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"d"
+]
+},
+"K075_004": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"r",
+"r"
+]
+},
+"K075_005": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K075_006": {
+"ang": "s",
+"h": false,
+"head": true,
+"votes": [
+"s",
+"s"
+]
+},
+"K075_024": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K075_028": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"f",
+"f"
+]
+},
+"K075_030": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K075_031": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K075_032": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K075_033": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K075_036": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K075_040": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K075_041": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"d",
+"f"
+]
+},
+"K075_043": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"f",
+"d"
+]
+},
+"K075_044": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K075_050": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K076_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K076_002": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K076_003": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"d"
+]
+},
+"K076_004": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"r"
+]
+},
+"K076_005": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K076_006": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"r"
+]
+},
+"K076_007": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"s",
+"r"
+]
+},
+"K076_013": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K076_016": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K076_017": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"r",
+"r"
+]
+},
+"K076_018": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"s",
+"s"
+]
+},
+"K076_019": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K076_020": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K076_021": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K076_023": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K076_024": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K076_029": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K076_030": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K076_033": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K076_034": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K076_039": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K076_040": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"r",
+"r"
+]
+},
+"K076_041": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"d",
+"d"
+]
+},
+"K076_042": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K076_043": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K076_046": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K076_047": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K077_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K077_002": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K077_003": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"x",
+"dh",
+"d"
+]
+},
+"K077_004": {
+"ang": "r",
+"h": true,
+"head": true,
+"votes": [
+"rh",
+"rh"
+]
+},
+"K077_005": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K077_006": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K077_023": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K077_042": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K077_043": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K077_045": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"r",
+"r"
+]
+},
+"K077_049": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K077_052": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K077_054": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K077_056": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K077_063": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K077_068": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K077_069": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K078_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K078_002": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K078_003": {
+"ang": "d",
+"h": true,
+"head": true,
+"votes": [
+"dh",
+"dh"
+]
+},
+"K078_004": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"r"
+]
+},
+"K078_005": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"d",
+"d"
+]
+},
+"K078_006": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K078_011": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"bh",
+"r"
+]
+},
+"K078_048": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"dh",
+"d"
+]
+},
+"K078_049": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K078_053": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K078_055": {
+"ang": "d",
+"h": true,
+"head": false,
+"votes": [
+"s",
+"dh",
+"dh"
+]
+},
+"K078_056": {
+"ang": "r",
+"h": true,
+"head": false,
+"votes": [
+"rh",
+"rh"
+]
+},
+"K078_059": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K078_061": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K078_062": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K078_063": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K078_064": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"dh"
+]
+},
+"K078_065": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K078_069": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K078_070": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K079_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K079_002": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"b",
+"r"
+]
+},
+"K079_004": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"rh"
+]
+},
+"K079_005": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"f",
+"d"
+]
+},
+"K079_006": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"r",
+"b"
+]
+},
+"K079_007": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"s",
+"r"
+]
+},
+"K079_008": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"s",
+"r",
+"r"
+]
+},
+"K079_010": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"b",
+"r"
+]
+},
+"K079_016": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K079_017": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K079_033": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K079_034": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K079_088": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K079_097": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"f",
+"d"
+]
+},
+"K079_099": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K079_106": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"r",
+"r"
+]
+},
+"K079_109": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K079_111": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K079_113": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K079_114": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K079_116": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K079_118": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K079_119": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K079_126": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K079_128": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K079_129": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K080_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K080_002": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K080_003": {
+"ang": "d",
+"h": true,
+"head": true,
+"votes": [
+"dh",
+"dh"
+]
+},
+"K080_004": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"rh"
+]
+},
+"K080_005": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K080_006": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K080_020": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K080_023": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K080_024": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K080_025": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"d",
+"d"
+]
+},
+"K080_026": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K080_027": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K080_028": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K080_029": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K080_030": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K080_031": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"b",
+"b"
+]
+},
+"K080_037": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K080_038": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K081_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K081_002": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K081_003": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"fh",
+"d",
+"dh"
+]
+},
+"K081_004": {
+"ang": "r",
+"h": true,
+"head": true,
+"votes": [
+"rh",
+"rh"
+]
+},
+"K081_005": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K081_006": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K081_011": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K081_023": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"f",
+"b"
+]
+},
+"K081_026": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K081_027": {
+"ang": "f",
+"h": true,
+"head": false,
+"votes": [
+"fh",
+"x",
+"fh"
+]
+},
+"K081_030": {
+"ang": "f",
+"h": true,
+"head": false,
+"votes": [
+"x",
+"fh",
+"fh"
+]
+},
+"K081_031": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K081_032": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"r",
+"rh"
+]
+},
+"K081_033": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"d",
+"d"
+]
+},
+"K081_034": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K081_035": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"f",
+"d"
+]
+},
+"K081_036": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"d",
+"d"
+]
+},
+"K081_037": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K081_038": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K081_039": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"d",
+"d"
+]
+},
+"K081_046": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K081_047": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K082_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K082_002": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K082_003": {
+"ang": "d",
+"h": true,
+"head": true,
+"votes": [
+"dh",
+"dh"
+]
+},
+"K082_004": {
+"ang": "r",
+"h": true,
+"head": true,
+"votes": [
+"rh",
+"rh"
+]
+},
+"K082_005": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"d"
+]
+},
+"K082_006": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"r"
+]
+},
+"K082_019": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K082_020": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K082_023": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"x",
+"f"
+]
+},
+"K082_026": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K082_027": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K082_028": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K082_033": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"d",
+"d"
+]
+},
+"K082_034": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K082_035": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K082_036": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K082_037": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K082_057": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K082_058": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K083_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"dh",
+"f"
+]
+},
+"K083_002": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K083_003": {
+"ang": "d",
+"h": true,
+"head": true,
+"votes": [
+"dh",
+"dh"
+]
+},
+"K083_004": {
+"ang": "r",
+"h": true,
+"head": true,
+"votes": [
+"rh",
+"rh"
+]
+},
+"K083_005": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K083_006": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"r"
+]
+},
+"K083_007": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"s",
+"r",
+"r"
+]
+},
+"K083_012": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K083_027": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"x",
+"b"
+]
+},
+"K083_031": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K083_036": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"fh",
+"f"
+]
+},
+"K083_037": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K083_039": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K083_040": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K083_043": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"f",
+"d"
+]
+},
+"K083_047": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"f",
+"d"
+]
+},
+"K083_048": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K083_052": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K083_053": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K084_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K084_002": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K084_003": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"dh"
+]
+},
+"K084_004": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"r"
+]
+},
+"K084_005": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K084_006": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K084_044": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K084_050": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K084_053": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K084_057": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K084_058": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K084_059": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K084_065": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K084_066": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K084_067": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"d",
+"f"
+]
+},
+"K084_074": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K084_076": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K084_081": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K085_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K085_002": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K085_003": {
+"ang": "r",
+"h": true,
+"head": true,
+"votes": [
+"dh",
+"rh",
+"rh"
+]
+},
+"K085_004": {
+"ang": "r",
+"h": true,
+"head": true,
+"votes": [
+"rh",
+"rh"
+]
+},
+"K085_005": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"d",
+"d"
+]
+},
+"K085_006": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"r"
+]
+},
+"K085_021": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K085_022": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K085_023": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K085_045": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"d",
+"b"
+]
+},
+"K085_053": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K085_055": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K085_056": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K085_059": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"f",
+"d"
+]
+},
+"K085_061": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K085_064": {
+"ang": "d",
+"h": true,
+"head": false,
+"votes": [
+"dh",
+"dh"
+]
+},
+"K085_065": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K085_066": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K085_075": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K086_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K086_002": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K086_003": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"f",
+"dh"
+]
+},
+"K086_004": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"r"
+]
+},
+"K086_005": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K086_006": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K086_024": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"x",
+"b",
+"b"
+]
+},
+"K086_045": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K086_046": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K086_047": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"f",
+"f"
+]
+},
+"K086_048": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K086_049": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"d",
+"f"
+]
+},
+"K086_050": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"b",
+"b"
+]
+},
+"K086_051": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K086_052": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K086_053": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"rh",
+"b",
+"b"
+]
+},
+"K086_054": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"f",
+"f"
+]
+},
+"K086_055": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"x",
+"f"
+]
+},
+"K086_056": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K086_057": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K086_062": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K086_063": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K087_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K087_002": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K087_003": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"d"
+]
+},
+"K087_004": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K087_005": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K087_006": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"f",
+"b"
+]
+},
+"K087_008": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K087_015": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K087_017": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K087_018": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K087_019": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K087_023": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"f",
+"d"
+]
+},
+"K087_024": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"f",
+"d"
+]
+},
+"K087_025": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K087_027": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K087_028": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K087_031": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K087_032": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"f",
+"f"
+]
+},
+"K087_034": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K087_036": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K087_052": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K087_053": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K088_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K088_002": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K088_003": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"d"
+]
+},
+"K088_004": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"r",
+"rh"
+]
+},
+"K088_005": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K088_006": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"r",
+"r"
+]
+},
+"K088_029": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K088_030": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K088_031": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K088_032": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"x",
+"r"
+]
+},
+"K088_051": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K088_052": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"f",
+"b"
+]
+},
+"K089_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K089_002": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"f",
+"b"
+]
+},
+"K089_003": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"d"
+]
+},
+"K089_004": {
+"ang": "r",
+"h": true,
+"head": true,
+"votes": [
+"rh",
+"rh"
+]
+},
+"K089_005": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K089_018": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K089_022": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K089_023": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K089_024": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"f",
+"b"
+]
+},
+"K089_025": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K089_026": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K089_027": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K089_028": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K089_029": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K089_030": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K089_033": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K089_034": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K090_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K090_002": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K090_003": {
+"ang": "d",
+"h": true,
+"head": true,
+"votes": [
+"dh",
+"r",
+"dh"
+]
+},
+"K090_004": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"rh",
+"r"
+]
+},
+"K090_005": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K090_006": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K090_032": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"r",
+"r"
+]
+},
+"K090_048": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K090_050": {
+"ang": "f",
+"h": true,
+"head": false,
+"votes": [
+"fh",
+"x",
+"fh"
+]
+},
+"K090_052": {
+"ang": "d",
+"h": true,
+"head": false,
+"votes": [
+"dh",
+"s",
+"dh"
+]
+},
+"K090_053": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K090_054": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K090_055": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K090_056": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K090_057": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"d",
+"f"
+]
+},
+"K090_058": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K090_059": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"d",
+"f"
+]
+},
+"K090_060": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K090_061": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K090_062": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K090_063": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K090_064": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K090_065": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K090_069": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K090_070": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K091_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K091_002": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K091_004": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"rh",
+"r"
+]
+},
+"K091_005": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K091_006": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K091_027": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K091_035": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"d",
+"f"
+]
+},
+"K091_036": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K091_037": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K091_038": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"d",
+"f"
+]
+},
+"K091_039": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K091_040": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K091_041": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K091_042": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K091_043": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K091_044": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"s",
+"s"
+]
+},
+"K091_045": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K091_047": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K091_050": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K091_051": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K091_076": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K091_077": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K092_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K092_002": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K092_003": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"d"
+]
+},
+"K092_004": {
+"ang": "r",
+"h": true,
+"head": true,
+"votes": [
+"rh",
+"d",
+"rh"
+]
+},
+"K092_005": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K092_006": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"b",
+"b"
+]
+},
+"K092_039": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K092_042": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K092_051": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"f",
+"b"
+]
+},
+"K092_052": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"f",
+"b"
+]
+},
+"K092_053": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K092_054": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K092_056": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K092_058": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K092_060": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K092_061": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K092_063": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K092_064": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K092_067": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K092_082": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K093_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K093_002": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K093_003": {
+"ang": "d",
+"h": true,
+"head": true,
+"votes": [
+"dh",
+"dh"
+]
+},
+"K093_004": {
+"ang": "r",
+"h": true,
+"head": true,
+"votes": [
+"rh",
+"rh"
+]
+},
+"K093_005": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"d"
+]
+},
+"K093_006": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"r"
+]
+},
+"K093_038": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K093_039": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K093_041": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K093_050": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K093_051": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K093_052": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"f",
+"f"
+]
+},
+"K093_056": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K093_060": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K093_061": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K093_062": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K093_064": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K093_065": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K093_067": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K093_068": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K093_069": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K093_074": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K093_076": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K093_082": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K093_083": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K094_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K094_002": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K094_003": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"d"
+]
+},
+"K094_004": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"d"
+]
+},
+"K094_005": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"r"
+]
+},
+"K094_006": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K094_007": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"b",
+"b"
+]
+},
+"K094_008": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"r"
+]
+},
+"K094_024": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K094_053": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K094_054": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K094_055": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K094_056": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K094_064": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"x",
+"r"
+]
+},
+"K094_076": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K094_083": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K094_086": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K094_088": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K094_089": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K094_100": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K095_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K095_002": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K095_003": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"d"
+]
+},
+"K095_004": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"d"
+]
+},
+"K095_005": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"f",
+"f"
+]
+},
+"K095_006": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"r",
+"r"
+]
+},
+"K095_038": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K095_041": {
+"ang": "f",
+"h": true,
+"head": false,
+"votes": [
+"fh",
+"fh"
+]
+},
+"K095_048": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K095_049": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K095_050": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K095_051": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K095_052": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"f",
+"f"
+]
+},
+"K095_054": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K095_055": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K095_056": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K095_057": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K095_058": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K095_059": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"fh",
+"d"
+]
+},
+"K095_067": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K096_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K096_002": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"s",
+"r",
+"r"
+]
+},
+"K096_003": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"d"
+]
+},
+"K096_004": {
+"ang": "s",
+"h": false,
+"head": true,
+"votes": [
+"sh",
+"s"
+]
+},
+"K096_005": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K096_006": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"r"
+]
+},
+"K096_011": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"f",
+"b"
+]
+},
+"K096_012": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K096_046": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K096_052": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K096_055": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K096_056": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K096_057": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K096_058": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K096_060": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K096_061": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K096_066": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K096_069": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K096_074": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K097_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K097_002": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K097_003": {
+"ang": "s",
+"h": false,
+"head": true,
+"votes": [
+"s",
+"dh",
+"sh"
+]
+},
+"K097_004": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"rh"
+]
+},
+"K097_006": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"r"
+]
+},
+"K097_026": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K097_043": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"s",
+"r"
+]
+},
+"K097_044": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"s",
+"r"
+]
+},
+"K097_045": {
+"ang": "f",
+"h": true,
+"head": false,
+"votes": [
+"fh",
+"fh"
+]
+},
+"K097_052": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K097_053": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K097_056": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K097_058": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K097_060": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K097_061": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K097_062": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K097_064": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"r"
+]
+},
+"K097_068": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K097_069": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"b",
+"b"
+]
+},
+"K098_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K098_002": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"b",
+"b"
+]
+},
+"K098_003": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"dh",
+"d"
+]
+},
+"K098_004": {
+"ang": "d",
+"h": true,
+"head": true,
+"votes": [
+"r",
+"dh",
+"dh"
+]
+},
+"K098_005": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"d"
+]
+},
+"K098_006": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"r",
+"r"
+]
+},
+"K098_016": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K098_017": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K098_020": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"d",
+"f"
+]
+},
+"K098_021": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"dh"
+]
+},
+"K098_022": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K098_023": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K098_024": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K098_025": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"r",
+"d"
+]
+},
+"K098_026": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"f",
+"f"
+]
+},
+"K098_027": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K098_028": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K099_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K099_002": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K099_003": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"d"
+]
+},
+"K099_004": {
+"ang": "r",
+"h": true,
+"head": true,
+"votes": [
+"rh",
+"rh"
+]
+},
+"K099_005": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"r"
+]
+},
+"K099_006": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K099_019": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"s",
+"s"
+]
+},
+"K099_024": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"f",
+"d"
+]
+},
+"K099_025": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"d",
+"r"
+]
+},
+"K099_026": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K099_029": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"b",
+"d"
+]
+},
+"K099_030": {
+"ang": "b",
+"h": false,
+"head": false,
+"votes": [
+"x",
+"b",
+"b"
+]
+},
+"K099_031": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K099_032": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K099_033": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K099_035": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K099_036": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K100_001": {
+"ang": "f",
+"h": false,
+"head": true,
+"votes": [
+"f",
+"f"
+]
+},
+"K100_002": {
+"ang": "b",
+"h": false,
+"head": true,
+"votes": [
+"b",
+"b"
+]
+},
+"K100_003": {
+"ang": "d",
+"h": true,
+"head": true,
+"votes": [
+"dh",
+"dh"
+]
+},
+"K100_004": {
+"ang": "r",
+"h": true,
+"head": true,
+"votes": [
+"rh",
+"rh"
+]
+},
+"K100_005": {
+"ang": "d",
+"h": false,
+"head": true,
+"votes": [
+"d",
+"d"
+]
+},
+"K100_006": {
+"ang": "r",
+"h": false,
+"head": true,
+"votes": [
+"r",
+"r"
+]
+},
+"K100_015": {
+"ang": "s",
+"h": false,
+"head": false,
+"votes": [
+"x",
+"s",
+"s"
+]
+},
+"K100_020": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"d",
+"f"
+]
+},
+"K100_021": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K100_022": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"f",
+"d"
+]
+},
+"K100_023": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+},
+"K100_024": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"f",
+"r"
+]
+},
+"K100_025": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K100_026": {
+"ang": "r",
+"h": false,
+"head": false,
+"votes": [
+"r",
+"f",
+"r"
+]
+},
+"K100_027": {
+"ang": "f",
+"h": false,
+"head": false,
+"votes": [
+"f",
+"f"
+]
+},
+"K100_028": {
+"ang": "d",
+"h": false,
+"head": false,
+"votes": [
+"d",
+"d"
+]
+}
+}

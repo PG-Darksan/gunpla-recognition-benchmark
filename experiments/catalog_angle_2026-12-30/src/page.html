@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>カタログ写真は何枚、どの角度から撮れば足りるか</title>
+  <meta name="description" content="ガンプラ100製品の写真1,876枚で、カタログに載せる写真の枚数と角度を変え、製品を当てられる割合を比べた記録。">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <style>{{basecss}}{{css}}  </style>
+</head>
+<body>
+<main>
+  <a class="back" href="../">← 検証レポートへ戻る</a>
+  <h1><span class="p">カタログ写真は何枚、</span><span class="p">どの角度から撮れば足りるか</span></h1>
+  <p>ガンプラ100製品の写真1,876枚で調べました。カタログに載せる写真の枚数と角度を変え、別のポーズの写真から製品を当てられる割合を比べています。</p>
+  <p><strong>答えは3〜4枚です。</strong>正面、背面、斜め後ろの3枚を撮り、余裕が有れば斜め前を足します。前からしか見られない物なら、正面と斜め前の2枚で足ります。</p>
+  <p>ただし、枚数より背景の方が大きく効きました。撮る枚数を増やす前に、調べる写真から背景を消す事を勧めます。</p>
+
+  <h2>撮る角度と順番</h2>
+  <div class="compass">{{compass}}</div>
+  <div class="wrap">
+    <table>
+      <thead><tr><th scope="col">カタログの<wbr>写真</th><th scope="col">全方向の<wbr>平均</th><th scope="col">前から</th><th scope="col">真横から</th><th scope="col">後ろから</th></tr></thead>
+      <tbody>{{path}}</tbody>
+    </table>
+  </div>
+  <p class="note" style="margin-top:12px">製品を1位で当てた割合です。100製品をカタログに入れ、5方向の写真が揃う77製品で測りました。「前から」などは、当てる写真を撮った向きです。</p>
+  <p>はっきり上がったのは、白い背景では3枚目までです。2枚目で3.0点、3枚目で1.9点上がりました。4枚目の斜め前は0.4点で、誤差の範囲です。それでも4枚の組は、31通りの組み合わせの中で一番良い成績でした。</p>
+
+  <h2>見られる向きに合わせて選ぶ</h2>
+  <p>同じ2枚でも、選ぶ角度で得意な向きが変わります。</p>
+  <div class="wrap">
+    <table>
+      <thead><tr><th scope="col">2枚の選び方</th><th scope="col">前から撮った<wbr>写真</th><th scope="col">後ろから撮った<wbr>写真</th></tr></thead>
+      <tbody>
+        <tr><td>正面と斜め前</td><td class="us"><b>{{tf1}}%</b></td><td>{{tf2}}%</td></tr>
+        <tr><td>正面と背面</td><td>{{ts1}}%</td><td class="us"><b>{{ts2}}%</b></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p style="margin-top:14px">4枚に増やすと、この差は縮みます。全方向の平均では、角度を散らした4枚と、正面側だけの4枚に、はっきりした差は有りませんでした。</p>
+
+  <h2>横の写真は、足すと下がった</h2>
+  <p>4枚に真横の写真を足すと、全方向の平均が2.2点下がりました。横から見ると胴体の模様が隠れ、違う製品どうしが似て見えるからだと考えています。</p>
+  <p>横を入れるなら、比べ方を変えます。一番似た1枚で決めず、全部の写真との似ている度合いを平均すると、下がりませんでした。</p>
+
+  <h2>枚数より、背景が効く</h2>
+  {{chart}}
+  <div class="wrap">
+    <table class="tight">
+      <thead><tr><th scope="col">当てる写真</th><th scope="col">1枚</th><th scope="col">4枚</th><th scope="col">4枚で<br>5位以内</th></tr></thead>
+      <tbody>{{bgt}}</tbody>
+    </table>
+  </div>
+  <p style="margin-top:14px">部屋の写真のままだと、4枚載せても43.0%でした。本体の周りで切ると51.2%、更に背景を消すと60.9%に上がります。1枚を4枚に増やした効果は、どの背景でも4〜8点です。</p>
+  <p>背景を消しても、白い背景の成績には戻りません。残りの差は、明るさ、色、傾き、ぼけの違いだと考えています。</p>
+  <p>部屋の写真では、一番似た1枚で決めるより、4枚との平均で比べる方が良い傾向でした。本体の周りで切った写真では、3.5点上がっています。</p>
+  <p class="note">グラフは、6枚揃う製品だけ（平均46製品）で枚数の効果を測った物です。表は100製品で測ったので、グラフより低くなります。「部屋の写真」は、製品を切り抜いて14種類の部屋などの写真に重ね、傾き、明るさ、ぼけを加えて作りました。</p>
+
+  <h2>製品が増えるほど難しい</h2>
+  <div class="wrap">
+    <table class="tight">
+      <thead><tr><th scope="col">製品の数<small>写真は4枚ずつ</small></th><th scope="col">10</th><th scope="col">25</th><th scope="col">50</th><th scope="col">100</th></tr></thead>
+      <tbody>{{gal}}</tbody>
+    </table>
+  </div>
+  <p style="margin-top:14px">100製品より多い時は測っていません。同じ枚数なら、更に下がる見込みです。</p>
+
+  <h2>調べ方</h2>
+  <ul>
+    <li>写真を、画像を数値に変えるモデル（SigLIP 2）に通し、カタログの写真と一番似た製品を答えにしました。追加の学習はしていません。</li>
+    <li>胸の向きを、正面、斜め前、横、斜め後ろ、背面の5つに分けました。向きは複数のAIが別々に判定し、2つ以上が一致した写真だけを使いました。</li>
+    <li>カタログに使った写真と同じポーズの写真は、当てる側から外しました。</li>
+    <li>カタログに使う写真を200回選び直し、平均を取りました。5方向の成績は、同じ重みで平均しています。「上がった」「下がった」は、製品を選び直しても変わらない（95%区間が0をまたがない）時だけ書いています。</li>
+  </ul>
+
+  <h2>まだ言えない事</h2>
+  <ul>
+    <li>実際にスマホで撮った写真での成績。当てる写真も、カタログと同じ個体を同じ人が撮った物です。部屋の背景は合成です。</li>
+    <li>ガンプラ以外の製品。左右で形の違う物や、横にしか特徴が無い物では、横の写真が必要かも知れません。</li>
+    <li>Haikuの様に、写真を見て考えるモデルに選ばせた時の必要枚数。</li>
+    <li>正面と斜め前など、隣どうしの細かい違い。向きの境目の判定には、ぶれが有ります。</li>
+  </ul>
+
+  <details>
+    <summary>1枚だけ載せた時の、角度ごとの成績</summary>
+    <div class="wrap" style="margin-top:8px">{{heat}}</div>
+    <p style="margin-top:12px">縦がカタログに載せた1枚、横が当てる写真の向きです（白い背景）。横の1枚は、横からの写真を当てる時も一番低い成績でした。</p>
+  </details>
+  <details style="margin-top:14px">
+    <summary>別のモデル（DINOv2）で確かめた結果</summary>
+    <div class="wrap"><table>
+      <thead><tr><th scope="col">カタログの写真</th><th scope="col">白い背景</th><th scope="col">部屋の写真のまま</th></tr></thead>
+      <tbody>{{path2}}</tbody>
+    </table></div>
+    <p style="margin-top:12px">全体の成績は低いものの、4枚目までで上がり、横を足しても上がらない傾向は同じです。横を足した時の低下は、このモデルでは誤差の範囲でした。</p>
+  </details>
+  <details style="margin-top:14px">
+    <summary>結果の幅と、確かめた事</summary>
+    <ul style="margin-top:8px">
+      <li>枚数を1枚増やした時の差（95%区間）：2枚目 +3.0点（0.6〜5.7）、3枚目 +1.9点（0.8〜3.0）、4枚目 +0.4点（−0.8〜1.7）、横 −2.2点（−4.1〜−0.5）。</li>
+      <li>良い組み合わせを選び過ぎていないか、製品を半分に分けて確かめました。片方の製品で一番良かった4枚の組は、200回中198回が同じ組です。</li>
+      <li>横の写真だけ、動きの有るポーズが多めでした。同じ条件のポーズ写真を1枚足して比べても、下がったのは横だけです（−3.2点、−6.7〜−0.3。48製品）。</li>
+      <li>「正面側だけの4枚」の比較は、どの製品も4枚揃う時だけで測りました（平均85製品）。散らした4枚の方が1.2点高いものの、誤差の範囲です（−1.1〜3.3）。</li>
+    </ul>
+  </details>
+  <p class="note" style="margin-top:28px">計測日：2026年12月30日。写真：<a href="https://www.dalong.net/">Dalong.net</a>のレビュー写真（この頁には載せていません）。部屋などの背景：Wikimedia Commonsの写真14枚（<a href="backgrounds.json">出典の一覧</a>）。ガンプラは株式会社バンダイの商品で、この頁は同社と関係有りません。</p>
+</main>
+<script>{{js}}</script>
+</body>
+</html>
