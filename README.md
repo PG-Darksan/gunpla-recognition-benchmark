@@ -17,6 +17,7 @@
 
 - **公開Webレポート（GitHub Pages）**: https://pg-darksan.github.io/gunpla-recognition-benchmark/
 - **動画：PDFカタログの写真と型番を結ぶモデルの記録（2026-12-29）**: https://pg-darksan.github.io/gunpla-recognition-benchmark/pdf-linker/
+- **続き：GPUで30万頁学ばせた記録（途中経過・モデルの容量17MB）**: https://pg-darksan.github.io/gunpla-recognition-benchmark/pdf-linker-gpu/
 - **① 平文インタラクティブWeb資料（ソース）**: [`docs/index.html`](./docs/index.html)
 - **② 1ファイル完結スタンドアロンHTML**: [`dist/gunpla-recognition-unified-report.html`](./dist/gunpla-recognition-unified-report.html)（全画像・データ埋め込み済み）
   ```bash

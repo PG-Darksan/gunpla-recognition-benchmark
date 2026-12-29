@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>写真と型番を結ぶモデルを、GPUで30万頁学ばせた記録</title>
+  <meta name="description" content="PDFカタログの写真と型番を結ぶ17MBのモデルを、内蔵GPUで約30万頁学ばせた記録。容量、作り方、途中の成績。">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <style>
+    :root { --bg: #faf9f6; --surface: #fff; --ink: #14171a; --ink-2: #374151; --muted: #5b6673; --border: #e2dfd7; --strong: #cdc9be; --blue: #1d4ed8; --red: #c81e1e; }
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--ink); font-family: 'IBM Plex Sans', 'Noto Sans JP', -apple-system, BlinkMacSystemFont, sans-serif; line-height: 1.75; -webkit-font-smoothing: antialiased; }
+    main { max-width: 920px; margin: 0 auto; padding: 20px 16px 72px; }
+    .back { display: inline-block; padding: 10px 0; font-size: .9rem; color: var(--blue); }
+    h1 { margin: 6px 0 10px; font-size: clamp(1.5rem, 5.2vw, 2.3rem); font-weight: 900; line-height: 1.35; letter-spacing: -.01em; text-wrap: balance; }
+    h2 { margin: 48px 0 12px; font-size: 1.3rem; font-weight: 900; line-height: 1.4; }
+    p { margin: 0 0 14px; max-width: 42em; color: var(--ink-2); }
+    video { display: block; width: 100%; aspect-ratio: 16 / 9; margin: 20px 0 0; background: #15191c; border-radius: 6px; }
+    .wrap { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+    th, td { padding: 11px 10px; border-bottom: 1px solid var(--border); text-align: right; white-space: nowrap; word-break: keep-all; }
+    th:first-child, td:first-child { padding-left: 0; text-align: left; white-space: normal; }
+    td small { display: block; font-weight: 400; line-height: 1.5; }
+    thead th { white-space: normal; line-height: 1.45; }
+    thead th { font-size: .84rem; font-weight: 600; color: var(--muted); border-bottom-color: var(--strong); vertical-align: bottom; }
+    td b { font-size: 1.12rem; }
+    .p { display: inline-block; }
+    @media (max-width: 480px) { th, td { padding: 11px 6px; } td { font-size: .95rem; } }
+    .main td { background: #eff4ff; }
+    .main td:first-child { padding-left: 10px; font-weight: 700; }
+    .us { color: var(--blue); }
+    small, .note { font-size: .86rem; color: var(--muted); }
+    ul { margin: 0; padding-left: 1.3em; color: var(--ink-2); }
+    li { margin-bottom: 8px; max-width: 42em; }
+    details { margin-top: 48px; border-top: 1px solid var(--border); padding-top: 14px; }
+    summary { font-weight: 700; padding: 8px 0; cursor: pointer; }
+    a { color: var(--blue); }
+    :is(a, summary, video):focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
+    .facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 0 24px; margin: 24px 0 22px; padding: 0; border-top: 1px solid var(--strong); }
+    .facts div { padding: 14px 0; border-bottom: 1px solid var(--border); }
+    .facts dt { font-size: .84rem; color: var(--muted); }
+    .facts dd { margin: 2px 0 0; font-size: 1.5rem; font-weight: 700; line-height: 1.3; font-variant-numeric: tabular-nums; }
+    .facts dd small { display: block; font-weight: 400; line-height: 1.5; }
+    h3 { margin: 28px 0 8px; font-size: 1.08rem; font-weight: 700; line-height: 1.5; }
+    .pages { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin: 18px 0 8px; }
+    .pages figure { margin: 0; }
+    .pages img { display: block; width: 100%; height: auto; border: 1px solid var(--border); }
+    .pages figcaption { margin-top: 6px; font-size: .86rem; line-height: 1.5; color: var(--ink-2); }
+    @media (max-width: 640px) { .pages { grid-template-columns: repeat(2, 1fr); } }
+  </style>
+</head>
+<body>
+<main>
+  <a class="back" href="../">← 検証レポートへ戻る</a>
+  <h1><span class="p">写真と型番を結ぶモデルを、</span><span class="p">GPUで30万頁学ばせた記録</span></h1>
+  <p><a href="../pdf-linker/">前回の記録</a>では、初めて見る並べ方の頁でHaiku 5.5に届きませんでした。そこで、並べ方の種類と練習の量を大きく増やし、パソコンの内蔵GPUで学習し直しています。</p>
+  <!--STATUS--><p><strong>今は途中経過です。</strong>Haiku 5.5と比べる最終試験は、まだ採点していません。</p><!--/STATUS-->
+
+  <h2>モデルの容量は17MB</h2>
+  <dl class="facts">
+    <div><dt>ファイルの大きさ</dt><dd>17.2MB<small>スマホの写真で数枚分</small></dd></div>
+    <div><dt>学習で決めた数値の数</dt><dd>約430万個<small>1個を32ビットで保存</small></dd></div>
+    <div><dt>1頁に掛かる時間</dt><dd>約0.05秒<small>CPU 2コア。最長0.12秒</small></dd></div>
+    <div><dt>実行中のメモリ</dt><dd>約450MB<small>実行用のソフトを含む</small></dd></div>
+  </dl>
+  <p>小さく出来たのは、文章を書かせないからです。頁に有る語の中から、写真ごとに型番を1つ指すだけの役目に絞りました。写真の中身も見ません。使うのは、文字とその位置、罫線、写真の枠です。</p>
+  <p>中身は6層のTransformerです。GPUもインターネットも無しで動きます。</p>
+
+  <h2>やった事</h2>
+  <h3>1. 練習の頁をプログラムで作る</h3>
+  <p>写真と型番のつなぎ方を27種類（最新版は30種類）用意し、無作為に混ぜて頁を作ります。文字の大きさ、型番の書き方、紛らわしい別の番号も毎回変わります。正解も同時に出来るので、人が印を付ける作業は要りません。</p>
+  <div class="pages">
+    <figure><img src="matrix.jpg" width="760" height="1074" loading="lazy" alt="写真の下に条件だけが有り、型番は表の行と列の交点に有る練習頁"><figcaption>表の行と列の交点を読む</figcaption></figure>
+    <figure><img src="between2.jpg" width="760" height="1074" loading="lazy" alt="上下の写真の間に、矢印付きの説明が並ぶ練習頁"><figcaption>矢印の向きの写真に結ぶ</figcaption></figure>
+    <figure><img src="set.jpg" width="760" height="1074" loading="lazy" alt="大きなセット写真と、中身の小さな写真が並ぶ練習頁"><figcaption>セットと中身を区別する</figcaption></figure>
+    <figure><img src="order3.jpg" width="760" height="1074" loading="lazy" alt="上列、下列の見出しの下に、左から順に型番が並ぶ練習頁"><figcaption>「左から順に」を読む</figcaption></figure>
+  </div>
+  <p class="note">水色の枠が写真の場所、枠の中の赤い小さな文字が正解です。赤い文字はモデルには見せません。</p>
+
+  <h3>2. 番号をたどる手掛かりを渡す</h3>
+  <p>写真の下に「①」だけが有り、型番は別の表に有る頁が有ります。「①を探し、同じ行を見る」という道筋を計算して、モデルに渡しました。表の番地（A3など）や、引き出し線の先も同じ様に渡します。最後にどれを選ぶかは、モデルが学びます。</p>
+
+  <h3>3. 内蔵GPUが止まる原因を避ける</h3>
+  <p>使ったのはRadeon 780Mです。最初は、学習を始めると画面ごと止まりました。記録を調べると、CPU側のメモリが動いた時に、GPUの計算を一時退避する処理が失敗していました。退避が起きない設定と、メモリの受け渡し方に変えた所、71分の学習を1度も止まらずに終えました。速さは1秒に71頁で、CPUの約2.4倍です。</p>
+
+  <h3>4. 試験は、学習と別に作る</h3>
+  <p>試験は、練習用の頁を知らない別のAIに2つ作らせました。1つは間違いを見て直す為の開発用です。もう1つは最後に1回だけ使うので、採点まで開きません。</p>
+  <p>ただし、先に解き終えたHaikuの報告に試験の内容が一部書かれていて、モデルを作る側のAIが読んでしまいました。その後の変更は、開発用の試験で見付けた間違いだけを根拠にしています。</p>
+
+  <h2><span class="p">途中の成績：</span><span class="p">46%から91.5%へ</span></h2>
+  <div class="wrap">
+    <table>
+      <thead><tr><th scope="col">開発用の試験<br>（20種類・436図）</th><th scope="col">学習の量</th><th scope="col">型番が<wbr>正しい割合</th></tr></thead>
+      <tbody>
+        <tr><td>簡単な規則<small>近い文字を選ぶ</small></td><td>－</td><td>46.1%</td></tr>
+        <tr><td>1つ目のモデル<small>つなぎ方19種類</small></td><td>約8万8千頁<small>CPUで50分</small></td><td>70.2%</td></tr>
+        <tr class="main"><td>2つ目のモデル<small>27種類＋たどる手掛かり</small></td><td>約30万3千頁<small>GPUで71分</small></td><td class="us"><b>91.5%</b></td></tr>
+        <!--V3--><tr><td>3つ目のモデル<small>30種類＋間違いの修正</small></td><td>GPUで学習中</td><td>－</td></tr><!--/V3-->
+      </tbody>
+    </table>
+  </div>
+  <p class="note" style="margin-top:12px">間違いを見ながら直した試験なので、高めに出ている可能性が有ります。前回の頁の試験とは問題が違うので、数字は直接比べられません。「簡単な規則」も、前回の「今の規則」とは別の物です。</p>
+  <!--FINAL--><!--/FINAL-->
+
+  <h2>まだ言えない事</h2>
+  <ul>
+    <!--L1--><li>Haiku 5.5と同じ程度かどうか。最終試験（435図）の採点後に、この頁へ書き足します。</li><!--/L1-->
+    <li>実在のカタログでの成績。試験は全て、自作の文字入りPDFです。スキャンした紙も試していません。</li>
+    <li>写真を見付ける精度。写真の枠は、正しい物を渡しています。</li>
+  </ul>
+  <p class="note" style="margin-top:28px">計測日：2026年12月29日。容量、処理時間、メモリは、2つ目のモデルで測りました。処理時間は開発用の試験40頁の中央値で、PDFから文字と罫線を読む時間を含みます。文字認識と、写真の枠を探す時間は含みません。</p>
+</main>
+</body>
+</html>
