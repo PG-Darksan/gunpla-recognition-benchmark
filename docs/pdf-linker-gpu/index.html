@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>写真と型番を結ぶモデルを、GPUで30万頁学ばせた記録</title>
-  <meta name="description" content="PDFカタログの写真と型番を結ぶ17MBのモデルを、内蔵GPUで約30万頁学ばせた記録。容量、作り方、途中の成績。">
+  <title>写真と型番を結ぶモデルを、V1からV3まで育てた記録</title>
+  <meta name="description" content="PDFカタログの写真と型番を結ぶ17MBのモデルを、V1からV3まで育てた記録。何を直し、Haiku 5.5とどれだけ差が残ったか。">
   <meta name="robots" content="noindex, nofollow">
   <link rel="icon" type="image/svg+xml" href="../favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -24,7 +24,7 @@
     table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
     th, td { padding: 11px 10px; border-bottom: 1px solid var(--border); text-align: right; white-space: nowrap; word-break: keep-all; }
     th:first-child, td:first-child { padding-left: 0; text-align: left; white-space: normal; }
-    td small { display: block; font-weight: 400; line-height: 1.5; }
+    td small, th small { display: block; font-weight: 400; line-height: 1.5; }
     thead th { white-space: normal; line-height: 1.45; }
     thead th { font-size: .84rem; font-weight: 600; color: var(--muted); border-bottom-color: var(--strong); vertical-align: bottom; }
     td b { font-size: 1.12rem; }
@@ -56,63 +56,83 @@
 <body>
 <main>
   <a class="back" href="../">← 検証レポートへ戻る</a>
-  <h1><span class="p">写真と型番を結ぶモデルを、</span><span class="p">GPUで30万頁学ばせた記録</span></h1>
-  <p><a href="../pdf-linker/">前回の記録</a>では、初めて見る並べ方の頁でHaiku 5.5に届きませんでした。そこで、並べ方の種類と練習の量を大きく増やし、パソコンの内蔵GPUで学習し直しています。</p>
-  <!--STATUS--><p><strong>今は途中経過です。</strong>Haiku 5.5と比べる最終試験は、まだ採点していません。</p><!--/STATUS-->
+  <h1><span class="p">写真と型番を結ぶモデルを、</span><span class="p">V1からV3まで育てた記録</span></h1>
+  <p><a href="../pdf-linker/">前回の記録</a>では、初めて見る並べ方の頁でHaiku 5.5に届きませんでした。そこで、並べ方の種類と練習の量を大きく増やし、間違いを見ながら3つの版を作りました。</p>
+  <p><strong>Haiku 5.5には届きませんでした。</strong>初めて見る頁の最終試験で、一番新しいV3は77.7%、Haiku 5.5は99.3%です。近い文字を選ぶだけの規則の約34%からは、大きく上がりました。</p>
+
+  <h2><span class="p">結果：V3は77.7%、</span><span class="p">Haiku 5.5は99.3%</span></h2>
+  <div class="wrap">
+    <table>
+      <thead><tr><th scope="col">型番が<wbr>正しい割合</th><th scope="col">最終試験<small>435図<br>1回だけ</small></th><th scope="col">開発用の試験<small>436図<br>調整に使用</small></th></tr></thead>
+      <tbody><tr><td>簡単な規則<small>近い文字を選ぶ</small></td><td>約34%</td><td>約48%</td></tr><tr><td>V1<small>約8万8千頁を学習</small></td><td><b>61.1%</b><small>46.9〜75.6</small></td><td>70.2%</td></tr><tr><td>V2<small>約30万3千頁を学習</small></td><td><b>71.5%</b><small>59.7〜82.8</small></td><td>91.5%</td></tr><tr class=main><td>V3<small>V2の続きから<wbr>約37万7千頁</small></td><td class=us><b>77.7%</b><small>66.5〜87.8</small></td><td>96.1%</td></tr><tr><td>Haiku 5.5<small>頁の画像を見て解答</small></td><td><b>99.3%</b><small>97.7〜100.0</small></td><td>－</td></tr></tbody>
+    </table>
+  </div>
+  <p class="note" style="margin-top:12px">合否は最終試験で見ます。学習用の頁を知らない別のAIが作り、モデルを固定してから1回だけ採点しました。小さな数字は、並べ方の種類を選び直した時の95%区間です。Haikuには、写真に番号を付けた頁の画像だけを見せました。「簡単な規則」は、近い文字を選ぶだけの手順です。前回の頁の「今の規則」とは別の物で、試験の問題も違うので、前回の数字とは直接比べられません。</p>
+  <p>V1からV2では10.3点上がりました。V2からV3の6.2点は、並べ方の種類を選び直すと無くなる事も有り、確かな差とは言えません。</p>
+  <p>開発用の試験では、V3は96.1%まで上がっていました。間違いを見て直した並べ方には強くなり、知らない並べ方にはそこまで広がらなかったと見ています。</p>
+
+  <h2>V1からV3までにした事</h2>
+  <h3>V1：まず作って、弱点を探す</h3>
+  <p>写真と型番のつなぎ方を19種類、練習の頁として作りました。CPUで50分、約8万8千頁の学習です。開発用の試験は70.2%でした。</p>
+  <p>一番の弱点は、番号や番地をたどる頁です。表の行と列の交点に型番が有る頁は20図中2図、棚の番地で引く頁は30図中8図しか当たりませんでした。</p>
+
+  <h3>V2：道筋を計算して渡し、GPUで学ばせる</h3>
+  <p>写真の下に「①」だけが有り、型番は別の表に有る頁が有ります。「①を探し、同じ行を見る」という道筋を先に計算し、12個の手掛かりとしてモデルに渡しました。どれを信じるかは、モデルが学びます。</p>
+  <p>つなぎ方も27種類に増やしました。内蔵GPUで71分、約30万3千頁を学ばせ、開発用の試験は91.5%に上がりました。交点の頁は20図全部、番地の頁は30図中26図が当たりました。</p>
+
+  <h3>V3：残った間違いを1つずつ直す</h3>
+  <p>V2の間違い37図を見て、原因ごとに直しました。</p>
+  <ul>
+    <li>引き出し線の先に有る札を、線の右側に有ると拾えなかった不具合を直しました。</li>
+    <li>「▲」「▼」が型番と別の文字として置かれた時も、矢印の向きを読む様にしました。</li>
+    <li>「セット品番」を、いつも間違いとして教えていました。セット写真では正解になる頁を足しました。</li>
+    <li>「中段（左から）」の様な見出しと、文の途中で行が変わる読み物の頁を足しました。</li>
+  </ul>
+  <p style="margin-top:14px">つなぎ方は30種類、手掛かりは更に10個増えました。V2の続きから約100分、約37万7千頁を学ばせ、開発用の試験は96.1%です。</p>
+  <div class="pages">
+    <figure><img src="matrix.jpg" width="760" height="1074" loading="lazy" alt="写真の下に条件だけが有り、型番は表の行と列の交点に有る練習頁"><figcaption>表の行と列の交点を読む（V2）</figcaption></figure>
+    <figure><img src="between2.jpg" width="760" height="1074" loading="lazy" alt="上下の写真の間に、矢印付きの説明が並ぶ練習頁"><figcaption>矢印の向きの写真に結ぶ（V2、V3で修正）</figcaption></figure>
+    <figure><img src="set.jpg" width="760" height="1074" loading="lazy" alt="大きなセット写真と、中身の小さな写真が並ぶ練習頁"><figcaption>セットと中身を区別する（V3）</figcaption></figure>
+    <figure><img src="order3.jpg" width="760" height="1074" loading="lazy" alt="上列、下列の見出しの下に、左から順に型番が並ぶ練習頁"><figcaption>「左から順に」を読む（V3）</figcaption></figure>
+  </div>
+  <p class="note">学習に使った練習頁の例です。水色の枠が写真の場所、枠の中の赤い小さな文字が正解です。赤い文字はモデルには見せません。頁も正解もプログラムが作るので、人が印を付ける作業は有りません。</p>
+
+  <h2>まだ間違える頁</h2>
+  <p>最終試験の20種類の並べ方のうち、V3が全部当てたのは7種類、Haikuは19種類でした。例えば次の4種類は、Haikuが全部当て、V3は半分前後か、それ以下でした。</p>
+  <div class="pages">
+    <figure><img src="miss_note.jpg" width="760" height="1074" loading="lazy" alt="配管部品ごとに表が有り、写真の下に「写真は30A」と書かれた頁"><figcaption>「写真は30A」の注記で、表の行を選ぶ：15図中3図</figcaption></figure>
+    <figure><img src="miss_scope.jpg" width="760" height="1074" loading="lazy" alt="図1から図3の中で、部品の番号が1から振り直される分解図の頁"><figcaption>図ごとに1から始まる番号：25図中11図</figcaption></figure>
+    <figure><img src="miss_addr.jpg" width="760" height="1074" loading="lazy" alt="引き出し棚の列と段の位置から、別の表の型番を引く頁"><figcaption>棚の位置（A1など）で表を引く：35図中16図</figcaption></figure>
+    <figure><img src="miss_line.jpg" width="760" height="1074" loading="lazy" alt="写真と札を結ぶ線が、途中で交わる頁"><figcaption>途中で交わる線をたどる：22図中12図</figcaption></figure>
+  </div>
+  <p>棚の位置、図ごとの番号、引き出し線は、似た並べ方を練習に入れてありました。それでも、見た目や書き方が変わると半分ほどしか当たりません。「写真は30A」の様に値で行を選ぶ頁は、練習に有りませんでした。</p>
+  <p>練習の量を増やすより、並べ方の幅を広げ、道筋の計算を書き方の違いに強くする方が先だと考えています。</p>
+
+  <h2>自信が高くても、任せ切れない</h2>
+  <p>モデルは答えと一緒に自信も出します。開発用の試験では、自信99%以上の338図のうち、間違いは1図だけでした。</p>
+  <p>ところが最終試験では、同じ基準の214図のうち15図が間違いです。前回の頁の様に、規則とも答えが同じ図だけに絞っても、107図中7図が間違っていました。知らない並べ方の頁では、人の確認を省けません。</p>
 
   <h2>モデルの容量は17MB</h2>
   <dl class="facts">
     <div><dt>ファイルの大きさ</dt><dd>17.2MB<small>スマホの写真で数枚分</small></dd></div>
     <div><dt>学習で決めた数値の数</dt><dd>約430万個<small>1個を32ビットで保存</small></dd></div>
-    <div><dt>1頁に掛かる時間</dt><dd>約0.05秒<small>CPU 2コア。最長0.12秒</small></dd></div>
-    <div><dt>実行中のメモリ</dt><dd>約450MB<small>実行用のソフトを含む</small></dd></div>
+    <div><dt>1頁に掛かる時間</dt><dd>約0.04秒<small>CPU 2コア。最長0.08秒</small></dd></div>
+    <div><dt>実行中のメモリ</dt><dd>約430MB<small>実行用のソフトを含む</small></dd></div>
   </dl>
-  <p>小さく出来たのは、文章を書かせないからです。頁に有る語の中から、写真ごとに型番を1つ指すだけの役目に絞りました。写真の中身も見ません。使うのは、文字とその位置、罫線、写真の枠です。</p>
+  <p>小さく出来たのは、文章を書かせないからです。頁に有る語の中から、写真ごとに型番を1つ指すだけの役目に絞りました。写真の中身も見ません。使うのは、文字とその位置、罫線、写真の枠です。3つの版で大きさは変わりません。</p>
   <p>中身は6層のTransformerです。GPUもインターネットも無しで動きます。</p>
 
-  <h2>やった事</h2>
-  <h3>1. 練習の頁をプログラムで作る</h3>
-  <p>写真と型番のつなぎ方を27種類（最新版は30種類）用意し、無作為に混ぜて頁を作ります。文字の大きさ、型番の書き方、紛らわしい別の番号も毎回変わります。正解も同時に出来るので、人が印を付ける作業は要りません。</p>
-  <div class="pages">
-    <figure><img src="matrix.jpg" width="760" height="1074" loading="lazy" alt="写真の下に条件だけが有り、型番は表の行と列の交点に有る練習頁"><figcaption>表の行と列の交点を読む</figcaption></figure>
-    <figure><img src="between2.jpg" width="760" height="1074" loading="lazy" alt="上下の写真の間に、矢印付きの説明が並ぶ練習頁"><figcaption>矢印の向きの写真に結ぶ</figcaption></figure>
-    <figure><img src="set.jpg" width="760" height="1074" loading="lazy" alt="大きなセット写真と、中身の小さな写真が並ぶ練習頁"><figcaption>セットと中身を区別する</figcaption></figure>
-    <figure><img src="order3.jpg" width="760" height="1074" loading="lazy" alt="上列、下列の見出しの下に、左から順に型番が並ぶ練習頁"><figcaption>「左から順に」を読む</figcaption></figure>
-  </div>
-  <p class="note">水色の枠が写真の場所、枠の中の赤い小さな文字が正解です。赤い文字はモデルには見せません。</p>
-
-  <h3>2. 番号をたどる手掛かりを渡す</h3>
-  <p>写真の下に「①」だけが有り、型番は別の表に有る頁が有ります。「①を探し、同じ行を見る」という道筋を計算して、モデルに渡しました。表の番地（A3など）や、引き出し線の先も同じ様に渡します。最後にどれを選ぶかは、モデルが学びます。</p>
-
-  <h3>3. 内蔵GPUが止まる原因を避ける</h3>
-  <p>使ったのはRadeon 780Mです。最初は、学習を始めると画面ごと止まりました。記録を調べると、CPU側のメモリが動いた時に、GPUの計算を一時退避する処理が失敗していました。退避が起きない設定と、メモリの受け渡し方に変えた所、71分の学習を1度も止まらずに終えました。速さは1秒に71頁で、CPUの約2.4倍です。</p>
-
-  <h3>4. 試験は、学習と別に作る</h3>
-  <p>試験は、練習用の頁を知らない別のAIに2つ作らせました。1つは間違いを見て直す為の開発用です。もう1つは最後に1回だけ使うので、採点まで開きません。</p>
-  <p>ただし、先に解き終えたHaikuの報告に試験の内容が一部書かれていて、モデルを作る側のAIが読んでしまいました。その後の変更は、開発用の試験で見付けた間違いだけを根拠にしています。</p>
-
-  <h2><span class="p">途中の成績：</span><span class="p">46%から91.5%へ</span></h2>
-  <div class="wrap">
-    <table>
-      <thead><tr><th scope="col">開発用の試験<br>（20種類・436図）</th><th scope="col">学習の量</th><th scope="col">型番が<wbr>正しい割合</th></tr></thead>
-      <tbody>
-        <tr><td>簡単な規則<small>近い文字を選ぶ</small></td><td>－</td><td>46.1%</td></tr>
-        <tr><td>1つ目のモデル<small>つなぎ方19種類</small></td><td>約8万8千頁<small>CPUで50分</small></td><td>70.2%</td></tr>
-        <tr class="main"><td>2つ目のモデル<small>27種類＋たどる手掛かり</small></td><td>約30万3千頁<small>GPUで71分</small></td><td class="us"><b>91.5%</b></td></tr>
-        <!--V3--><tr><td>3つ目のモデル<small>30種類＋間違いの修正</small></td><td>GPUで学習中</td><td>－</td></tr><!--/V3-->
-      </tbody>
-    </table>
-  </div>
-  <p class="note" style="margin-top:12px">間違いを見ながら直した試験なので、高めに出ている可能性が有ります。前回の頁の試験とは問題が違うので、数字は直接比べられません。「簡単な規則」も、前回の「今の規則」とは別の物です。</p>
-  <!--FINAL--><!--/FINAL-->
+  <h2>内蔵GPUが止まる原因を避けた</h2>
+  <p>使ったのはRadeon 780Mです。最初は、学習を始めると画面ごと止まりました。記録を調べると、CPU側のメモリが動いた時に、GPUの計算を一時退避する処理が失敗していました。</p>
+  <p>退避が起きない設定と、メモリの受け渡し方に変えた所、V2とV3の学習（合わせて約170分）で、GPUは1度も止まりませんでした。速さは1秒に63〜71頁で、CPUの約2倍です。</p>
 
   <h2>まだ言えない事</h2>
   <ul>
-    <!--L1--><li>Haiku 5.5と同じ程度かどうか。最終試験（435図）の採点後に、この頁へ書き足します。</li><!--/L1-->
     <li>実在のカタログでの成績。試験は全て、自作の文字入りPDFです。スキャンした紙も試していません。</li>
     <li>写真を見付ける精度。写真の枠は、正しい物を渡しています。</li>
+    <li>最終試験は、完全に知らない問題とは言い切れません。先に解き終えたHaikuの報告に試験の内容が一部書かれていて、モデルを作る側のAIが読んでしまいました。その後の変更は、開発用の試験で見付けた間違いだけを根拠にしています。</li>
   </ul>
-  <p class="note" style="margin-top:28px">計測日：2026年12月29日。容量、処理時間、メモリは、2つ目のモデルで測りました。処理時間は開発用の試験40頁の中央値で、PDFから文字と罫線を読む時間を含みます。文字認識と、写真の枠を探す時間は含みません。</p>
+  <p class="note" style="margin-top:28px">計測日：2026年12月29〜30日。容量、処理時間、メモリは、V3で測りました。処理時間は開発用の試験40頁の中央値で、PDFから文字と罫線を読む時間を含みます。文字認識と、写真の枠を探す時間は含みません。「簡単な規則」は、同じ近さの文字が有る時の選び方で点が変わるので、10回の平均です。以前この頁に載せた46.1%は、1回だけの値でした。</p>
 </main>
 </body>
 </html>
